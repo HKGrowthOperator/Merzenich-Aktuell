@@ -1,18 +1,22 @@
 # Offene Themen aus dem Register
 
-Automatisch aus [register.json](register.json) erzeugt (deploy/register-pflege.mjs). Stand des Registers: dossiers/2026-11-25-claude-morgens.md. Nicht von Hand bearbeiten; Status im Register pflegen, dann neu erzeugen.
+Automatisch aus [register.json](register.json) erzeugt (deploy/register-pflege.mjs). Stand des Registers: dossiers/2026-11-28-mittags.md. Nicht von Hand bearbeiten; Status im Register pflegen, dann neu erzeugen.
 
 ## Zahlen
 
 | Status | Themen |
 |---|---:|
 | archiv_refresh_noetig | 96 |
-| uebernommen | 77 |
-| gesperrt | 37 |
+| uebernommen | 78 |
+| gesperrt | 41 |
 | neu | 5 |
 | zur_abnahme | 5 |
 | in_bearbeitung | 2 |
+| recherche_gesperrt | 2 |
 | veraltet | 1 |
+| offen | 1 |
+| recherchiert | 1 |
+| recherchiert_terminhinweis | 1 |
 
 ## Offen (12)
 
@@ -132,7 +136,7 @@ Textstatus: T1 belegter Entwurf (Endabnahme nötig), T1-B Bestandsentwurf ohne e
 
 ## Jüngste Läufe
 
-- 2026-11-25 morgens (Claude): Korrekturauftrag MA-KORR-BAUTURBO-ANLAGEN-2511 umgesetzt (zwei Bau-Turbo-Artikel aktualisiert). Neue Kurzmeldung Bau-Turbo Fassung 2.0 (MA-BAUTURBO-FASSUNG2-2511, 252 Wörter). Pflichtquellen ohne weitere Neuigkeit. Kalender 21 Termine bis 09.12. bestätigt. Mindesttakt 25.11. bisher: 1. – Commit edcb79ff
-- 2026-11-25 morgens (ChatGPT): Bau-Turbo-Anlagen neu inhaltlich erschlossen: sechs statt zehn WE, Bürgewald ausgenommen, separate Leitlinien2027 angekündigt. T2 mangels unabhängiger Bestätigung; zwei ältere Artikel datiert ergänzen. Neue Ratsmeldung und erledigte Absetzungskorrektur live geprüft; Motorradcaption offen.
-- 2026-11-24 nachmittags (Claude): Neue Meldung (Standard, 1.115 Wörter): Tagesordnung Gemeinderat 3.12. vom 24.11., HFA-Empfehlung höhere Hundesteuer, Haushaltsentwurf 2027 nicht aufgeführt, neue Satzungs-, Jahresabschluss- und Dorfauto-Vorlagen (MA-GEMEINDERAT-03122026-TO). Korrekturauftrag MA-KORR-WOCHENVORSCHAU-MORSCHENICH-2411 umgesetzt (FUSSBALL.DE: Absetzung). Aktualisierungen Haushalt-2027-Zeitplan und Abgaben 2027, Termin Gemeinderat ergänzt. 18 Termine bestätigt. Mindesttakt 24.11.: 1. – Commit 2fbd0ffb
-- 2026-11-24 mittags (ChatGPT): NeuDFBAbsetzungMorschenich–Weilerswist29Nov,T2mangelsunabhängigerBestätigung/Drittquelle; Wochenvorschau-Prüfhinweis. Frühstückskorrektur/Ausstellungsergänzunglivebestätigt, Motorradcaptionoffen. NeuePolizeivorgängeregionalohneMerzenicherInstitution.
+- 2026-11-28 mittags (ChatGPT): Keine zusätzliche Themenkarte. Neu dokumentierter Wortgottesdienst-Termin28.11.17:30 aus heutiger Einladung und älterem Pfarrbrief. DWD-Listeneinträge nach Warnablauf fehlen, keine explizite Entwarnung. Bahn/Ehrenamtsfest/HFA unverändert. Zwei bekannte Bestandskorrekturen offen.
+- 2026-11-28 morgens (ChatGPT): Neu:Ehrenamtsfest/Gemeinde-undTennisberichte (T1 begrenzter Textkern/B0), lokales Frostfenster (T2), veränderter Weichenmeldungsstand (T2). Neue Adventmarkt-Verbreitung ohne Terminänderung. Zwei bekannte Korrekturen weiterliveoffen.
+- 2026-11-27 mittags (ChatGPT): Neu verfügbare HFA-Ergebnisse: Übernachtungssteuer-Prüfungsverzicht, widersprüchliche Kita-Befristung und Sammelkarte weiterer Voten; alleT2. Keine zusätzlich neuen Termine/Korrekturen.
+- 2026-11-27 morgens (ChatGPT): Neu:Frost-NachtwarnungfürMerzenich;GlühweinabendmitOrtsabweichung;Orange-Day-Gemeinderückblick,alleT2. NeueKita-Windmühle-Einladung7.12.18UhralsT0-Terminhinweis. ErstmalskonkreterWochenvorschau-NachtragSchlichAusfall;bekannteMotorradcaptionoffen.
