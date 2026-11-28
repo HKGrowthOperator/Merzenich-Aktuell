@@ -105,7 +105,7 @@
    "id": "2026-11-28-buergermeister-gelhausen-eroeffnet-merzenich-aktuell-2026-11-27",
    "url": "/leben/buergermeister-gelhausen-eroeffnet-merzenich-aktuell-2026-11-27/",
    "titel": "Bürgermeister Gelhausen gibt den Startschuss für Merzenich Aktuell",
-   "teaser": "Beim Glühweinabend des SC Merzenich vor dem Bürgerhaus hat Bürgermeister Georg Gelhausen am Freitagabend um 19 Uhr das neue Nachrichtenportal für die Gemeinde offiziell eröffnet.",
+   "teaser": "Bürgermeister Georg Gelhausen hat Merzenich Aktuell am Freitagabend offiziell eröffnet. Das Nachrichtenportal berichtet ab sofort aus allen Ortsteilen der Gemeinde.",
    "kicker": "In eigener Sache",
    "ressort": "leben",
    "ressortLabel": "Leben",
@@ -116,23 +116,19 @@
    "lesezeit": "1 Min. Lesezeit",
    "themen": [
     {
-     "slug": "advent",
-     "label": "Advent"
-    },
-    {
      "slug": "in-eigener-sache",
      "label": "In eigener Sache"
     }
    ],
    "bild": {
-    "src": "/assets/editorial-pools/themen/themen-30-1da0484971.jpg",
-    "srcset": "/assets/editorial-pools/themen/themen-30-1da0484971-480.webp 480w, /assets/editorial-pools/themen/themen-30-1da0484971-800.webp 800w, /assets/editorial-pools/themen/themen-30-1da0484971-1200.webp 1200w, /assets/editorial-pools/themen/themen-30-1da0484971.jpg 1600w",
-    "alt": "Plakat des SC Merzenich zum Glühweinabend vor dem Bürgerhaus Merzenich am 27. November 2026 ab 17 Uhr",
-    "width": 1600,
-    "height": 899,
+    "src": "/assets/editorial-pools/digitaldetail/digitaldetail-01-8758d856d5.jpg",
+    "srcset": "/assets/editorial-pools/digitaldetail/digitaldetail-01-8758d856d5-480.webp 480w, /assets/editorial-pools/digitaldetail/digitaldetail-01-8758d856d5-800.webp 800w, /assets/editorial-pools/digitaldetail/digitaldetail-01-8758d856d5-1200.webp 1200w, /assets/editorial-pools/digitaldetail/digitaldetail-01-8758d856d5.jpg 1208w",
+    "alt": "Smartphone für ältere Menschen",
+    "width": 1208,
+    "height": 1334,
     "fit": "",
-    "badge": "Plakat des Veranstalters",
-    "credit": "SC Merzenich",
+    "badge": "Symbolbild",
+    "credit": "8080 / Wikimedia Commons · CC BY-SA 4.0",
     "symbol": true,
     "stufe": "B"
    },
@@ -9879,6 +9875,11 @@
  },
  "nebenmeldungen": [
   {
+   "id": "2026-11-28-buergermeister-gelhausen-eroeffnet-merzenich-aktuell-2026-11-27",
+   "url": "/leben/buergermeister-gelhausen-eroeffnet-merzenich-aktuell-2026-11-27/",
+   "titel": "Bürgermeister Gelhausen gibt den Startschuss für Merzenich Aktuell"
+  },
+  {
    "id": "2026-11-24-gemeinderat-merzenich-3-dezember-2026-tagesordnung-hundesteuer-haushaltsentwurf-dorfauto",
    "url": "/rathaus/gemeinderat-merzenich-3-dezember-2026-tagesordnung-hundesteuer-haushaltsentwurf-dorfauto/",
    "titel": "Gemeinderat Merzenich am 3. Dezember: Hundesteuer soll stärker steigen, Haushaltsentwurf fehlt auf der Tagesordnung"
@@ -9892,11 +9893,6 @@
    "id": "2026-11-21-merzenich-23-bis-29-november-2026-buergewald-ausschuss-tannenbaumschmuecken-adventmarkt",
    "url": "/leben/merzenich-23-bis-29-november-2026-buergewald-ausschuss-tannenbaumschmuecken-adventmarkt/",
    "titel": "Merzenich vom 23. bis 29. November: Bürgewald-Ausschuss, Tannenbaumschmücken und Adventmarkt"
-  },
-  {
-   "id": "2026-11-20-gutachterbuero-hr2-merzenich-gewerbegebiet-schimmel-feuchteschaeden-15-arbeitsplaetze",
-   "url": "/wirtschaft/gutachterbuero-hr2-merzenich-gewerbegebiet-schimmel-feuchteschaeden-15-arbeitsplaetze/",
-   "titel": "Neues Gutachterbüro in Merzenich: Gemeinde meldet 15 Arbeitsplätze im Gewerbegebiet"
   }
  ],
  "startseitenMotive": {
@@ -9919,6 +9915,7 @@
   "editorial-pools/blaulicht/blaulicht-05-ec25c697b3": 2,
   "editorial-pools/blaulicht/blaulicht-10-85fcb93e91": 1,
   "editorial-pools/blaulicht/blaulicht-13-f2236bb05e": 1,
+  "editorial-pools/digitaldetail/digitaldetail-01-8758d856d5": 1,
   "editorial-pools/feuerwehr/feuerwehr-05-64a62b437a": 1,
   "editorial-pools/feuerwehr/feuerwehr-17-06a888ad36": 1,
   "editorial-pools/feuerwehr/feuerwehr-19-1b61ac5382": 1,
@@ -9941,7 +9938,7 @@
   "editorial-pools/veranstaltungen/veranstaltungen-15-ab46720923": 1,
   "editorial-pools/veranstaltungen/veranstaltungen-18-246e60a7fc": 2,
   "places/buergewald": 1,
-  "places/girbelsrath": 2,
+  "places/girbelsrath": 1,
   "places/golzheim": 1,
   "places/merzenich": 1,
   "places/morschenich": 1,
@@ -9954,7 +9951,7 @@
   "editorial-pools/aktuell/aktuell-01-0b6bcf033a",
   "editorial-pools/aktuell/aktuell-05-85b961cd5e",
   "editorial-pools/aktuell/aktuell-07-d923824479",
-  "editorial-pools/themen/themen-28-0db85162b4",
+  "editorial-pools/digitaldetail/digitaldetail-01-8758d856d5",
   "editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43"
  ],
  "motivMax": 2

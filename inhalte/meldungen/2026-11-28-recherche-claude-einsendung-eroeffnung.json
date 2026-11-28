@@ -1,5 +1,5 @@
 {
- "hinweis": "Einsendung vom 28.11.2026 (Claude): In eigener Sache. Eröffnung von Merzenich Aktuell durch Bürgermeister Georg Gelhausen am 27.11.2026 um 19 Uhr beim Glühweinabend des SC Merzenich, nach Angaben von Luis Kummer (Augenzeuge, Betreiber); Rahmen des Abends aus Amtsblatt, Kulturkalender und Heimat-Info. Kein Zitat, keine Besucherzahl, weil nicht belegt.",
+ "hinweis": "Einsendung vom 28.11.2026 (Claude): In eigener Sache. Eröffnung von Merzenich Aktuell durch Bürgermeister Georg Gelhausen am 27.11.2026 um 19 Uhr beim Glühweinabend des SC Merzenich, nach Angaben von Luis Kummer (Augenzeuge, Betreiber). Auf Wunsch des Betreibers nur über die Seite, der Abend nur als Ort. Kein Zitat.",
  "redaktionsstandard": 2,
  "meldungen": [
   {
@@ -8,33 +8,29 @@
    "ortsteil": "merzenich",
    "kicker": "In eigener Sache",
    "titel": "Bürgermeister Gelhausen gibt den Startschuss für Merzenich Aktuell",
-   "dek": "Beim Glühweinabend des SC Merzenich vor dem Bürgerhaus hat Bürgermeister Georg Gelhausen am Freitagabend um 19 Uhr das neue Nachrichtenportal für die Gemeinde offiziell eröffnet.",
+   "dek": "Bürgermeister Georg Gelhausen hat Merzenich Aktuell am Freitagabend offiziell eröffnet. Das Nachrichtenportal berichtet ab sofort aus allen Ortsteilen der Gemeinde.",
    "datum": "2026-11-28T10:00:00+01:00",
    "artikeltyp": "kurzmeldung",
    "relevanz": 3,
-   "ortsbezug": "Die Eröffnung fand auf dem Bürgerhausplatz vor dem Bürgerhaus Merzenich statt, durch Bürgermeister Georg Gelhausen; Merzenich Aktuell berichtet über die Gemeinde Merzenich mit Golzheim, Girbelsrath, Morschenich und Bürgewald.",
+   "ortsbezug": "Die Eröffnung fand vor dem Bürgerhaus Merzenich statt, durch Bürgermeister Georg Gelhausen; Merzenich Aktuell berichtet über die Gemeinde Merzenich mit Golzheim, Girbelsrath, Morschenich und Bürgewald.",
    "themen": [
-    [
-     "advent",
-     "Advent"
-    ],
     [
      "in-eigener-sache",
      "In eigener Sache"
     ]
    ],
-   "bildklasse": "leben.brauchtum.gluehweinabend-plakat",
+   "bildklasse": "leben.digitalbildung",
    "absaetze": [
-    "Merzenich Aktuell ist offiziell gestartet. Bürgermeister Georg Gelhausen hat das Nachrichtenportal für die Gemeinde am Freitag, 27. November, um 19 Uhr eröffnet. Der Rahmen war der Glühweinabend des SC Merzenich auf dem Platz vor dem Bürgerhaus, zu dem der Verein den ganzen Ort eingeladen hatte.",
-    "Der Abend hatte um 17 Uhr am Lindenplatz begonnen. Dort schmückten die Kinder aus dem Kindergarten traditionell den Weihnachtsbaum, in diesem Jahr ausgerichtet vom SC Merzenich. Danach ging es auf dem Bürgerhausplatz weiter. Angekündigt waren ein Auftritt der Band HSO, Kinderkarussell und Elch-Rodeo, der Besuch des Weihnachtsmanns sowie roter und weißer Glühwein, Kakao und Stadionwurst.",
-    "Merzenich Aktuell berichtet über Merzenich, Golzheim, Girbelsrath, Morschenich und Bürgewald: Nachrichten aus dem Rathaus, Blaulicht, Sport, Vereine, Termine, Wirtschaft und die Menschen im Ort. Alle Inhalte sind frei zugänglich, ohne Bezahlschranke. Jede Meldung nennt ihre Quelle mit Link und Datenstand, jedes Bild seinen Typ und seinen Nachweis.",
-    "Das Portal ist unabhängig und kein Angebot der Gemeinde. Anbieterin ist die KBS Consulting (Pvt) Ltd, so steht es im Impressum. Finanziert wird Merzenich Aktuell über gekennzeichnete Anzeigen; Werbekunden haben keinen Einfluss auf die Berichterstattung.",
-    "Die Redaktion freut sich über Hinweise aus dem Ort. Vereine, Kitas, Schulen und Gruppen können Meldungen, Termine und Fotos über die Formulare „Meldung senden“ und „Termin melden“ einreichen oder an redaktion@merzenich-aktuell.de schicken. Wer am Freitagabend Fotos vom Glühweinabend gemacht hat und sie zeigen möchte, kann sie ebenfalls dorthin senden."
+    "Merzenich Aktuell, die Lokalzeitung online für die Gemeinde Merzenich, ist offiziell gestartet. Bürgermeister Georg Gelhausen hat das Nachrichtenportal für die Gemeinde am Freitag, 27. November, um 19 Uhr eröffnet, beim Glühweinabend des SC Merzenich vor dem Bürgerhaus.",
+    "Merzenich Aktuell berichtet über Merzenich, Golzheim, Girbelsrath, Morschenich und Bürgewald. Dazu gehören Nachrichten aus dem Rathaus und dem Gemeinderat, Meldungen von Polizei und Feuerwehr, Sport, Vereine, Kirchen und Schulen, Wirtschaft und die Menschen im Ort. Ein Veranstaltungskalender sammelt die Termine aus allen Ortsteilen, dazu kommen ein Immobilien- und ein Stellenmarkt sowie Traueranzeigen und Familienanzeigen.",
+    "Alle Inhalte sind frei zugänglich, ohne Bezahlschranke. Die Redaktion prüft jede Meldung gegen die Originalquelle und ergänzt eine eigene Einordnung. Jede Meldung nennt ihre Quelle mit Link und Datenstand, jedes Bild seinen Typ und seinen Nachweis. Fehler werden sichtbar im Artikel korrigiert, damit Leserinnen und Leser nachvollziehen können, was sich geändert hat.",
+    "Das Portal ist unabhängig und kein Angebot der Gemeinde. Anbieterin ist die KBS Consulting (Pvt) Ltd, so steht es im Impressum. Finanziert wird Merzenich Aktuell über gekennzeichnete Anzeigen von Unternehmen aus Merzenich und der Umgebung, über Firmenporträts und über freiwillige Beiträge von Leserinnen und Lesern. Werbekunden haben keinen Einfluss auf die Berichterstattung.",
+    "Die Redaktion freut sich über Hinweise aus dem Ort. Vereine, Kitas, Schulen, Kirchengemeinden und Gruppen können Meldungen, Termine und Fotos über die Formulare „Meldung senden“ und „Termin melden“ einreichen oder an redaktion@merzenich-aktuell.de schicken. Die Redaktion prüft jede Einsendung, bevor sie erscheint."
    ],
    "fakten": [
-    "Eröffnung: Freitag, 27. November 2026, 19 Uhr",
-    "Wo: Glühweinabend des SC Merzenich, Bürgerhausplatz vor dem Bürgerhaus Merzenich",
-    "Eröffnet von: Bürgermeister Georg Gelhausen",
+    "Eröffnung: Freitag, 27. November 2026, 19 Uhr, durch Bürgermeister Georg Gelhausen",
+    "Ortsteile: Merzenich, Golzheim, Girbelsrath, Morschenich, Bürgewald",
+    "Frei zugänglich, ohne Bezahlschranke",
     "Kontakt zur Redaktion: redaktion@merzenich-aktuell.de"
    ],
    "pruefung": [
@@ -47,30 +43,15 @@
      "selbstauskunft": "Angaben von Luis Kummer (Betreiber von Merzenich Aktuell), am 28.11.2026 an die Redaktion übermittelt"
     },
     {
-     "aussage": "Amtsblatt Nr. 12 vom 13.11.2026, S. 17, „SC Merzenich lädt ein zum Glühweinabend“: am Freitag, 27. November 2026, ab 17 Uhr das traditionelle Tannenbaumschmücken am Lindenplatz; Livemusik, Kinderbelustigung, Besuch des Weihnachtsmanns, roter und weißer Glühwein, Kakao, Kaltgetränke, Stadionwurst; nach dem Schmücken auf dem Bürgerhausplatz; der ganze Ort ist eingeladen.",
+     "aussage": "Glühweinabend des SC Merzenich am Freitag, 27. November 2026, auf dem Bürgerhausplatz vor dem Bürgerhaus Merzenich.",
      "belege": [
-      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_12_2026-web.pdf#page=17"
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_12_2026-web.pdf#page=17",
+      "https://www.heimat-info.de/gemeinden/merzenich"
      ],
-     "stelle": "Amtsblatt Nr. 12, S. 17"
+     "stelle": "Amtsblatt Nr. 12, S. 17; Rathaus-Infos vom 26.11.2026"
     },
     {
-     "aussage": "Gemeinde Merzenich in Heimat-Info, 26.11.2026, 12:00: Der SC Merzenich lädt am Freitag, 27. November, ab 17 Uhr zum traditionellen Weihnachtsbaumschmücken auf den Bürgerhausvorplatz ein, mit Live-Musik, Kinderkarussell, Elch-Rodeo und Glühwein.",
-     "belege": [
-      "https://www.heimat-info.de/gemeinden/merzenich",
-      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_12_2026-web.pdf#page=17"
-     ],
-     "stelle": "Rathaus-Infos der Gemeinde vom 26.11.2026; deckungsgleich mit Amtsblatt Nr. 12, S. 17"
-    },
-    {
-     "aussage": "Kulturkalender (16. Ausgabe): „Der SC Merzenich übernimmt in diesem Jahr das traditionelle Tannenbaumschmücken am Lindenplatz Merzenich … Beginn ist um 17 Uhr.“ Band HSO, Kindergartenkinder beim Schmücken und Elch-Rodeo laut Veranstaltertext vom 25.11.2026.",
-     "belege": [
-      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Gemeinde-Merzenich-Kulturkalender-16-A4-2026.pdf"
-     ],
-     "stelle": "Kulturkalender, Eintrag 27. November",
-     "selbstauskunft": "Veranstaltertext des SC Merzenich vom 25.11.2026, von Luis Kummer übermittelt"
-    },
-    {
-     "aussage": "Merzenich Aktuell ist frei zugänglich, nennt Quellen mit Link und Datenstand, finanziert sich über gekennzeichnete Anzeigen; Werbekunden ohne Einfluss; Anbieterin KBS Consulting (Pvt) Ltd; kein Angebot der Gemeinde.",
+     "aussage": "Merzenich Aktuell berichtet über die fünf Ortsteile mit Nachrichten, Blaulicht, Sport, Rathaus, Vereinen, Wirtschaft, Terminen und Anzeigenmärkten; frei zugänglich, Quellen mit Link und Datenstand, Fehler sichtbar korrigiert; finanziert über gekennzeichnete Anzeigen, Werbekunden ohne Einfluss; Anbieterin KBS Consulting (Pvt) Ltd; kein Angebot der Gemeinde.",
      "belege": [
       "https://merzenich-aktuell.de/ueber-uns/",
       "https://merzenich-aktuell.de/impressum/"
@@ -88,11 +69,6 @@
     {
      "name": "Gemeinde Merzenich, Rathaus-Infos in Heimat-Info vom 26.11.2026",
      "url": "https://www.heimat-info.de/gemeinden/merzenich",
-     "stand": "2026-11-28"
-    },
-    {
-     "name": "Gemeinde Merzenich, 16. Kulturkalender (November 2026 bis März 2027)",
-     "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Gemeinde-Merzenich-Kulturkalender-16-A4-2026.pdf",
      "stand": "2026-11-28"
     },
     {
