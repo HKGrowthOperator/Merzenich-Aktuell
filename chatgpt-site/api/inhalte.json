@@ -1,14 +1,14 @@
 {
- "generated": "2026-11-28T10:00:00+01:00",
- "anzahl": 239,
+ "generated": "2026-11-28T10:30:00+01:00",
+ "anzahl": 240,
  "bestand": {
-  "gesamt": 239,
+  "gesamt": 240,
   "ressorts": {
    "nachrichten": 0,
    "blaulicht": 74,
    "sport": 33,
    "rathaus": 46,
-   "leben": 52,
+   "leben": 53,
    "wirtschaft": 9,
    "tipp": 0,
    "menschen": 7,
@@ -16,7 +16,7 @@
    "kultur": 0
   },
   "ortsteile": {
-   "merzenich": 167,
+   "merzenich": 168,
    "golzheim": 27,
    "girbelsrath": 23,
    "morschenich": 13,
@@ -25,7 +25,7 @@
   },
   "listen": {
    "/nachrichten/": {
-    "anzahl": 239,
+    "anzahl": 240,
     "liste": "gepflegt"
    },
    "/blaulicht/": {
@@ -41,7 +41,7 @@
     "liste": "gepflegt"
    },
    "/leben/": {
-    "anzahl": 52,
+    "anzahl": 53,
     "liste": "gepflegt"
    },
    "/wirtschaft/": {
@@ -65,7 +65,7 @@
     "liste": "keine Seite"
    },
    "/merzenich/": {
-    "anzahl": 167,
+    "anzahl": 168,
     "liste": "gepflegt"
    },
    "/golzheim/": {
@@ -101,6 +101,40 @@
  },
  "hinweis": "Kanonischer Inhaltsindex, erzeugt von deploy/inhaltsindex.mjs aus den Artikelseiten. Alle Listen, Feeds und die Startseite werden daraus gebaut.",
  "artikel": [
+  {
+   "id": "2026-11-28-gluehweinabend-sc-merzenich-buergerhaus-nachbericht-2026-11-27",
+   "url": "/leben/gluehweinabend-sc-merzenich-buergerhaus-nachbericht-2026-11-27/",
+   "titel": "Glühweinabend des SC Merzenich: Der Ort stimmt sich vor dem Bürgerhaus auf den Advent ein",
+   "teaser": "Mit dem Glühweinabend des SC Merzenich hat am Freitag in Merzenich die Adventszeit begonnen: erst Baumschmücken am Lindenplatz, dann ein Abend auf dem Platz vor dem Bürgerhaus.",
+   "kicker": "Advent · Rückblick",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-11-28T10:30:00+01:00",
+   "aktualisiert": "2026-11-28T10:30:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "advent",
+     "label": "Advent"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/themen/themen-30-1da0484971.jpg",
+    "srcset": "/assets/editorial-pools/themen/themen-30-1da0484971-480.webp 480w, /assets/editorial-pools/themen/themen-30-1da0484971-800.webp 800w, /assets/editorial-pools/themen/themen-30-1da0484971-1200.webp 1200w, /assets/editorial-pools/themen/themen-30-1da0484971.jpg 1600w",
+    "alt": "Plakat des SC Merzenich zum Glühweinabend vor dem Bürgerhaus Merzenich am 27. November 2026 ab 17 Uhr",
+    "width": 1600,
+    "height": 899,
+    "fit": "",
+    "badge": "Plakat des Veranstalters",
+    "credit": "SC Merzenich",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
   {
    "id": "2026-11-28-buergermeister-gelhausen-eroeffnet-merzenich-aktuell-2026-11-27",
    "url": "/leben/buergermeister-gelhausen-eroeffnet-merzenich-aktuell-2026-11-27/",

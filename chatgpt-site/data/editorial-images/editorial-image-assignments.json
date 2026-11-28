@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-28T22:29:26.513Z",
+  "updatedAt": "2026-11-28T22:32:25.523Z",
   "assignments": {
     "/vereine/feuerwehr-girbelsrath-10-jahre/": {
       "imageId": "web-feuerwehr-01-cacd4041",
@@ -1862,6 +1862,15 @@
       "assignedAt": "2026-11-28T22:29:26.513Z",
       "articleId": "2026-11-28-buergermeister-gelhausen-eroeffnet-merzenich-aktuell-2026-11-27",
       "articleDate": "2026-11-28T10:00:00+01:00"
+    },
+    "/leben/gluehweinabend-sc-merzenich-buergerhaus-nachbericht-2026-11-27/": {
+      "imageId": "web-themen-30-1da04849",
+      "pool": "themen",
+      "motiv": "gluehweinabend-plakat",
+      "regel": "leben.brauchtum.gluehweinabend-plakat",
+      "assignedAt": "2026-11-28T22:32:25.523Z",
+      "articleId": "2026-11-28-gluehweinabend-sc-merzenich-buergerhaus-nachbericht-2026-11-27",
+      "articleDate": "2026-11-28T10:30:00+01:00"
     }
   }
 }

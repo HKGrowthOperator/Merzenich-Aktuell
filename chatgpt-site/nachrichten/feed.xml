@@ -7,10 +7,21 @@
 <language>de-DE</language>
 <copyright>© 2026 Merzenich Aktuell</copyright>
 <managingEditor>redaktion@merzenich-aktuell.de (Redaktion Merzenich Aktuell)</managingEditor>
-<lastBuildDate>Sat, 28 Nov 2026 09:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 09:30:00 GMT</lastBuildDate>
 <image><url>https://merzenichaktuell.hk-growthoperator.de/assets/img/avatar-1024.png</url><title>Merzenich Aktuell – Aktuell</title><link>https://merzenichaktuell.hk-growthoperator.de/nachrichten/</link></image>
 <atom:link href="https://merzenichaktuell.hk-growthoperator.de/nachrichten/feed.xml" rel="self" type="application/rss+xml"/>
 <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+<item>
+<title>Glühweinabend des SC Merzenich: Der Ort stimmt sich vor dem Bürgerhaus auf den Advent ein</title>
+<link>https://merzenichaktuell.hk-growthoperator.de/leben/gluehweinabend-sc-merzenich-buergerhaus-nachbericht-2026-11-27/</link>
+<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/leben/gluehweinabend-sc-merzenich-buergerhaus-nachbericht-2026-11-27/</guid>
+<pubDate>Sat, 28 Nov 2026 09:30:00 GMT</pubDate>
+<category>Leben</category>
+<category>Merzenich</category>
+<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
+<description>Mit dem Glühweinabend des SC Merzenich hat am Freitag in Merzenich die Adventszeit begonnen: erst Baumschmücken am Lindenplatz, dann ein Abend auf dem Platz vor dem Bürgerhaus.</description>
+<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/themen/themen-30-1da0484971.jpg" medium="image"><media:credit>SC Merzenich</media:credit><media:description>Plakat des SC Merzenich zum Glühweinabend vor dem Bürgerhaus Merzenich am 27. November 2026 ab 17 Uhr</media:description></media:content>
+</item>
 <item>
 <title>Bürgermeister Gelhausen gibt den Startschuss für Merzenich Aktuell</title>
 <link>https://merzenichaktuell.hk-growthoperator.de/leben/buergermeister-gelhausen-eroeffnet-merzenich-aktuell-2026-11-27/</link>
@@ -329,17 +340,6 @@
 <dc:creator>Redaktion Merzenich Aktuell</dc:creator>
 <description>Am 12. November berät der Bau-, Planungs- und Umweltausschuss öffentlich über einige der größten Vorhaben der Gemeinde. Ein Überblick über die Tagesordnung und was zu jedem Punkt bekannt ist.</description>
 <media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/aktuell/aktuell-05-85b961cd5e.jpg" medium="image"><media:credit>Karl-Heinz Meurer / Wikimedia Commons · CC BY-SA 3.0</media:credit><media:description>Rathaus in Merzenich</media:description></media:content>
-</item>
-<item>
-<title>SC Merzenich springt nach 2:1 gegen Düren 77 auf Platz drei, Golzheim spielt 2:2 im Spitzenspiel</title>
-<link>https://merzenichaktuell.hk-growthoperator.de/sport/fussball-merzenich-2-1-dueren-77-platz-drei-golzheim-2-2-welldorf-derby-girbelsrath-nichtantritt-2026-11-08/</link>
-<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/sport/fussball-merzenich-2-1-dueren-77-platz-drei-golzheim-2-2-welldorf-derby-girbelsrath-nichtantritt-2026-11-08/</guid>
-<pubDate>Tue, 10 Nov 2026 08:20:00 GMT</pubDate>
-<category>Sport</category>
-<category>Merzenich</category>
-<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
-<description>Der Aufsteiger aus Merzenich ist seit sechs Spielen ungeschlagen, Golzheim fällt nach dem Remis gegen Welldorf-Güsten auf Platz fünf zurück. Das Ortsderby in Girbelsrath fand nicht statt: Die Gastgeber traten nicht an.</description>
-<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/sport/sport-19-d26a753635.jpg" medium="image"><media:credit>Dietmar Rabich / Wikimedia Commons · CC BY-SA 4.0</media:credit><media:description>Fußballplatz</media:description></media:content>
 </item>
 </channel>
 </rss>

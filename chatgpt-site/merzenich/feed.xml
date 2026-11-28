@@ -7,10 +7,21 @@
 <language>de-DE</language>
 <copyright>© 2026 Merzenich Aktuell</copyright>
 <managingEditor>redaktion@merzenich-aktuell.de (Redaktion Merzenich Aktuell)</managingEditor>
-<lastBuildDate>Sat, 28 Nov 2026 09:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 09:30:00 GMT</lastBuildDate>
 <image><url>https://merzenichaktuell.hk-growthoperator.de/assets/img/avatar-1024.png</url><title>Merzenich Aktuell – Merzenich</title><link>https://merzenichaktuell.hk-growthoperator.de/merzenich/</link></image>
 <atom:link href="https://merzenichaktuell.hk-growthoperator.de/merzenich/feed.xml" rel="self" type="application/rss+xml"/>
 <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+<item>
+<title>Glühweinabend des SC Merzenich: Der Ort stimmt sich vor dem Bürgerhaus auf den Advent ein</title>
+<link>https://merzenichaktuell.hk-growthoperator.de/leben/gluehweinabend-sc-merzenich-buergerhaus-nachbericht-2026-11-27/</link>
+<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/leben/gluehweinabend-sc-merzenich-buergerhaus-nachbericht-2026-11-27/</guid>
+<pubDate>Sat, 28 Nov 2026 09:30:00 GMT</pubDate>
+<category>Leben</category>
+<category>Merzenich</category>
+<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
+<description>Mit dem Glühweinabend des SC Merzenich hat am Freitag in Merzenich die Adventszeit begonnen: erst Baumschmücken am Lindenplatz, dann ein Abend auf dem Platz vor dem Bürgerhaus.</description>
+<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/themen/themen-30-1da0484971.jpg" medium="image"><media:credit>SC Merzenich</media:credit><media:description>Plakat des SC Merzenich zum Glühweinabend vor dem Bürgerhaus Merzenich am 27. November 2026 ab 17 Uhr</media:description></media:content>
+</item>
 <item>
 <title>Bürgermeister Gelhausen gibt den Startschuss für Merzenich Aktuell</title>
 <link>https://merzenichaktuell.hk-growthoperator.de/leben/buergermeister-gelhausen-eroeffnet-merzenich-aktuell-2026-11-27/</link>
@@ -329,17 +340,6 @@
 <dc:creator>Redaktion Merzenich Aktuell</dc:creator>
 <description>Die Gemeinde Merzenich hat Ort und Zeiten ihres zweiten „Pluriversum“ geändert. Statt an der Schulstraße in Merzenich treffen sich die Gäste in der Aula am Standort Niederzier, der Workshop am Tag danach beginnt eine Stunde später.</description>
 <media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/kultur/kultur-01-8826d38c5d.jpg" medium="image"><media:credit>Foto: Bernd Schwabe in Hannover / Wikimedia Commons · CC BY-SA 3.0</media:credit><media:description>Impressionen vom und im Theater am Küchengarten (TAK) in Hannover, der Kabarettbühne im denkmalgeschützten Sockelgeschoss der 1927 unter Karl Elkart erbauten Städtischen Bäder in H</media:description></media:content>
-</item>
-<item>
-<title>Drei Feuerwehreinsätze in Merzenich: Hund aus Gartentor befreit, Wohnung nach Hausnotruf geöffnet</title>
-<link>https://merzenichaktuell.hk-growthoperator.de/blaulicht/feuerwehr-merzenich-hund-gartentor-tierheim-tueroeffnung-steinpfahl-november-2026/</link>
-<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/blaulicht/feuerwehr-merzenich-hund-gartentor-tierheim-tueroeffnung-steinpfahl-november-2026/</guid>
-<pubDate>Sun, 08 Nov 2026 11:55:00 GMT</pubDate>
-<category>Blaulicht</category>
-<category>Merzenich</category>
-<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
-<description>Zwischen Donnerstag und Samstag ist die Freiwillige Feuerwehr Merzenich dreimal im Hauptort ausgerückt: zweimal wegen eines Hundes, einmal, weil ein Mensch hinter einer verschlossenen Tür Hilfe brauchte.</description>
-<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/feuerwehr/feuerwehr-17-06a888ad36.jpg" medium="image"><media:credit>J.-H. Janßen / Wikimedia Commons · CC BY-SA 3.0</media:credit><media:description>Feuerwehrhaus mit Einsatzfahrzeugen</media:description></media:content>
 </item>
 </channel>
 </rss>
