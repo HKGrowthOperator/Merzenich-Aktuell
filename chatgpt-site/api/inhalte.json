@@ -1,14 +1,14 @@
 {
- "generated": "2026-11-25T09:30:00+01:00",
- "anzahl": 238,
+ "generated": "2026-11-28T10:00:00+01:00",
+ "anzahl": 239,
  "bestand": {
-  "gesamt": 238,
+  "gesamt": 239,
   "ressorts": {
    "nachrichten": 0,
    "blaulicht": 74,
    "sport": 33,
    "rathaus": 46,
-   "leben": 51,
+   "leben": 52,
    "wirtschaft": 9,
    "tipp": 0,
    "menschen": 7,
@@ -16,7 +16,7 @@
    "kultur": 0
   },
   "ortsteile": {
-   "merzenich": 166,
+   "merzenich": 167,
    "golzheim": 27,
    "girbelsrath": 23,
    "morschenich": 13,
@@ -25,7 +25,7 @@
   },
   "listen": {
    "/nachrichten/": {
-    "anzahl": 238,
+    "anzahl": 239,
     "liste": "gepflegt"
    },
    "/blaulicht/": {
@@ -41,7 +41,7 @@
     "liste": "gepflegt"
    },
    "/leben/": {
-    "anzahl": 51,
+    "anzahl": 52,
     "liste": "gepflegt"
    },
    "/wirtschaft/": {
@@ -65,7 +65,7 @@
     "liste": "keine Seite"
    },
    "/merzenich/": {
-    "anzahl": 166,
+    "anzahl": 167,
     "liste": "gepflegt"
    },
    "/golzheim/": {
@@ -101,6 +101,44 @@
  },
  "hinweis": "Kanonischer Inhaltsindex, erzeugt von deploy/inhaltsindex.mjs aus den Artikelseiten. Alle Listen, Feeds und die Startseite werden daraus gebaut.",
  "artikel": [
+  {
+   "id": "2026-11-28-buergermeister-gelhausen-eroeffnet-merzenich-aktuell-2026-11-27",
+   "url": "/leben/buergermeister-gelhausen-eroeffnet-merzenich-aktuell-2026-11-27/",
+   "titel": "Bürgermeister Gelhausen gibt den Startschuss für Merzenich Aktuell",
+   "teaser": "Beim Glühweinabend des SC Merzenich vor dem Bürgerhaus hat Bürgermeister Georg Gelhausen am Freitagabend um 19 Uhr das neue Nachrichtenportal für die Gemeinde offiziell eröffnet.",
+   "kicker": "In eigener Sache",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-11-28T10:00:00+01:00",
+   "aktualisiert": "2026-11-28T10:00:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "advent",
+     "label": "Advent"
+    },
+    {
+     "slug": "in-eigener-sache",
+     "label": "In eigener Sache"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/themen/themen-30-1da0484971.jpg",
+    "srcset": "/assets/editorial-pools/themen/themen-30-1da0484971-480.webp 480w, /assets/editorial-pools/themen/themen-30-1da0484971-800.webp 800w, /assets/editorial-pools/themen/themen-30-1da0484971-1200.webp 1200w, /assets/editorial-pools/themen/themen-30-1da0484971.jpg 1600w",
+    "alt": "Plakat des SC Merzenich zum Glühweinabend vor dem Bürgerhaus Merzenich am 27. November 2026 ab 17 Uhr",
+    "width": 1600,
+    "height": 899,
+    "fit": "",
+    "badge": "Plakat des Veranstalters",
+    "credit": "SC Merzenich",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
   {
    "id": "2026-11-25-gluehweinabend-buergerhaus-merzenich-2026-11-27",
    "url": "/leben/gluehweinabend-buergerhaus-merzenich-2026-11-27/",
