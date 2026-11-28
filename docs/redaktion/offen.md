@@ -7,7 +7,7 @@ Automatisch aus [register.json](register.json) erzeugt (deploy/register-pflege.m
 | Status | Themen |
 |---|---:|
 | archiv_refresh_noetig | 96 |
-| uebernommen | 78 |
+| uebernommen | 79 |
 | gesperrt | 41 |
 | neu | 5 |
 | zur_abnahme | 5 |

@@ -14484,6 +14484,20 @@
       "article_id": null,
       "implementation_commit": "9bf96e7e",
       "notes": "Eröffnung durch Bürgermeister Gelhausen am 27.11.2026, 19 Uhr, beim Glühweinabend des SC; Angabe von Luis Kummer (Augenzeuge). Rahmen aus Amtsblatt Nr. 12 S. 17, Kulturkalender, Heimat-Info 26.11. Kein Zitat, keine Besucherzahl. Bild: Plakat des Veranstalters; Foto vom Abend nachreichen, falls vorhanden."
+    },
+    {
+      "id": "MA-GLUEHWEIN-NACHBERICHT-2711",
+      "priority": "P2",
+      "location_section": "Merzenich · Advent",
+      "change_type": "Neuer Artikel (Nachbericht)",
+      "text_status": "T2",
+      "image_status": "B1",
+      "dossier": null,
+      "workflow_status": "uebernommen",
+      "article_path": "/leben/gluehweinabend-sc-merzenich-buergerhaus-nachbericht-2026-11-27/",
+      "article_id": null,
+      "implementation_commit": "8cc8c227",
+      "notes": "Nachbericht Glühweinabend SC 27.11.; Stattfinden und Eröffnung 19 Uhr laut Luis Kummer (Augenzeuge), Programm als Ankündigung (Amtsblatt, Kulturkalender, Veranstaltertext). Bild: Plakat des Veranstalters. Fotos vom Abend nachreichen."
     }
   ],
   "archive": {
