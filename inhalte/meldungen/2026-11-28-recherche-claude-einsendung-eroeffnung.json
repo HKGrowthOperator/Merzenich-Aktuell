@@ -14,8 +14,14 @@
    "relevanz": 3,
    "ortsbezug": "Die Eröffnung fand auf dem Bürgerhausplatz vor dem Bürgerhaus Merzenich statt, durch Bürgermeister Georg Gelhausen; Merzenich Aktuell berichtet über die Gemeinde Merzenich mit Golzheim, Girbelsrath, Morschenich und Bürgewald.",
    "themen": [
-    ["advent", "Advent"],
-    ["in-eigener-sache", "In eigener Sache"]
+    [
+     "advent",
+     "Advent"
+    ],
+    [
+     "in-eigener-sache",
+     "In eigener Sache"
+    ]
    ],
    "bildklasse": "leben.brauchtum.gluehweinabend-plakat",
    "absaetze": [
@@ -50,9 +56,10 @@
     {
      "aussage": "Gemeinde Merzenich in Heimat-Info, 26.11.2026, 12:00: Der SC Merzenich lädt am Freitag, 27. November, ab 17 Uhr zum traditionellen Weihnachtsbaumschmücken auf den Bürgerhausvorplatz ein, mit Live-Musik, Kinderkarussell, Elch-Rodeo und Glühwein.",
      "belege": [
-      "https://www.heimat-info.de/gemeinden/merzenich"
+      "https://www.heimat-info.de/gemeinden/merzenich",
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_12_2026-web.pdf#page=17"
      ],
-     "stelle": "Rathaus-Infos der Gemeinde, Beitrag vom 26.11.2026"
+     "stelle": "Rathaus-Infos der Gemeinde vom 26.11.2026; deckungsgleich mit Amtsblatt Nr. 12, S. 17"
     },
     {
      "aussage": "Kulturkalender (16. Ausgabe): „Der SC Merzenich übernimmt in diesem Jahr das traditionelle Tannenbaumschmücken am Lindenplatz Merzenich … Beginn ist um 17 Uhr.“ Band HSO, Kindergartenkinder beim Schmücken und Elch-Rodeo laut Veranstaltertext vom 25.11.2026.",
@@ -68,7 +75,8 @@
       "https://merzenich-aktuell.de/ueber-uns/",
       "https://merzenich-aktuell.de/impressum/"
      ],
-     "stelle": "Über uns und Impressum"
+     "stelle": "Über uns und Impressum",
+     "selbstauskunft": "Angaben von Merzenich Aktuell über sich selbst (Über uns, Impressum), Stand 28.11.2026"
     }
    ],
    "quelle": {
@@ -85,6 +93,16 @@
     {
      "name": "Gemeinde Merzenich, 16. Kulturkalender (November 2026 bis März 2027)",
      "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Gemeinde-Merzenich-Kulturkalender-16-A4-2026.pdf",
+     "stand": "2026-11-28"
+    },
+    {
+     "name": "Merzenich Aktuell, Über uns",
+     "url": "https://merzenich-aktuell.de/ueber-uns/",
+     "stand": "2026-11-28"
+    },
+    {
+     "name": "Merzenich Aktuell, Impressum",
+     "url": "https://merzenich-aktuell.de/impressum/",
      "stand": "2026-11-28"
     }
    ]
