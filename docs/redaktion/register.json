@@ -2,8 +2,8 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-11-28-mittags.md",
-  "source_check_window": "28.11.2026 Europe/Berlin: Hauptabrufe12:05:11–12:06:51; Kapelle12:05:32; Pfarrwege12:06:22; Pfarrbrief12:06:59; Livebild12:06:47/visuell12:07.",
+  "latest_dossier": "dossiers/2026-11-29-morgens.md",
+  "source_check_window": "29.11.2026 Europe/Berlin: neueLiveartikel/Impressum06:58:09, protokollierteNachprüfungen07:00:16–07:01:14, Polizei-Nachabruf07:01:06HTTP503, Livebild06:58:47/visuell06:59;DB-PDF-Nachprüfungautomatischblockiert.",
   "note": "Bearbeitungsregister ab 25.10.2026; kein vollständiges Inventar bereits veröffentlichter Artikel. Nullwerte sind ungeprüft.",
   "topics": [
     {
@@ -12617,6 +12617,13 @@
           "dossier": "dossiers/2026-11-27-morgens.md",
           "research_status": "T2",
           "result": "Neue Gemeindeankündigung Glühweinabend: Baumschmücken Bürgerhausvorplatz statt älterer Ortsfolge Lindenplatz/Bürgerhausplatz. Unabhängige Bestätigung einer Verlegung fehlt; Bestandsupdate nachKlärung."
+        },
+        {
+          "dossier": "dossiers/2026-11-29-morgens.md",
+          "checked_at": "2026-11-29T07:03:58+01:00",
+          "status": "T2",
+          "note": "Zwei neue bereitsveröffentlichte Einsendungsbeiträge gelesen. Ankündigungs-Ortsfolge gegen neuerenGemeindetextweiteroffen;konkreterFormulierungsauftragMA-KORR-GLUEH-NACHBERICHT-2911.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14170,6 +14177,13 @@
           "status": "T2",
           "note": "Morgenwarnzeitraum bis12Uhr abgelaufen. GemeindeeintragMerzenich und Kreisobjekt105358000 fehlen im Mittagsabruf; keine ausdrücklich gelesene Entwarnung, keine neue Karte.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-11-29-morgens.md",
+          "checked_at": "2026-11-29T07:03:58+01:00",
+          "status": "T2",
+          "note": "Neu:lokaleWarnung29.11.05:15–08Uhr,-1bis-3°C;T2, endetvor09:13,vorUmsetzungneuprüfen.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14356,6 +14370,13 @@
           "status": "T2",
           "note": "Weiterhin live: Zukunftsformulierung26.11.; Originalstatus Ausfall/Abgesagt unverändert.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-11-29-morgens.md",
+          "checked_at": "2026-11-29T07:03:58+01:00",
+          "status": "T2",
+          "note": "Bekannte Zukunftsformulierung weiterhinlive, Ausfall/AbgesagtkeineneueAbsage.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14445,6 +14466,13 @@
           "status": "T2",
           "note": "Relevanter Weichenblock unverändert, Endfeld02.12.03:30 bei unbestimmtem Textende; keine neue Karte.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-11-29-morgens.md",
+          "checked_at": "2026-11-29T07:03:58+01:00",
+          "status": "T2",
+          "note": "Bisheriger Block im aktuellen mobil-Feed nicht enthalten, keine separate Entstörungsbestätigung;DB-PDF-Prüfung automatischblockiert, nicht erneut versucht.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14498,6 +14526,29 @@
       "article_id": null,
       "implementation_commit": "8cc8c227",
       "notes": "Nachbericht Glühweinabend SC 27.11.; Stattfinden und Eröffnung 19 Uhr laut Luis Kummer (Augenzeuge), Programm als Ankündigung (Amtsblatt, Kulturkalender, Veranstaltertext). Bild: Plakat des Veranstalters. Fotos vom Abend nachreichen."
+    },
+    {
+      "id": "MA-KORR-GLUEH-NACHBERICHT-2911",
+      "priority": "P2",
+      "location_section": "Merzenich · Leben/Bestandsprüfung",
+      "change_type": "Neuer Beleg-/Formulierungsauftrag",
+      "text_status": "T2",
+      "image_status": "B0",
+      "dossier": "dossiers/2026-11-29-morgens.md",
+      "workflow_status": "korrektur_offen",
+      "article_path": "inhalte/meldungen/2026-11-28-recherche-claude-einsendung-gluehweinabend.json → /leben/gluehweinabend-sc-merzenich-buergerhaus-nachbericht-2026-11-27/",
+      "article_id": null,
+      "implementation_commit": null,
+      "notes": "Neu gelesener Nachbericht berichtet OrtsfolgeLindenplatz/Bürgerhausalsgeschehen. Originale belegen Ankündigung, neuereGemeindemeldung nenntbereitsBürgerhausvorplatz. TatsächlicherAblaufnichtwiderlegt, unabhängigerDurchführungsbelegfehlt. NurbelegteDurchführungoderalsAnkündigungkennzeichnen. EröffnunglautRepoBetreiberangabe, ImpressumbelegtnichtdasEreignis. KeineArtikeländerungdurchRecherche.",
+      "research_verifications": [
+        {
+          "dossier": "dossiers/2026-11-29-morgens.md",
+          "checked_at": "2026-11-29T07:03:58+01:00",
+          "status": "T2",
+          "note": "Live-/Repoartikel und Ankündigungsoriginale gelesen; Roh-Einsendung/Programmdurchführung/Bildrechte nicht vollständig geprüft.",
+          "implementation": "keine_Artikelumsetzung"
+        }
+      ]
     }
   ],
   "archive": {
@@ -17966,6 +18017,49 @@
         "Keine vollständige Altartikel-/Anlagen-/Sporturteils-/Bahnprüfung;HI-Detailseiten404",
         "Kita-Befristungswiderspruch",
         "Ehrenamtsfest-Einzelpreise/Veranstaltungstag und bekannteB0-Bilder"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "edition": "morgens",
+      "by": "ChatGPT",
+      "dossier": "dossiers/2026-11-29-morgens.md",
+      "compared_with": "dossiers/2026-11-28-mittags.md",
+      "compared_with_claude": "dossiers/2026-11-25-claude-morgens.md",
+      "base_commit": "12383581cf25f0381baf85ada1dc9a0ebcb38fe3",
+      "implementation_commit": null,
+      "summary": "NeueslokalesFrostfensterbis08Uhr(T2). Zwei neue Einsendungsartikel geprüft; neuerBeleg-/FormulierungsauftragGlühwein-Nachbericht, tatsächlicheOrtsfolgenichtwiderlegt. Polizei-Index503,DB-Prüfungautomatischblockiert,BahnblocknichtmehrimFeedohneEntstörungsbeleg.",
+      "topics": 1,
+      "new_topics": 0,
+      "updated_topics": 1,
+      "blocked_T2": 1,
+      "corrections_required": 3,
+      "new_corrections_required": 1,
+      "new_corrections": [
+        "MA-KORR-GLUEH-NACHBERICHT-2911"
+      ],
+      "known_corrections_still_open": [
+        "MA-KORR-GIRB-SCHLICH-AUSFALL-2711",
+        "MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411"
+      ],
+      "repository_article_files_read": 67,
+      "repository_event_files_read": 28,
+      "repository_area_files_read": 30,
+      "new_or_changed_events": 0,
+      "complete_drafts": 0,
+      "prepared_at": "2026-11-29T07:03:58+01:00",
+      "deadline": "2026-11-29T08:45:00+01:00",
+      "deadline_met": null,
+      "deadline_note": "TatsächlicheBereitstellung/Fristim bestätigtenmain-Uploadabschluss;prepared_atkeinUploadnachweis.",
+      "publication": "keine",
+      "source_check_status": "documented_partial_coverage",
+      "open_checks": [
+        "NeuerGlühwein-Nachbericht:beobachteterAblauf/Ankündigungtrennen,Ortskonflikt",
+        "Eröffnungsereignis:Betreiberangabe/Fremdbestätigung",
+        "Polizei-Index503,DB-PDFautomatischblockiert",
+        "FrostvorUmsetzungneuprüfen;unabhängigeBestätigung/externeDrittquelle/BildB0",
+        "Bahn:keineEntstörungsbestätigung",
+        "BekannteSchlich-/Motorradkorrekturen;Altartikel/Anlagen/Sporturteile/Bildrechteunvollständig"
       ]
     }
   ]
