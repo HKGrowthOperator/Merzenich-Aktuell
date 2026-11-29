@@ -2,8 +2,8 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-11-29-morgens.md",
-  "source_check_window": "29.11.2026 Europe/Berlin: neueLiveartikel/Impressum06:58:09, protokollierteNachprüfungen07:00:16–07:01:14, Polizei-Nachabruf07:01:06HTTP503, Livebild06:58:47/visuell06:59;DB-PDF-Nachprüfungautomatischblockiert.",
+  "latest_dossier": "dossiers/2026-11-29-mittags.md",
+  "source_check_window": "29.11.2026 Europe/Berlin: Hauptabrufe11:57:04–11:58:04; DWD-Kontext11:58:13; Livebild11:58:20/visuell11:58; CommonsMetadatenca.11:59;DB-PDFnichterneutversucht.",
   "note": "Bearbeitungsregister ab 25.10.2026; kein vollständiges Inventar bereits veröffentlichter Artikel. Nullwerte sind ungeprüft.",
   "topics": [
     {
@@ -14184,6 +14184,13 @@
           "status": "T2",
           "note": "Neu:lokaleWarnung29.11.05:15–08Uhr,-1bis-3°C;T2, endetvor09:13,vorUmsetzungneuprüfen.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-11-29-mittags.md",
+          "checked_at": "2026-11-29T12:01:15+01:00",
+          "status": "T2",
+          "note": "Morgenfenster bis08Uhr abgelaufen; neuer Glätte-Kreiszeitraum ist anderes Ereignis/IDMA-GLATTE-29112026.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14377,6 +14384,13 @@
           "status": "T2",
           "note": "Bekannte Zukunftsformulierung weiterhinlive, Ausfall/AbgesagtkeineneueAbsage.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-11-29-mittags.md",
+          "checked_at": "2026-11-29T12:01:15+01:00",
+          "status": "T2",
+          "note": "BekannteFormulierungweiterlive, QuellenstatusAusfall/Abgesagtunverändert.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14473,6 +14487,13 @@
           "status": "T2",
           "note": "Bisheriger Block im aktuellen mobil-Feed nicht enthalten, keine separate Entstörungsbestätigung;DB-PDF-Prüfung automatischblockiert, nicht erneut versucht.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-11-29-mittags.md",
+          "checked_at": "2026-11-29T12:01:15+01:00",
+          "status": "T2",
+          "note": "Blockweiter nichtimFeed, keine separateEntstörungsbestätigung. DB-PDF-Prüfungnichtwiederholt, weiteroffen.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14546,6 +14567,36 @@
           "checked_at": "2026-11-29T07:03:58+01:00",
           "status": "T2",
           "note": "Live-/Repoartikel und Ankündigungsoriginale gelesen; Roh-Einsendung/Programmdurchführung/Bildrechte nicht vollständig geprüft.",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-11-29-mittags.md",
+          "checked_at": "2026-11-29T12:01:15+01:00",
+          "status": "T2",
+          "note": "BekannterBeleg-/Formulierungsauftragunverändert, keine zusätzliche Durchführungbestätigt; kein erwiesenfalscherOrt behauptet.",
+          "implementation": "keine_Artikelumsetzung"
+        }
+      ]
+    },
+    {
+      "id": "MA-GLATTE-29112026",
+      "priority": "P1",
+      "location_section": "Kreis Düren / Gemeinde Merzenich räumlich zu klären",
+      "change_type": "Neue Warnart und neuer Zeitraum",
+      "text_status": "T2",
+      "image_status": "B0",
+      "dossier": "dossiers/2026-11-29-mittags.md",
+      "workflow_status": "recherche_gesperrt",
+      "article_path": "Bestand: /blaulicht/unwetterwarnung-merzenich-dauerregen-kreis-dueren-20-november-2026-dwd/ (mögliches datiertes Update, keine Umsetzung)",
+      "article_id": null,
+      "implementation_commit": null,
+      "notes": "DWD-Kreisfeed:markanteGlätte durchgefrierendenRegen29.11.12bis30.11.09Uhr. Gemeindeliste nenntStadtDüren, keineeigeneMerzenich-Zeile. DreiDWD-PrimärURLs, einHerausgeber;unabhängigeBestätigung/örtlicheFlächeoffen,T2. KeineUnfälle/Absagen/Sperrungenbelegt. NeuerMotivvorschlagglatteis-gehweg,CommonsB0.",
+      "research_verifications": [
+        {
+          "dossier": "dossiers/2026-11-29-mittags.md",
+          "checked_at": "2026-11-29T12:01:15+01:00",
+          "status": "T2",
+          "note": "Kreisobjekt105358000/Ortsliste/nationalerWarnlageberichtgelesen; keineflächenscharfeMerzenich-Zuordnung.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -18060,6 +18111,49 @@
         "FrostvorUmsetzungneuprüfen;unabhängigeBestätigung/externeDrittquelle/BildB0",
         "Bahn:keineEntstörungsbestätigung",
         "BekannteSchlich-/Motorradkorrekturen;Altartikel/Anlagen/Sporturteile/Bildrechteunvollständig"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "edition": "mittags",
+      "by": "ChatGPT",
+      "dossier": "dossiers/2026-11-29-mittags.md",
+      "compared_with": "dossiers/2026-11-29-morgens.md",
+      "compared_with_claude": "dossiers/2026-11-25-claude-morgens.md",
+      "base_commit": "8ddd91eb1bec0e3f941f496d1ca1cc1e54808702",
+      "implementation_commit": null,
+      "summary": "Neu:P1/T2-KreiswarnungmarkanteGlätte29.11.12bis30.11.09;Merzenich-Gemeindezeilefehlt,unabhängigeBestätigungoffen. Polizeiliste/Einzelmeldungwieder200. Drei bekannte Korrektur-/Belegaufträge unverändert;keineneuenTermine.",
+      "topics": 1,
+      "new_topics": 1,
+      "updated_topics": 0,
+      "blocked_T2": 1,
+      "corrections_required": 3,
+      "new_corrections_required": 0,
+      "new_corrections": [],
+      "known_corrections_still_open": [
+        "MA-KORR-GIRB-SCHLICH-AUSFALL-2711",
+        "MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411",
+        "MA-KORR-GLUEH-NACHBERICHT-2911"
+      ],
+      "repository_article_files_read": 67,
+      "repository_event_files_read": 28,
+      "repository_area_files_read": 30,
+      "new_or_changed_events": 0,
+      "complete_drafts": 0,
+      "prepared_at": "2026-11-29T12:01:15+01:00",
+      "deadline": "2026-11-29T14:15:00+01:00",
+      "deadline_met": null,
+      "deadline_note": "TatsächlicheBereitstellung/Fristim bestätigtenmain-Uploadabschluss;prepared_atkeinUploadnachweis.",
+      "publication": "keine",
+      "source_check_status": "documented_partial_coverage",
+      "closed_source_gaps": [
+        "Polizei-Dienststellenliste und bekannteEinzelmeldungwiederHTTP200"
+      ],
+      "open_checks": [
+        "Glätte:örtlicheWarnflächeMerzenich/unabhängigeBestätigung/BildB0,vorUmsetzungneuprüfen",
+        "DreibekannteKorrektur-/Belegaufträge",
+        "Bahn:keineseparateEntstörungsbestätigung,DB-PDFnichtnachgeprüft",
+        "Altartikel/Anlagen/Sporturteile/Originaleinsendungen/Bildrechtenichtvollständig"
       ]
     }
   ]
