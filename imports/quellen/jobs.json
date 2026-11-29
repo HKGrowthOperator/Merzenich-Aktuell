@@ -1,11 +1,11 @@
 {
  "quelle": "jobs",
- "abgerufen": "2026-11-29T14:17:46.558Z",
+ "abgerufen": "2026-11-29T22:17:01.318Z",
  "listen": [
   {
    "url": "https://www.gemeinde-merzenich.de/politik/stellenanngebote.php",
    "endUrl": "https://www.gemeinde-merzenich.de/politik/stellenanngebote.php",
-   "abgerufen": "2026-11-29T14:17:32.379Z",
+   "abgerufen": "2026-11-29T22:16:55.986Z",
    "status": 200,
    "titel": "Stellenangebote | Gemeinde Merzenich",
    "meta": {
@@ -25,7 +25,7 @@
     },
     {
      "text": "",
-     "href": "https://www.gemeinde-merzenich.de/politik/stellenanngebote.php#NTk5ODg2OTgy"
+     "href": "https://www.gemeinde-merzenich.de/politik/stellenanngebote.php#MzUyMjM2OTk"
     },
     {
      "text": "FINALE Stellenausschreibung FBL III ab Oktober 2026 (M000770251).pdf PDF -Datei 149,51 kB",
@@ -57,7 +57,7 @@
   {
    "url": "https://www.kreis-dueren.de/karriere",
    "endUrl": "https://www.kreis-dueren.de/karriere",
-   "abgerufen": "2026-11-29T14:17:43.487Z",
+   "abgerufen": "2026-11-29T22:16:58.441Z",
    "status": 200,
    "titel": "Arbeitgeber Kreis Düren – Dein JOB unser KREIS | Kreis Düren",
    "meta": {
@@ -73,7 +73,7 @@
    "links": [
     {
      "text": "",
-     "href": "https://www.kreis-dueren.de/karriere#NzYwODg1MTI1"
+     "href": "https://www.kreis-dueren.de/karriere#Nzc4Mjk4ODAz"
     },
     {
      "text": "PDF -Datei 211,81 kB Stellenausschreibung der Kindertagesbetreuung Kreismäuse AöR: Kita-Helfer (m/w/d), Die kleinen Strolche, Jülich Bewerbungsfrist: 10.12.2026",
@@ -109,7 +109,7 @@
     },
     {
      "text": "",
-     "href": "https://www.kreis-dueren.de/karriere#NzA0NDk2OTI4"
+     "href": "https://www.kreis-dueren.de/karriere#MTAxNTk0MTU1MA"
     },
     {
      "text": "Arbeitgeber Kreis Düren Duales Studium und Ausbildung Jetzt informieren und bewerben.",
@@ -117,7 +117,7 @@
     },
     {
      "text": "",
-     "href": "https://www.kreis-dueren.de/karriere#MzM1MzI4NTky"
+     "href": "https://www.kreis-dueren.de/karriere#OTMyOTE0MTM1"
     },
     {
      "text": "Jobs & Karriere Kreisverwaltung Düren vorgestellt Was sind die Aufgaben einer Kreisverwaltung? Was die Vorteile des öffentlichen Dienstes? Wir als Arbeitgeber \"Kreis Düren\" bieten...",
@@ -125,7 +125,7 @@
     },
     {
      "text": "",
-     "href": "https://www.kreis-dueren.de/karriere#MzU1MjY3MTY1"
+     "href": "https://www.kreis-dueren.de/karriere#ODM0MjA4Nzc4"
     },
     {
      "text": "Leitbild für die Kreisverwaltung Düren PDF -Datei 2,02 MB",
@@ -173,7 +173,7 @@
   {
    "url": "https://www.jobsdn.de/jobportal",
    "endUrl": "https://www.jobsdn.de/jobportal",
-   "abgerufen": "2026-11-29T14:17:45.357Z",
+   "abgerufen": "2026-11-29T22:17:00.118Z",
    "status": 200,
    "titel": "Jobs im Kreis Düren – Stellenangebote & Ausbildung | jobsDN.de",
    "meta": {
