@@ -7,21 +7,6 @@ X-WR-CALNAME:Merzenich Aktuell Termine
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ttc-merzenich-androcup-2026-10-31@merzenich-aktuell.de
-DTSTAMP:20261025T060000Z
-DTSTART:20261031T123000Z
-DTEND:20261031T153000Z
-SUMMARY:AndroCup des TTC Merzenich
-DESCRIPTION:Tischtennisturnier für maximal 16 Teilnehmerinnen und Teilnehm
- er\; Anmeldung über mytischtennis.de.\nVeranstalter: TTC Merzenich\nhttps
- ://merzenichaktuell.hk-growthoperator.de/termine/ttc-merzenich-androcup-20
- 26-10-31/
-LOCATION:Turnhalle Merzenich
-URL:https://merzenichaktuell.hk-growthoperator.de/termine/ttc-merzenich-and
- rocup-2026-10-31/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:fc-fanclub-59-bierabend-2026@merzenich-aktuell.de
 DTSTAMP:20261030T060000Z
 DTSTART:20261031T184800Z
@@ -1147,6 +1132,23 @@ DESCRIPTION:Die Berliner Akrobatik- und Tanzgruppe The Funky Monkeys zeigt
 LOCATION:Weinberghalle Merzenich
 URL:https://merzenichaktuell.hk-growthoperator.de/termine/funky-monkeys-xma
  s-fun-weinberghalle-2026-12-20/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:maennergruppe-skatrunde-fuer-senioren-merzenich-2026-12-23@merzenich-ak
+ tuell.de
+DTSTAMP:20261130T060000Z
+DTSTART:20261223T080000Z
+DTEND:20261223T100000Z
+SUMMARY:Männergruppe / Skatrunde für Senioren
+DESCRIPTION:„Männergruppe / Skatrunde für Senioren“ am Mittwoch\, 23.
+  Dezember\, 9:00 Uhr. Ort: Ev. Gemeindehaus\, Severin-Böhr-Str. 15.\nVera
+ nstalter: Evangelisches Gemeindezentrum Merzenich\nhttps://merzenichaktuel
+ l.hk-growthoperator.de/termine/maennergruppe-skatrunde-fuer-senioren-merze
+ nich-2026-12-23/
+LOCATION:Ev. Gemeindehaus\, Severin-Böhr-Str. 15
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/maennergruppe-ska
+ trunde-fuer-senioren-merzenich-2026-12-23/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

@@ -1,6 +1,6 @@
 {
  "hinweis": "Erzeugt von deploy/umkreis.mjs aus inhalte/umkreis/. Nicht von Hand ändern.",
- "stand": "2026-11-28",
+ "stand": "2026-11-30",
  "tage": 30,
  "orte": [
   "Düren",
@@ -11,6 +11,30 @@
   "Kreis Düren"
  ],
  "eintraege": [
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Betrunken mit dem Pkw unterwegs",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6400434",
+   "datum": "2026-11-30",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Lkw-Unfall auf Parkplatz von Schnellrestaurant - Fahrer alkoholisiert",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6400433",
+   "datum": "2026-11-30",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Unfallbeteiligtes Mädchen und Zeugen gesucht",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6400432",
+   "datum": "2026-11-30",
+   "quelle": "Polizei Düren"
+  },
   {
    "ort": "Düren",
    "rubrik": "Blaulicht",
