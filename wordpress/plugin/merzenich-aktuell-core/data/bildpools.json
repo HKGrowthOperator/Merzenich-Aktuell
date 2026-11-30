@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28",
+ "stand": "2026-11-30",
  "quelle": "Wikimedia Commons",
  "mindest": 20,
  "pools": {
@@ -12,7 +12,7 @@
   "kultur": 16,
   "schule": 16,
   "kirche": 20,
-  "aktuell": 24,
+  "aktuell": 22,
   "blaulicht": 20,
   "polizei": 16,
   "feuerwehr": 20,
@@ -2528,6 +2528,34 @@
    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "geprueft": true,
    "geprueftAm": "2026-10-07",
+   "ort": "Merzenich"
+  },
+  {
+   "id": "web-aktuell-31-57ea8000",
+   "pool": "aktuell",
+   "datei": "/assets/editorial-pools/aktuell/aktuell-31-57ea8000a6-1200.webp",
+   "alt": "Eingang des Rathauses Merzenich mit Schriftzug und Bronzefigur",
+   "credit": "Gemeinde Merzenich",
+   "quelle": "https://www.gemeinde-merzenich.de/",
+   "titel": "Gemeinde:Rathaus Merzenich Eingang Website",
+   "lizenz": "Gemeindebild, zur Veröffentlichung überlassen",
+   "lizenzUrl": "",
+   "geprueft": true,
+   "geprueftAm": "2026-11-30",
+   "ort": "Merzenich"
+  },
+  {
+   "id": "web-aktuell-32-24be9a0c",
+   "pool": "aktuell",
+   "datei": "/assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c-1200.webp",
+   "alt": "Rathaus Merzenich mit Fahnen und Vorplatz",
+   "credit": "Gemeinde Merzenich",
+   "quelle": "https://www.facebook.com/",
+   "titel": "Gemeinde:Rathaus Merzenich Vorplatz Fahnen",
+   "lizenz": "Gemeindebild, zur Veröffentlichung überlassen",
+   "lizenzUrl": "",
+   "geprueft": true,
+   "geprueftAm": "2026-11-30",
    "ort": "Merzenich"
   },
   {
@@ -7961,62 +7989,6 @@
    "geprueft": true,
    "geprueftAm": "2026-09-24",
    "ort": "NRW"
-  },
-  {
-   "id": "web-aktuell-31-57ea8000",
-   "pool": "aktuell",
-   "datei": "/assets/editorial-pools/aktuell/aktuell-31-57ea8000a6-1200.webp",
-   "alt": "Eingang des Rathauses Merzenich mit Schriftzug und Bronzefigur",
-   "credit": "Gemeinde Merzenich",
-   "quelle": "https://www.gemeinde-merzenich.de/",
-   "titel": "Gemeinde:Rathaus Merzenich Eingang Website",
-   "lizenz": "Gemeindebild, zur Veröffentlichung überlassen",
-   "lizenzUrl": "",
-   "geprueft": true,
-   "geprueftAm": "2026-11-30",
-   "ort": "Merzenich"
-  },
-  {
-   "id": "web-aktuell-32-24be9a0c",
-   "pool": "aktuell",
-   "datei": "/assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c-1200.webp",
-   "alt": "Rathaus Merzenich mit Fahnen und Vorplatz",
-   "credit": "Gemeinde Merzenich",
-   "quelle": "https://www.facebook.com/",
-   "titel": "Gemeinde:Rathaus Merzenich Vorplatz Fahnen",
-   "lizenz": "Gemeindebild, zur Veröffentlichung überlassen",
-   "lizenzUrl": "",
-   "geprueft": true,
-   "geprueftAm": "2026-11-30",
-   "ort": "Merzenich"
-  },
-  {
-   "id": "web-aktuell-33-8624bfd5",
-   "pool": "aktuell",
-   "datei": "/assets/editorial-pools/aktuell/aktuell-33-8624bfd55e-800.webp",
-   "alt": "Rathaus Merzenich, abends rot angestrahlt",
-   "credit": "Gemeinde Merzenich",
-   "quelle": "https://www.facebook.com/",
-   "titel": "Gemeinde:Rathaus Merzenich abends angestrahlt",
-   "lizenz": "Gemeindebild, zur Veröffentlichung überlassen",
-   "lizenzUrl": "",
-   "geprueft": true,
-   "geprueftAm": "2026-11-30",
-   "ort": "Merzenich"
-  },
-  {
-   "id": "web-aktuell-34-12d812f7",
-   "pool": "aktuell",
-   "datei": "/assets/editorial-pools/aktuell/aktuell-34-12d812f7a9.jpg",
-   "alt": "Rathaus Merzenich mit Rosenbeet",
-   "credit": "Gemeinde Merzenich",
-   "quelle": "https://www.facebook.com/",
-   "titel": "Gemeinde:Rathaus Merzenich Rosenbeet",
-   "lizenz": "Gemeindebild, zur Veröffentlichung überlassen",
-   "lizenzUrl": "",
-   "geprueft": true,
-   "geprueftAm": "2026-11-30",
-   "ort": "Merzenich"
   }
  ]
 }

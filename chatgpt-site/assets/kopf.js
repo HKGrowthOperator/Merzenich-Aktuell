@@ -137,7 +137,7 @@
   }
   if (!document.querySelector('script[data-ma-ressort-dropdowns]')) {
     const script = document.createElement('script');
-    script.src = '/assets/ressort-dropdowns.js?v=80a0536ee8';
+    script.src = '/assets/ressort-dropdowns.js?v=106630508e';
     script.defer = true;
     script.dataset.maRessortDropdowns = '1';
     document.head.append(script);

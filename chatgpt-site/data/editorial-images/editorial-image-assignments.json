@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T12:17:49.362Z",
+  "updatedAt": "2026-11-30T12:25:07.079Z",
   "assignments": {
     "/vereine/feuerwehr-girbelsrath-10-jahre/": {
       "imageId": "web-feuerwehr-01-cacd4041",
@@ -1602,24 +1602,6 @@
       "articleId": "2026-09-28-gemeinderat-7-sitzung-2026-09-30",
       "articleDate": "2026-09-28T12:00:00+02:00"
     },
-    "/leben/kleidertreff-keine-erwachsenenkleidung/": {
-      "imageId": "web-aktuell-33-8624bfd5",
-      "pool": "aktuell",
-      "motiv": "rathaus-merzenich",
-      "regel": "rathaus.rat",
-      "assignedAt": "2026-11-30T12:17:49.361Z",
-      "articleId": "2026-09-29-kleidertreff-keine-erwachsenenkleidung",
-      "articleDate": "2026-09-29T10:56:00+02:00"
-    },
-    "/leben/kita-baerenstark-golzheim-erzieher-stelle-2026/": {
-      "imageId": "web-aktuell-34-12d812f7",
-      "pool": "aktuell",
-      "motiv": "rathaus-merzenich",
-      "regel": "gemeinde.stellenangebot",
-      "assignedAt": "2026-11-30T12:17:49.361Z",
-      "articleId": "2026-10-01-kita-baerenstark-golzheim-erzieher-stelle-2026",
-      "articleDate": "2026-10-01T11:09:00+02:00"
-    },
     "/rathaus/rixen-stiftung-kuratorium-sitzung-2026-10-13/": {
       "imageId": "web-aktuell-31-57ea8000",
       "pool": "aktuell",
@@ -1637,24 +1619,6 @@
       "assignedAt": "2026-11-30T12:17:49.361Z",
       "articleId": "2026-10-04-amtsblatt-11-2026-abgabeschluss-6-oktober",
       "articleDate": "2026-10-04T12:42:00+02:00"
-    },
-    "/rathaus/haushalt-2027-zeitplan-merzenich/": {
-      "imageId": "web-aktuell-33-8624bfd5",
-      "pool": "aktuell",
-      "motiv": "rathaus-merzenich",
-      "regel": "rathaus.rat",
-      "assignedAt": "2026-11-30T12:17:49.361Z",
-      "articleId": "2026-10-13-haushalt-2027-zeitplan-merzenich",
-      "articleDate": "2026-10-13T07:45:00+02:00"
-    },
-    "/rathaus/kulturkalender-merzenich-termine-bis-19-oktober-2026/": {
-      "imageId": "web-aktuell-34-12d812f7",
-      "pool": "aktuell",
-      "motiv": "rathaus-merzenich",
-      "regel": "rathaus.rat",
-      "assignedAt": "2026-11-30T12:17:49.361Z",
-      "articleId": "2026-10-13-kulturkalender-merzenich-termine-bis-19-oktober-2026",
-      "articleDate": "2026-10-13T08:00:00+02:00"
     },
     "/rathaus/strukturausschuss-15-oktober-ruhbens-rwe-neuland-hambach/": {
       "imageId": "web-aktuell-31-57ea8000",
@@ -1674,24 +1638,6 @@
       "articleId": "2026-10-14-gemeinde-merzenich-sucht-fachbereichsleitung-planen-und-bauen",
       "articleDate": "2026-10-14T14:10:00+02:00"
     },
-    "/rathaus/buergersprechstunde-gelhausen-pfarrheim-golzheim-30-oktober-2026/": {
-      "imageId": "web-aktuell-33-8624bfd5",
-      "pool": "aktuell",
-      "motiv": "rathaus-merzenich",
-      "regel": "rathaus.rat",
-      "assignedAt": "2026-11-30T12:17:49.362Z",
-      "articleId": "2026-10-25-buergersprechstunde-gelhausen-pfarrheim-golzheim-30-oktober-2026",
-      "articleDate": "2026-10-25T22:16:00+01:00"
-    },
-    "/rathaus/sitzungstermine-gemeinderat-3-dezember-2026/": {
-      "imageId": "web-aktuell-34-12d812f7",
-      "pool": "aktuell",
-      "motiv": "rathaus-merzenich",
-      "regel": "rathaus.rat",
-      "assignedAt": "2026-11-30T12:17:49.362Z",
-      "articleId": "2026-10-25-sitzungstermine-gemeinderat-3-dezember-2026",
-      "articleDate": "2026-10-25T22:22:00+01:00"
-    },
     "/rathaus/umbau-grundschule-golzheim-geaenderte-planung-bauausschuss-12-november-2026/": {
       "imageId": "web-aktuell-31-57ea8000",
       "pool": "aktuell",
@@ -1709,24 +1655,6 @@
       "assignedAt": "2026-11-30T12:17:49.362Z",
       "articleId": "2026-10-25-amtsblatt-12-2026-abgabeschluss-3-november",
       "articleDate": "2026-10-25T22:26:00+01:00"
-    },
-    "/wirtschaft/uebungsleiter-sportkita-baerenstark-golzheim-gesucht-2026/": {
-      "imageId": "web-aktuell-33-8624bfd5",
-      "pool": "aktuell",
-      "motiv": "rathaus-merzenich",
-      "regel": "gemeinde.stellenangebot",
-      "assignedAt": "2026-11-30T12:17:49.362Z",
-      "articleId": "2026-10-25-uebungsleiter-sportkita-baerenstark-golzheim-gesucht-2026",
-      "articleDate": "2026-10-25T22:28:00+01:00"
-    },
-    "/rathaus/jugendgremium-merzenich-sitzung-4-november-2026-ortsfest-oepnv/": {
-      "imageId": "web-aktuell-34-12d812f7",
-      "pool": "aktuell",
-      "motiv": "rathaus-merzenich",
-      "regel": "rathaus.rat",
-      "assignedAt": "2026-11-30T12:17:49.362Z",
-      "articleId": "2026-11-03-jugendgremium-merzenich-sitzung-4-november-2026-ortsfest-oepnv",
-      "articleDate": "2026-11-03T09:16:00+01:00"
     },
     "/rathaus/energiemanagement-gemeinde-merzenich-gebaeude-fertig-ende-2026-statt-2029/": {
       "imageId": "web-aktuell-31-57ea8000",
@@ -1746,24 +1674,6 @@
       "articleId": "2026-11-05-bau-turbo-merzenich-leitlinien-wohnungsbau-ohne-bebauungsplan-bauausschuss-2026",
       "articleDate": "2026-11-05T09:23:00+01:00"
     },
-    "/rathaus/bauausschuss-merzenich-12-november-2026-vorschau-grundschule-golzheim-solarparks-bau-turbo/": {
-      "imageId": "web-aktuell-33-8624bfd5",
-      "pool": "aktuell",
-      "motiv": "rathaus-merzenich",
-      "regel": "rathaus.rat",
-      "assignedAt": "2026-11-30T12:17:49.362Z",
-      "articleId": "2026-11-10-bauausschuss-merzenich-12-november-2026-vorschau-grundschule-golzheim-solarparks-bau-turbo",
-      "articleDate": "2026-11-10T14:48:00+01:00"
-    },
-    "/rathaus/merzenich-abgaben-2027-abwassergebuehren-hundesteuer-grundsteuer-b-1077-vorschlag-verwaltung/": {
-      "imageId": "web-aktuell-34-12d812f7",
-      "pool": "aktuell",
-      "motiv": "rathaus-merzenich",
-      "regel": "rathaus.rat",
-      "assignedAt": "2026-11-30T12:17:49.362Z",
-      "articleId": "2026-11-11-merzenich-abgaben-2027-abwassergebuehren-hundesteuer-grundsteuer-b-1077-vorschlag-verwaltung",
-      "articleDate": "2026-11-11T09:21:00+01:00"
-    },
     "/rathaus/merzenich-gebuehren-unterkuenfte-gefluechtete-obdachlose-2027-neukalkulation-vorschlag/": {
       "imageId": "web-aktuell-31-57ea8000",
       "pool": "aktuell",
@@ -1781,24 +1691,6 @@
       "assignedAt": "2026-11-30T12:17:49.362Z",
       "articleId": "2026-11-13-merzenich-alte-kirche-trauung-entgelt-2027-150-250-euro-vorschlag",
       "articleDate": "2026-11-13T09:17:00+01:00"
-    },
-    "/rathaus/merzenich-shared-service-center-kreis-dueren-denkmalbehoerde-digitalisierungscheck-2026/": {
-      "imageId": "web-aktuell-33-8624bfd5",
-      "pool": "aktuell",
-      "motiv": "rathaus-merzenich",
-      "regel": "rathaus.rat",
-      "assignedAt": "2026-11-30T12:17:49.362Z",
-      "articleId": "2026-11-14-merzenich-shared-service-center-kreis-dueren-denkmalbehoerde-digitalisierungscheck-2026",
-      "articleDate": "2026-11-14T14:47:00+01:00"
-    },
-    "/rathaus/merzenich-kita-ggmbh-fehlbetrag-2024-patronatserklaerung-gemeinde-vorschlag/": {
-      "imageId": "web-aktuell-34-12d812f7",
-      "pool": "aktuell",
-      "motiv": "rathaus-merzenich",
-      "regel": "rathaus.rat",
-      "assignedAt": "2026-11-30T12:17:49.362Z",
-      "articleId": "2026-11-15-merzenich-kita-ggmbh-fehlbetrag-2024-patronatserklaerung-gemeinde-vorschlag",
-      "articleDate": "2026-11-15T09:16:00+01:00"
     },
     "/rathaus/merzenich-uebernachtungssteuer-pruefung-haupt-finanzausschuss-19-november-2026/": {
       "imageId": "web-aktuell-31-57ea8000",
@@ -1818,24 +1710,6 @@
       "articleId": "2026-11-17-jugendgremium-merzenich-calisthenics-park-hundewiese-baeume-bahnstrasse-empfehlung-rat-2026",
       "articleDate": "2026-11-17T14:46:00+01:00"
     },
-    "/rathaus/merzenich-haushalt-2026-prognose-defizit-3-4-millionen-statt-5-7-millionen-finanzausschuss/": {
-      "imageId": "web-aktuell-33-8624bfd5",
-      "pool": "aktuell",
-      "motiv": "rathaus-merzenich",
-      "regel": "rathaus.rat",
-      "assignedAt": "2026-11-30T12:17:49.362Z",
-      "articleId": "2026-11-19-merzenich-haushalt-2026-prognose-defizit-3-4-millionen-statt-5-7-millionen-finanzausschuss",
-      "articleDate": "2026-11-19T09:17:00+01:00"
-    },
-    "/rathaus/umsatzsteuer-gemeinde-merzenich-ab-2027-grababraeumung-gemeindemobil-spuelmobil-friedhofsgebuehren/": {
-      "imageId": "web-aktuell-34-12d812f7",
-      "pool": "aktuell",
-      "motiv": "rathaus-merzenich",
-      "regel": "rathaus.rat",
-      "assignedAt": "2026-11-30T12:17:49.362Z",
-      "articleId": "2026-11-19-umsatzsteuer-gemeinde-merzenich-ab-2027-grababraeumung-gemeindemobil-spuelmobil-friedhofsgebuehren",
-      "articleDate": "2026-11-19T09:18:00+01:00"
-    },
     "/rathaus/bauausschuss-merzenich-ergebnisse-grundschule-golzheim-poolplatz-solarpark-a4-bau-turbo-2026/": {
       "imageId": "web-aktuell-31-57ea8000",
       "pool": "aktuell",
@@ -1854,12 +1728,138 @@
       "articleId": "2026-11-24-gemeinderat-merzenich-3-dezember-2026-tagesordnung-hundesteuer-haushaltsentwurf-dorfauto",
       "articleDate": "2026-11-24T14:55:00+01:00"
     },
-    "/rathaus/bau-turbo-merzenich-leitlinien-fassung-2-mehr-als-sechs-wohnungen-buergewald-ausgenommen/": {
-      "imageId": "web-aktuell-33-8624bfd5",
+    "/leben/kleidertreff-keine-erwachsenenkleidung/": {
+      "imageId": "web-aktuell-31-57ea8000",
       "pool": "aktuell",
       "motiv": "rathaus-merzenich",
       "regel": "rathaus.rat",
-      "assignedAt": "2026-11-30T12:17:49.362Z",
+      "assignedAt": "2026-11-30T12:25:07.079Z",
+      "articleId": "2026-09-29-kleidertreff-keine-erwachsenenkleidung",
+      "articleDate": "2026-09-29T10:56:00+02:00"
+    },
+    "/leben/kita-baerenstark-golzheim-erzieher-stelle-2026/": {
+      "imageId": "web-aktuell-32-24be9a0c",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "gemeinde.stellenangebot",
+      "assignedAt": "2026-11-30T12:25:07.079Z",
+      "articleId": "2026-10-01-kita-baerenstark-golzheim-erzieher-stelle-2026",
+      "articleDate": "2026-10-01T11:09:00+02:00"
+    },
+    "/rathaus/haushalt-2027-zeitplan-merzenich/": {
+      "imageId": "web-aktuell-31-57ea8000",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-11-30T12:25:07.079Z",
+      "articleId": "2026-10-13-haushalt-2027-zeitplan-merzenich",
+      "articleDate": "2026-10-13T07:45:00+02:00"
+    },
+    "/rathaus/kulturkalender-merzenich-termine-bis-19-oktober-2026/": {
+      "imageId": "web-aktuell-32-24be9a0c",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-11-30T12:25:07.079Z",
+      "articleId": "2026-10-13-kulturkalender-merzenich-termine-bis-19-oktober-2026",
+      "articleDate": "2026-10-13T08:00:00+02:00"
+    },
+    "/rathaus/buergersprechstunde-gelhausen-pfarrheim-golzheim-30-oktober-2026/": {
+      "imageId": "web-aktuell-31-57ea8000",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-11-30T12:25:07.079Z",
+      "articleId": "2026-10-25-buergersprechstunde-gelhausen-pfarrheim-golzheim-30-oktober-2026",
+      "articleDate": "2026-10-25T22:16:00+01:00"
+    },
+    "/rathaus/sitzungstermine-gemeinderat-3-dezember-2026/": {
+      "imageId": "web-aktuell-32-24be9a0c",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-11-30T12:25:07.079Z",
+      "articleId": "2026-10-25-sitzungstermine-gemeinderat-3-dezember-2026",
+      "articleDate": "2026-10-25T22:22:00+01:00"
+    },
+    "/wirtschaft/uebungsleiter-sportkita-baerenstark-golzheim-gesucht-2026/": {
+      "imageId": "web-aktuell-31-57ea8000",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "gemeinde.stellenangebot",
+      "assignedAt": "2026-11-30T12:25:07.079Z",
+      "articleId": "2026-10-25-uebungsleiter-sportkita-baerenstark-golzheim-gesucht-2026",
+      "articleDate": "2026-10-25T22:28:00+01:00"
+    },
+    "/rathaus/jugendgremium-merzenich-sitzung-4-november-2026-ortsfest-oepnv/": {
+      "imageId": "web-aktuell-32-24be9a0c",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-11-30T12:25:07.079Z",
+      "articleId": "2026-11-03-jugendgremium-merzenich-sitzung-4-november-2026-ortsfest-oepnv",
+      "articleDate": "2026-11-03T09:16:00+01:00"
+    },
+    "/rathaus/bauausschuss-merzenich-12-november-2026-vorschau-grundschule-golzheim-solarparks-bau-turbo/": {
+      "imageId": "web-aktuell-31-57ea8000",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-11-30T12:25:07.079Z",
+      "articleId": "2026-11-10-bauausschuss-merzenich-12-november-2026-vorschau-grundschule-golzheim-solarparks-bau-turbo",
+      "articleDate": "2026-11-10T14:48:00+01:00"
+    },
+    "/rathaus/merzenich-abgaben-2027-abwassergebuehren-hundesteuer-grundsteuer-b-1077-vorschlag-verwaltung/": {
+      "imageId": "web-aktuell-32-24be9a0c",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-11-30T12:25:07.079Z",
+      "articleId": "2026-11-11-merzenich-abgaben-2027-abwassergebuehren-hundesteuer-grundsteuer-b-1077-vorschlag-verwaltung",
+      "articleDate": "2026-11-11T09:21:00+01:00"
+    },
+    "/rathaus/merzenich-shared-service-center-kreis-dueren-denkmalbehoerde-digitalisierungscheck-2026/": {
+      "imageId": "web-aktuell-31-57ea8000",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-11-30T12:25:07.079Z",
+      "articleId": "2026-11-14-merzenich-shared-service-center-kreis-dueren-denkmalbehoerde-digitalisierungscheck-2026",
+      "articleDate": "2026-11-14T14:47:00+01:00"
+    },
+    "/rathaus/merzenich-kita-ggmbh-fehlbetrag-2024-patronatserklaerung-gemeinde-vorschlag/": {
+      "imageId": "web-aktuell-32-24be9a0c",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-11-30T12:25:07.079Z",
+      "articleId": "2026-11-15-merzenich-kita-ggmbh-fehlbetrag-2024-patronatserklaerung-gemeinde-vorschlag",
+      "articleDate": "2026-11-15T09:16:00+01:00"
+    },
+    "/rathaus/merzenich-haushalt-2026-prognose-defizit-3-4-millionen-statt-5-7-millionen-finanzausschuss/": {
+      "imageId": "web-aktuell-31-57ea8000",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-11-30T12:25:07.079Z",
+      "articleId": "2026-11-19-merzenich-haushalt-2026-prognose-defizit-3-4-millionen-statt-5-7-millionen-finanzausschuss",
+      "articleDate": "2026-11-19T09:17:00+01:00"
+    },
+    "/rathaus/umsatzsteuer-gemeinde-merzenich-ab-2027-grababraeumung-gemeindemobil-spuelmobil-friedhofsgebuehren/": {
+      "imageId": "web-aktuell-32-24be9a0c",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-11-30T12:25:07.079Z",
+      "articleId": "2026-11-19-umsatzsteuer-gemeinde-merzenich-ab-2027-grababraeumung-gemeindemobil-spuelmobil-friedhofsgebuehren",
+      "articleDate": "2026-11-19T09:18:00+01:00"
+    },
+    "/rathaus/bau-turbo-merzenich-leitlinien-fassung-2-mehr-als-sechs-wohnungen-buergewald-ausgenommen/": {
+      "imageId": "web-aktuell-31-57ea8000",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-11-30T12:25:07.079Z",
       "articleId": "2026-11-25-bau-turbo-merzenich-leitlinien-fassung-2-mehr-als-sechs-wohnungen-buergewald-ausgenommen",
       "articleDate": "2026-11-25T09:20:00+01:00"
     }
