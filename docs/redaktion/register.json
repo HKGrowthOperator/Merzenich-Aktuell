@@ -2,8 +2,8 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-11-30-morgens.md",
-  "source_check_window": "30.11.2026 Europe/Berlin: Hauptabrufe06:56:34–06:57:33; Livebild06:57:28; Zusatztermine07:01:02; Commons ca.07:01/visuell ca.07:03; DB-PDF nicht erneut versucht.",
+  "latest_dossier": "dossiers/2026-11-30-mittags.md",
+  "source_check_window": "30.11.2026 Europe/Berlin: Hauptabrufe11:58:43–11:59:26; Polizei11:59:51; CUBITY12:00:33; Verkehr/Hochschule12:01:13; Bild12:01:51–12:02:39; Commons ca.12:01–12:03. DB-PDF nicht erneut versucht.",
   "note": "Bearbeitungsregister ab 25.10.2026; kein vollständiges Inventar bereits veröffentlichter Artikel. Nullwerte sind ungeprüft.",
   "topics": [
     {
@@ -12214,6 +12214,13 @@
           "status": "bekannter_Auftrag_offen",
           "note": "Bekannter Bildbeschreibungsauftrag MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411 weiter offen: figcaption/alt Polizeiwache, frisches Livebild200 zeigt Motorrad; visuell geprüft. Symbolbild-Zusatz beseitigt Motivfehler nicht. Rechte nicht neu freigegeben.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-11-30-mittags.md",
+          "checked_at": "2026-11-30T12:06:25+01:00",
+          "status": "bekannter_Auftrag_offen",
+          "note": "Bekannte Bildkorrektur MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411 offen: frisches Livebild200 visuell Motorrad, Beschreibung/alt weiter Polizeiwache.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14205,6 +14212,13 @@
           "status": "T2",
           "note": "Aktueller Gemeinde-Frost bis30.11.08Uhr0bis−2°C; Kreisbis09/−3°C. Produktabweichungen/offene unabhängige Bestätigung, keine zusätzliche Frostkarte. Siehe aktualisierte MA-GLATTE-29112026.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-11-30-mittags.md",
+          "checked_at": "2026-11-30T12:06:25+01:00",
+          "status": "abgelaufene_Warnfenster_keine_neue_Karte",
+          "note": "Morgendliche Frostfenster abgelaufen; kein aktueller lokaler Warnabschnitt gelesen. Keine neue Frostkarte/keine Straßenentwarnung.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14412,6 +14426,13 @@
           "status": "bekannter_Auftrag_offen",
           "note": "Livebehauptung weiter vorhanden, Original FUSSBALL.DE Ausfall/FuPa Abgesagt. Bekannter Auftrag offen; keine neue Absage, keine unabhängige FuPa-Datenherkunft belegt.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-11-30-mittags.md",
+          "checked_at": "2026-11-30T12:06:25+01:00",
+          "status": "bekannter_Auftrag_offen",
+          "note": "Livebehauptung weiter vorhanden, bekannter Ausfall/Abgesagt im Original weiter offen. Keine neue Absage gezählt.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14515,6 +14536,13 @@
           "status": "T2",
           "note": "Blockweiter nichtimFeed, keine separateEntstörungsbestätigung. DB-PDF-Prüfungnichtwiederholt, weiteroffen.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-11-30-mittags.md",
+          "checked_at": "2026-11-30T12:06:25+01:00",
+          "status": "T2",
+          "note": "Weichenblock neu wieder im mobil.nrw-Feed: Abschnitt Köln-Ehrenfeld–Düren, SEV Horrem–Düren eingerichtet. S12/RB38, S19/konkrete Merzenich-Halte nicht belegt. Endfeld02.12.03:30 widerspricht unbestimmtem Textende. Drittwege nur Kontext, unabhängiger Ereignisbeleg fehlt,T2. Commons Bahnhof B0/Original403.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14603,6 +14631,13 @@
           "status": "bekannter_Auftrag_offen",
           "note": "Bekannter Beleg-/Formulierungsauftrag bleibt: Ankündigungs-Ortsfolge als tatsächlichen Ablauf formuliert, neuere Ankündigung anderer Schmückort. Kein bewiesener falscher tatsächlicher Ort; unabhängiger Ablaufbeleg fehlt.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-11-30-mittags.md",
+          "checked_at": "2026-11-30T12:06:25+01:00",
+          "status": "bekannter_Auftrag_offen",
+          "note": "Bekannter Beleg-/Formulierungsauftrag weiter offen, tatsächliche gesamte Ortsfolge nicht unabhängig bestätigt; kein bewiesener falscher tatsächlicher Ort.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14632,6 +14667,83 @@
           "checked_at": "2026-11-30T07:04:34+01:00",
           "status": "T2",
           "note": "Aktualisierte Karte P2/T2: Gemeinde Merzenich jetzt ausdrücklich Glätte30.11.00–09Uhr/Frostbis08Uhr0bis−2°C. Kreis Glätte00:30–09,Nebel00:40–11,Frostbis09/−3°C; unterschiedliche Produkte nicht vereinheitlichen. Frühere markante Glätte nicht aktueller Wortlaut. Unabhängige Bestätigung fehlt. Commons Black ice on footway jetzt Lizenz/4288px/Original visuell geprüft, neuer Motivvorschlag glatteis-gehweg. Keine Veröffentlichung.",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-11-30-mittags.md",
+          "checked_at": "2026-11-30T12:06:25+01:00",
+          "status": "abgelaufene_Warnfenster_keine_neue_Karte",
+          "note": "Morgenfenster abgelaufen; aktueller DWD-Kreisfeed ohne Objekt105358000, Gemeindeliste ohne Merzenich-Zeile. Keine ausdrücklich gelesene örtliche Entwarnung/Unfallfreiheit. Keine neue aktive Warnkarte.",
+          "implementation": "keine_Artikelumsetzung"
+        }
+      ]
+    },
+    {
+      "id": "MA-CUBITY-KYOTO-KOELN-30112026",
+      "priority": "P3",
+      "location_section": "Merzenich / Bürgewald",
+      "change_type": "Neu",
+      "text_status": "T2",
+      "image_status": "B0",
+      "dossier": "dossiers/2026-11-30-mittags.md",
+      "workflow_status": "recherche_gesperrt",
+      "article_path": null,
+      "article_id": null,
+      "implementation_commit": null,
+      "notes": "Neuer Gemeinde-Rückblick zu Architekturworkshop; vierTage gegenStiftungszeitraum16–18Nov. Gemeindetext naheHosttext, THnurKooperationskontext; keine unabhängige Durchführung/Ergebnisse. T2. CommonsModelArchitectureAthens B0/Original403.",
+      "sources": [
+        {
+          "url": "https://www.heimat-info.de/beitraege/2fda3df4-a78b-4fac-8891-abf02011bf34",
+          "accessed_at": "2026-11-30T12:00:33+01:00"
+        },
+        {
+          "url": "https://cubity.stiftung-findeisen.de/koeln-kyoto-und-merzenich/",
+          "accessed_at": "2026-11-30T12:00:33+01:00"
+        },
+        {
+          "url": "https://www.presseportal.de/pm/118033/6305463",
+          "accessed_at": "2026-11-30T12:01:13+01:00"
+        }
+      ],
+      "research_verifications": [
+        {
+          "dossier": "dossiers/2026-11-30-mittags.md",
+          "checked_at": "2026-11-30T12:06:25+01:00",
+          "status": "T2",
+          "note": "Neuer Gemeinde-Rückblick zu Architekturworkshop; vierTage gegenStiftungszeitraum16–18Nov. Gemeindetext naheHosttext, THnurKooperationskontext; keine unabhängige Durchführung/Ergebnisse. T2. CommonsModelArchitectureAthens B0/Original403.",
+          "implementation": "keine_Artikelumsetzung"
+        }
+      ]
+    },
+    {
+      "id": "MA-POL-ZEUGEN-KOELNERLANDSTRASSE-30112026",
+      "priority": "P3",
+      "location_section": "Merzenich-Bezug / Unfallort Düren",
+      "change_type": "Neu",
+      "text_status": "T2",
+      "image_status": "B0",
+      "dossier": "dossiers/2026-11-30-mittags.md",
+      "workflow_status": "recherche_gesperrt",
+      "article_path": null,
+      "article_id": null,
+      "implementation_commit": null,
+      "notes": "Neuer Polizeiaufruf30.11.11:15 zu Unfall27.11.13:15 mitFahrer ausMerzenich. KeineVerletzungs-/Schuldbehauptung, keineHausnummer/Privatnamen. NurPolizei plusIndex, Drittquelle/unabhängigeBestätigung fehlen,T2. BilddetailPDnurB0.",
+      "sources": [
+        {
+          "url": "https://www.presseportal.de/blaulicht/pm/8/6400432",
+          "accessed_at": "2026-11-30T11:59:51+01:00"
+        },
+        {
+          "url": "https://www.presseportal.de/blaulicht/nr/8",
+          "accessed_at": "2026-11-30T11:59:16+01:00"
+        }
+      ],
+      "research_verifications": [
+        {
+          "dossier": "dossiers/2026-11-30-mittags.md",
+          "checked_at": "2026-11-30T12:06:25+01:00",
+          "status": "T2",
+          "note": "Neuer Polizeiaufruf30.11.11:15 zu Unfall27.11.13:15 mitFahrer ausMerzenich. KeineVerletzungs-/Schuldbehauptung, keineHausnummer/Privatnamen. NurPolizei plusIndex, Drittquelle/unabhängigeBestätigung fehlen,T2. BilddetailPDnurB0.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -18233,6 +18345,47 @@
         "Drei bekannte Korrektur-/Belegaufträge",
         "Bahn separate Entstörungsbestätigung/DB-PDF",
         "Altartikel/Anlagen/Sporturteile/Originaleinsendungen/Rechte nicht vollständig"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "edition": "mittags",
+      "by": "ChatGPT",
+      "dossier": "dossiers/2026-11-30-mittags.md",
+      "compared_with": "dossiers/2026-11-30-morgens.md",
+      "compared_with_claude": "dossiers/2026-11-25-claude-morgens.md",
+      "base_commit": "56a0f04f3befe2c31b12ee576e768f04724a36d8",
+      "implementation_commit": null,
+      "summary": "Neu CUBITY-Rückblick und Polizei-Zeugenaufruf mitMerzenicherFahrer; aktualisierte bestehendeWeichenkarte mitAbschnittbisDüren/eingerichtetemSEV. AlleT2 wegenQuellen-/Widerspruchslücken. DWD-Morgenfensterabgelaufen,keineaktiveWarnkarte. DreibekannteKorrektur-/Belegaufträgeweiteroffen,keinTerminupdate.",
+      "topics": 3,
+      "new_topics": 2,
+      "updated_topics": 1,
+      "blocked_T2": 3,
+      "corrections_required": 3,
+      "new_corrections_required": 0,
+      "new_corrections": [],
+      "known_corrections_still_open": [
+        "MA-KORR-GIRB-SCHLICH-AUSFALL-2711",
+        "MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411",
+        "MA-KORR-GLUEH-NACHBERICHT-2911"
+      ],
+      "repository_article_files_read": 67,
+      "repository_event_files_read": 28,
+      "repository_area_files_read": 30,
+      "new_or_changed_events": 0,
+      "complete_drafts": 0,
+      "prepared_at": "2026-11-30T12:06:25+01:00",
+      "deadline": "2026-11-30T14:15:00+01:00",
+      "deadline_met": null,
+      "deadline_note": "Tatsächliche bestätigteBereitstellung/Frist im main-Uploadabschluss, prepared_at keinUploadnachweis.",
+      "publication": "keine",
+      "source_check_status": "documented_partial_coverage",
+      "open_checks": [
+        "Bahn:unabhängigerEreignisbeleg,Endzeit,Merzenich-Abfahrten/S19/SEV-Halte,DB-PDF",
+        "CUBITY:Aufenthaltsdauer/Durchführung/Ergebnisse/Unabhängigkeit",
+        "Polizeiaufruf:Drittquelle/unabhängigeBestätigung",
+        "DreibekannteKorrektur-/Belegaufträge",
+        "BildB0:Commons403/visuellePrüfung undsämtlicheAltartikel/Anlagen/Rechtenichtvollständig"
       ]
     }
   ]
