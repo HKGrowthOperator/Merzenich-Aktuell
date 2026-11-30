@@ -3,7 +3,7 @@
 
   // Wird von deploy/ressort-menue.mjs bei jedem Build auf den aktuellen
   // Inhalts-Hash gesetzt. Nicht entfernen: verhindert alte Menues im Browser-Cache.
-  const MENUE_URL = '/assets/ressort-menue.json?v=058fd8923e';
+  const MENUE_URL = '/assets/ressort-menue.json?v=6a71877ac6';
   const desktop = () => matchMedia('(min-width: 768px)').matches;
 
   const INTROS = {

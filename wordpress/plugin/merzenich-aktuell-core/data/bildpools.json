@@ -12,7 +12,7 @@
   "kultur": 16,
   "schule": 16,
   "kirche": 20,
-  "aktuell": 22,
+  "aktuell": 24,
   "blaulicht": 20,
   "polizei": 16,
   "feuerwehr": 20,
@@ -2251,20 +2251,6 @@
    "ort": "Deutschland / überregional"
   },
   {
-   "id": "web-aktuell-01-0b6bcf03",
-   "pool": "aktuell",
-   "datei": "/assets/editorial-pools/aktuell/aktuell-01-0b6bcf033a-800.webp",
-   "alt": "Merzenich, Rathaus Own Work papa1234 2006-07-14",
-   "credit": "Symbolbild · No machine-readable author provided. Papa1234 assumed (based on copyright claims). / Wikimedia Commons · Public domain",
-   "quelle": "https://commons.wikimedia.org/wiki/File%3AMerzenich_Rathaus.JPG",
-   "titel": "File:Merzenich Rathaus.JPG",
-   "lizenz": "Public domain",
-   "lizenzUrl": "",
-   "geprueft": true,
-   "geprueftAm": "2026-09-24",
-   "ort": "Merzenich"
-  },
-  {
    "id": "web-aktuell-02-3d716def",
    "pool": "aktuell",
    "datei": "/assets/editorial-pools/aktuell/aktuell-02-3d716def0b-1200.webp",
@@ -2300,20 +2286,6 @@
    "credit": "Symbolbild · Karl-Heinz Meurer / Wikimedia Commons · CC BY-SA 3.0",
    "quelle": "https://commons.wikimedia.org/wiki/File%3AMerzenich_Alte_Pfarrkirche.jpg",
    "titel": "File:Merzenich Alte Pfarrkirche.jpg",
-   "lizenz": "CC BY-SA 3.0",
-   "lizenzUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-   "geprueft": true,
-   "geprueftAm": "2026-09-24",
-   "ort": "Merzenich"
-  },
-  {
-   "id": "web-aktuell-05-85b961cd",
-   "pool": "aktuell",
-   "datei": "/assets/editorial-pools/aktuell/aktuell-05-85b961cd5e-1200.webp",
-   "alt": "Rathaus in Merzenich",
-   "credit": "Symbolbild · Karl-Heinz Meurer / Wikimedia Commons · CC BY-SA 3.0",
-   "quelle": "https://commons.wikimedia.org/wiki/File%3AMerzenich_Rathaus_HDR.jpg",
-   "titel": "File:Merzenich Rathaus HDR.jpg",
    "lizenz": "CC BY-SA 3.0",
    "lizenzUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
    "geprueft": true,
@@ -7989,6 +7961,62 @@
    "geprueft": true,
    "geprueftAm": "2026-09-24",
    "ort": "NRW"
+  },
+  {
+   "id": "web-aktuell-31-57ea8000",
+   "pool": "aktuell",
+   "datei": "/assets/editorial-pools/aktuell/aktuell-31-57ea8000a6-1200.webp",
+   "alt": "Eingang des Rathauses Merzenich mit Schriftzug und Bronzefigur",
+   "credit": "Gemeinde Merzenich",
+   "quelle": "https://www.gemeinde-merzenich.de/",
+   "titel": "Gemeinde:Rathaus Merzenich Eingang Website",
+   "lizenz": "Gemeindebild, zur Veröffentlichung überlassen",
+   "lizenzUrl": "",
+   "geprueft": true,
+   "geprueftAm": "2026-11-30",
+   "ort": "Merzenich"
+  },
+  {
+   "id": "web-aktuell-32-24be9a0c",
+   "pool": "aktuell",
+   "datei": "/assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c-1200.webp",
+   "alt": "Rathaus Merzenich mit Fahnen und Vorplatz",
+   "credit": "Gemeinde Merzenich",
+   "quelle": "https://www.facebook.com/",
+   "titel": "Gemeinde:Rathaus Merzenich Vorplatz Fahnen",
+   "lizenz": "Gemeindebild, zur Veröffentlichung überlassen",
+   "lizenzUrl": "",
+   "geprueft": true,
+   "geprueftAm": "2026-11-30",
+   "ort": "Merzenich"
+  },
+  {
+   "id": "web-aktuell-33-8624bfd5",
+   "pool": "aktuell",
+   "datei": "/assets/editorial-pools/aktuell/aktuell-33-8624bfd55e-800.webp",
+   "alt": "Rathaus Merzenich, abends rot angestrahlt",
+   "credit": "Gemeinde Merzenich",
+   "quelle": "https://www.facebook.com/",
+   "titel": "Gemeinde:Rathaus Merzenich abends angestrahlt",
+   "lizenz": "Gemeindebild, zur Veröffentlichung überlassen",
+   "lizenzUrl": "",
+   "geprueft": true,
+   "geprueftAm": "2026-11-30",
+   "ort": "Merzenich"
+  },
+  {
+   "id": "web-aktuell-34-12d812f7",
+   "pool": "aktuell",
+   "datei": "/assets/editorial-pools/aktuell/aktuell-34-12d812f7a9.jpg",
+   "alt": "Rathaus Merzenich mit Rosenbeet",
+   "credit": "Gemeinde Merzenich",
+   "quelle": "https://www.facebook.com/",
+   "titel": "Gemeinde:Rathaus Merzenich Rosenbeet",
+   "lizenz": "Gemeindebild, zur Veröffentlichung überlassen",
+   "lizenzUrl": "",
+   "geprueft": true,
+   "geprueftAm": "2026-11-30",
+   "ort": "Merzenich"
   }
  ]
 }

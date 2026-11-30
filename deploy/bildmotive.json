@@ -95,8 +95,6 @@
     "File:Ruhrtalradweg01.jpg": "radweg",
     "File:Todtenhausen Radweg an der Weser.jpg": "radweg",
     "File:Wildgänse auf dem Radweg an der Ruhr - panoramio.jpg": "radweg",
-    "File:Merzenich Rathaus HDR.jpg": "rathaus-merzenich",
-    "File:Merzenich Rathaus.JPG": "rathaus-merzenich",
     "File:Rettungshubschrauber Christoph 45 Ochsenhausen.JPG": "rettungshubschrauber",
     "File:Wuppertal August-Bebel-Straße 2013 016.JPG": "rettungswache",
     "File:Ambulance in a town of North Rhine-Westphalia inside (2024).jpg": "rettungswagen",
@@ -203,6 +201,10 @@
     "File:Komposthaufen in einem Garten an der Straße Donnerbecke.jpg": "kompost-garten",
     "File:CM Messung Probenbereitung.jpg": "feuchtemessung-bau",
     "File:Glühwein Weinnachtsmarkt OS.JPG": "gluehwein",
-    "Veranstalter:SC Merzenich Glühweinabend 2026 Banner": "gluehweinabend-plakat"
+    "Veranstalter:SC Merzenich Glühweinabend 2026 Banner": "gluehweinabend-plakat",
+    "Gemeinde:Rathaus Merzenich Eingang Website": "rathaus-merzenich",
+    "Gemeinde:Rathaus Merzenich Vorplatz Fahnen": "rathaus-merzenich",
+    "Gemeinde:Rathaus Merzenich abends angestrahlt": "rathaus-merzenich",
+    "Gemeinde:Rathaus Merzenich Rosenbeet": "rathaus-merzenich"
   }
 }

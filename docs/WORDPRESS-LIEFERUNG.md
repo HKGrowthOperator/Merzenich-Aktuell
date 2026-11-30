@@ -1,6 +1,12 @@
 # Merzenich Aktuell – Lieferung und Prüfstand
 
-27. November 2026 · Theme 21.30.11 · Core-Plugin 1.50.10 · live: siehe `/?ma_api=update-status`, Selbst-Update aktiv (Historie unten)
+27. November 2026 · Theme 21.30.11 · Core-Plugin 1.50.11 · live: siehe `/?ma_api=update-status`, Selbst-Update aktiv (Historie unten)
+
+## Neu am 30.11.2026: Plugin 1.50.11, neue Rathausbilder der Gemeinde
+
+- Vorgabe des Betreibers: Die alten Rathausbilder (Commons „Merzenich Rathaus.JPG“ mit Efeu, „Merzenich Rathaus HDR.jpg“ im Schnee) erscheinen nirgends mehr. Sie stehen in `editorial-photo-review.json` unter „ausgeschlossen“.
+- Neu im Pool `aktuell`, Motiv `rathaus-merzenich`: vier Fotos der Gemeinde Merzenich (Eingang von der Gemeinde-Website, Vorplatz mit Fahnen, abends angestrahlt, Rosenbeet), Nachweis „Gemeinde Merzenich“, Lizenz „Gemeindebild, zur Veröffentlichung überlassen“ (OK der Gemeinde laut Betreiber), Kennzeichen `gemeinde: true`; `editorial-photo-audit.mjs` lässt diese Lizenz nur mit dem Kennzeichen zu.
+- Ortsansichten Merzenich (`deploy/ortsbilder.json`) auf die neuen Bilder umgestellt. Live: Beitragsbilder mit den alten Medien auf die neuen umgestellt, alte Medien aus dem Pool genommen (nicht gelöscht).
 
 ## Neu am 28.11.2026: Theme 21.30.11, Bildhinweis-Pause entfernt
 

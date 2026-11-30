@@ -4034,13 +4034,19 @@
       "nr": 26,
       "titel": "File:Kathigai Thirunal.JPG",
       "grund": "Kein Bezug zu Merzenich: Tamil-Meldung am 18.11.2026 auf Wunsch des Betreibers zurückgezogen"
+    },
+    {
+      "titel": "File:Merzenich Rathaus HDR.jpg",
+      "grund": "veraltete Ansicht vor der Sanierung, ersetzt durch Fotos der Gemeinde (Betreiber 30.11.2026)"
+    },
+    {
+      "titel": "File:Merzenich Rathaus.JPG",
+      "grund": "veraltete Ansicht mit Efeu, ersetzt durch Fotos der Gemeinde (Betreiber 30.11.2026)"
     }
   ],
   "freigegeben": [
-    "File:Merzenich Rathaus.JPG",
     "File:Merzenich Fachwerkhaus.jpg",
     "File:Merzenich Alte Pfarrkirche.jpg",
-    "File:Merzenich Rathaus HDR.jpg",
     "File:Merzenich Walze Löhr HDR.jpg",
     "File:Merzenich Windmühle Wasserturm HDR.jpg",
     "File:Merzenich-Girbelsrath Denkmal-Nr. 3, Hauptstraße 58 (1213).jpg",
@@ -4356,6 +4362,10 @@
     "File:Komposthaufen in einem Garten an der Straße Donnerbecke.jpg",
     "File:CM Messung Probenbereitung.jpg",
     "File:Glühwein Weinnachtsmarkt OS.JPG",
-    "Veranstalter:SC Merzenich Glühweinabend 2026 Banner"
+    "Veranstalter:SC Merzenich Glühweinabend 2026 Banner",
+    "Gemeinde:Rathaus Merzenich Eingang Website",
+    "Gemeinde:Rathaus Merzenich Vorplatz Fahnen",
+    "Gemeinde:Rathaus Merzenich abends angestrahlt",
+    "Gemeinde:Rathaus Merzenich Rosenbeet"
   ]
 }
