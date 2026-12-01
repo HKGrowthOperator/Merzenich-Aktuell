@@ -7,22 +7,6 @@ X-WR-CALNAME:Merzenich Aktuell Termine
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:fc-fanclub-59-bierabend-2026@merzenich-aktuell.de
-DTSTAMP:20261030T060000Z
-DTSTART:20261031T184800Z
-DTEND:20261031T233000Z
-SUMMARY:59. Bierabend des 1. FC Köln Fanclubs Merzenich
-DESCRIPTION:Der Merzenicher FC-Fanclub feiert seinen 59. Bierabend und zugl
- eich sein 59-jähriges Bestehen. Angekündigt sind lokale Künstler\, Tanz
- gruppen und Marita Köllner.\nVeranstalter: 1. FC Köln Fanclub Merzenich 
- 1967\nhttps://merzenichaktuell.hk-growthoperator.de/termine/fc-fanclub-59-
- bierabend-2026/
-LOCATION:Weinberghalle Merzenich
-URL:https://merzenichaktuell.hk-growthoperator.de/termine/fc-fanclub-59-bie
- rabend-2026/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:allerheiligen-graebersegnung-2026@merzenich-aktuell.de
 DTSTAMP:20261030T060000Z
 DTSTART:20261101T083000Z
