@@ -2,8 +2,8 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-11-30-mittags.md",
-  "source_check_window": "30.11.2026 Europe/Berlin: Hauptabrufe11:58:43–11:59:26; Polizei11:59:51; CUBITY12:00:33; Verkehr/Hochschule12:01:13; Bild12:01:51–12:02:39; Commons ca.12:01–12:03. DB-PDF nicht erneut versucht.",
+  "latest_dossier": "dossiers/2026-12-01-morgens.md",
+  "source_check_window": "01.12.2026 Europe/Berlin: Hauptabrufe07:05:42–07:06:31; Sport07:06:23; weiterePrimärwege bis07:10:57; Livebild07:06:41/visuellca07:09; CommonsMetadatenca07:07–07:09,Originale07:09je403.",
   "note": "Bearbeitungsregister ab 25.10.2026; kein vollständiges Inventar bereits veröffentlichter Artikel. Nullwerte sind ungeprüft.",
   "topics": [
     {
@@ -12221,6 +12221,13 @@
           "status": "bekannter_Auftrag_offen",
           "note": "Bekannte Bildkorrektur MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411 offen: frisches Livebild200 visuell Motorrad, Beschreibung/alt weiter Polizeiwache.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-12-01-morgens.md",
+          "checked_at": "2026-12-01T07:18:41+01:00",
+          "status": "bekannter_Auftrag_offen",
+          "note": "Bekannte Bildbeschreibungskorrektur offen: frisches LivebildHTTP200 zeigt Motorrad; caption/alt weiter Polizeiwache.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14219,6 +14226,13 @@
           "status": "abgelaufene_Warnfenster_keine_neue_Karte",
           "note": "Morgendliche Frostfenster abgelaufen; kein aktueller lokaler Warnabschnitt gelesen. Keine neue Frostkarte/keine Straßenentwarnung.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-12-01-morgens.md",
+          "checked_at": "2026-12-01T07:18:41+01:00",
+          "status": "T2",
+          "note": "Kreisprodukt aktuell Frost bis01.12.10Uhr; örtlicher Merzenich-Abschnitt nur Glätte. Keine örtliche Frostwarnung/Temperaturmessung ableiten, keine eigene Frostkarte.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14433,6 +14447,13 @@
           "status": "bekannter_Auftrag_offen",
           "note": "Livebehauptung weiter vorhanden, bekannter Ausfall/Abgesagt im Original weiter offen. Keine neue Absage gezählt.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-12-01-morgens.md",
+          "checked_at": "2026-12-01T07:18:41+01:00",
+          "status": "bekannter_Auftrag_offen",
+          "note": "Bekannte Liveaussage weiter offen; Original zur Partie26.11. Ausfall/FuPa Abgesagt aktuell gelesen, keine neue Absage.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14543,6 +14564,13 @@
           "status": "T2",
           "note": "Weichenblock neu wieder im mobil.nrw-Feed: Abschnitt Köln-Ehrenfeld–Düren, SEV Horrem–Düren eingerichtet. S12/RB38, S19/konkrete Merzenich-Halte nicht belegt. Endfeld02.12.03:30 widerspricht unbestimmtem Textende. Drittwege nur Kontext, unabhängiger Ereignisbeleg fehlt,T2. Commons Bahnhof B0/Original403.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-12-01-morgens.md",
+          "checked_at": "2026-12-01T07:18:41+01:00",
+          "status": "T2",
+          "note": "Neue Ausweitung:13 Ersatzbusse Köln Hbf–Düren, Firmen Vias/WABO/Hanrath/Höninger; Fließtext jetzt S12/S19 ohne Konzept, Einzelmaßnahmen. Endfeld02.12.07Uhr bei unbestimmtem Ende. Merzenich-Abfahrten/Halte und unabhängige Betriebsbestätigung offen,T2.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14638,6 +14666,13 @@
           "status": "bekannter_Auftrag_offen",
           "note": "Bekannter Beleg-/Formulierungsauftrag weiter offen, tatsächliche gesamte Ortsfolge nicht unabhängig bestätigt; kein bewiesener falscher tatsächlicher Ort.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-12-01-morgens.md",
+          "checked_at": "2026-12-01T07:18:41+01:00",
+          "status": "bekannter_Auftrag_offen",
+          "note": "Bekannter Beleg-/Formulierungsauftrag offen; ganze Ortsfolge nicht unabhängig bestätigt, kein bewiesener falscher tatsächlicher Ort.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14674,6 +14709,13 @@
           "checked_at": "2026-11-30T12:06:25+01:00",
           "status": "abgelaufene_Warnfenster_keine_neue_Karte",
           "note": "Morgenfenster abgelaufen; aktueller DWD-Kreisfeed ohne Objekt105358000, Gemeindeliste ohne Merzenich-Zeile. Keine ausdrücklich gelesene örtliche Entwarnung/Unfallfreiheit. Keine neue aktive Warnkarte.",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-12-01-morgens.md",
+          "checked_at": "2026-12-01T07:18:41+01:00",
+          "status": "T2",
+          "note": "Neue Warnphase: örtlich Merzenich01.12.04:59–10Uhr vereinzelt Glätte; Kreis30.11.20bis01.12.10Uhr Glätte und Frost0bis−3°C. Ortsabschnitt ohne Frost/Nebel. Drei DWD-URLs, ein Herausgeber; unabhängige Bestätigung offen,T2.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -14712,6 +14754,13 @@
           "status": "T2",
           "note": "Neuer Gemeinde-Rückblick zu Architekturworkshop; vierTage gegenStiftungszeitraum16–18Nov. Gemeindetext naheHosttext, THnurKooperationskontext; keine unabhängige Durchführung/Ergebnisse. T2. CommonsModelArchitectureAthens B0/Original403.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-12-01-morgens.md",
+          "checked_at": "2026-12-01T07:18:41+01:00",
+          "status": "T2",
+          "note": "Gemeinde-/Hosttext zum letzten Dossier identisch, keine neue Karte. Dauer-/Ergebnis-/Unabhängigkeitslücken bleiben.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14744,6 +14793,99 @@
           "checked_at": "2026-11-30T12:06:25+01:00",
           "status": "T2",
           "note": "Neuer Polizeiaufruf30.11.11:15 zu Unfall27.11.13:15 mitFahrer ausMerzenich. KeineVerletzungs-/Schuldbehauptung, keineHausnummer/Privatnamen. NurPolizei plusIndex, Drittquelle/unabhängigeBestätigung fehlen,T2. BilddetailPDnurB0.",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "dossier": "dossiers/2026-12-01-morgens.md",
+          "checked_at": "2026-12-01T07:18:41+01:00",
+          "status": "T2",
+          "note": "Original unverändert; Aufruf nun bereits in Umkreisdatei2026-11-30-polizei-automatik.json verlinkt. Kein neuer Vollartikel/keine neue Entwicklung; Drittquelle und unabhängige Bestätigung fehlen.",
+          "implementation": "keine_Artikelumsetzung"
+        }
+      ]
+    },
+    {
+      "id": "MA-FUSSBALL-ERGEBNISSE-29112026",
+      "priority": "P3",
+      "location_section": "Merzenich / Golzheim",
+      "change_type": "Neue lesbare Ergebnisberichte",
+      "text_status": "T2",
+      "image_status": "B0",
+      "dossier": "dossiers/2026-12-01-morgens.md",
+      "workflow_status": "recherche_gesperrt",
+      "article_path": null,
+      "article_id": null,
+      "implementation_commit": null,
+      "notes": "SC Merzenich3:1 gegen Huchem-Stammeln, Golzheim4:0 gegen Freialdenhoven am29.11.; FUSSBALL.DE-Autoberichte30.11.19:44 undFuPa gelesen. T2 wegen ungeklärter unabhängiger Datenherkunft. Keine Spielernamen/Glyphenrekonstruktion. CC0-BallmotivB0, Original403.",
+      "sources": [
+        {
+          "url": "https://www.fussball.de/mgc.newsdetail/-/article-uuid/032RR63NEK000000VS5489C0VVRITTP7",
+          "accessed_at": "2026-12-01T07:07:32+01:00"
+        },
+        {
+          "url": "https://www.fussball.de/mgc.newsdetail/-/article-uuid/032RQQSLEG000000VS5489C0VVRITTP7",
+          "accessed_at": "2026-12-01T07:07:32+01:00"
+        },
+        {
+          "url": "https://www.fupa.net/club/sc-merzenich/matches?pointer=prev",
+          "accessed_at": "2026-12-01T07:06:23+01:00"
+        },
+        {
+          "url": "https://www.fupa.net/club/fc-golzheim/matches?pointer=prev",
+          "accessed_at": "2026-12-01T07:06:23+01:00"
+        },
+        {
+          "url": "https://www.fussball.de/mannschaft/sc-1919-merzenich-sc-merzenich-mittelrhein/-/saison/2627/team-id/011MIEKMN4000000VTVG0001VTR8C1K7",
+          "accessed_at": "2026-12-01T07:06:23+01:00"
+        },
+        {
+          "url": "https://www.fussball.de/mannschaft/fc-golzheim-fc-golzheim-mittelrhein/-/saison/2627/team-id/011MIE6DCG000000VTVG0001VTR8C1K7",
+          "accessed_at": "2026-12-01T07:06:23+01:00"
+        }
+      ],
+      "research_verifications": [
+        {
+          "dossier": "dossiers/2026-12-01-morgens.md",
+          "checked_at": "2026-12-01T07:18:41+01:00",
+          "status": "T2",
+          "note": "SC Merzenich3:1 gegen Huchem-Stammeln, Golzheim4:0 gegen Freialdenhoven am29.11.; FUSSBALL.DE-Autoberichte30.11.19:44 undFuPa gelesen. T2 wegen ungeklärter unabhängiger Datenherkunft. Keine Spielernamen/Glyphenrekonstruktion. CC0-BallmotivB0, Original403.",
+          "implementation": "keine_Artikelumsetzung"
+        }
+      ]
+    },
+    {
+      "id": "MA-TERM-REGENBOGEN-10122026",
+      "priority": "P3",
+      "location_section": "Merzenich",
+      "change_type": "Neuer Termin / Ortsprüfung",
+      "text_status": "T2",
+      "image_status": "B0",
+      "dossier": "dossiers/2026-12-01-morgens.md",
+      "workflow_status": "recherche_gesperrt",
+      "article_path": null,
+      "article_id": null,
+      "implementation_commit": null,
+      "notes": "Neues Adventsfenster10.12.2026 18Uhr, Gruppe Regenbogen. Kalender:Zehntstr.2; Beitrag:Zehnstr.2. Ortsprüfung offen,T2. Kein passender Bestandstermin. Gleicher Veranstalter, keine unabhängige Doppelbestätigung.",
+      "sources": [
+        {
+          "url": "https://www.heimat-info.de/veranstaltungen/4977edfd-8a20-425e-ab0e-8ed7df247b01",
+          "accessed_at": "2026-12-01T07:10:57+01:00"
+        },
+        {
+          "url": "https://www.heimat-info.de/beitraege/562b60a0-18ee-45a7-9164-acb9d223c590",
+          "accessed_at": "2026-12-01T07:07:32+01:00"
+        },
+        {
+          "url": "https://www.heimat-info.de/gemeinden/merzenich/veranstaltungen",
+          "accessed_at": "2026-12-01T07:06:09+01:00"
+        }
+      ],
+      "research_verifications": [
+        {
+          "dossier": "dossiers/2026-12-01-morgens.md",
+          "checked_at": "2026-12-01T07:18:41+01:00",
+          "status": "T2",
+          "note": "Neues Adventsfenster10.12.2026 18Uhr, Gruppe Regenbogen. Kalender:Zehntstr.2; Beitrag:Zehnstr.2. Ortsprüfung offen,T2. Kein passender Bestandstermin. Gleicher Veranstalter, keine unabhängige Doppelbestätigung.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -18386,6 +18528,48 @@
         "Polizeiaufruf:Drittquelle/unabhängigeBestätigung",
         "DreibekannteKorrektur-/Belegaufträge",
         "BildB0:Commons403/visuellePrüfung undsämtlicheAltartikel/Anlagen/Rechtenichtvollständig"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "morgens",
+      "by": "ChatGPT",
+      "dossier": "dossiers/2026-12-01-morgens.md",
+      "compared_with": "dossiers/2026-11-30-mittags.md",
+      "compared_with_claude": "dossiers/2026-11-25-claude-morgens.md",
+      "base_commit": "7811faeeb60c9715247089228fd4ae6fe3625073",
+      "implementation_commit": null,
+      "summary": "Neu: lesbare Ergebnisse SC Merzenich3:1/Golzheim4:0; aktualisierte Bahnkarte mit13 Ersatzbussen Köln Hbf–Düren undS19-Text; neue örtliche Glättewarnung bis10Uhr. Alle3 KartenT2. Neuer Termin Gruppe Regenbogen10.12.18Uhr, Straßenschreibweise offen. Drei bekannte Korrektur-/Belegaufträge bleiben.",
+      "topics": 3,
+      "new_topics": 1,
+      "updated_topics": 2,
+      "blocked_T2": 3,
+      "corrections_required": 3,
+      "new_corrections_required": 0,
+      "new_corrections": [],
+      "known_corrections_still_open": [
+        "MA-KORR-GIRB-SCHLICH-AUSFALL-2711",
+        "MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411",
+        "MA-KORR-GLUEH-NACHBERICHT-2911"
+      ],
+      "repository_article_files_read": 67,
+      "repository_event_files_read": 29,
+      "repository_area_files_read": 31,
+      "new_or_changed_events": 1,
+      "complete_drafts": 0,
+      "prepared_at": "2026-12-01T07:18:41+01:00",
+      "deadline": "2026-12-01T08:45:00+01:00",
+      "deadline_met": null,
+      "deadline_note": "TatsächlichebestätigteBereitstellung/Fristimmain-Uploadabschluss,prepared_atkeinUploadnachweis.",
+      "publication": "keine",
+      "source_check_status": "documented_partial_coverage",
+      "open_checks": [
+        "BahnunabhängigeBetriebsbestätigung,Ende,MerzenichAbfahrten/Halte,DB-PDF",
+        "DWDunabhängigeBestätigungundWarnflächen",
+        "FußballunabhängigeDaten-/Ereignisbestätigung",
+        "NeuerTerminStraßenschreibweise",
+        "DreibekannteKorrektur-/Belegaufträge",
+        "Commons403/B0,Altartikel/Anlagen/Originaleinsendungen/Rechtenichtvollständig"
       ]
     }
   ]
