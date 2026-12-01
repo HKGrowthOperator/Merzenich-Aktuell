@@ -1,0 +1,25 @@
+{
+  "hinweis": "Automatisch aus dem Veranstaltungskalender der Gemeinde in der Heimat-Info-App angelegt (deploy/automatik-termine.mjs). Die Termine erscheinen direkt (Entscheidung Luis Kummer 03.11.2026); die Redaktion prüft sie in der Kalenderpflege nach. Titel, Beginn, Ort und Veranstalter laut Quelle; private Termine werden nie angelegt.",
+  "termine": [
+    {
+      "slug": "lebendiger-adventskalender-in-der-gemeinde-merzenich-2026-12-10",
+      "titel": "Lebendiger Adventskalender in der Gemeinde Merzenich",
+      "start": "2026-12-10T18:00:00+01:00",
+      "ort": "Zehntstr. 2, Merzenich",
+      "adresse": "Zehntstr. 2, Merzenich",
+      "ortsteil": "Merzenich",
+      "kategorie": "Vereine",
+      "veranstalter": "Gruppe Regenbogen",
+      "beschreibung": "„Lebendiger Adventskalender in der Gemeinde Merzenich“ am Donnerstag, 10. Dezember, 18:00 Uhr. Ort: Zehntstr. 2, Merzenich.",
+      "absaetze": [
+        "Gruppe Regenbogen lädt am Donnerstag, 10. Dezember 2026, 18:00 Uhr zu „Lebendiger Adventskalender in der Gemeinde Merzenich“ ein. Ort: Zehntstr. 2, Merzenich.",
+        "Aus der Ankündigung im Veranstaltungskalender: „Herzliche Einladung zu unserem diesjährigen Adventfenster. Wir wollen gemeinsam neue und alte Adventslieder singen und bei besinnlichen Texten/Geschichten zur Ruhe kommen. Anschließend freuen wir uns darauf Sie/Euch mit Glühwein, Tee und selbstgebackenen Plätzchen bewirten zu können und miteinander ins Gespräch zu kommen.“"
+      ],
+      "quelle": {
+        "name": "Heimat-Info, Veranstaltungskalender der Gemeinde Merzenich",
+        "url": "https://www.heimat-info.de/veranstaltungen/4977edfd-8a20-425e-ab0e-8ed7df247b01",
+        "stand": "2026-12-02"
+      }
+    }
+  ]
+}

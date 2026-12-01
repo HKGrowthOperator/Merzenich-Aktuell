@@ -7,22 +7,6 @@ X-WR-CALNAME:Merzenich Aktuell Termine
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:allerheiligen-graebersegnung-2026@merzenich-aktuell.de
-DTSTAMP:20261030T060000Z
-DTSTART:20261101T083000Z
-SUMMARY:Allerheiligen: Gottesdienste und Gräbersegnungen in den Ortsteilen
-DESCRIPTION:An Allerheiligen\, Sonntag\, 1. November\, gibt es in vier Orts
- teilen Gottesdienste mit anschließender Gräbersegnung. Den Anfang macht 
- Merzenich um 9:30 Uhr.\nVeranstalter: Katholische Pfarrgemeinden Merzenich
-  und Niederzier\nhttps://merzenichaktuell.hk-growthoperator.de/termine/all
- erheiligen-graebersegnung-2026/
-LOCATION:Kirchen und Friedhöfe in Merzenich\, Girbelsrath\, Morschenich un
- d Golzheim
-URL:https://merzenichaktuell.hk-growthoperator.de/termine/allerheiligen-gra
- ebersegnung-2026/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:martinszug-morschenich-2026-11-02@merzenich-aktuell.de
 DTSTAMP:20261102T060000Z
 DTSTART:20261102T170000Z
@@ -977,6 +961,21 @@ DESCRIPTION:Adventsfeier für Seniorinnen und Senioren am Mittwoch\, 9. Dez
 LOCATION:Ev. Gemeindehaus\, Severin-Böhr-Str. 15
 URL:https://merzenichaktuell.hk-growthoperator.de/termine/senior-innenadven
  tsfeier-merzenich-2026-12-09/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lebendiger-adventskalender-in-der-gemeinde-merzenich-2026-12-10@merzeni
+ ch-aktuell.de
+DTSTAMP:20261202T060000Z
+DTSTART:20261210T170000Z
+SUMMARY:Lebendiger Adventskalender in der Gemeinde Merzenich
+DESCRIPTION:„Lebendiger Adventskalender in der Gemeinde Merzenich“ am D
+ onnerstag\, 10. Dezember\, 18:00 Uhr. Ort: Zehntstr. 2\, Merzenich.\nVeran
+ stalter: Gruppe Regenbogen\nhttps://merzenichaktuell.hk-growthoperator.de/
+ termine/lebendiger-adventskalender-in-der-gemeinde-merzenich-2026-12-10/
+LOCATION:Zehntstr. 2\, Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/lebendiger-advent
+ skalender-in-der-gemeinde-merzenich-2026-12-10/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

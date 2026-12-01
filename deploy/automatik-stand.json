@@ -97,6 +97,11 @@
       "slug": "maennergruppe-skatrunde-fuer-senioren-merzenich-2026-12-23",
       "datei": "inhalte/termine/2026-11-30-heimatinfo-automatik.json",
       "am": "2026-11-30"
+    },
+    "https://www.heimat-info.de/veranstaltungen/4977edfd-8a20-425e-ab0e-8ed7df247b01": {
+      "slug": "lebendiger-adventskalender-in-der-gemeinde-merzenich-2026-12-10",
+      "datei": "inhalte/termine/2026-12-02-heimatinfo-automatik.json",
+      "am": "2026-12-02"
     }
   },
   "umkreis": {
@@ -395,6 +400,14 @@
     "https://www.presseportal.de/blaulicht/pm/8/6400432": {
       "datei": "inhalte/umkreis/2026-11-30-polizei-automatik.json",
       "am": "2026-11-30"
+    },
+    "https://www.presseportal.de/blaulicht/pm/8/6401247": {
+      "datei": "inhalte/umkreis/2026-12-02-polizei-automatik.json",
+      "am": "2026-12-02"
+    },
+    "https://www.presseportal.de/blaulicht/pm/8/6401245": {
+      "datei": "inhalte/umkreis/2026-12-02-polizei-automatik.json",
+      "am": "2026-12-02"
     }
   }
 }
