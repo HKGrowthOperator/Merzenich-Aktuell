@@ -2,8 +2,12 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-12-01-morgens.md",
-  "source_check_window": "01.12.2026 Europe/Berlin: Hauptabrufe07:05:42–07:06:31; Sport07:06:23; weiterePrimärwege bis07:10:57; Livebild07:06:41/visuellca07:09; CommonsMetadatenca07:07–07:09,Originale07:09je403.",
+  "latest_dossier": "dossiers/2026-12-01-mittags.md",
+  "source_check_window": {
+    "start": "2026-12-01T11:57:14+01:00",
+    "end": "2026-12-01T12:01:10+01:00",
+    "timezone": "Europe/Berlin"
+  },
   "note": "Bearbeitungsregister ab 25.10.2026; kein vollständiges Inventar bereits veröffentlichter Artikel. Nullwerte sind ungeprüft.",
   "topics": [
     {
@@ -12228,6 +12232,12 @@
           "status": "bekannter_Auftrag_offen",
           "note": "Bekannte Bildbeschreibungskorrektur offen: frisches LivebildHTTP200 zeigt Motorrad; caption/alt weiter Polizeiwache.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "at": "2026-12-01T12:02:39+01:00",
+          "by": "ChatGPT",
+          "dossier": "dossiers/2026-12-01-mittags.md",
+          "finding": "Bekannter Bildbeschreibungsauftrag weiter offen; frisches Livebild HTTP200 11:57:44, visuell Motorrad statt Polizeiwache bestätigt."
         }
       ]
     },
@@ -14233,6 +14243,12 @@
           "status": "T2",
           "note": "Kreisprodukt aktuell Frost bis01.12.10Uhr; örtlicher Merzenich-Abschnitt nur Glätte. Keine örtliche Frostwarnung/Temperaturmessung ableiten, keine eigene Frostkarte.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "at": "2026-12-01T12:02:39+01:00",
+          "by": "ChatGPT",
+          "dossier": "dossiers/2026-12-01-mittags.md",
+          "finding": "Morgendlicher Kreiswarnzeitraum abgelaufen; frisches DWD-JSON ohne Kreisobjekt. Keine neue Karte oder unabhängige Straßenbestätigung."
         }
       ]
     },
@@ -14454,6 +14470,12 @@
           "status": "bekannter_Auftrag_offen",
           "note": "Bekannte Liveaussage weiter offen; Original zur Partie26.11. Ausfall/FuPa Abgesagt aktuell gelesen, keine neue Absage.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "at": "2026-12-01T12:02:39+01:00",
+          "by": "ChatGPT",
+          "dossier": "dossiers/2026-12-01-mittags.md",
+          "finding": "Bekannter Korrekturauftrag weiter offen, Livewochenartikel/Originalstatus frisch gelesen."
         }
       ]
     },
@@ -14571,6 +14593,12 @@
           "status": "T2",
           "note": "Neue Ausweitung:13 Ersatzbusse Köln Hbf–Düren, Firmen Vias/WABO/Hanrath/Höninger; Fließtext jetzt S12/S19 ohne Konzept, Einzelmaßnahmen. Endfeld02.12.07Uhr bei unbestimmtem Ende. Merzenich-Abfahrten/Halte und unabhängige Betriebsbestätigung offen,T2.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "at": "2026-12-01T12:02:39+01:00",
+          "by": "ChatGPT",
+          "dossier": "dossiers/2026-12-01-mittags.md",
+          "finding": "Neu: mobil.nrw 07:52 nennt SEV Horrem–Düren mit je vier Bussen Höninger/Hanrath; unabhängige Bestätigung und Merzenicher Halte fehlen, T2. Endfeld/Fließtext widersprechen sich weiterhin."
         }
       ]
     },
@@ -14673,6 +14701,12 @@
           "status": "bekannter_Auftrag_offen",
           "note": "Bekannter Beleg-/Formulierungsauftrag offen; ganze Ortsfolge nicht unabhängig bestätigt, kein bewiesener falscher tatsächlicher Ort.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "at": "2026-12-01T12:02:39+01:00",
+          "by": "ChatGPT",
+          "dossier": "dossiers/2026-12-01-mittags.md",
+          "finding": "Bekannter Beleg-/Formulierungsauftrag weiter offen; tatsächliche gesamte Ortsfolge nicht unabhängig bestätigt."
         }
       ]
     },
@@ -14717,6 +14751,12 @@
           "status": "T2",
           "note": "Neue Warnphase: örtlich Merzenich01.12.04:59–10Uhr vereinzelt Glätte; Kreis30.11.20bis01.12.10Uhr Glätte und Frost0bis−3°C. Ortsabschnitt ohne Frost/Nebel. Drei DWD-URLs, ein Herausgeber; unabhängige Bestätigung offen,T2.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "at": "2026-12-01T12:02:39+01:00",
+          "by": "ChatGPT",
+          "dossier": "dossiers/2026-12-01-mittags.md",
+          "finding": "Morgendlicher Warnzeitraum abgelaufen; aktuelle DWD-Wege ohne Merzenich-/Kreisobjekt. Keine ausdrücklich gelesene lokale Entwarnung, keine Aussage über Straßenverhältnisse. Keine neue Karte."
         }
       ]
     },
@@ -14850,6 +14890,12 @@
           "status": "T2",
           "note": "SC Merzenich3:1 gegen Huchem-Stammeln, Golzheim4:0 gegen Freialdenhoven am29.11.; FUSSBALL.DE-Autoberichte30.11.19:44 undFuPa gelesen. T2 wegen ungeklärter unabhängiger Datenherkunft. Keine Spielernamen/Glyphenrekonstruktion. CC0-BallmotivB0, Original403.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "at": "2026-12-01T12:02:39+01:00",
+          "by": "ChatGPT",
+          "dossier": "dossiers/2026-12-01-mittags.md",
+          "finding": "Dienstagsprüfung: bekannte lesbare Hauptresultate unverändert; wechselnde Glyphen nicht als Resultate ausgewertet. Unabhängige Bestätigung fehlt, bestehende Sperre bleibt; keine neue Karte."
         }
       ]
     },
@@ -14887,6 +14933,12 @@
           "status": "T2",
           "note": "Neues Adventsfenster10.12.2026 18Uhr, Gruppe Regenbogen. Kalender:Zehntstr.2; Beitrag:Zehnstr.2. Ortsprüfung offen,T2. Kein passender Bestandstermin. Gleicher Veranstalter, keine unabhängige Doppelbestätigung.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "at": "2026-12-01T12:02:39+01:00",
+          "by": "ChatGPT",
+          "dossier": "dossiers/2026-12-01-mittags.md",
+          "finding": "Beitrag/Termin unverändert; abweichende Straßenschreibweise weiterhin offen, keine neue Terminkarte."
         }
       ]
     }
@@ -18570,6 +18622,46 @@
         "NeuerTerminStraßenschreibweise",
         "DreibekannteKorrektur-/Belegaufträge",
         "Commons403/B0,Altartikel/Anlagen/Originaleinsendungen/Rechtenichtvollständig"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "edition": "mittags",
+      "by": "ChatGPT",
+      "dossier": "dossiers/2026-12-01-mittags.md",
+      "compared_with": "dossiers/2026-12-01-morgens.md",
+      "compared_with_claude": "dossiers/2026-11-25-claude-morgens.md",
+      "base_commit": "70c0fd08fbbf7db617785e2feadb0fc6ae545532",
+      "implementation_commit": null,
+      "summary": "Neu: geänderte SEV-Angabe Horrem–Düren, T2 ohne unabhängige Betriebsbestätigung. DWD-Warnzeiträume abgelaufen. Drei bekannte Korrektur-/Belegaufträge offen. Keine neue oder geänderte Terminkarte.",
+      "topics": 1,
+      "new_topics": 0,
+      "updated_topics": 1,
+      "blocked_T2": 1,
+      "corrections_required": 3,
+      "new_corrections_required": 0,
+      "new_corrections": [],
+      "known_corrections_still_open": [
+        "MA-KORR-GIRB-SCHLICH-AUSFALL-2711",
+        "MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411",
+        "MA-KORR-GLUEH-NACHBERICHT-2911"
+      ],
+      "repository_article_files_read": 67,
+      "repository_event_files_read": 29,
+      "repository_area_files_read": 31,
+      "new_or_changed_events": 0,
+      "complete_drafts": 0,
+      "prepared_at": "2026-12-01T12:02:39+01:00",
+      "deadline": "2026-12-01T14:15:00+01:00",
+      "deadline_met": null,
+      "deadline_note": "Tatsächliche bestätigte Bereitstellung/Frist im main-Uploadabschluss; prepared_at ist kein Uploadnachweis.",
+      "publication": "keine",
+      "source_check_status": "documented_partial_coverage",
+      "open_checks": [
+        "Bahn: unabhängiger Betrieb, Merzenicher SEV-Halte, Takt, Ende und DB-PDF",
+        "Drei bekannte Korrektur-/Belegaufträge",
+        "Regenbogen-Ortsabweichung und Fußball-Datenunabhängigkeit",
+        "Commons B0; Altartikel/Anlagen/Originaleinsendungen/Bildrechte nicht vollständig geprüft"
       ]
     }
   ]
