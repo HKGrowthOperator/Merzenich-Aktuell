@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-12-02-morgens.md",
+  "latest_dossier": "dossiers/2026-12-02-mittags.md",
   "source_check_window": {
-    "start": "2026-12-02T07:05:36+01:00",
-    "end": "2026-12-02T07:10:36+01:00",
+    "start": "2026-12-02T11:57:23+01:00",
+    "end": "2026-12-02T12:02:03+01:00",
     "timezone": "Europe/Berlin"
   },
   "note": "Bearbeitungsregister ab 25.10.2026; kein vollständiges Inventar bereits veröffentlichter Artikel. Nullwerte sind ungeprüft.",
@@ -12244,6 +12244,12 @@
           "dossier": "dossiers/2026-12-02-morgens.md",
           "note": "Livebild 02.12.07:07:38 HTTP200, visuell erneut Motorrad; bekannte falsche Motivbeschreibung weiter offen.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-02T12:02:03+01:00",
+          "dossier": "dossiers/2026-12-02-mittags.md",
+          "note": "Frisches Livebild HTTP200 11:57:47, visuell Motorrad statt Polizeiwache bestätigt; bekannte Bildbeschreibungskorrektur offen.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14261,6 +14267,12 @@
           "dossier": "dossiers/2026-12-02-morgens.md",
           "note": "Neue Kreis-Frostphase 01.12.20:55–02.12.10:00, 0 bis −3°C; Gemeindetext ohne Merzenich. Unabhängige Ereignisbestätigung/Produktzuordnung offen, T2; neue Aktualisierung unter bestehender ID.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-02T12:02:03+01:00",
+          "dossier": "dossiers/2026-12-02-mittags.md",
+          "note": "Morgendliches Kreiswarnfenster abgelaufen; aktuelles Warn-/Vorab-JSON ohne Kreisobjekt und Gemeindetext ohne Merzenich. Keine ausdrückliche örtliche Entwarnung gelesen. Keine neue Karte.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14494,6 +14506,12 @@
           "dossier": "dossiers/2026-12-02-morgens.md",
           "note": "Livewochenartikel und Originalstatus erneut geprüft; bekannte Korrektur weiter offen.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-02T12:02:03+01:00",
+          "dossier": "dossiers/2026-12-02-mittags.md",
+          "note": "Livewochenartikel und Originalstatus frisch geprüft; bekannte Ausfallkorrektur weiterhin offen.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14623,6 +14641,12 @@
           "dossier": "dossiers/2026-12-02-morgens.md",
           "note": "Alter Weichenblock im aktuellen mobil-Feed nicht mehr enthalten, keine ausdrücklich gelesene Entstörung. Neue Bauarbeitenstörung als eigenes Ereignis, keine Gleichsetzung.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-02T12:02:03+01:00",
+          "dossier": "dossiers/2026-12-02-mittags.md",
+          "note": "Bisheriger örtlicher Weichenblock weiter nicht im gelesenen Feed, keine ausdrückliche Entstörungsbestätigung.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14736,6 +14760,12 @@
           "checked_at": "2026-12-02T07:10:36+01:00",
           "dossier": "dossiers/2026-12-02-morgens.md",
           "note": "Neuer Fanclub-Teilnehmerbericht stützt Schmücken am Lindenplatz. Genaue Uhrzeit und ganze anschließende Ortsfolge weiter unbelegt; Belegauftrag eingegrenzt, nicht vollständig erledigt.",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-02T12:02:03+01:00",
+          "dossier": "dossiers/2026-12-02-mittags.md",
+          "note": "Seit Morgen bekannter Teilnehmerbeleg unverändert; genaue Uhrzeit und gesamte Ortsfolge weiter offen, kein neuer Korrekturauftrag.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -14975,6 +15005,12 @@
           "dossier": "dossiers/2026-12-02-morgens.md",
           "note": "Bekannter Termin neu in Automatikdatei, keine neue Primärmeldung. Straßenschreibweise weiter abweichend, keine neue Karte.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-02T12:02:03+01:00",
+          "dossier": "dossiers/2026-12-02-mittags.md",
+          "note": "Texte unverändert; bekannte abweichende Straßenschreibweise offen, keine neue Karte.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14998,6 +15034,12 @@
           "dossier": "dossiers/2026-12-02-morgens.md",
           "status": "T2",
           "note": "Bahn: lokale Fahrten/Ende/Betriebsbestätigung offen."
+        },
+        {
+          "checked_at": "2026-12-02T12:02:03+01:00",
+          "dossier": "dossiers/2026-12-02-mittags.md",
+          "note": "Morgendlicher Bauarbeitenblock fehlt im frischen mobil-Feed; keine ausdrücklich gelesene Entstörungsbestätigung. Keine neue Karte/keine Regelbetriebsbehauptung.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -15021,6 +15063,35 @@
           "dossier": "dossiers/2026-12-02-morgens.md",
           "status": "T2",
           "note": "Ausstellung: lokaler Zweitbeleg, letzter Besuchstag und passendes Commons-Foto fehlen."
+        },
+        {
+          "checked_at": "2026-12-02T12:02:03+01:00",
+          "dossier": "dossiers/2026-12-02-mittags.md",
+          "note": "Quellentext unverändert; lokale unabhängige Bestätigung, letzter Besuchstag und Commons-Foto weiter offen, T2; keine neue Karte.",
+          "implementation": "keine_Artikelumsetzung"
+        }
+      ]
+    },
+    {
+      "id": "MA-BUERGERBUS-02122026",
+      "priority": "P3",
+      "location_section": "Gemeinde",
+      "change_type": "Neu",
+      "text_status": "T2",
+      "image_status": "B0",
+      "dossier": "dossiers/2026-12-02-mittags.md",
+      "workflow_status": "recherche_gesperrt",
+      "last_checked_at": "2026-12-02T12:02:03+01:00",
+      "article_path": null,
+      "article_id": null,
+      "implementation_commit": null,
+      "notes": "Neuer Bürgerbus angekommen laut Gemeinde; Vermietung voraussichtlich Anfang 2027 nach Folierung. Unabhängige Übergabe-/Fahrzeugbestätigung, Sitzplatzzählung, Freigabetermin und Bildprüfung offen. Kein Linienverkehr/keine aktuelle Mietfreigabe behaupten.",
+      "research_verifications": [
+        {
+          "checked_at": "2026-12-02T12:02:03+01:00",
+          "dossier": "dossiers/2026-12-02-mittags.md",
+          "status": "T2",
+          "note": "Drei und mehr Gemeinde-Primär-URLs, zweite unabhängige Bestätigung fehlt. Alte technische Daten und Sponsorenanzahl nicht übertragen; Commons-Original403, B0."
         }
       ]
     }
@@ -18785,6 +18856,50 @@
         "Konsumausstellung: lokale Zweitbestätigung, letzter Besuchstag und Commons-Foto",
         "Zwei bekannte Korrekturen, übrige Glühweinabend-Ablaufdetails und Altartikelprüfung",
         "Regenbogen-Ortsabweichung; Bilder B0"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "mittags",
+      "by": "ChatGPT",
+      "dossier": "dossiers/2026-12-02-mittags.md",
+      "compared_with": "dossiers/2026-12-02-morgens.md",
+      "compared_with_claude": "dossiers/2026-11-25-claude-morgens.md",
+      "base_commit": "6ca1bcee281c735dc8db74250b4b20b2cbf8a244",
+      "implementation_commit": null,
+      "summary": "Neu: Bürgerbus angekommen, Vermietung erst nach Folierung voraussichtlich Anfang 2027; T2. Morgendliche Frostphase abgelaufen, S-Bahn-Störungsblock ohne ausdrücklich gelesene Entstörung verschwunden. Seniorentermine nur erneut veröffentlicht; keine neuen Termine. Bekannte Korrektur-/Belegaufträge offen.",
+      "topics": 1,
+      "new_topics": 1,
+      "updated_topics": 0,
+      "blocked_T2": 1,
+      "corrections_required": 3,
+      "new_corrections_required": 0,
+      "new_corrections": [],
+      "known_corrections_still_open": [
+        "MA-KORR-GIRB-SCHLICH-AUSFALL-2711",
+        "MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411",
+        "MA-KORR-GLUEH-NACHBERICHT-2911"
+      ],
+      "repository_article_files_read": 67,
+      "repository_event_files_read": 30,
+      "repository_area_files_read": 32,
+      "new_or_changed_events": 0,
+      "complete_drafts": 0,
+      "prepared_at": "2026-12-02T12:02:03+01:00",
+      "deadline": "2026-12-02T14:15:00+01:00",
+      "deadline_met": null,
+      "deadline_note": "Tatsächliche bestätigte Bereitstellung/Frist im main-Uploadabschluss; prepared_at ist kein Uploadnachweis.",
+      "publication": "keine",
+      "source_check_status": "documented_partial_coverage",
+      "open_checks": [
+        "Bürgerbus: unabhängige Übergabe-/Fahrzeugbestätigung, Sitzplätze, Mietfreigabe, Bedingungen, Bild B0",
+        "Bahn: ausdrückliche Entstörung und konkreter Betrieb fehlen",
+        "Zwei bekannte Korrekturen, Glühweinabend-Ablaufdetails und Altartikelprüfung",
+        "Konsumausstellung: lokale Zweitbestätigung/letzter Besuchstag/Bild; Regenbogen-Ortsabweichung"
+      ],
+      "rechecked_existing_events": [
+        "fruehstuecks-und-spieletreff-fuer-senior-innen-merzenich-2026-12-09",
+        "maennergruppe-skatrunde-fuer-senioren-merzenich-2026-12-09"
       ]
     }
   ]
