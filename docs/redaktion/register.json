@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-12-01-mittags.md",
+  "latest_dossier": "dossiers/2026-12-02-morgens.md",
   "source_check_window": {
-    "start": "2026-12-01T11:57:14+01:00",
-    "end": "2026-12-01T12:01:10+01:00",
+    "start": "2026-12-02T07:05:36+01:00",
+    "end": "2026-12-02T07:10:36+01:00",
     "timezone": "Europe/Berlin"
   },
   "note": "Bearbeitungsregister ab 25.10.2026; kein vollständiges Inventar bereits veröffentlichter Artikel. Nullwerte sind ungeprüft.",
@@ -12238,6 +12238,12 @@
           "by": "ChatGPT",
           "dossier": "dossiers/2026-12-01-mittags.md",
           "finding": "Bekannter Bildbeschreibungsauftrag weiter offen; frisches Livebild HTTP200 11:57:44, visuell Motorrad statt Polizeiwache bestätigt."
+        },
+        {
+          "checked_at": "2026-12-02T07:10:36+01:00",
+          "dossier": "dossiers/2026-12-02-morgens.md",
+          "note": "Livebild 02.12.07:07:38 HTTP200, visuell erneut Motorrad; bekannte falsche Motivbeschreibung weiter offen.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14249,6 +14255,12 @@
           "by": "ChatGPT",
           "dossier": "dossiers/2026-12-01-mittags.md",
           "finding": "Morgendlicher Kreiswarnzeitraum abgelaufen; frisches DWD-JSON ohne Kreisobjekt. Keine neue Karte oder unabhängige Straßenbestätigung."
+        },
+        {
+          "checked_at": "2026-12-02T07:10:36+01:00",
+          "dossier": "dossiers/2026-12-02-morgens.md",
+          "note": "Neue Kreis-Frostphase 01.12.20:55–02.12.10:00, 0 bis −3°C; Gemeindetext ohne Merzenich. Unabhängige Ereignisbestätigung/Produktzuordnung offen, T2; neue Aktualisierung unter bestehender ID.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14476,6 +14488,12 @@
           "by": "ChatGPT",
           "dossier": "dossiers/2026-12-01-mittags.md",
           "finding": "Bekannter Korrekturauftrag weiter offen, Livewochenartikel/Originalstatus frisch gelesen."
+        },
+        {
+          "checked_at": "2026-12-02T07:10:36+01:00",
+          "dossier": "dossiers/2026-12-02-morgens.md",
+          "note": "Livewochenartikel und Originalstatus erneut geprüft; bekannte Korrektur weiter offen.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14599,6 +14617,12 @@
           "by": "ChatGPT",
           "dossier": "dossiers/2026-12-01-mittags.md",
           "finding": "Neu: mobil.nrw 07:52 nennt SEV Horrem–Düren mit je vier Bussen Höninger/Hanrath; unabhängige Bestätigung und Merzenicher Halte fehlen, T2. Endfeld/Fließtext widersprechen sich weiterhin."
+        },
+        {
+          "checked_at": "2026-12-02T07:10:36+01:00",
+          "dossier": "dossiers/2026-12-02-morgens.md",
+          "note": "Alter Weichenblock im aktuellen mobil-Feed nicht mehr enthalten, keine ausdrücklich gelesene Entstörung. Neue Bauarbeitenstörung als eigenes Ereignis, keine Gleichsetzung.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14707,6 +14731,12 @@
           "by": "ChatGPT",
           "dossier": "dossiers/2026-12-01-mittags.md",
           "finding": "Bekannter Beleg-/Formulierungsauftrag weiter offen; tatsächliche gesamte Ortsfolge nicht unabhängig bestätigt."
+        },
+        {
+          "checked_at": "2026-12-02T07:10:36+01:00",
+          "dossier": "dossiers/2026-12-02-morgens.md",
+          "note": "Neuer Fanclub-Teilnehmerbericht stützt Schmücken am Lindenplatz. Genaue Uhrzeit und ganze anschließende Ortsfolge weiter unbelegt; Belegauftrag eingegrenzt, nicht vollständig erledigt.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14939,6 +14969,58 @@
           "by": "ChatGPT",
           "dossier": "dossiers/2026-12-01-mittags.md",
           "finding": "Beitrag/Termin unverändert; abweichende Straßenschreibweise weiterhin offen, keine neue Terminkarte."
+        },
+        {
+          "checked_at": "2026-12-02T07:10:36+01:00",
+          "dossier": "dossiers/2026-12-02-morgens.md",
+          "note": "Bekannter Termin neu in Automatikdatei, keine neue Primärmeldung. Straßenschreibweise weiter abweichend, keine neue Karte.",
+          "implementation": "keine_Artikelumsetzung"
+        }
+      ]
+    },
+    {
+      "id": "MA-BAHN-BAUARBEITEN-02122026",
+      "priority": "P2",
+      "location_section": "Merzenich / Gemeinde",
+      "change_type": "Neu",
+      "text_status": "T2",
+      "image_status": "B0",
+      "dossier": "dossiers/2026-12-02-morgens.md",
+      "workflow_status": "recherche_gesperrt",
+      "last_checked_at": "2026-12-02T07:10:36+01:00",
+      "article_path": null,
+      "article_id": null,
+      "implementation_commit": null,
+      "notes": "Neue Themenkarte; unabhängige lokale Ereignisbestätigung und offene Detail-/Bildprüfung siehe Dossier. Keine Artikelumsetzung.",
+      "research_verifications": [
+        {
+          "checked_at": "2026-12-02T07:10:36+01:00",
+          "dossier": "dossiers/2026-12-02-morgens.md",
+          "status": "T2",
+          "note": "Bahn: lokale Fahrten/Ende/Betriebsbestätigung offen."
+        }
+      ]
+    },
+    {
+      "id": "MA-KONSUM-AUSSTELLUNG-07122026",
+      "priority": "P3",
+      "location_section": "Merzenich / Gemeinde",
+      "change_type": "Neu",
+      "text_status": "T2",
+      "image_status": "B0",
+      "dossier": "dossiers/2026-12-02-morgens.md",
+      "workflow_status": "recherche_gesperrt",
+      "last_checked_at": "2026-12-02T07:10:36+01:00",
+      "article_path": null,
+      "article_id": null,
+      "implementation_commit": null,
+      "notes": "Neue Themenkarte; unabhängige lokale Ereignisbestätigung und offene Detail-/Bildprüfung siehe Dossier. Keine Artikelumsetzung.",
+      "research_verifications": [
+        {
+          "checked_at": "2026-12-02T07:10:36+01:00",
+          "dossier": "dossiers/2026-12-02-morgens.md",
+          "status": "T2",
+          "note": "Ausstellung: lokaler Zweitbeleg, letzter Besuchstag und passendes Commons-Foto fehlen."
         }
       ]
     }
@@ -18662,6 +18744,47 @@
         "Drei bekannte Korrektur-/Belegaufträge",
         "Regenbogen-Ortsabweichung und Fußball-Datenunabhängigkeit",
         "Commons B0; Altartikel/Anlagen/Originaleinsendungen/Bildrechte nicht vollständig geprüft"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "morgens",
+      "by": "ChatGPT",
+      "dossier": "dossiers/2026-12-02-morgens.md",
+      "compared_with": "dossiers/2026-12-01-mittags.md",
+      "compared_with_claude": "dossiers/2026-11-25-claude-morgens.md",
+      "base_commit": "2f7b7b608d79bc323a325563ea6cf31612e8f55a",
+      "implementation_commit": null,
+      "summary": "Neu: S-Bahn-Bauarbeitenstörung, Kreis-Frostphase und Konsumausstellung im Rathaus; drei T2-Karten. Neuer Teilnehmerbericht grenzt Glühweinabend-Belegauftrag ein. Keine Artikeltexte.",
+      "topics": 3,
+      "new_topics": 2,
+      "updated_topics": 1,
+      "blocked_T2": 3,
+      "corrections_required": 3,
+      "new_corrections_required": 0,
+      "new_corrections": [],
+      "known_corrections_still_open": [
+        "MA-KORR-GIRB-SCHLICH-AUSFALL-2711",
+        "MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411",
+        "MA-KORR-GLUEH-NACHBERICHT-2911"
+      ],
+      "repository_article_files_read": 67,
+      "repository_event_files_read": 30,
+      "repository_area_files_read": 32,
+      "new_or_changed_events": 1,
+      "complete_drafts": 0,
+      "prepared_at": "2026-12-02T07:10:36+01:00",
+      "deadline": "2026-12-02T08:45:00+01:00",
+      "deadline_met": null,
+      "deadline_note": "Tatsächliche bestätigte Bereitstellung/Frist im main-Uploadabschluss; prepared_at ist kein Uploadnachweis.",
+      "publication": "keine",
+      "source_check_status": "documented_partial_coverage",
+      "open_checks": [
+        "Bahn: unabhängiger Betrieb, Merzenicher Fahrten und Ende",
+        "Frost: Produktzuordnung und unabhängige lokale Bestätigung",
+        "Konsumausstellung: lokale Zweitbestätigung, letzter Besuchstag und Commons-Foto",
+        "Zwei bekannte Korrekturen, übrige Glühweinabend-Ablaufdetails und Altartikelprüfung",
+        "Regenbogen-Ortsabweichung; Bilder B0"
       ]
     }
   ]
