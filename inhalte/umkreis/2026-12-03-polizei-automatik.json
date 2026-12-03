@@ -1,0 +1,29 @@
+{
+  "hinweis": "Automatisch aus der Liste der Polizei Düren im Presseportal angelegt (deploy/automatik-umkreis.mjs): amtliche Schlagzeile, Ort, Datum und Link zur Einzelmeldung, kein eigener Text. Meldungen aus Merzenich und den Ortsteilen werden hier nie angelegt.",
+  "eintraege": [
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Wohnhausbrand in Birkesdorf",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6402193",
+      "datum": "2026-12-02",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Unfall zwischen E-Scooter und Lkw - Lkw-Fahrer gesucht",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6402192",
+      "datum": "2026-12-02",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Handtasche entrissen und geflüchtet - Die Polizei sucht Zeugen",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6402191",
+      "datum": "2026-12-02",
+      "quelle": "Polizei Düren"
+    }
+  ]
+}

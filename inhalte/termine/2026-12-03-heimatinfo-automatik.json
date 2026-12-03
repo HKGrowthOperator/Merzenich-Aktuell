@@ -1,0 +1,26 @@
+{
+  "hinweis": "Automatisch aus dem Veranstaltungskalender der Gemeinde in der Heimat-Info-App angelegt (deploy/automatik-termine.mjs). Die Termine erscheinen direkt (Entscheidung Luis Kummer 03.11.2026); die Redaktion prüft sie in der Kalenderpflege nach. Titel, Beginn, Ort und Veranstalter laut Quelle; private Termine werden nie angelegt.",
+  "termine": [
+    {
+      "slug": "fruehstuecks-und-spieletreff-fuer-senior-innen-merzenich-2026-12-23",
+      "titel": "Frühstücks- und Spieletreff für Senior:innen",
+      "start": "2026-12-23T09:00:00+01:00",
+      "ende": "2026-12-23T11:00:00+01:00",
+      "ort": "Ev. Gemeindehaus Sverin-Böhr-Str. 15",
+      "adresse": "Ev. Gemeindehaus Sverin-Böhr-Str. 15",
+      "ortsteil": "Merzenich",
+      "kategorie": "Kirche",
+      "veranstalter": "Evangelisches Gemeindezentrum Merzenich",
+      "beschreibung": "„Frühstücks- und Spieletreff für Senior:innen“ am Mittwoch, 23. Dezember, 9:00 Uhr. Ort: Ev. Gemeindehaus Sverin-Böhr-Str. 15.",
+      "absaetze": [
+        "Evangelisches Gemeindezentrum Merzenich lädt am Mittwoch, 23. Dezember 2026, 9:00 Uhr zu „Frühstücks- und Spieletreff für Senior:innen“ ein. Ort: Ev. Gemeindehaus Sverin-Böhr-Str. 15.",
+        "Aus der Ankündigung im Veranstaltungskalender: „Mittwochs von 9 - 11 Uhr“"
+      ],
+      "quelle": {
+        "name": "Heimat-Info, Veranstaltungskalender der Gemeinde Merzenich",
+        "url": "https://www.heimat-info.de/veranstaltungen/f1c88624-628e-4a62-b0e7-67756d6cf9ec",
+        "stand": "2026-12-03"
+      }
+    }
+  ]
+}

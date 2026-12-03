@@ -1104,6 +1104,23 @@ URL:https://merzenichaktuell.hk-growthoperator.de/termine/funky-monkeys-xma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:fruehstuecks-und-spieletreff-fuer-senior-innen-merzenich-2026-12-23@mer
+ zenich-aktuell.de
+DTSTAMP:20261203T060000Z
+DTSTART:20261223T080000Z
+DTEND:20261223T100000Z
+SUMMARY:Frühstücks- und Spieletreff für Senior:innen
+DESCRIPTION:„Frühstücks- und Spieletreff für Senior:innen“ am Mittwo
+ ch\, 23. Dezember\, 9:00 Uhr. Ort: Ev. Gemeindehaus Sverin-Böhr-Str. 15.\
+ nVeranstalter: Evangelisches Gemeindezentrum Merzenich\nhttps://merzenicha
+ ktuell.hk-growthoperator.de/termine/fruehstuecks-und-spieletreff-fuer-seni
+ or-innen-merzenich-2026-12-23/
+LOCATION:Ev. Gemeindehaus Sverin-Böhr-Str. 15
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/fruehstuecks-und-
+ spieletreff-fuer-senior-innen-merzenich-2026-12-23/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:maennergruppe-skatrunde-fuer-senioren-merzenich-2026-12-23@merzenich-ak
  tuell.de
 DTSTAMP:20261130T060000Z

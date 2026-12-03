@@ -1,6 +1,6 @@
 {
  "hinweis": "Erzeugt von deploy/umkreis.mjs aus inhalte/umkreis/. Nicht von Hand ändern.",
- "stand": "2026-12-01",
+ "stand": "2026-12-02",
  "tage": 30,
  "orte": [
   "Düren",
@@ -11,6 +11,30 @@
   "Kreis Düren"
  ],
  "eintraege": [
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Handtasche entrissen und geflüchtet - Die Polizei sucht Zeugen",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6402191",
+   "datum": "2026-12-02",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Unfall zwischen E-Scooter und Lkw - Lkw-Fahrer gesucht",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6402192",
+   "datum": "2026-12-02",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Wohnhausbrand in Birkesdorf",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6402193",
+   "datum": "2026-12-02",
+   "quelle": "Polizei Düren"
+  },
   {
    "ort": "Düren",
    "rubrik": "Blaulicht",
