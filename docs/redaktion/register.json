@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-12-03-morgens.md",
+  "latest_dossier": "dossiers/2026-12-03-mittags.md",
   "source_check_window": {
-    "start": "2026-12-03T07:10:52+01:00",
-    "end": "2026-12-03T07:17:39+01:00",
+    "start": "2026-12-03T11:57:20+01:00",
+    "end": "2026-12-03T12:00:24+01:00",
     "timezone": "Europe/Berlin"
   },
   "note": "Bearbeitungsregister ab 25.10.2026; kein vollständiges Inventar bereits veröffentlichter Artikel. Nullwerte sind ungeprüft.",
@@ -11512,6 +11512,12 @@
           "note": "Neue 2. Ergänzung/1. Nachtrag berichtigt Einnahmesummen. Blaue Summen 60.988/72.020/83.052 Euro für 2027/28/29 visuell gelesen; keine neue Steuerentscheidung. Historischer Artikel enthält höhere HFA-Sätze bereits. Aktuelle Umsetzung T2 mangels unabhängigem/abschließendem Entscheidungsbeleg.",
           "status": "T2",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-03T12:00:24+01:00",
+          "dossier": "dossiers/2026-12-03-mittags.md",
+          "note": "Nachtrag/PDF unverändert; morgendlicher Tabellenvergleich bleibt Basis, keine neue Zahlenänderung. T2 für aktuellen Nachtrag, kein heutiger Beschluss/kein Inkrafttreten belegt.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -12263,6 +12269,12 @@
           "dossier": "dossiers/2026-12-03-morgens.md",
           "note": "Livebild HTTP200 03.12.07:11:18, visuell erneut Motorrad; bekannte Bildbeschreibungskorrektur offen.",
           "status": "T2",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-03T12:00:24+01:00",
+          "dossier": "dossiers/2026-12-03-mittags.md",
+          "note": "Frisches Livebild HTTP200 03.12.11:57:35, erneut visuell Motorrad; bekannte falsche Motivbeschreibung weiter offen.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -14540,6 +14552,12 @@
           "note": "Livewochenartikel und Originalstatus frisch gelesen; bekannte Korrektur offen.",
           "status": "T2",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-03T12:00:24+01:00",
+          "dossier": "dossiers/2026-12-03-mittags.md",
+          "note": "Frisch gelesener Liveartikel und Ausfallstatus unverändert, bekannte Korrektur offen.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14801,6 +14819,12 @@
           "dossier": "dossiers/2026-12-03-morgens.md",
           "note": "Bekannter Teilnehmerbeleg unverändert; genaue Uhrzeit und gesamte Ortsfolge weiter offen.",
           "status": "T2",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-03T12:00:24+01:00",
+          "dossier": "dossiers/2026-12-03-mittags.md",
+          "note": "Liveartikel-/Originalkerne unverändert, Werbeblockwechsel keine Textkorrektur. Bekannte Ablaufdetails weiter offen.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -15111,6 +15135,12 @@
           "note": "Text unverändert; lokaler Zweitbeleg/letzter Besuchstag/freies passendes Foto offen, keine neue Karte.",
           "status": "T2",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-03T12:00:24+01:00",
+          "dossier": "dossiers/2026-12-03-mittags.md",
+          "note": "Text unverändert, lokaler Zweitbeleg, letzter Besuchstag und Foto offen; T2, keine neue Karte.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -15141,6 +15171,12 @@
           "note": "Text unverändert; unabhängige Bestätigung, Sitzplätze und Mietfreigabe weiter offen, keine neue Karte.",
           "status": "T2",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-03T12:00:24+01:00",
+          "dossier": "dossiers/2026-12-03-mittags.md",
+          "note": "Text unverändert, unabhängige Bestätigung und Nutzungsdetails offen; T2, keine neue Karte.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -15164,6 +15200,12 @@
           "dossier": "dossiers/2026-12-03-morgens.md",
           "status": "T2",
           "note": "Neue Verwaltungsantwort: aktuelle Zustimmung zu Gebühren/Altanlage behauptet, gesonderter aktueller Bescheid nicht gelesen. Historische Originale bestätigen nur Vorgeschichte; Gebührensatz/Start/Umfang offen. T2/B0."
+        },
+        {
+          "checked_at": "2026-12-03T12:00:24+01:00",
+          "dossier": "dossiers/2026-12-03-mittags.md",
+          "note": "Frische Quellen unverändert, keine gesonderte aktuelle Zustimmung gelesen. T2 bleibt; keine erneute Karte. Scans heute nicht vollständig neu visuell geprüft.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -15187,6 +15229,12 @@
           "dossier": "dossiers/2026-12-03-morgens.md",
           "status": "T2",
           "note": "Neue Jahresplanung, Vorlagen-/Anlagendaten widersprechen sich. Keine verbindliche Kalenderübernahme; unabhängige Bestätigung und bereinigte Fassung fehlen. T2/B0."
+        },
+        {
+          "checked_at": "2026-12-03T12:00:24+01:00",
+          "dossier": "dossiers/2026-12-03-mittags.md",
+          "note": "Vorlagen und Anlagen unverändert; bekannte Datumswidersprüche offen. T2 bleibt, keine neue Karte.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     }
@@ -19038,6 +19086,49 @@
       ],
       "rechecked_existing_events": [
         "Senioren-Adventsfeier 09.12.2026; neu veröffentlicht, unverändert im Bestand"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "edition": "mittags",
+      "by": "ChatGPT",
+      "dossier": "dossiers/2026-12-03-mittags.md",
+      "compared_with": "dossiers/2026-12-03-morgens.md",
+      "compared_with_claude": "dossiers/2026-11-25-claude-morgens.md",
+      "base_commit": "6757fb5fe589713d91b5d9ac53823d3b3882a11f",
+      "implementation_commit": null,
+      "summary": "Keine neue Gemeinde-Themenkarte aus erneut gelesenen Wegen. Vier neue regionale Polizeimeldungen ohne zusätzlichen Merzenich-Bezug, Widerspruch zur Verletztenzahl eines Unfalls dokumentiert. Rats-/Kalender-/Korrekturpunkte unverändert offen; keine neuen Termine.",
+      "topics": 0,
+      "new_topics": 0,
+      "updated_topics": 0,
+      "blocked_T2": 0,
+      "corrections_required": 3,
+      "new_corrections_required": 0,
+      "new_corrections": [],
+      "known_corrections_still_open": [
+        "MA-KORR-GIRB-SCHLICH-AUSFALL-2711",
+        "MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411",
+        "MA-KORR-GLUEH-NACHBERICHT-2911"
+      ],
+      "repository_article_files_read": 67,
+      "repository_event_files_read": 31,
+      "repository_area_files_read": 33,
+      "new_or_changed_events": 0,
+      "complete_drafts": 0,
+      "prepared_at": "2026-12-03T12:00:24+01:00",
+      "deadline": "2026-12-03T14:15:00+01:00",
+      "deadline_met": null,
+      "deadline_note": "Tatsächliche bestätigte Bereitstellung/Frist im main-Uploadabschluss; prepared_at ist kein Uploadnachweis.",
+      "publication": "keine",
+      "source_check_status": "documented_partial_coverage",
+      "open_checks": [
+        "Aktueller Zustimmungsbescheid P+R und Gebühren-/Umsetzungsdetails",
+        "Hundesteuer-Ratsstand und bereinigter Jahreskalender",
+        "Bekannte Korrekturen und vollständige Altartikel-/Anlagen-/Bildrechteprüfung",
+        "Drei HTTP404-Detailquellen; regionaler Unfalltext widersprüchlich"
+      ],
+      "rechecked_existing_events": [
+        "Senioren-Adventsfeier und bekannte Kalendertermine unverändert"
       ]
     }
   ]
