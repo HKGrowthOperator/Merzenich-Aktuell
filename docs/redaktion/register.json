@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-12-03-mittags.md",
+  "latest_dossier": "dossiers/2026-12-04-morgens.md",
   "source_check_window": {
-    "start": "2026-12-03T11:57:20+01:00",
-    "end": "2026-12-03T12:00:24+01:00",
+    "start": "2026-12-04T06:57:04+01:00",
+    "end": "2026-12-04T07:15:12+01:00",
     "timezone": "Europe/Berlin"
   },
   "note": "Bearbeitungsregister ab 25.10.2026; kein vollständiges Inventar bereits veröffentlichter Artikel. Nullwerte sind ungeprüft.",
@@ -11518,6 +11518,12 @@
           "dossier": "dossiers/2026-12-03-mittags.md",
           "note": "Nachtrag/PDF unverändert; morgendlicher Tabellenvergleich bleibt Basis, keine neue Zahlenänderung. T2 für aktuellen Nachtrag, kein heutiger Beschluss/kein Inkrafttreten belegt.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-04T07:15:12+01:00",
+          "dossier": "dossiers/2026-12-04-morgens.md",
+          "note": "Nachtrag erneut geprüft, kein gelesener abschließender Ratsbeschluss. T2 der aktuellen Nachtragsprüfung; historische Umsetzung erhalten.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -12275,6 +12281,12 @@
           "checked_at": "2026-12-03T12:00:24+01:00",
           "dossier": "dossiers/2026-12-03-mittags.md",
           "note": "Frisches Livebild HTTP200 03.12.11:57:35, erneut visuell Motorrad; bekannte falsche Motivbeschreibung weiter offen.",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-04T07:15:12+01:00",
+          "dossier": "dossiers/2026-12-04-morgens.md",
+          "note": "Frisches Livebild HTTP200, heute visuell Motorrad; bekannte Motivbeschreibungs-Korrektur offen. Keine neue Rechtefreigabe.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -13534,6 +13546,12 @@
           "checked_at": "2026-11-20T12:09:13+01:00",
           "dossier": "dossiers/2026-11-20-mittags.md",
           "result": "LiveRatsbeginn18Uhr weiterhinrichtig; historischerUmsetzungscommit49e5d7d8 bleibt."
+        },
+        {
+          "checked_at": "2026-12-04T07:15:12+01:00",
+          "dossier": "dossiers/2026-12-04-morgens.md",
+          "note": "Neue M158/2026 und beide Entwurfsbände mit Fahrplan. Neue Entwicklung T2: unabhängige Bestätigung, Bekanntmachung und Ergebnisnachweis fehlen. Datierter Updateauftrag für Bestandsartikel, keine rückwirkende Fehlerbehauptung.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -13990,6 +14008,12 @@
           "dossier": "dossiers/2026-12-03-morgens.md",
           "note": "Neue Sitzungsunterlagen M155/M156/M157/M159 und Hundesteuer-Nachtrag gelesen. Sitzung noch bevorstehend, keine Beschlussbehauptung. Jahreskalender widersprüchlich; AVV-Präsentation nichtöffentlich, keine Details ausgewertet.",
           "status": "T2",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-04T07:15:12+01:00",
+          "dossier": "dossiers/2026-12-04-morgens.md",
+          "note": "RIS ergänzt Einbringung Haushaltsentwurf. Bestandsvorschau nach Quellenklärung datiert aktualisieren; kein Beschluss aus Tagesordnung abgeleitet.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -14558,6 +14582,12 @@
           "dossier": "dossiers/2026-12-03-mittags.md",
           "note": "Frisch gelesener Liveartikel und Ausfallstatus unverändert, bekannte Korrektur offen.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-04T07:15:12+01:00",
+          "dossier": "dossiers/2026-12-04-morgens.md",
+          "note": "Heute neue Metadaten 25.03.2027, alter Ausfalltext nicht mehr vorhanden; FuPa-Alteintrag fehlt. Historischen Ausfall erhalten, Ersatztermin unbestätigt/T2; Uhrzeit und Detailfelder nicht freigeben.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14825,6 +14855,12 @@
           "checked_at": "2026-12-03T12:00:24+01:00",
           "dossier": "dossiers/2026-12-03-mittags.md",
           "note": "Liveartikel-/Originalkerne unverändert, Werbeblockwechsel keine Textkorrektur. Bekannte Ablaufdetails weiter offen.",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-04T07:15:12+01:00",
+          "dossier": "dossiers/2026-12-04-morgens.md",
+          "note": "Bekannte verbleibende Uhrzeit-/Ortsfolge-Belege offen. Teilnehmerquelle stützt Lindenplatz, nicht ganze Ablaufbeschreibung.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -15206,6 +15242,12 @@
           "dossier": "dossiers/2026-12-03-mittags.md",
           "note": "Frische Quellen unverändert, keine gesonderte aktuelle Zustimmung gelesen. T2 bleibt; keine erneute Karte. Scans heute nicht vollständig neu visuell geprüft.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-04T07:15:12+01:00",
+          "dossier": "dossiers/2026-12-04-morgens.md",
+          "note": "Keine gesonderte aktuelle Zustimmung/Umsetzung bestätigt; T2 bleibt, keine neue Scan-Vollprüfung.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -15235,6 +15277,35 @@
           "dossier": "dossiers/2026-12-03-mittags.md",
           "note": "Vorlagen und Anlagen unverändert; bekannte Datumswidersprüche offen. T2 bleibt, keine neue Karte.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-04T07:15:12+01:00",
+          "dossier": "dossiers/2026-12-04-morgens.md",
+          "note": "Tabellen-PDF liefert HTTP200 Anmeldeseite. Keine aktuelle Vollprüfung, keine Umgehung; bekannte Widersprüche/T2 bleiben.",
+          "implementation": "keine_Artikelumsetzung"
+        }
+      ]
+    },
+    {
+      "id": "MA-KREISUMLAGE-M160-04122026",
+      "priority": "P2",
+      "location_section": "Gemeinde",
+      "change_type": "Neu",
+      "text_status": "T2",
+      "image_status": "B0",
+      "dossier": "dossiers/2026-12-04-morgens.md",
+      "workflow_status": "recherche_gesperrt",
+      "last_checked_at": "2026-12-04T07:15:12+01:00",
+      "article_path": null,
+      "article_id": null,
+      "implementation_commit": null,
+      "notes": "Neu gelesene M160 mit Original-Kreisbrief und kommunalen Stellungnahmen. Unterschiedliche Planstände und Chronologie der zweiten Stellungnahme offen; maßgeblicher aktueller Stand und Merzenicher Zahlbetrag fehlen. T2/B0.",
+      "research_verifications": [
+        {
+          "checked_at": "2026-12-04T07:15:12+01:00",
+          "dossier": "dossiers/2026-12-04-morgens.md",
+          "status": "T2",
+          "note": "Original-Kreisbrief vollständig optisch, beide Stellungnahmetexte gelesen; Differenzen explizit dokumentiert."
         }
       ]
     }
@@ -19130,6 +19201,52 @@
       "rechecked_existing_events": [
         "Senioren-Adventsfeier und bekannte Kalendertermine unverändert"
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "morgens",
+      "by": "ChatGPT",
+      "dossier": "dossiers/2026-12-04-morgens.md",
+      "compared_with": "dossiers/2026-12-03-mittags.md",
+      "compared_with_claude": "dossiers/2026-11-25-claude-morgens.md",
+      "base_commit": "e46d486c4d8211c375f09df987963fd2c649fe99",
+      "implementation_commit": null,
+      "summary": "Neue Haushaltsentwurfs-Unterlagen samt konkretisiertem Beratungsfahrplan und neue Kreisumlage-Unterlagen. Zwei Karten T2; unterschiedliche Umlage-Planstände, fehlende Bekanntmachung/Ergebnisnachweise. Freitagssport mit unbestätigtem Schlich-Metadatenhinweis, DWD-Kreisnebelwarnung bis08Uhr und Kalender-Anmeldeseite dokumentiert.",
+      "topics": 2,
+      "new_topics": 1,
+      "updated_topics": 1,
+      "blocked_T2": 2,
+      "corrections_required": 3,
+      "new_corrections_required": 0,
+      "new_corrections": [],
+      "known_corrections_still_open": [
+        "MA-KORR-GIRB-SCHLICH-AUSFALL-2711",
+        "MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411",
+        "MA-KORR-GLUEH-NACHBERICHT-2911"
+      ],
+      "repository_article_files_read": 67,
+      "repository_event_files_read": 31,
+      "repository_area_files_read": 34,
+      "new_or_changed_events": 0,
+      "complete_drafts": 0,
+      "prepared_at": "2026-12-04T07:15:12+01:00",
+      "deadline": "2026-12-04T08:45:00+01:00",
+      "deadline_met": null,
+      "deadline_note": "Tatsächliche bestätigte Bereitstellung/Frist im main-Uploadabschluss; prepared_at ist kein Uploadnachweis.",
+      "publication": "keine",
+      "source_check_status": "documented_partial_coverage",
+      "open_checks": [
+        "Haushalt: amtliche Bekanntmachung, Frist/Einreichungsweg, unabhängige Bestätigung und Sitzungsnachweis",
+        "Kreisumlage: aktuelle Sätze, zweiter Brief datiert unklar, Gemeindeanteil",
+        "Kalender-Anmeldeseite und drei HTTP404-Detailwege",
+        "Schlich-Ersatztermin unbestätigt; bekannte Korrekturen und unvollständige Altartikel-/Bildprüfung",
+        "DWD-Kreiswarnung endet vor Artikellauf, lokale Gültigkeit neu prüfen"
+      ],
+      "rechecked_existing_events": [
+        "Bekannte Senioren-Adventsfeier ohne sachliche Änderung"
+      ],
+      "planned_deadline_hint": "Einwendungsfrist im Verwaltungsfahrplan; keine bestätigte Bekanntmachung",
+      "repository_refresh_note": "Zwei Automatikcommits während Recherche; neue Umkreisdatei vollständig gelesen, Register exakt unverändert. Upload basiert auf aktuellem Tree/Parent."
     }
   ]
 }
