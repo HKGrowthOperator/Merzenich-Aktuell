@@ -1,0 +1,45 @@
+{
+  "hinweis": "Automatisch aus der Liste der Polizei Düren im Presseportal angelegt (deploy/automatik-umkreis.mjs): amtliche Schlagzeile, Ort, Datum und Link zur Einzelmeldung, kein eigener Text. Meldungen aus Merzenich und den Ortsteilen werden hier nie angelegt.",
+  "eintraege": [
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Mofafahrer bei Unfall verletzt - Die Polizei sucht Zeugen",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6403218",
+      "datum": "2026-12-03",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Jülich: Dreiste Ladendiebe vorläufig festgenommen",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6402975",
+      "datum": "2026-12-03",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Jülich: Zwei Verletzte nach Verkehrsunfall",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6402973",
+      "datum": "2026-12-03",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Zeugensuche nach Raubdelikt am Dürener Bahnhof",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6402972",
+      "datum": "2026-12-03",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Zeugensuche nach Einbruch",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6402971",
+      "datum": "2026-12-03",
+      "quelle": "Polizei Düren"
+    }
+  ]
+}

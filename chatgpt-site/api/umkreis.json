@@ -1,6 +1,6 @@
 {
  "hinweis": "Erzeugt von deploy/umkreis.mjs aus inhalte/umkreis/. Nicht von Hand ändern.",
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "tage": 30,
  "orte": [
   "Düren",
@@ -11,6 +11,46 @@
   "Kreis Düren"
  ],
  "eintraege": [
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Jülich: Dreiste Ladendiebe vorläufig festgenommen",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6402975",
+   "datum": "2026-12-03",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Jülich: Zwei Verletzte nach Verkehrsunfall",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6402973",
+   "datum": "2026-12-03",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Mofafahrer bei Unfall verletzt - Die Polizei sucht Zeugen",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6403218",
+   "datum": "2026-12-03",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Zeugensuche nach Einbruch",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6402971",
+   "datum": "2026-12-03",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Zeugensuche nach Raubdelikt am Dürener Bahnhof",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6402972",
+   "datum": "2026-12-03",
+   "quelle": "Polizei Düren"
+  },
   {
    "ort": "Düren",
    "rubrik": "Blaulicht",
@@ -593,30 +633,6 @@
    "titel": "Vettweiß: Nicht alles was glänzt ist Gold",
    "url": "https://www.presseportal.de/blaulicht/pm/8/6383953",
    "datum": "2026-11-04",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Achtjähriges Kind bei Verkehrsunfall leicht verletzt",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6383053",
-   "datum": "2026-11-03",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Kreis Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Linnich: Einbruch in Einfamilienhaus - Die Polizei sucht Zeugen",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6383049",
-   "datum": "2026-11-03",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Kreis Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Nideggen: Gefährliche Fahrmanöver und Drogenverdacht - Polizei stoppt 23-Jährigen",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6383059",
-   "datum": "2026-11-03",
    "quelle": "Polizei Düren"
   }
  ]
