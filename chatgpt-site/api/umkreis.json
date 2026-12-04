@@ -1,6 +1,6 @@
 {
  "hinweis": "Erzeugt von deploy/umkreis.mjs aus inhalte/umkreis/. Nicht von Hand ändern.",
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "tage": 30,
  "orte": [
   "Düren",
@@ -11,6 +11,30 @@
   "Kreis Düren"
  ],
  "eintraege": [
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Jülich: Zeugensuche nach Einbruch in Einfamilienhaus",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6403797",
+   "datum": "2026-12-04",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Überladen, ungesichert und verkehrsunsicher - Polizei zieht Lkw aus dem Verkehr",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6403795",
+   "datum": "2026-12-04",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Verkehrsunfall auf der L13 - Eine Person leicht verletzt",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6403796",
+   "datum": "2026-12-04",
+   "quelle": "Polizei Düren"
+  },
   {
    "ort": "Kreis Düren",
    "rubrik": "Blaulicht",
@@ -624,14 +648,6 @@
    "rubrik": "Blaulicht",
    "titel": "Langerwehe: Zeugensuche nach Einbruch in Gaststätte",
    "url": "https://www.presseportal.de/blaulicht/pm/8/6383951",
-   "datum": "2026-11-04",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Kreis Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Vettweiß: Nicht alles was glänzt ist Gold",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6383953",
    "datum": "2026-11-04",
    "quelle": "Polizei Düren"
   }
