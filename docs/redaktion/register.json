@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-12-04-mittags.md",
+  "latest_dossier": "dossiers/2026-12-05-morgens.md",
   "source_check_window": {
-    "start": "2026-12-04T12:00:15+01:00",
-    "end": "2026-12-04T12:06:01+01:00",
+    "start": "2026-12-05T07:06:14+01:00",
+    "end": "2026-12-05T07:11:13+01:00",
     "timezone": "Europe/Berlin"
   },
   "note": "Bearbeitungsregister ab 25.10.2026; kein vollständiges Inventar bereits veröffentlichter Artikel. Nullwerte sind ungeprüft.",
@@ -11530,6 +11530,12 @@
           "dossier": "dossiers/2026-12-04-mittags.md",
           "note": "Nachtragsdatei unverändert, abschließender Ratsbeschluss weiter nicht gelesen. Historischen Status erhalten.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-05T07:11:13+01:00",
+          "dossier": "dossiers/2026-12-05-morgens.md",
+          "note": "Nachtrag unverändert, abschließender Ratsbeschluss nicht gelesen; historische Umsetzung erhalten.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -12299,6 +12305,12 @@
           "checked_at": "2026-12-04T12:06:01+01:00",
           "dossier": "dossiers/2026-12-04-mittags.md",
           "note": "Livebild heute12:02:40 HTTP200 und neu visuell Motorrad; bekannte falsche Motivbeschreibung offen. Keine neue Rechtefreigabe.",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-05T07:11:13+01:00",
+          "dossier": "dossiers/2026-12-05-morgens.md",
+          "note": "Livebild05.12.07:07:02 HTTP200, neu visuell Motorrad. Falsche Motivbeschreibung weiter offen; keine Rechtefreigabe.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -13570,6 +13582,12 @@
           "dossier": "dossiers/2026-12-04-mittags.md",
           "note": "Unterlagen unverändert; Bekanntmachung/Einreichungsweg und unabhängige Bestätigung/Ergebnisnachweis fehlen. Neue Entwicklung weiter T2, keine erneut erzählte Karte.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-05T07:11:13+01:00",
+          "dossier": "dossiers/2026-12-05-morgens.md",
+          "note": "Bekannter Fahrplan sieht Fristbeginn heute vor, Bekanntmachung im gelesenen Index weiterhin nicht gefunden. Keine wirksame Frist bestätigt; T2, Unterlagen unverändert.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14038,6 +14056,12 @@
           "checked_at": "2026-12-04T12:06:01+01:00",
           "dossier": "dossiers/2026-12-04-mittags.md",
           "note": "Bekannter Updateauftrag bleibt; kein neuer Ergebnisnachweis aus unveränderter Tagesordnung.",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-05T07:11:13+01:00",
+          "dossier": "dossiers/2026-12-05-morgens.md",
+          "note": "Agenda unverändert, kein neuer Ergebnisnachweis; bekannter datierter Aktualisierungsauftrag bleibt.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -14618,6 +14642,12 @@
           "dossier": "dossiers/2026-12-04-mittags.md",
           "note": "Unveränderter unbestätigter Metadatenhinweis; Hauptfelder technisch unlesbar. Historischen Ausfall erhalten, Ersatztermin T2.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-05T07:11:13+01:00",
+          "dossier": "dossiers/2026-12-05-morgens.md",
+          "note": "Bekannter Metadatenhinweis unverändert, Hauptfelder technisch unzuverlässig; Ersatztermin weiterhin unbestätigt/T2.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14897,6 +14927,12 @@
           "checked_at": "2026-12-04T12:06:01+01:00",
           "dossier": "dossiers/2026-12-04-mittags.md",
           "note": "Sachkerne unverändert, verbleibende Ablauf-/Uhrzeitbelege offen. Kein neuer bewiesener Ortsfehler.",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-05T07:11:13+01:00",
+          "dossier": "dossiers/2026-12-05-morgens.md",
+          "note": "Bekannte verbleibende Uhrzeit-/Ortsfolge-Belege weiter offen; Sachkerne unverändert.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -15290,6 +15326,12 @@
           "dossier": "dossiers/2026-12-04-mittags.md",
           "note": "Unveränderte PDFs, aktuelle Zustimmung/Gebühren/Umsetzung weiter offen, T2.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-05T07:11:13+01:00",
+          "dossier": "dossiers/2026-12-05-morgens.md",
+          "note": "PDFs unverändert, aktuelle gesonderte Zustimmung/Umsetzung weiter offen; T2.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -15331,6 +15373,12 @@
           "dossier": "dossiers/2026-12-04-mittags.md",
           "note": "Tabellen-PDF weiterhin HTTP200 Anmeldeseite. Keine aktuelle Vollprüfung, Widersprüche/T2 bleiben.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-05T07:11:13+01:00",
+          "dossier": "dossiers/2026-12-05-morgens.md",
+          "note": "Tabellen-PDF weiterhin HTTP200 mit Anmeldeseite; keine aktuelle Vollprüfung, bekannte Widersprüche/T2 bleiben.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -15360,6 +15408,12 @@
           "dossier": "dossiers/2026-12-04-mittags.md",
           "note": "PDFs bytegleich, keine neue visuelle Vollprüfung; unterschiedliche Planstände und Chronologie weiter offen. T2, keine erneute Karte.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-05T07:11:13+01:00",
+          "dossier": "dossiers/2026-12-05-morgens.md",
+          "note": "PDFs unverändert, frühere Scanprüfung nicht als heutige optische Vollprüfung ausgegeben. Maßgeblicher Plan-/Beschlussstand und Chronologie offen, T2.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -15383,6 +15437,12 @@
           "dossier": "dossiers/2026-12-04-mittags.md",
           "status": "T2",
           "note": "Gemeindebeitrag, ältere Vergabe-/Erschließungsseiten und Beginn des historischen Planentwurfs gelesen; Abweichungen dokumentiert."
+        },
+        {
+          "checked_at": "2026-12-05T07:11:13+01:00",
+          "dossier": "dossiers/2026-12-05-morgens.md",
+          "note": "Haupttexte/Plan unverändert; lokale unabhängige Bestätigung, Projekt-/Größen-/Vergabeklärung weiter offen. T2/B0, keine neue Karte.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     }
@@ -19369,6 +19429,52 @@
       ],
       "planned_deadline_hint": "Unveränderter Haushaltsfahrplan ohne gelesene Bekanntmachung",
       "repository_refresh_note": "main-Eingang unverändert zum Morgencommit; vor Upload nochmals prüfen."
+    },
+    {
+      "date": "2026-12-05",
+      "edition": "morgens",
+      "by": "ChatGPT",
+      "dossier": "dossiers/2026-12-05-morgens.md",
+      "compared_with": "dossiers/2026-12-04-mittags.md",
+      "compared_with_claude": "dossiers/2026-11-25-claude-morgens.md",
+      "base_commit": "d7cadf0ae7512e272db83d0287b4685174b17250",
+      "implementation_commit": null,
+      "summary": "Keine neue Gemeinde-Themenkarte. Neuer Polizei-Eigentümeraufruf und Kreisberichte über Verbundgründung/Kino-Gutscheine gelesen, kein zusätzlicher konkreter Ortsbezug. Bestehende T2-/Korrekturaufträge und Quellenlücken offen; keine neuen bestätigten Gemeindetermine.",
+      "topics": 0,
+      "new_topics": 0,
+      "updated_topics": 0,
+      "blocked_T2": 0,
+      "corrections_required": 3,
+      "new_corrections_required": 0,
+      "new_corrections": [],
+      "known_corrections_still_open": [
+        "MA-KORR-GIRB-SCHLICH-AUSFALL-2711",
+        "MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411",
+        "MA-KORR-GLUEH-NACHBERICHT-2911"
+      ],
+      "repository_article_files_read": 67,
+      "repository_event_files_read": 31,
+      "repository_area_files_read": 34,
+      "new_or_changed_events": 0,
+      "complete_drafts": 0,
+      "prepared_at": "2026-12-05T07:11:13+01:00",
+      "deadline": "2026-12-05T08:45:00+01:00",
+      "deadline_met": null,
+      "deadline_note": "Tatsächliche bestätigte Bereitstellung/Frist im main-Uploadabschluss; prepared_at ist kein Uploadnachweis.",
+      "publication": "keine",
+      "source_check_status": "documented_partial_coverage",
+      "open_checks": [
+        "Haushalts-Bekanntmachung/Frist/Einreichungsweg und Ergebnisnachweise",
+        "Ellebachwinkel unabhängige Bestätigung, Projekt-/Vergabestand und Bild",
+        "Kreisumlage-Planstand/Chronologie und Kalender-Anmeldeseite",
+        "Bekannte Korrekturen, Schlich-Ersatztermin und drei HTTP404-Detailwege",
+        "Unvollständige Altartikel-/Anlagen-/Bildrechteprüfung"
+      ],
+      "rechecked_existing_events": [
+        "Sachliche Kalenderdaten unverändert, nur Reihenfolge späterer Einträge gewechselt"
+      ],
+      "planned_deadline_hint": "Bekannter Fahrplan nennt heutigen Fristbeginn, keine gelesene amtliche Bekanntmachung",
+      "repository_refresh_note": "Automatische Zwischenänderungen einschließlich Umkreis-Sammeldatei gelesen, keine neue Meldungs-/Termindatei; vor Upload nochmals prüfen."
     }
   ]
 }
