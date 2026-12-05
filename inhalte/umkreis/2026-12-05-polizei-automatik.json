@@ -1,0 +1,13 @@
+{
+  "hinweis": "Automatisch aus der Liste der Polizei Düren im Presseportal angelegt (deploy/automatik-umkreis.mjs): amtliche Schlagzeile, Ort, Datum und Link zur Einzelmeldung, kein eigener Text. Meldungen aus Merzenich und den Ortsteilen werden hier nie angelegt.",
+  "eintraege": [
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Linnich: Einparkversuch kläglich gescheitert",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6404377",
+      "datum": "2026-12-05",
+      "quelle": "Polizei Düren"
+    }
+  ]
+}
