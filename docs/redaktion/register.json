@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-12-05-morgens.md",
+  "latest_dossier": "dossiers/2026-12-05-mittags.md",
   "source_check_window": {
-    "start": "2026-12-05T07:06:14+01:00",
-    "end": "2026-12-05T07:11:13+01:00",
+    "start": "2026-12-05T12:03:43+01:00",
+    "end": "2026-12-05T12:13:39+01:00",
     "timezone": "Europe/Berlin"
   },
   "note": "Bearbeitungsregister ab 25.10.2026; kein vollständiges Inventar bereits veröffentlichter Artikel. Nullwerte sind ungeprüft.",
@@ -11536,6 +11536,12 @@
           "dossier": "dossiers/2026-12-05-morgens.md",
           "note": "Nachtrag unverändert, abschließender Ratsbeschluss nicht gelesen; historische Umsetzung erhalten.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-05T12:13:39+01:00",
+          "dossier": "dossiers/2026-12-05-mittags.md",
+          "note": "Nachtrag unverändert, abschließender Ratsbeschluss nicht gelesen; historische Umsetzung erhalten.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -12311,6 +12317,12 @@
           "checked_at": "2026-12-05T07:11:13+01:00",
           "dossier": "dossiers/2026-12-05-morgens.md",
           "note": "Livebild05.12.07:07:02 HTTP200, neu visuell Motorrad. Falsche Motivbeschreibung weiter offen; keine Rechtefreigabe.",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-05T12:13:39+01:00",
+          "dossier": "dossiers/2026-12-05-mittags.md",
+          "note": "Livebild05.12.12:04:10 HTTP200, neu visuell Motorrad; bekannte Motivkorrektur offen, keine Rechtefreigabe.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -13588,6 +13600,12 @@
           "dossier": "dossiers/2026-12-05-morgens.md",
           "note": "Bekannter Fahrplan sieht Fristbeginn heute vor, Bekanntmachung im gelesenen Index weiterhin nicht gefunden. Keine wirksame Frist bestätigt; T2, Unterlagen unverändert.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-05T12:13:39+01:00",
+          "dossier": "dossiers/2026-12-05-mittags.md",
+          "note": "Bekannter Fahrplan unverändert, Haushaltsbekanntmachung/Einreichungsweg weiterhin nicht gelesen. Keine wirksame Frist bestätigt, T2.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14062,6 +14080,12 @@
           "checked_at": "2026-12-05T07:11:13+01:00",
           "dossier": "dossiers/2026-12-05-morgens.md",
           "note": "Agenda unverändert, kein neuer Ergebnisnachweis; bekannter datierter Aktualisierungsauftrag bleibt.",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-05T12:13:39+01:00",
+          "dossier": "dossiers/2026-12-05-mittags.md",
+          "note": "Agenda unverändert, kein neuer Ergebnisnachweis. Bekannter Aktualisierungsauftrag bleibt.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -14648,6 +14672,12 @@
           "dossier": "dossiers/2026-12-05-morgens.md",
           "note": "Bekannter Metadatenhinweis unverändert, Hauptfelder technisch unzuverlässig; Ersatztermin weiterhin unbestätigt/T2.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-05T12:13:39+01:00",
+          "dossier": "dossiers/2026-12-05-mittags.md",
+          "note": "Bekannter Metadatenhinweis unverändert, Ersatztermin nicht bestätigt; T2, technisch unzuverlässige Hauptfelder.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14933,6 +14963,12 @@
           "checked_at": "2026-12-05T07:11:13+01:00",
           "dossier": "dossiers/2026-12-05-morgens.md",
           "note": "Bekannte verbleibende Uhrzeit-/Ortsfolge-Belege weiter offen; Sachkerne unverändert.",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-05T12:13:39+01:00",
+          "dossier": "dossiers/2026-12-05-mittags.md",
+          "note": "Sachkerne unverändert, Uhrzeit-/Ortsfolge-Belege weiterhin offen.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -15332,6 +15368,12 @@
           "dossier": "dossiers/2026-12-05-morgens.md",
           "note": "PDFs unverändert, aktuelle gesonderte Zustimmung/Umsetzung weiter offen; T2.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-05T12:13:39+01:00",
+          "dossier": "dossiers/2026-12-05-mittags.md",
+          "note": "PDFs unverändert, aktuelle gesonderte Zustimmung/Gebühren/Umsetzung weiter offen; T2.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -15379,6 +15421,12 @@
           "dossier": "dossiers/2026-12-05-morgens.md",
           "note": "Tabellen-PDF weiterhin HTTP200 mit Anmeldeseite; keine aktuelle Vollprüfung, bekannte Widersprüche/T2 bleiben.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-05T12:13:39+01:00",
+          "dossier": "dossiers/2026-12-05-mittags.md",
+          "note": "Tabellen-PDF weiter Anmeldeseite bei HTTP200. Aktuelle Fassung nicht geprüft, Widersprüche/T2 bleiben.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -15414,6 +15462,12 @@
           "dossier": "dossiers/2026-12-05-morgens.md",
           "note": "PDFs unverändert, frühere Scanprüfung nicht als heutige optische Vollprüfung ausgegeben. Maßgeblicher Plan-/Beschlussstand und Chronologie offen, T2.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-05T12:13:39+01:00",
+          "dossier": "dossiers/2026-12-05-mittags.md",
+          "note": "PDFs bytegleich, kein neuer maßgeblicher Planstand; Chronologie/Anteil offen, T2. Keine heutige neue Scan-Vollprüfung.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -15442,6 +15496,12 @@
           "checked_at": "2026-12-05T07:11:13+01:00",
           "dossier": "dossiers/2026-12-05-morgens.md",
           "note": "Haupttexte/Plan unverändert; lokale unabhängige Bestätigung, Projekt-/Größen-/Vergabeklärung weiter offen. T2/B0, keine neue Karte.",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-05T12:13:39+01:00",
+          "dossier": "dossiers/2026-12-05-mittags.md",
+          "note": "Texte/Plan unverändert, unabhängige Bestätigung und Projekt-/Größen-/Vergabefragen weiter offen; T2/B0.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -19475,6 +19535,65 @@
       ],
       "planned_deadline_hint": "Bekannter Fahrplan nennt heutigen Fristbeginn, keine gelesene amtliche Bekanntmachung",
       "repository_refresh_note": "Automatische Zwischenänderungen einschließlich Umkreis-Sammeldatei gelesen, keine neue Meldungs-/Termindatei; vor Upload nochmals prüfen."
+    },
+    {
+      "date": "2026-12-05",
+      "edition": "mittags",
+      "by": "ChatGPT",
+      "dossier": "dossiers/2026-12-05-mittags.md",
+      "compared_with": "dossiers/2026-12-05-morgens.md",
+      "compared_with_claude": "dossiers/2026-11-25-claude-morgens.md",
+      "base_commit": "6dacc3624379b2da3fc5382b10118bdac6d4cc8d",
+      "implementation_commit": null,
+      "summary": "Neuer T2-Terminprüfhinweis für Messe in Morschenich heute17:30, Veranstaltungsort nur aus Profil. Neue Gemeinde-/LAG-Dankesposts ohne neue Maßnahme. Keine neue Gemeinde-Themenkarte; Pflichtquellen sonst ohne zusätzliche belegte lokale Entwicklung. Bekannte Sperren/Korrekturen offen.",
+      "topics": 0,
+      "new_topics": 0,
+      "updated_topics": 0,
+      "blocked_T2": 0,
+      "corrections_required": 3,
+      "new_corrections_required": 0,
+      "new_corrections": [],
+      "known_corrections_still_open": [
+        "MA-KORR-GIRB-SCHLICH-AUSFALL-2711",
+        "MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411",
+        "MA-KORR-GLUEH-NACHBERICHT-2911"
+      ],
+      "repository_article_files_read": 67,
+      "repository_event_files_read": 31,
+      "repository_area_files_read": 34,
+      "new_or_changed_events": 1,
+      "complete_drafts": 0,
+      "prepared_at": "2026-12-05T12:13:39+01:00",
+      "deadline": "2026-12-05T14:15:00+01:00",
+      "deadline_met": null,
+      "deadline_note": "Tatsächliche bestätigte Bereitstellung/Frist im main-Uploadabschluss; prepared_at ist kein Uploadnachweis.",
+      "publication": "keine",
+      "source_check_status": "documented_partial_coverage",
+      "open_checks": [
+        "Messe heute: ausdrücklichen Veranstaltungsort bestätigen, unabhängige Bestätigung/Drittquelle fehlen",
+        "Haushaltsbekanntmachung/Frist/Einreichungsweg und Ergebnisnachweise",
+        "Ellebachwinkel/Kreisumlage/Kalender und bekannte Korrekturen",
+        "Drei HTTP404-Detailwege, unvollständige Altartikel-/Anlagen-/Bildrechteprüfung"
+      ],
+      "rechecked_existing_events": [
+        "Strukturierte Kalenderdaten unverändert; neuer Anbieterbeitrag separat dokumentiert"
+      ],
+      "planned_deadline_hint": "Unveränderter Haushaltsfahrplan ohne gelesene Bekanntmachung",
+      "repository_refresh_note": "Zwischenänderungen an Darstellung/Prüfbildern, gelesener redaktioneller Inhaltsbestand unverändert; vor Upload nochmals prüfen.",
+      "new_event_hints": [
+        {
+          "id": "MA-TERMIN-MORSCH-MESSE-05122026",
+          "start": "2026-12-05T17:30:00+01:00",
+          "title": "Hl. Messe zum Vorabend des 2. Advent",
+          "location_section": "Morschenich",
+          "status": "T2",
+          "source": "https://www.heimat-info.de/beitraege/1f06ca0c-86b9-48f1-a874-b7263c909180",
+          "source_checked_at": "2026-12-05T12:05:05+01:00",
+          "open": "Veranstaltungsort nur aus Anbieterprofil, nicht ausdrücklich im Veranstaltungstext; unabhängige Bestätigung/Drittquelle fehlen.",
+          "article_path": null,
+          "implementation_commit": null
+        }
+      ]
     }
   ]
 }
