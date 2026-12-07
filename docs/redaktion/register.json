@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-12-06-mittags.md",
+  "latest_dossier": "dossiers/2026-12-07-morgens.md",
   "source_check_window": {
-    "start": "2026-12-06T11:58:11+01:00",
-    "end": "2026-12-06T12:03:57+01:00",
+    "start": "2026-12-07T06:56:50+01:00",
+    "end": "2026-12-07T07:07:25+01:00",
     "timezone": "Europe/Berlin"
   },
   "note": "Bearbeitungsregister ab 25.10.2026; kein vollständiges Inventar bereits veröffentlichter Artikel. Nullwerte sind ungeprüft.",
@@ -11554,6 +11554,12 @@
           "dossier": "dossiers/2026-12-06-mittags.md",
           "note": "Nachtrag unverändert, abschließender Ratsbeschluss nicht gelesen.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-07T07:07:25+01:00",
+          "dossier": "dossiers/2026-12-07-morgens.md",
+          "note": "Nachtrag unverändert, abschließender Ratsbeschluss nicht gelesen.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -12347,6 +12353,12 @@
           "checked_at": "2026-12-06T12:03:57+01:00",
           "dossier": "dossiers/2026-12-06-mittags.md",
           "note": "Livebild 06.12.2026 11:58:30 HTTP200, im Mittagslauf visuell Polizeimotorrad. Bekannte Motivkorrektur offen; keine Rechtefreigabe.",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-07T07:07:25+01:00",
+          "dossier": "dossiers/2026-12-07-morgens.md",
+          "note": "Livebild 07.12.2026 06:57:04 HTTP200, im Morgenlauf visuell Polizeimotorrad. Bekannte Motivkorrektur offen; keine Rechtefreigabe.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -13642,6 +13654,12 @@
           "dossier": "dossiers/2026-12-06-mittags.md",
           "note": "Bekannter Fahrplan unverändert; Bekanntmachung/Einreichungsweg weiter nicht gelesen. Keine wirksame Frist bestätigt.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-07T07:07:25+01:00",
+          "dossier": "dossiers/2026-12-07-morgens.md",
+          "note": "Bekannter Fahrplan unverändert; Bekanntmachung/Einreichungsweg weiter nicht gelesen. Keine wirksame Frist bestätigt.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14133,6 +14151,12 @@
         {
           "checked_at": "2026-12-06T12:03:57+01:00",
           "dossier": "dossiers/2026-12-06-mittags.md",
+          "note": "Agenda unverändert, kein neuer Ergebnisnachweis.",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-07T07:07:25+01:00",
+          "dossier": "dossiers/2026-12-07-morgens.md",
           "note": "Agenda unverändert, kein neuer Ergebnisnachweis.",
           "implementation": "keine_Artikelumsetzung"
         }
@@ -14738,6 +14762,12 @@
           "dossier": "dossiers/2026-12-06-mittags.md",
           "note": "Metadatenhinweis unverändert, Ersatztermin unbestätigt; technisch unlesbare Hauptfelder, kein aktueller Ausfalltext.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-07T07:07:25+01:00",
+          "dossier": "dossiers/2026-12-07-morgens.md",
+          "note": "Metadatenhinweis unverändert, Ersatztermin unbestätigt; technisch unlesbare Hauptfelder, kein aktueller Ausfalltext.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -15040,6 +15070,12 @@
         {
           "checked_at": "2026-12-06T12:03:57+01:00",
           "dossier": "dossiers/2026-12-06-mittags.md",
+          "note": "Sachkerne unverändert, Uhrzeit-/Ortsfolge-Belege weiter offen.",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-07T07:07:25+01:00",
+          "dossier": "dossiers/2026-12-07-morgens.md",
           "note": "Sachkerne unverändert, Uhrzeit-/Ortsfolge-Belege weiter offen.",
           "implementation": "keine_Artikelumsetzung"
         }
@@ -15363,6 +15399,12 @@
           "dossier": "dossiers/2026-12-06-mittags.md",
           "note": "Zusätzliches VZ-Original zum Ausstellungskonzept gelesen, keine Bestätigung des aktuellen örtlichen Merzenicher Termins; letzter zugänglicher Besuchstag/Bild weiter offen, T2/B0.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-07T07:07:25+01:00",
+          "dossier": "dossiers/2026-12-07-morgens.md",
+          "note": "Zusätzliches VZ-Original zum Ausstellungskonzept gelesen, keine Bestätigung des aktuellen örtlichen Merzenicher Termins; letzter zugänglicher Besuchstag/Bild weiter offen, T2/B0.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -15464,6 +15506,12 @@
           "dossier": "dossiers/2026-12-06-mittags.md",
           "note": "PDFs unverändert, gesonderte aktuelle Zustimmung/Gebühren/Umsetzung weiter offen.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-07T07:07:25+01:00",
+          "dossier": "dossiers/2026-12-07-morgens.md",
+          "note": "PDFs unverändert, gesonderte aktuelle Zustimmung/Gebühren/Umsetzung weiter offen.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -15529,6 +15577,12 @@
           "dossier": "dossiers/2026-12-06-mittags.md",
           "note": "Tabellenweg weiter HTTP200-Anmeldeseite, aktuelle Tabelle nicht geprüft.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-07T07:07:25+01:00",
+          "dossier": "dossiers/2026-12-07-morgens.md",
+          "note": "Tabellenweg weiter HTTP200-Anmeldeseite, aktuelle Tabelle nicht geprüft.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -15582,6 +15636,12 @@
           "dossier": "dossiers/2026-12-06-mittags.md",
           "note": "PDFs bytegleich, Planstand/Chronologie/Anteil offen; keine neue optische Scan-Vollprüfung.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-07T07:07:25+01:00",
+          "dossier": "dossiers/2026-12-07-morgens.md",
+          "note": "PDFs bytegleich, Planstand/Chronologie/Anteil offen; keine neue optische Scan-Vollprüfung.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -15629,6 +15689,12 @@
           "dossier": "dossiers/2026-12-06-mittags.md",
           "note": "Haupttexte/Plan unverändert, unabhängige Bestätigung und Projekt-/Größen-/Vergabefragen weiter offen; T2/B0.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-07T07:07:25+01:00",
+          "dossier": "dossiers/2026-12-07-morgens.md",
+          "note": "Haupttexte/Plan unverändert, unabhängige Bestätigung und Projekt-/Größen-/Vergabefragen weiter offen; T2/B0.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -15658,8 +15724,29 @@
           "dossier": "dossiers/2026-12-06-mittags.md",
           "note": "Geänderter DWD-Stand: im Nachabruf12:01:41 kein Gemeinde-Merzenich-Block, Kreiskennung105358000 fehlt in warnings/vorabInformation. JSON-Datenzeit11:59:21. Morgenkarte nicht aktuell weiterverwenden; kein örtlicher Entwarnungs-/Straßensicherheitsbeleg, T2 bleibt.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-07T07:07:25+01:00",
+          "dossier": "dossiers/2026-12-07-morgens.md",
+          "note": "Historischer Warnstand erhalten; neue Frostphase in eigener datierter Karte MA-FROST-07122026, keine Fortschreibung alter Nebel-/Glättewarnung.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
+    },
+    {
+      "id": "MA-FROST-07122026",
+      "priority": "P1",
+      "location_section": "Merzenich / Gemeinde",
+      "change_type": "Neu",
+      "text_status": "T2",
+      "image_status": "B0",
+      "dossier": "dossiers/2026-12-07-morgens.md",
+      "workflow_status": "recherche_gesperrt",
+      "last_checked_at": "2026-12-07T07:07:25+01:00",
+      "article_path": null,
+      "article_id": null,
+      "implementation_commit": null,
+      "notes": "Neue Frostwarnung Gemeinde/Kreis bis07.12.10:00. Drei DWD-Wege, ein Herausgeber; unabhängige Bestätigung fehlt. Commons-Metadaten gelesen, Original HTTP403, B0. Vor Umsetzung erneut abrufen."
     }
   ],
   "archive": {
@@ -19841,6 +19928,54 @@
       ],
       "planned_deadline_hint": "Unveränderter Haushaltsfahrplan ohne gelesene Bekanntmachung",
       "repository_refresh_note": "Seit Morgenrecherche ausschließlich technische Website-/QA-Änderungen; 67 Meldungs-/31 Termin-/35 Umkreisdateien vollständig read-only abgerufen.",
+      "new_event_hints": []
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "morgens",
+      "by": "ChatGPT",
+      "dossier": "dossiers/2026-12-07-morgens.md",
+      "compared_with": "dossiers/2026-12-06-mittags.md",
+      "compared_with_claude": "dossiers/2026-11-25-claude-morgens.md",
+      "base_commit": "071a7f70784a8b1b4c3c3bc4d0c0617073b6e78d",
+      "implementation_commit": null,
+      "summary": "Neue Frostwarnung für Merzenich, T2-Karte. Erneuerter Friedenslicht-Beitrag/Plakat bestätigt Bestandstermin, kein neuer Beginn; Endzeit des Aktionsportals lokal unbestätigt. Bekannte Korrekturen und Prüfgrenzen offen.",
+      "topics": 1,
+      "new_topics": 1,
+      "updated_topics": 0,
+      "blocked_T2": 1,
+      "corrections_required": 3,
+      "new_corrections_required": 0,
+      "new_corrections": [],
+      "known_corrections_still_open": [
+        "MA-KORR-GIRB-SCHLICH-AUSFALL-2711",
+        "MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411",
+        "MA-KORR-GLUEH-NACHBERICHT-2911"
+      ],
+      "repository_article_files_read": 67,
+      "repository_event_files_read": 31,
+      "repository_area_files_read": 35,
+      "new_or_changed_events": 0,
+      "complete_drafts": 0,
+      "prepared_at": "2026-12-07T07:07:25+01:00",
+      "deadline": "2026-12-07T08:45:00+01:00",
+      "deadline_met": null,
+      "deadline_note": "Tatsächliche bestätigte Bereitstellung/Frist im main-Uploadabschluss; prepared_at ist kein Uploadnachweis.",
+      "publication": "keine",
+      "source_check_status": "documented_partial_coverage",
+      "open_checks": [
+        "DWD unabhängige Bestätigung und Abruf vor Umsetzung",
+        "Drei bekannte Korrekturen/Belegaufträge",
+        "Haushaltsbekanntmachung/Ergebnisnachweise; Ellebach/Kreisumlage/Kalender/Ausstellungsbesuchstag",
+        "Friedenslicht-Endzeit lokal nicht bestätigt; Portal-Zulieferung nicht unabhängig",
+        "Drei HTTP404-Wege, Kalender-Anmeldeseite; Altartikel-/Anlagen-/Bildrechte-Vollprüfung fehlt"
+      ],
+      "rechecked_existing_events": [
+        "Erneuerter Friedenslicht-Beitrag/Plakat bestätigt13.12.18:00 und Ortsfolge; keine Neuansetzung",
+        "Taizé06.12. vergangen, keine Durchführung bestätigt"
+      ],
+      "planned_deadline_hint": "Unveränderter Haushaltsfahrplan ohne gelesene Bekanntmachung",
+      "repository_refresh_note": "Seit letztem Recherchecommit nur Quellenimports geändert; 67 Meldungs-/31 Termin-/35 Umkreisdateien vollständig read-only abgerufen.",
       "new_event_hints": []
     }
   ]
