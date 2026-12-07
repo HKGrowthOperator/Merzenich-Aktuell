@@ -107,6 +107,11 @@
       "slug": "fruehstuecks-und-spieletreff-fuer-senior-innen-merzenich-2026-12-23",
       "datei": "inhalte/termine/2026-12-03-heimatinfo-automatik.json",
       "am": "2026-12-03"
+    },
+    "https://www.heimat-info.de/veranstaltungen/3c744348-3ca1-43a1-a0ea-91ce019d98ca": {
+      "slug": "fruehstuecks-und-spieletreff-fuer-senior-innen-merzenich-2027-01-06",
+      "datei": "inhalte/termine/2026-12-07-heimatinfo-automatik.json",
+      "am": "2026-12-07"
     }
   },
   "umkreis": {
@@ -461,6 +466,22 @@
     "https://www.presseportal.de/blaulicht/pm/8/6404377": {
       "datei": "inhalte/umkreis/2026-12-05-polizei-automatik.json",
       "am": "2026-12-05"
+    },
+    "https://www.presseportal.de/blaulicht/pm/8/6405118": {
+      "datei": "inhalte/umkreis/2026-12-07-polizei-automatik.json",
+      "am": "2026-12-07"
+    },
+    "https://www.presseportal.de/blaulicht/pm/8/6405117": {
+      "datei": "inhalte/umkreis/2026-12-07-polizei-automatik.json",
+      "am": "2026-12-07"
+    },
+    "https://www.presseportal.de/blaulicht/pm/8/6405115": {
+      "datei": "inhalte/umkreis/2026-12-07-polizei-automatik.json",
+      "am": "2026-12-07"
+    },
+    "https://www.presseportal.de/blaulicht/pm/8/6405114": {
+      "datei": "inhalte/umkreis/2026-12-07-polizei-automatik.json",
+      "am": "2026-12-07"
     }
   }
 }

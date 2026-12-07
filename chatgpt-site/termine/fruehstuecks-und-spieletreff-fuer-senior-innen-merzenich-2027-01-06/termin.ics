@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Frühstücks- und Spieletreff für Senior:innen
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fruehstuecks-und-spieletreff-fuer-senior-innen-merzenich-2027-01-06@mer
+ zenich-aktuell.de
+DTSTAMP:20261207T060000Z
+DTSTART:20270106T080000Z
+DTEND:20270106T100000Z
+SUMMARY:Frühstücks- und Spieletreff für Senior:innen
+DESCRIPTION:„Frühstücks- und Spieletreff für Senior:innen“ am Mittwo
+ ch\, 6. Januar\, 9:00 Uhr. Ort: Ev. Gemeindehaus Severin-Böhr-Str. 15.\nV
+ eranstalter: Evangelisches Gemeindezentrum Merzenich\nhttps://merzenichakt
+ uell.hk-growthoperator.de/termine/fruehstuecks-und-spieletreff-fuer-senior
+ -innen-merzenich-2027-01-06/
+LOCATION:Ev. Gemeindehaus Severin-Böhr-Str. 15
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/fruehstuecks-und-
+ spieletreff-fuer-senior-innen-merzenich-2027-01-06/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

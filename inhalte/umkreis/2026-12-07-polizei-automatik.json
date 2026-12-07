@@ -1,0 +1,37 @@
+{
+  "hinweis": "Automatisch aus der Liste der Polizei Düren im Presseportal angelegt (deploy/automatik-umkreis.mjs): amtliche Schlagzeile, Ort, Datum und Link zur Einzelmeldung, kein eigener Text. Meldungen aus Merzenich und den Ortsteilen werden hier nie angelegt.",
+  "eintraege": [
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Rücksichtsloser Motorradfahrer zu erheblicher Geldstrafe verurteilt",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6405118",
+      "datum": "2026-12-07",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Jülich: Mit dem E-Scooter gestürzt und schwer verletzt",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6405117",
+      "datum": "2026-12-07",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Zwei Wohnungsbrände am Wochenende",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6405115",
+      "datum": "2026-12-07",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Zeugensuche nach Verkehrsunfallflucht",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6405114",
+      "datum": "2026-12-07",
+      "quelle": "Polizei Düren"
+    }
+  ]
+}
