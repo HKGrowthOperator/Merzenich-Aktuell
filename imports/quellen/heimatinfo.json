@@ -1,6 +1,6 @@
 {
  "quelle": "heimatinfo",
- "abgerufen": "2026-12-06T22:30:09.930Z",
+ "abgerufen": "2026-12-07T17:01:50.948Z",
  "organisationen": [
   "https://www.heimat-info.de/gemeinden/merzenich/organisationen/pfadfinder-merzenich-dpsg-st-laurentius",
   "https://www.heimat-info.de/gemeinden/merzenich/organisationen/lambertus-kapelle-morschenich",
@@ -48,7 +48,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich",
-   "abgerufen": "2026-12-06T22:25:37.705Z",
+   "abgerufen": "2026-12-07T16:57:05.913Z",
    "status": 200,
    "titel": "Merzenich - Heimat-Info",
    "meta": {
@@ -606,7 +606,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/pfadfinder-merzenich-dpsg-st-laurentius/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/pfadfinder-merzenich-dpsg-st-laurentius/beitraege",
-   "abgerufen": "2026-12-06T22:25:39.564Z",
+   "abgerufen": "2026-12-07T16:57:07.869Z",
    "status": 200,
    "titel": "Pfadfinder Merzenich (DPSG St. Laurentius) - Merzenich - Heimat-Info",
    "meta": {
@@ -672,7 +672,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/lambertus-kapelle-morschenich/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/lambertus-kapelle-morschenich/beitraege",
-   "abgerufen": "2026-12-06T22:25:41.314Z",
+   "abgerufen": "2026-12-07T16:57:10.052Z",
    "status": 200,
    "titel": "St. Lambertus Kapelle Morschenich - Merzenich - Heimat-Info",
    "meta": {
@@ -874,7 +874,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/gemeinde-merzenich/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/gemeinde-merzenich/beitraege",
-   "abgerufen": "2026-12-06T22:25:43.123Z",
+   "abgerufen": "2026-12-07T16:57:11.995Z",
    "status": 200,
    "titel": "Gemeinde Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -1076,7 +1076,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/lag-rheinisches-revier-an-inde-und-rur-ev-gemeinde-merzenich/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/lag-rheinisches-revier-an-inde-und-rur-ev-gemeinde-merzenich/beitraege",
-   "abgerufen": "2026-12-06T22:25:45.097Z",
+   "abgerufen": "2026-12-07T16:57:14.202Z",
    "status": 200,
    "titel": "LAG Rheinisches Revier an Inde und Rur e.V. (Gemeinde Merzenich) - Merzenich - Heimat-Info",
    "meta": {
@@ -1278,7 +1278,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/gruppe-regenbogen/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/gruppe-regenbogen/beitraege",
-   "abgerufen": "2026-12-06T22:25:46.842Z",
+   "abgerufen": "2026-12-07T16:57:16.094Z",
    "status": 200,
    "titel": "Gruppe Regenbogen - Merzenich - Heimat-Info",
    "meta": {
@@ -1352,7 +1352,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/evangelische-gemeinde-1/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/evangelische-gemeinde-1/beitraege",
-   "abgerufen": "2026-12-06T22:25:48.756Z",
+   "abgerufen": "2026-12-07T16:57:17.778Z",
    "status": 200,
    "titel": "Evangelisches Gemeindezentrum Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -1469,7 +1469,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/1-fc-koeln-fanclub-merzenich-1967/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/1-fc-koeln-fanclub-merzenich-1967/beitraege",
-   "abgerufen": "2026-12-06T22:25:50.408Z",
+   "abgerufen": "2026-12-07T16:57:19.756Z",
    "status": 200,
    "titel": "1.FC Köln Fanclub Merzenich 1967 - Merzenich - Heimat-Info",
    "meta": {
@@ -1671,7 +1671,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/amprion-gmbh-merzenich/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/amprion-gmbh-merzenich/beitraege",
-   "abgerufen": "2026-12-06T22:25:52.109Z",
+   "abgerufen": "2026-12-07T16:57:21.319Z",
    "status": 200,
    "titel": "Amprion GmbH - Merzenich - Heimat-Info",
    "meta": {
@@ -1703,7 +1703,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/heimat-info-fur-merzenich/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/heimat-info-fur-merzenich/beitraege",
-   "abgerufen": "2026-12-06T22:25:53.720Z",
+   "abgerufen": "2026-12-07T16:57:22.934Z",
    "status": 200,
    "titel": "Heimat-Info für Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -1735,7 +1735,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/veranstaltungen-merzenich/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/veranstaltungen-merzenich/beitraege",
-   "abgerufen": "2026-12-06T22:25:55.319Z",
+   "abgerufen": "2026-12-07T16:57:24.542Z",
    "status": 200,
    "titel": "Veranstaltungen Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -1767,7 +1767,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/volkshochschule-rur-eifel-zweigstelle-merzenich/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/volkshochschule-rur-eifel-zweigstelle-merzenich/beitraege",
-   "abgerufen": "2026-12-06T22:25:56.969Z",
+   "abgerufen": "2026-12-07T16:57:26.112Z",
    "status": 200,
    "titel": "Volkshochschule Rur-Eifel – Zweigstelle Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -1799,7 +1799,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/warnmeldungen-merzenich/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/warnmeldungen-merzenich/beitraege",
-   "abgerufen": "2026-12-06T22:25:58.641Z",
+   "abgerufen": "2026-12-07T16:57:27.871Z",
    "status": 200,
    "titel": "Warnmeldungen Kreis Düren - Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -1831,7 +1831,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/zweckverband-entsorgungsregion-west-zew-f-merzenich/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/zweckverband-entsorgungsregion-west-zew-f-merzenich/beitraege",
-   "abgerufen": "2026-12-06T22:26:00.301Z",
+   "abgerufen": "2026-12-07T16:57:29.518Z",
    "status": 200,
    "titel": "Zweckverband Entsorgungsregion West (ZEW) f. Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -1863,7 +1863,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/kgs-am-weinberg-merzenich/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/kgs-am-weinberg-merzenich/beitraege",
-   "abgerufen": "2026-12-06T22:26:02.009Z",
+   "abgerufen": "2026-12-07T16:57:31.140Z",
    "status": 200,
    "titel": "KGS Am Weinberg Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -1889,7 +1889,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/kindertagesstaette-windmuehle/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/kindertagesstaette-windmuehle/beitraege",
-   "abgerufen": "2026-12-06T22:26:03.666Z",
+   "abgerufen": "2026-12-07T16:57:32.814Z",
    "status": 200,
    "titel": "Kindertagesstätte Windmühle - Merzenich - Heimat-Info",
    "meta": {
@@ -1939,7 +1939,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/freie-alten--und-krankenpflege-e-v-tagespflege-merzenich/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/freie-alten--und-krankenpflege-e-v-tagespflege-merzenich/beitraege",
-   "abgerufen": "2026-12-06T22:26:05.585Z",
+   "abgerufen": "2026-12-07T16:57:34.774Z",
    "status": 200,
    "titel": "Freie Alten- und Krankenpflege e.V. Tagespflege Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -2107,7 +2107,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/billardsportclub-merzenich-1970-e-v/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/billardsportclub-merzenich-1970-e-v/beitraege",
-   "abgerufen": "2026-12-06T22:26:07.317Z",
+   "abgerufen": "2026-12-07T16:57:36.724Z",
    "status": 200,
    "titel": "Billardsportclub Merzenich 1970 e.V. - Merzenich - Heimat-Info",
    "meta": {
@@ -2193,7 +2193,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/dorfgemeinschaft-morschenich/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/dorfgemeinschaft-morschenich/beitraege",
-   "abgerufen": "2026-12-06T22:26:08.992Z",
+   "abgerufen": "2026-12-07T16:57:38.487Z",
    "status": 200,
    "titel": "Dorfgemeinschaft Morschenich - Merzenich - Heimat-Info",
    "meta": {
@@ -2242,7 +2242,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/fc-golzheim-1928-e-v/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/fc-golzheim-1928-e-v/beitraege",
-   "abgerufen": "2026-12-06T22:26:10.727Z",
+   "abgerufen": "2026-12-07T16:57:40.129Z",
    "status": 200,
    "titel": "FC Golzheim 1928 e.V - Merzenich - Heimat-Info",
    "meta": {
@@ -2268,7 +2268,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/fc-rhenania-girbelsrath-1931-e-v/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/fc-rhenania-girbelsrath-1931-e-v/beitraege",
-   "abgerufen": "2026-12-06T22:26:12.344Z",
+   "abgerufen": "2026-12-07T16:57:41.772Z",
    "status": 200,
    "titel": "FC Rhenania Girbelsrath 1931 e.V. - Merzenich - Heimat-Info",
    "meta": {
@@ -2294,7 +2294,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/freiwillige-feuerwehr-merzenich/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/freiwillige-feuerwehr-merzenich/beitraege",
-   "abgerufen": "2026-12-06T22:26:14.288Z",
+   "abgerufen": "2026-12-07T16:57:43.728Z",
    "status": 200,
    "titel": "Freiwillige Feuerwehr Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -2496,7 +2496,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/freunde-der-musik-merzenich/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/freunde-der-musik-merzenich/beitraege",
-   "abgerufen": "2026-12-06T22:26:15.924Z",
+   "abgerufen": "2026-12-07T16:57:45.345Z",
    "status": 200,
    "titel": "Freunde der Musik Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -2534,7 +2534,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/geschichts--und-heimatverein-merzenich-e-v/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/geschichts--und-heimatverein-merzenich-e-v/beitraege",
-   "abgerufen": "2026-12-06T22:26:17.789Z",
+   "abgerufen": "2026-12-07T16:57:47.265Z",
    "status": 200,
    "titel": "Geschichts- und Heimatverein Merzenich e.V. - Merzenich - Heimat-Info",
    "meta": {
@@ -2685,7 +2685,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/girbelsrath-2-0-die-dorfwerkstatt/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/girbelsrath-2-0-die-dorfwerkstatt/beitraege",
-   "abgerufen": "2026-12-06T22:26:19.606Z",
+   "abgerufen": "2026-12-07T16:57:49.744Z",
    "status": 200,
    "titel": "Girbelsrath 2.0 Die Dorfwerkstatt - Merzenich - Heimat-Info",
    "meta": {
@@ -2819,7 +2819,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/gut-schuss-merzenich/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/gut-schuss-merzenich/beitraege",
-   "abgerufen": "2026-12-06T22:26:21.213Z",
+   "abgerufen": "2026-12-07T16:57:51.381Z",
    "status": 200,
    "titel": "Gut Schuss Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -2845,7 +2845,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/ig-golzheim-aktiv/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/ig-golzheim-aktiv/beitraege",
-   "abgerufen": "2026-12-06T22:26:22.904Z",
+   "abgerufen": "2026-12-07T16:57:53.035Z",
    "status": 200,
    "titel": "IG Golzheim Aktiv - Merzenich - Heimat-Info",
    "meta": {
@@ -2907,7 +2907,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/inklusives-soziales-miteinander-merzenich-e-v-ism/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/inklusives-soziales-miteinander-merzenich-e-v-ism/beitraege",
-   "abgerufen": "2026-12-06T22:26:24.552Z",
+   "abgerufen": "2026-12-07T16:57:55.130Z",
    "status": 200,
    "titel": "Inklusives Soziales Miteinander Merzenich e.V. (ISM) - Merzenich - Heimat-Info",
    "meta": {
@@ -2960,7 +2960,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/kg-jonge-vom-berg-1975-e-v/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/kg-jonge-vom-berg-1975-e-v/beitraege",
-   "abgerufen": "2026-12-06T22:26:26.328Z",
+   "abgerufen": "2026-12-07T16:57:57.317Z",
    "status": 200,
    "titel": "KG Jonge vom Berg 1975 e.V. - Merzenich - Heimat-Info",
    "meta": {
@@ -3111,7 +3111,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/kg-mir-hahle-poohl-1905-e-v/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/kg-mir-hahle-poohl-1905-e-v/beitraege",
-   "abgerufen": "2026-12-06T22:26:28.027Z",
+   "abgerufen": "2026-12-07T16:57:58.990Z",
    "status": 200,
    "titel": "KG Mir hahle Poohl Golzheim 1905 e.V. - Merzenich - Heimat-Info",
    "meta": {
@@ -3177,7 +3177,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/kk-klub-waldesgrun/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/kk-klub-waldesgrun/beitraege",
-   "abgerufen": "2026-12-06T22:26:29.728Z",
+   "abgerufen": "2026-12-07T16:58:00.894Z",
    "status": 200,
    "titel": "KK Klub Waldesgrün Morschenich 1973 e.V. - Merzenich - Heimat-Info",
    "meta": {
@@ -3243,7 +3243,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/landfrauenverband-ev-kreisverband-duren-julich-merzenich/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/landfrauenverband-ev-kreisverband-duren-julich-merzenich/beitraege",
-   "abgerufen": "2026-12-06T22:26:31.376Z",
+   "abgerufen": "2026-12-07T16:58:02.526Z",
    "status": 200,
    "titel": "LandFrauenverband e.V. – Kreisverband Düren-Jülich (Merzenich) - Merzenich - Heimat-Info",
    "meta": {
@@ -3275,7 +3275,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/lesementor-duren-e-v-merzenich/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/lesementor-duren-e-v-merzenich/beitraege",
-   "abgerufen": "2026-12-06T22:26:33.040Z",
+   "abgerufen": "2026-12-07T16:58:04.370Z",
    "status": 200,
    "titel": "LESEMENTOR Düren e. V. (Merzenich) - Merzenich - Heimat-Info",
    "meta": {
@@ -3324,7 +3324,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/sc-merzenich-tennisabteilung/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/sc-merzenich-tennisabteilung/beitraege",
-   "abgerufen": "2026-12-06T22:26:34.898Z",
+   "abgerufen": "2026-12-07T16:58:06.750Z",
    "status": 200,
    "titel": "SC Merzenich Tennisabteilung - Merzenich - Heimat-Info",
    "meta": {
@@ -3526,7 +3526,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/sc1919merzenich-e-v/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/sc1919merzenich-e-v/beitraege",
-   "abgerufen": "2026-12-06T22:26:36.562Z",
+   "abgerufen": "2026-12-07T16:58:08.380Z",
    "status": 200,
    "titel": "SC1919Merzenich e.V. - Merzenich - Heimat-Info",
    "meta": {
@@ -3552,7 +3552,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/scm-badminton-merzenich/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/scm-badminton-merzenich/beitraege",
-   "abgerufen": "2026-12-06T22:26:38.253Z",
+   "abgerufen": "2026-12-07T16:58:10.204Z",
    "status": 200,
    "titel": "SCM Badminton Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -3601,7 +3601,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/st-lambertus-schuetzenbruderschaft-morschenich-e-v/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/st-lambertus-schuetzenbruderschaft-morschenich-e-v/beitraege",
-   "abgerufen": "2026-12-06T22:26:39.924Z",
+   "abgerufen": "2026-12-07T16:58:12.053Z",
    "status": 200,
    "titel": "St. Lambertus Schützenbruderschaft Morschenich e.V. - Merzenich - Heimat-Info",
    "meta": {
@@ -3667,7 +3667,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/treckerfreunde-merzenich/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/treckerfreunde-merzenich/beitraege",
-   "abgerufen": "2026-12-06T22:26:41.527Z",
+   "abgerufen": "2026-12-07T16:58:13.712Z",
    "status": 200,
    "titel": "Treckerfreunde Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -3693,7 +3693,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/tv-merzenich-1882-e-v/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/tv-merzenich-1882-e-v/beitraege",
-   "abgerufen": "2026-12-06T22:26:43.146Z",
+   "abgerufen": "2026-12-07T16:58:15.358Z",
    "status": 200,
    "titel": "TV Merzenich 1882 e.V - Merzenich - Heimat-Info",
    "meta": {
@@ -3719,7 +3719,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/tv1910e-v-girbelsrath/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/tv1910e-v-girbelsrath/beitraege",
-   "abgerufen": "2026-12-06T22:26:44.787Z",
+   "abgerufen": "2026-12-07T16:58:17.094Z",
    "status": 200,
    "titel": "TV1910e.V.Girbelsrath - Merzenich - Heimat-Info",
    "meta": {
@@ -3745,7 +3745,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/ul-aero-club-morschenich-e-v/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/ul-aero-club-morschenich-e-v/beitraege",
-   "abgerufen": "2026-12-06T22:26:46.561Z",
+   "abgerufen": "2026-12-07T16:58:18.687Z",
    "status": 200,
    "titel": "UL-Aero-Club Morschenich e.V. - Merzenich - Heimat-Info",
    "meta": {
@@ -3777,7 +3777,7 @@
   {
    "url": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/vereinigung-der-freunde-und-foerderer-der-johann-kasper-kratz-grundschule-merzenich--golzheim-e-v/beitraege",
    "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/vereinigung-der-freunde-und-foerderer-der-johann-kasper-kratz-grundschule-merzenich--golzheim-e-v/beitraege",
-   "abgerufen": "2026-12-06T22:26:48.181Z",
+   "abgerufen": "2026-12-07T16:58:20.282Z",
    "status": 200,
    "titel": "Vereinigung der Freunde und Förderer der Johann-Kasper-Kratz Grundschule Merzenich- Golzheim e.V. - Merzenich - Heimat-Info",
    "meta": {
@@ -3805,7 +3805,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/6fb4b78a-eed4-489a-8003-25dd6da33714",
    "endUrl": "https://www.heimat-info.de/beitraege/6fb4b78a-eed4-489a-8003-25dd6da33714",
-   "abgerufen": "2026-12-06T22:26:49.807Z",
+   "abgerufen": "2026-12-07T16:58:21.895Z",
    "status": 200,
    "titel": "Taizé-Gottesdienst in Morschenich - Merzenich - Heimat-Info",
    "meta": {
@@ -3833,7 +3833,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/1f06ca0c-86b9-48f1-a874-b7263c909180",
    "endUrl": "https://www.heimat-info.de/beitraege/1f06ca0c-86b9-48f1-a874-b7263c909180",
-   "abgerufen": "2026-12-06T22:26:51.356Z",
+   "abgerufen": "2026-12-07T16:58:23.554Z",
    "status": 200,
    "titel": "Hl. Messe zum Vorabend des 2. Advent - Merzenich - Heimat-Info",
    "meta": {
@@ -3861,7 +3861,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/8f57ca11-fb06-439b-aaf7-3e741e3c283b",
    "endUrl": "https://www.heimat-info.de/beitraege/8f57ca11-fb06-439b-aaf7-3e741e3c283b",
-   "abgerufen": "2026-12-06T22:26:53.066Z",
+   "abgerufen": "2026-12-07T16:58:25.118Z",
    "status": 200,
    "titel": "+++ Tag des Ehrenamtes +++ Am heutigen Samstag, 5. Dezember 2026, wird der #InternationaleTagdesEhrenamtes gefeiert! Vor... - Merzenich - Heimat-Info",
    "meta": {
@@ -3889,7 +3889,7 @@
      "title": ""
     },
     {
-     "src": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/932769485_1471977841718961_259453107822643232_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=baYjlHD9uwYQ7kNvwG-Rn1k&_nc_oc=AdrLinJRXZSEfSjfxa1lXlXjcYPP3gfz5ktnPVOS-J_sI8zMew3EZrdfFghmk2rnVX9f66Pv1Rifl1Y5Bcy3wJ3W&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=xLsBF93DNTLWj4VSGkBjug&_nc_ss=7c389&oh=00_AQWwwfN4eub5QiFWxdLO39uo3844GCVhyWNIfUpZpsk24Q&oe=6B1BAFB5",
+     "src": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/932769485_1471977841718961_259453107822643232_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=baYjlHD9uwYQ7kNvwGiPEFf&_nc_oc=AdoWcacDM2ImwtjpxUdqCJkpoHF1p7yqg1yZjR79idG0lvdB02Rj-SO3fPmsRdUlU7mjTTIJ-hmrQkJHZtdb6VLM&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&_nc_gid=y_aWGkwmb_I_V25HnT6-FQ&_nc_ss=7c389&oh=00_AQUZ2U15fJTyhQyZZHI9VNNTFuzbU6iMjBGSy-I-fLQ-mg&oe=6B1C90B5",
      "alt": "",
      "title": ""
     }
@@ -3898,7 +3898,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/159b7717-c4c9-43d1-9a27-bfa0a5a09b65",
    "endUrl": "https://www.heimat-info.de/beitraege/159b7717-c4c9-43d1-9a27-bfa0a5a09b65",
-   "abgerufen": "2026-12-06T22:26:54.657Z",
+   "abgerufen": "2026-12-07T16:58:26.793Z",
    "status": 200,
    "titel": "Internationaler Tag des Ehrenamts 💛 Das ist Euer Tag und wir möchten unseren großartigen Ehrenamtlichen Danke sagen! D... - Merzenich - Heimat-Info",
    "meta": {
@@ -3926,7 +3926,7 @@
      "title": ""
     },
     {
-     "src": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/934142561_1481628977510621_9057342348875215635_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=iaqUocaOcFYQ7kNvwE3y2s0&_nc_oc=AdqwJGqlhO0bZrnjlY04W0qHcFDCKJbQgK5KRllJU5pgXnI_PQwOKFvV7OZKznphWslMcykJF9l8JUkWMAxo2n7M&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=ogF-nEj2QihPHUmvG3N0bg&_nc_ss=7c389&oh=00_AQVZawESz7UwmFxLmGCLLYeEQInhOvwR2eoiLzikCd4N1Q&oe=6B1B9C1C",
+     "src": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/934142561_1481628977510621_9057342348875215635_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=iaqUocaOcFYQ7kNvwGyYABi&_nc_oc=Adoiln-TBDUjdawXA7UxR5y7BPSaR2JX2ymEqozuD8UiHs62fk69kutvqFZX6jNZJcI&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=poCspcXL3QzoWgb3jj18uw&_nc_ss=7c389&oh=00_AQUWLDwMjcUGUXqbXC6vJ5JTZ49wbk4ljxaqGLsS3qPMQw&oe=6B1CB55C",
      "alt": "",
      "title": ""
     }
@@ -3935,7 +3935,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/1ef762a6-4898-4f5c-bf09-a472aca283bc",
    "endUrl": "https://www.heimat-info.de/beitraege/1ef762a6-4898-4f5c-bf09-a472aca283bc",
-   "abgerufen": "2026-12-06T22:26:56.214Z",
+   "abgerufen": "2026-12-07T16:58:28.375Z",
    "status": 200,
    "titel": "🏗🏗🏗🏗Baustart für die ersten vier Einfamilienhäuser am Ellebachwinkel! 🏗🏗🏗 Endlich geht’s los am sogenannten #Elle... - Merzenich - Heimat-Info",
    "meta": {
@@ -3963,7 +3963,7 @@
      "title": ""
     },
     {
-     "src": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/931065540_1471989821717763_7738542941364887162_n.jpg?stp=cp6_dst-jpegr_s1080x2048_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=hSJ2lIoR3rcQ7kNvwEJpNZF&_nc_oc=AdrOuwzoO2jF9Rvqsh_DfwOXxHarruxhtaWr4pRX6xP-1tdlJLMD_GU-frnOBm3fcN6nlG1mX0dRrMIDiotyKrpS&_nc_zt=23&se=-1&_nc_ht=scontent-iad3-1.xx&_nc_gid=xLsBF93DNTLWj4VSGkBjug&_nc_ss=7c389&oh=00_AQV9jxwY38W3gFbhmTR-mm6FP7FJjitDO9_-Ypy3Dv9poA&oe=6B1BB1CF",
+     "src": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/931065540_1471989821717763_7738542941364887162_n.jpg?stp=cp6_dst-jpegr_s1080x2048_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=hSJ2lIoR3rcQ7kNvwEx3WaH&_nc_oc=Adq-NE7BaPe6mImXUCpYS11SGF4D6yFsInKNoX8KNtcBF_K84m79ZqpBvn-1akO3M_Ig11vIR34SMbLkgkGANJRT&_nc_zt=23&se=-1&_nc_ht=scontent-atl3-1.xx&_nc_gid=y_aWGkwmb_I_V25HnT6-FQ&_nc_ss=7c389&oh=00_AQXVbKSND9zRWsgGI7boSwEPhmf8bH1qYkjiKjSYPW-tKQ&oe=6B1C92CF",
      "alt": "",
      "title": ""
     }
@@ -3972,7 +3972,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/aca9546b-7aeb-4a91-a16c-da14ff74b9f5",
    "endUrl": "https://www.heimat-info.de/beitraege/aca9546b-7aeb-4a91-a16c-da14ff74b9f5",
-   "abgerufen": "2026-12-06T22:26:57.773Z",
+   "abgerufen": "2026-12-07T16:58:29.910Z",
    "status": 200,
    "titel": "💡 Zeit für gute Projekte in Eschweiler! Rund 30 Interessierte kamen beim 3. Infoabend der Veranstaltungsreihe zu nachha... - Merzenich - Heimat-Info",
    "meta": {
@@ -4000,7 +4000,7 @@
      "title": ""
     },
     {
-     "src": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/930222844_1480509834289202_4828546631115790730_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=vBGQ_9iZjd0Q7kNvwETSoll&_nc_oc=AdrAxImLt5LPTBHUidpqraA2RIYxfBmNzbvTPEkdTrJkZ2lMJAYyFJTBqj_gawQqJ4qBF5e9naFd27HZXrlSemoY&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=ogF-nEj2QihPHUmvG3N0bg&_nc_ss=7c389&oh=00_AQUm58E64cwGrYes6aBgdJMudaV8PrNYtU94y0CQY8QZZA&oe=6B1BA074",
+     "src": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/930222844_1480509834289202_4828546631115790730_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=vBGQ_9iZjd0Q7kNvwHe9hOd&_nc_oc=AdoloOaeLFOcK-n-qvMh-z852zJK_YueKgASZzR7cZY-nObAfcQOlRp6a86TEP7Cc9I&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=poCspcXL3QzoWgb3jj18uw&_nc_ss=7c389&oh=00_AQVKPo2Iogb8CR2O4MDAxtKe35O07YVXf4tXiDsWdjzZAw&oe=6B1CB9B4",
      "alt": "",
      "title": ""
     }
@@ -4009,7 +4009,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/d25959c4-8305-4802-9ca6-5ad87bc4a771",
    "endUrl": "https://www.heimat-info.de/beitraege/d25959c4-8305-4802-9ca6-5ad87bc4a771",
-   "abgerufen": "2026-12-06T22:26:59.354Z",
+   "abgerufen": "2026-12-07T16:58:31.469Z",
    "status": 200,
    "titel": "🎄❤️🤍 Rot-weiße Weihnachtsfeier in der Soccerhalle Merzenich! 🍻 - Merzenich - Heimat-Info",
    "meta": {
@@ -4041,7 +4041,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/ef9a1e2e-048c-4736-9669-782f3a5b46a5",
    "endUrl": "https://www.heimat-info.de/beitraege/ef9a1e2e-048c-4736-9669-782f3a5b46a5",
-   "abgerufen": "2026-12-06T22:27:00.975Z",
+   "abgerufen": "2026-12-07T16:58:33.179Z",
    "status": 200,
    "titel": "Ortsfest 3.10. und Ernte Dank 4.10.2026 - Merzenich - Heimat-Info",
    "meta": {
@@ -4073,7 +4073,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/f3dea129-e750-4f34-a7a8-2f5df90e99f6",
    "endUrl": "https://www.heimat-info.de/beitraege/f3dea129-e750-4f34-a7a8-2f5df90e99f6",
-   "abgerufen": "2026-12-06T22:27:02.533Z",
+   "abgerufen": "2026-12-07T16:58:34.715Z",
    "status": 200,
    "titel": "Merzenicher Pfadfinder bei „Pfingsten in Westernohe“ - Merzenich - Heimat-Info",
    "meta": {
@@ -4105,7 +4105,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/412a7b69-b4c5-4c09-9d41-614e2a17142b",
    "endUrl": "https://www.heimat-info.de/beitraege/412a7b69-b4c5-4c09-9d41-614e2a17142b",
-   "abgerufen": "2026-12-06T22:27:04.091Z",
+   "abgerufen": "2026-12-07T16:58:36.300Z",
    "status": 200,
    "titel": "Wortgottesdienst mit Kommunionausteilung - Merzenich - Heimat-Info",
    "meta": {
@@ -4133,7 +4133,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/9e0bf641-2737-4ce2-85ee-947d79b49289",
    "endUrl": "https://www.heimat-info.de/beitraege/9e0bf641-2737-4ce2-85ee-947d79b49289",
-   "abgerufen": "2026-12-06T22:27:06.072Z",
+   "abgerufen": "2026-12-07T16:58:37.858Z",
    "status": 200,
    "titel": "Taizé-Gottesdienst in Morschenich - Merzenich - Heimat-Info",
    "meta": {
@@ -4161,7 +4161,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/27e440ee-d48e-43ba-8a6a-a6a3edd507ce",
    "endUrl": "https://www.heimat-info.de/beitraege/27e440ee-d48e-43ba-8a6a-a6a3edd507ce",
-   "abgerufen": "2026-12-06T22:27:07.690Z",
+   "abgerufen": "2026-12-07T16:58:39.552Z",
    "status": 200,
    "titel": "Wortgottesdienst in Morschenich - Merzenich - Heimat-Info",
    "meta": {
@@ -4189,7 +4189,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/723757e0-ac42-4f0c-8bf1-81b450670af9",
    "endUrl": "https://www.heimat-info.de/beitraege/723757e0-ac42-4f0c-8bf1-81b450670af9",
-   "abgerufen": "2026-12-06T22:27:09.507Z",
+   "abgerufen": "2026-12-07T16:58:41.126Z",
    "status": 200,
    "titel": "Hl. Messe in Morschenich - Merzenich - Heimat-Info",
    "meta": {
@@ -4217,7 +4217,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/07c1481e-4abf-49f0-9b14-eb0c242cb45e",
    "endUrl": "https://www.heimat-info.de/beitraege/07c1481e-4abf-49f0-9b14-eb0c242cb45e",
-   "abgerufen": "2026-12-06T22:27:11.080Z",
+   "abgerufen": "2026-12-07T16:58:42.958Z",
    "status": 200,
    "titel": "Wortgottesdienst mit anschließender Gräbersegnung in Morschenich - Merzenich - Heimat-Info",
    "meta": {
@@ -4245,7 +4245,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/137ffb85-4ea2-4d4b-b9dc-84477026cf3f",
    "endUrl": "https://www.heimat-info.de/beitraege/137ffb85-4ea2-4d4b-b9dc-84477026cf3f",
-   "abgerufen": "2026-12-06T22:27:12.633Z",
+   "abgerufen": "2026-12-07T16:58:44.525Z",
    "status": 200,
    "titel": "Wortgottesdienst in Morschenich. - Merzenich - Heimat-Info",
    "meta": {
@@ -4273,7 +4273,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/1fc1551b-0490-4f7d-8dcd-f737940e949a",
    "endUrl": "https://www.heimat-info.de/beitraege/1fc1551b-0490-4f7d-8dcd-f737940e949a",
-   "abgerufen": "2026-12-06T22:27:14.233Z",
+   "abgerufen": "2026-12-07T16:58:46.078Z",
    "status": 200,
    "titel": "Kindergottesdienst in Morschenich - Merzenich - Heimat-Info",
    "meta": {
@@ -4301,7 +4301,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/dda4c674-3ac1-45fc-b27b-31407effb2c2",
    "endUrl": "https://www.heimat-info.de/beitraege/dda4c674-3ac1-45fc-b27b-31407effb2c2",
-   "abgerufen": "2026-12-06T22:27:15.859Z",
+   "abgerufen": "2026-12-07T16:58:47.649Z",
    "status": 200,
    "titel": "Wortgottesdienst mit Kommunionausteilung - Merzenich - Heimat-Info",
    "meta": {
@@ -4329,7 +4329,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/c70f5088-6f76-4c3a-ba44-9c0529b387d0",
    "endUrl": "https://www.heimat-info.de/beitraege/c70f5088-6f76-4c3a-ba44-9c0529b387d0",
-   "abgerufen": "2026-12-06T22:27:17.407Z",
+   "abgerufen": "2026-12-07T16:58:49.234Z",
    "status": 200,
    "titel": "+++ Neuer Bürgerbus🚌: erst die Folierung, dann in die Vermietung +++ Der neue #Bürgerbus der Gemeinde Merzenich ist ang... - Merzenich - Heimat-Info",
    "meta": {
@@ -4357,7 +4357,7 @@
      "title": ""
     },
     {
-     "src": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/934718404_1469777531938992_7431987297002980576_n.jpg?stp=cp6_dst-jpegr_s1080x2048_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=-GYXdP930L8Q7kNvwHW8u0C&_nc_oc=AdqNXfI2fcviXNa65K2Iq7B9P1BsmKLYzD1b1zhYHy-F0PYn3OOGfLJxFH1sZEeN_8JrYp7kubVJYoKE_uBfryLq&_nc_zt=23&se=-1&_nc_ht=scontent-iad3-1.xx&_nc_gid=xLsBF93DNTLWj4VSGkBjug&_nc_ss=7c389&oh=00_AQUkr8H7pxUBqiStzT0TxraeKqJ-dmsHFjTTbyibtoicCQ&oe=6B1BA8C4",
+     "src": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/934718404_1469777531938992_7431987297002980576_n.jpg?stp=cp6_dst-jpegr_s1080x2048_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=-ER94mNs7dYQ7kNvwFgr6_E&_nc_oc=Adr8DKl1_k66q_PRVrULKKDC-rzKFzsc59_3EfWnbDcr7n9U1qmh8t5va1BNm5Ycegj3FR6kKzig27ejAfQzH3UU&_nc_zt=23&se=-1&_nc_ht=scontent-atl3-2.xx&_nc_gid=y_aWGkwmb_I_V25HnT6-FQ&_nc_ss=7c389&oh=00_AQUPvVCcFJ50Hk559_Az-mCP_kwf_yD90BM3QcI2KNCQYw&oe=6B1C89C4",
      "alt": "",
      "title": ""
     }
@@ -4366,7 +4366,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/e51d9a01-033f-4dc4-8557-6e5f57a25c80",
    "endUrl": "https://www.heimat-info.de/beitraege/e51d9a01-033f-4dc4-8557-6e5f57a25c80",
-   "abgerufen": "2026-12-06T22:27:18.964Z",
+   "abgerufen": "2026-12-07T16:58:50.813Z",
    "status": 200,
    "titel": "+++ Ausstellung „Konsum im Wandel“ im Rathaus +++ In Merzenich im Rathaus ist ab Montag, 7. Dezember 2026, eine Ausstel... - Merzenich - Heimat-Info",
    "meta": {
@@ -4394,7 +4394,7 @@
      "title": ""
     },
     {
-     "src": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/933524547_1468888848694527_5947738631879572280_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=PTs4z2DFf6UQ7kNvwFBJGSj&_nc_oc=AdqmqMV_poYA4lURnaZWGoS3wxVfT3Jp5VGwD8cMzxfSyQunCBQx_VtnR5GAkYANYw-Wmx8qvyf7T1Hw6uCspFbM&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=xLsBF93DNTLWj4VSGkBjug&_nc_ss=7c389&oh=00_AQXN89ipcagVXOFf1E5WYjWYneY5wuEKwjDk-zyjAZl6-Q&oe=6B1BB326",
+     "src": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/933524547_1468888848694527_5947738631879572280_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=KXYNaniQZawQ7kNvwFd13kb&_nc_oc=Ado9sKEtXqdieO6yVwN5kcBpAGndPk7rsP8FhRFg6zjP3WUYm-u19-NnIPsjdlLd3g4y_2LzNb4ArSsmaMEVBSid&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&_nc_gid=y_aWGkwmb_I_V25HnT6-FQ&_nc_ss=7c389&oh=00_AQX4XUXejPOgWjf4fmWgnhxQA-t3bYgK0jucvT1r8BcRXQ&oe=6B1C9426",
      "alt": "",
      "title": ""
     }
@@ -4403,7 +4403,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/2fda3df4-a78b-4fac-8891-abf02011bf34",
    "endUrl": "https://www.heimat-info.de/beitraege/2fda3df4-a78b-4fac-8891-abf02011bf34",
-   "abgerufen": "2026-12-06T22:27:20.527Z",
+   "abgerufen": "2026-12-07T16:58:52.383Z",
    "status": 200,
    "titel": "+++ Studierende👩‍🎓 aus Kyoto und Köln im CUBITY Atelierhaus +++ Elf Architekturstudierende aus Kyoto🇯🇵 und Köln entw... - Merzenich - Heimat-Info",
    "meta": {
@@ -4431,7 +4431,7 @@
      "title": ""
     },
     {
-     "src": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/930668095_1467730852143660_3749263468484159793_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=32cbuFJko8QQ7kNvwHPT9GO&_nc_oc=Adp9-JxZ_Pxmn96OZysUjSUS3CV02ZNBHxGbJxbb0c1qSVYBCHonZVgZLoEtSPsVzl90lwEalNNTwoF5lEnxu8yP&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=xLsBF93DNTLWj4VSGkBjug&_nc_ss=7c389&oh=00_AQUVTNussmfowFaBON0r4V3R4ZwLbT7KzCHcK2d_xTgQ1Q&oe=6B1BAF11",
+     "src": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/930668095_1467730852143660_3749263468484159793_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=32cbuFJko8QQ7kNvwFI938K&_nc_oc=Adrq4EFo3yME4IapQB3TGrGwZoWAPRT_Z3idqPtmbvmWFSmcUKt4HYwHL8-slPj6v1jvdPUeGYMJBUqNQX9JOy4l&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&_nc_gid=y_aWGkwmb_I_V25HnT6-FQ&_nc_ss=7c389&oh=00_AQU3pNugFCVHAQyXaP4jSgViSry_okLHKGFtLnPvJwaOmg&oe=6B1C9011",
      "alt": "",
      "title": ""
     }
@@ -4440,7 +4440,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/c60572fb-af7e-4175-a2e6-c3df770fb257",
    "endUrl": "https://www.heimat-info.de/beitraege/c60572fb-af7e-4175-a2e6-c3df770fb257",
-   "abgerufen": "2026-12-06T22:27:22.355Z",
+   "abgerufen": "2026-12-07T16:58:54.034Z",
    "status": 200,
    "titel": "Gemeinde Merzenich ehrt erfolgreiche SportlerInnen und Ehrenamtliche Knapp 30 Ehrungen, mehr als 250 Geehrte – beim #Ehr... - Merzenich - Heimat-Info",
    "meta": {
@@ -4477,7 +4477,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/736a1cd2-a09e-41f1-a1f1-3330bcd5ead6",
    "endUrl": "https://www.heimat-info.de/beitraege/736a1cd2-a09e-41f1-a1f1-3330bcd5ead6",
-   "abgerufen": "2026-12-06T22:27:23.926Z",
+   "abgerufen": "2026-12-07T16:58:55.600Z",
    "status": 200,
    "titel": "Eine liebgewonnene Veranstaltung kehrt zurück ins Merzenicher Ortszentrum! Der SC Merzenich lädt am Freitag, 27. Novembe... - Merzenich - Heimat-Info",
    "meta": {
@@ -4514,7 +4514,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/2ff9a0b4-8ad3-469e-9d17-be5fa9fa6669",
    "endUrl": "https://www.heimat-info.de/beitraege/2ff9a0b4-8ad3-469e-9d17-be5fa9fa6669",
-   "abgerufen": "2026-12-06T22:27:25.502Z",
+   "abgerufen": "2026-12-07T16:58:57.155Z",
    "status": 200,
    "titel": "🔶🔶🔶 Gemeinde Merzenich beim \"Orange Day\" 🔶🔶🔶 Auch der Personalratsvorsitzende der Gemeinde Merzenich, Andreas Isec... - Merzenich - Heimat-Info",
    "meta": {
@@ -4551,7 +4551,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/8f76db78-da0e-462b-bca7-26d2bd5b34d4",
    "endUrl": "https://www.heimat-info.de/beitraege/8f76db78-da0e-462b-bca7-26d2bd5b34d4",
-   "abgerufen": "2026-12-06T22:27:27.066Z",
+   "abgerufen": "2026-12-07T16:58:58.751Z",
    "status": 200,
    "titel": "+++ Infoabend private Krisenvorsorge +++ Wie gut ist man auf einen größeren #Krisenfall vorbereitet? Diese und andere Fr... - Merzenich - Heimat-Info",
    "meta": {
@@ -4588,7 +4588,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/0626b794-ef79-4322-beff-713bf77738cf",
    "endUrl": "https://www.heimat-info.de/beitraege/0626b794-ef79-4322-beff-713bf77738cf",
-   "abgerufen": "2026-12-06T22:27:28.636Z",
+   "abgerufen": "2026-12-07T16:59:00.283Z",
    "status": 200,
    "titel": "Kunst trifft Leerstand: Einladung zur Ausstellungseröffnung!👈 Yannick Rouault, Bernd Servos und Lisa Felden haben in #B... - Merzenich - Heimat-Info",
    "meta": {
@@ -4625,7 +4625,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/ce7a2300-572d-4bf3-9f46-7c960ab86297",
    "endUrl": "https://www.heimat-info.de/beitraege/ce7a2300-572d-4bf3-9f46-7c960ab86297",
-   "abgerufen": "2026-12-06T22:27:30.234Z",
+   "abgerufen": "2026-12-07T16:59:01.825Z",
    "status": 200,
    "titel": "Alte Technik, neue Perspektiven ⚙️🌾 In der historischen Mühle in Merzenich hat sich einiges getan: Die Mühlentechnik wu... - Merzenich - Heimat-Info",
    "meta": {
@@ -4653,7 +4653,7 @@
      "title": ""
     },
     {
-     "src": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/906583726_1464294039244115_445966394559641910_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=7UHd3aaVGrkQ7kNvwFlUBNX&_nc_oc=AdpdcIOxp0Np92ywsPujvQg_cVTXAEBJmd5p2ZpKVC4lBWFmdWPLpJfBEl88HqWLV4-U6Cqv2rHEneoLkUqxqc_c&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&_nc_gid=ogF-nEj2QihPHUmvG3N0bg&_nc_ss=7c389&oh=00_AQUjyJk28sQJOaJO4366CAExJJzo--aKqyicUDYyZPS5jA&oe=6B1BB813",
+     "src": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/906583726_1464294039244115_445966394559641910_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=7UHd3aaVGrkQ7kNvwGfeYfa&_nc_oc=AdpQfKfgEZxqhoBPwM6TuFDd28BzJVZjUe7kdR96Az-p9L-09twj9p0rLP3XY8CsKxA&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=poCspcXL3QzoWgb3jj18uw&_nc_ss=7c389&oh=00_AQVI8ern1DZE6A74T_ycQR32z-ZJzUMZS1Bnk-gtUPljQQ&oe=6B1C9913",
      "alt": "",
      "title": ""
     }
@@ -4662,7 +4662,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/a405de01-a945-4f75-919b-6ac19e9e5614",
    "endUrl": "https://www.heimat-info.de/beitraege/a405de01-a945-4f75-919b-6ac19e9e5614",
-   "abgerufen": "2026-12-06T22:27:31.793Z",
+   "abgerufen": "2026-12-07T16:59:03.629Z",
    "status": 200,
    "titel": "📅 Veranstaltungstipps für Kurzentschlossene im Ehrenamt 📣 Von Finanzen über Selbstfürsorge bis zur Förderung: Im Novem... - Merzenich - Heimat-Info",
    "meta": {
@@ -4690,7 +4690,7 @@
      "title": ""
     },
     {
-     "src": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/910820608_1464541509219368_1886867011636359243_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=UnE7Ul9kE7gQ7kNvwEuDEYv&_nc_oc=AdqJLbU-hG5mddWKX62aWA5WywAlHJAT9MTRwEr4rY9BYT43_ZQH2jWlCJOZnuBE_aIy7qf_iCZLGgexgIyKFXhT&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=ogF-nEj2QihPHUmvG3N0bg&_nc_ss=7c389&oh=00_AQV2SAIW3jL094jQGaJ1OPIFdPgkkp9sqSksmKa-GLjsGw&oe=6B1B8A71",
+     "src": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/910820608_1464541509219368_1886867011636359243_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=UnE7Ul9kE7gQ7kNvwGWAi1j&_nc_oc=AdolfnWkyIWGLgqtrOGvKrOrfjSvnWtmS1qNWlkxHXkU10jpBVdNgZ9L_x0bDEOp6xk&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=poCspcXL3QzoWgb3jj18uw&_nc_ss=7c389&oh=00_AQXIp9P2rIjvHG3cJq2xH3b9R4l6yqELZr-I44ZiIX80FQ&oe=6B1CA3B1",
      "alt": "",
      "title": ""
     }
@@ -4699,7 +4699,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/9cb3dda8-11b0-4263-9ca7-a3c75b6b2163",
    "endUrl": "https://www.heimat-info.de/beitraege/9cb3dda8-11b0-4263-9ca7-a3c75b6b2163",
-   "abgerufen": "2026-12-06T22:27:33.398Z",
+   "abgerufen": "2026-12-07T16:59:05.167Z",
    "status": 200,
    "titel": "💡 Ihr habt eine gute Idee für Eschweiler? Dann kommt zum 3. Infoabend „Zeit für gute Projekte“! 🌱 Vier Initiativen ste... - Merzenich - Heimat-Info",
    "meta": {
@@ -4736,7 +4736,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/c4ba8df2-33ba-436e-8da2-4fd49f4b5a78",
    "endUrl": "https://www.heimat-info.de/beitraege/c4ba8df2-33ba-436e-8da2-4fd49f4b5a78",
-   "abgerufen": "2026-12-06T22:27:34.989Z",
+   "abgerufen": "2026-12-07T16:59:06.721Z",
    "status": 200,
    "titel": "Veranstaltungstipp: 🎉 25 Jahre ZeLE, 25 Jahre für starke ländliche Räume! Am 30. November 2026 feiert das ZeLE sein 25-... - Merzenich - Heimat-Info",
    "meta": {
@@ -4773,7 +4773,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/4cc0ae30-88a1-4452-a615-d3bd9893b193",
    "endUrl": "https://www.heimat-info.de/beitraege/4cc0ae30-88a1-4452-a615-d3bd9893b193",
-   "abgerufen": "2026-12-06T22:27:36.552Z",
+   "abgerufen": "2026-12-07T16:59:08.453Z",
    "status": 200,
    "titel": "👻 Keine Gruselgeschichte. Echte Geschichte! Passend zu Halloween werfen wir einen Blick in die Vergangenheit. 🎃 Denn r... - Merzenich - Heimat-Info",
    "meta": {
@@ -4810,7 +4810,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/fc5481c0-bd53-4f59-86b4-5ce6d7d75115",
    "endUrl": "https://www.heimat-info.de/beitraege/fc5481c0-bd53-4f59-86b4-5ce6d7d75115",
-   "abgerufen": "2026-12-06T22:27:38.187Z",
+   "abgerufen": "2026-12-07T16:59:10.015Z",
    "status": 200,
    "titel": "🏛️ Auf den Spuren der Römer durch Freialdenhoven! Mit der LEADER geförderten RömerRunde verbindet Freialdenhoven Geschi... - Merzenich - Heimat-Info",
    "meta": {
@@ -4847,7 +4847,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/0c128ba6-9a1c-4aba-817e-ce9861142bad",
    "endUrl": "https://www.heimat-info.de/beitraege/0c128ba6-9a1c-4aba-817e-ce9861142bad",
-   "abgerufen": "2026-12-06T22:27:39.794Z",
+   "abgerufen": "2026-12-07T16:59:11.661Z",
    "status": 200,
    "titel": "Sieben neue LEADER-Projekte für unsere Region 🌱 Bei der LAG-Sitzung wurden sieben neue LEADER-Projekte von unserer Loka... - Merzenich - Heimat-Info",
    "meta": {
@@ -4884,7 +4884,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/7f1f7291-721c-4c1c-a419-ca11847ad4e7",
    "endUrl": "https://www.heimat-info.de/beitraege/7f1f7291-721c-4c1c-a419-ca11847ad4e7",
-   "abgerufen": "2026-12-06T22:27:41.398Z",
+   "abgerufen": "2026-12-07T16:59:13.213Z",
    "status": 200,
    "titel": "🌿 Ihr habt eine Idee für eure Nachbarschaft, euren Verein oder euren Ort? Es gibt noch LEADER-Fördermittel! Wer Förderm... - Merzenich - Heimat-Info",
    "meta": {
@@ -4921,7 +4921,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/562b60a0-18ee-45a7-9164-acb9d223c590",
    "endUrl": "https://www.heimat-info.de/beitraege/562b60a0-18ee-45a7-9164-acb9d223c590",
-   "abgerufen": "2026-12-06T22:27:42.987Z",
+   "abgerufen": "2026-12-07T16:59:14.797Z",
    "status": 200,
    "titel": "Lebendiger Adventskalender in der Gemeinde Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -4953,7 +4953,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/b47d64f8-a6ee-44ae-98f5-07543dd3ccf2",
    "endUrl": "https://www.heimat-info.de/beitraege/b47d64f8-a6ee-44ae-98f5-07543dd3ccf2",
-   "abgerufen": "2026-12-06T22:27:44.546Z",
+   "abgerufen": "2026-12-07T16:59:16.362Z",
    "status": 200,
    "titel": "Konzert an Palmsonntag - Merzenich - Heimat-Info",
    "meta": {
@@ -4985,7 +4985,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/38675bbe-5a27-4b4a-bfcc-c4421630ba5a",
    "endUrl": "https://www.heimat-info.de/beitraege/38675bbe-5a27-4b4a-bfcc-c4421630ba5a",
-   "abgerufen": "2026-12-06T22:27:46.100Z",
+   "abgerufen": "2026-12-07T16:59:17.894Z",
    "status": 200,
    "titel": "Konzert im Frühling - Merzenich - Heimat-Info",
    "meta": {
@@ -5017,7 +5017,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/0262ce47-02e5-465e-a2ac-b2e2e08f8439",
    "endUrl": "https://www.heimat-info.de/beitraege/0262ce47-02e5-465e-a2ac-b2e2e08f8439",
-   "abgerufen": "2026-12-06T22:27:47.764Z",
+   "abgerufen": "2026-12-07T16:59:19.498Z",
    "status": 200,
    "titel": "Rosenmontagszug - Merzenich - Heimat-Info",
    "meta": {
@@ -5049,7 +5049,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/e82a3155-7a2e-4de1-9953-b90f259baf36",
    "endUrl": "https://www.heimat-info.de/beitraege/e82a3155-7a2e-4de1-9953-b90f259baf36",
-   "abgerufen": "2026-12-06T22:27:49.333Z",
+   "abgerufen": "2026-12-07T16:59:21.079Z",
    "status": 200,
    "titel": "❤️🤍 FC-Fanclub zu Gast beim Glühweinabend des SC Merzenich 🎄 - Merzenich - Heimat-Info",
    "meta": {
@@ -5081,7 +5081,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/b8633fee-a408-4390-af7f-015b698f2efb",
    "endUrl": "https://www.heimat-info.de/beitraege/b8633fee-a408-4390-af7f-015b698f2efb",
-   "abgerufen": "2026-12-06T22:27:50.900Z",
+   "abgerufen": "2026-12-07T16:59:22.971Z",
    "status": 200,
    "titel": "„FC meets Fanclubs“ – Merzenicher Fanclub zu Gast beim FC! ❤️🤍 - Merzenich - Heimat-Info",
    "meta": {
@@ -5113,7 +5113,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/bf301105-3de7-40e1-b291-88c82bb7e03a",
    "endUrl": "https://www.heimat-info.de/beitraege/bf301105-3de7-40e1-b291-88c82bb7e03a",
-   "abgerufen": "2026-12-06T22:27:52.494Z",
+   "abgerufen": "2026-12-07T16:59:24.556Z",
    "status": 200,
    "titel": "Eine außergewöhnliche Spende, die uns sprachlos macht! 😮❤️🤍 - Merzenich - Heimat-Info",
    "meta": {
@@ -5145,7 +5145,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/0111b666-a185-4451-b57b-40362e6c1459",
    "endUrl": "https://www.heimat-info.de/beitraege/0111b666-a185-4451-b57b-40362e6c1459",
-   "abgerufen": "2026-12-06T22:27:54.092Z",
+   "abgerufen": "2026-12-07T16:59:26.108Z",
    "status": 200,
    "titel": "🎄❤️ Gemeinsam gegen Einsamkeit – FC-Fanclub Merzenich unterstützt erneut die Wunscherfüller-Aktion! 🎁 - Merzenich - Heimat-Info",
    "meta": {
@@ -5177,7 +5177,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/c8b11817-b5ca-45ce-96de-a84306047d47",
    "endUrl": "https://www.heimat-info.de/beitraege/c8b11817-b5ca-45ce-96de-a84306047d47",
-   "abgerufen": "2026-12-06T22:27:55.664Z",
+   "abgerufen": "2026-12-07T16:59:27.955Z",
    "status": 200,
    "titel": "SAVE THE DATE – 60 Jahre FC Fanclub Merzenich 1967! 🎉 - Merzenich - Heimat-Info",
    "meta": {
@@ -5209,7 +5209,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/dd6f3e6c-9a1f-46f7-a300-2e04587d3c64",
    "endUrl": "https://www.heimat-info.de/beitraege/dd6f3e6c-9a1f-46f7-a300-2e04587d3c64",
-   "abgerufen": "2026-12-06T22:27:57.222Z",
+   "abgerufen": "2026-12-07T16:59:29.509Z",
    "status": 200,
    "titel": "59. Bierabend – Ein Abend, der verbindet!🔴⚪ 🎉 - Merzenich - Heimat-Info",
    "meta": {
@@ -5241,7 +5241,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/c91dc4c3-8182-42f8-94cb-298e6f888109",
    "endUrl": "https://www.heimat-info.de/beitraege/c91dc4c3-8182-42f8-94cb-298e6f888109",
-   "abgerufen": "2026-12-06T22:27:58.765Z",
+   "abgerufen": "2026-12-07T16:59:31.076Z",
    "status": 200,
    "titel": "Was für ein Abend am Cocktailstand – ihr wart der Wahnsinn! 🍹 - Merzenich - Heimat-Info",
    "meta": {
@@ -5273,7 +5273,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/5729c7b8-25b2-4945-9c23-eee14282f83d",
    "endUrl": "https://www.heimat-info.de/beitraege/5729c7b8-25b2-4945-9c23-eee14282f83d",
-   "abgerufen": "2026-12-06T22:28:00.323Z",
+   "abgerufen": "2026-12-07T16:59:32.643Z",
    "status": 200,
    "titel": "Vorfreude auf das Ortsfest – besucht unseren Cocktailstand beim Oldieabend! 🍹 - Merzenich - Heimat-Info",
    "meta": {
@@ -5305,7 +5305,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/86554221-1333-4252-b027-efd0434bcea8",
    "endUrl": "https://www.heimat-info.de/beitraege/86554221-1333-4252-b027-efd0434bcea8",
-   "abgerufen": "2026-12-06T22:28:01.961Z",
+   "abgerufen": "2026-12-07T16:59:34.641Z",
    "status": 200,
    "titel": "Lebendiger Adventskalender - Merzenich - Heimat-Info",
    "meta": {
@@ -5333,7 +5333,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/e1c2d901-5b77-4a0b-b6e7-3a90c4df15f6",
    "endUrl": "https://www.heimat-info.de/beitraege/e1c2d901-5b77-4a0b-b6e7-3a90c4df15f6",
-   "abgerufen": "2026-12-06T22:28:03.501Z",
+   "abgerufen": "2026-12-07T16:59:36.193Z",
    "status": 200,
    "titel": "Laternenumzug - Merzenich - Heimat-Info",
    "meta": {
@@ -5361,7 +5361,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/dd109d3b-95f3-4e18-8bf8-cff83b7163ba",
    "endUrl": "https://www.heimat-info.de/beitraege/dd109d3b-95f3-4e18-8bf8-cff83b7163ba",
-   "abgerufen": "2026-12-06T22:28:05.216Z",
+   "abgerufen": "2026-12-07T16:59:37.807Z",
    "status": 200,
    "titel": "Tag der Tagespflege - Merzenich - Heimat-Info",
    "meta": {
@@ -5393,7 +5393,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/bd9afcd6-447e-4cd3-8db1-d40583050359",
    "endUrl": "https://www.heimat-info.de/beitraege/bd9afcd6-447e-4cd3-8db1-d40583050359",
-   "abgerufen": "2026-12-06T22:28:06.811Z",
+   "abgerufen": "2026-12-07T16:59:39.440Z",
    "status": 200,
    "titel": "Besuch der F.A.K. Merzenich auf der Annakirmes 2026 - Merzenich - Heimat-Info",
    "meta": {
@@ -5425,7 +5425,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/b91da1a1-acd4-42a9-bb9e-f00bac115441",
    "endUrl": "https://www.heimat-info.de/beitraege/b91da1a1-acd4-42a9-bb9e-f00bac115441",
-   "abgerufen": "2026-12-06T22:28:08.378Z",
+   "abgerufen": "2026-12-07T16:59:41.037Z",
    "status": 200,
    "titel": "25-jähriges Jubiläum & Sommerfest - Merzenich - Heimat-Info",
    "meta": {
@@ -5457,7 +5457,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/2989a0ad-1a5f-4a47-b480-be20e8e4cb97",
    "endUrl": "https://www.heimat-info.de/beitraege/2989a0ad-1a5f-4a47-b480-be20e8e4cb97",
-   "abgerufen": "2026-12-06T22:28:09.923Z",
+   "abgerufen": "2026-12-07T16:59:42.588Z",
    "status": 200,
    "titel": "Sommerfest & 25-jähriges Jubiläum der F.A.K. Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -5489,7 +5489,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/00fd90dc-44aa-467b-9010-783a4627bbf8",
    "endUrl": "https://www.heimat-info.de/beitraege/00fd90dc-44aa-467b-9010-783a4627bbf8",
-   "abgerufen": "2026-12-06T22:28:11.494Z",
+   "abgerufen": "2026-12-07T16:59:44.120Z",
    "status": 200,
    "titel": "Einladung zum Sommerfest - 25 Jahre Tagespflege Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -5521,7 +5521,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/1a3cfe8e-4957-4043-b46d-ee0659ab3b4f",
    "endUrl": "https://www.heimat-info.de/beitraege/1a3cfe8e-4957-4043-b46d-ee0659ab3b4f",
-   "abgerufen": "2026-12-06T22:28:13.095Z",
+   "abgerufen": "2026-12-07T16:59:45.657Z",
    "status": 200,
    "titel": "Wir feierten Muttertag und Vatertag in der F.A.K.-Tagespflege Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -5553,7 +5553,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/a512ebb4-3692-49b3-9736-bc204f0ffd6f",
    "endUrl": "https://www.heimat-info.de/beitraege/a512ebb4-3692-49b3-9736-bc204f0ffd6f",
-   "abgerufen": "2026-12-06T22:28:14.710Z",
+   "abgerufen": "2026-12-07T16:59:47.192Z",
    "status": 200,
    "titel": "Frohe Ostern! - Merzenich - Heimat-Info",
    "meta": {
@@ -5585,7 +5585,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/415374c3-8986-4b2d-9dd6-b2c2dc57b1cb",
    "endUrl": "https://www.heimat-info.de/beitraege/415374c3-8986-4b2d-9dd6-b2c2dc57b1cb",
-   "abgerufen": "2026-12-06T22:28:16.270Z",
+   "abgerufen": "2026-12-07T16:59:48.747Z",
    "status": 200,
    "titel": "Besuch von Dietmar Jordan, ehrenamtlicher Alleinunterhalter für Senioren - Merzenich - Heimat-Info",
    "meta": {
@@ -5617,7 +5617,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/eb7ad8d3-c424-45df-8086-7c40762f2ccf",
    "endUrl": "https://www.heimat-info.de/beitraege/eb7ad8d3-c424-45df-8086-7c40762f2ccf",
-   "abgerufen": "2026-12-06T22:28:17.854Z",
+   "abgerufen": "2026-12-07T16:59:50.304Z",
    "status": 200,
    "titel": "Bundesmannschaftsmeisterschaft in Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -5649,7 +5649,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/df9a9f6f-a7f3-4e32-b3bb-6d032443c0da",
    "endUrl": "https://www.heimat-info.de/beitraege/df9a9f6f-a7f3-4e32-b3bb-6d032443c0da",
-   "abgerufen": "2026-12-06T22:28:19.402Z",
+   "abgerufen": "2026-12-07T16:59:51.865Z",
    "status": 200,
    "titel": "Europameister - Merzenich - Heimat-Info",
    "meta": {
@@ -5681,7 +5681,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/e286617f-1cd2-442e-8efa-49336858e37e",
    "endUrl": "https://www.heimat-info.de/beitraege/e286617f-1cd2-442e-8efa-49336858e37e",
-   "abgerufen": "2026-12-06T22:28:20.954Z",
+   "abgerufen": "2026-12-07T16:59:53.448Z",
    "status": 200,
    "titel": "Heimspielwochenende - Merzenich - Heimat-Info",
    "meta": {
@@ -5713,7 +5713,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/cfab84fa-85e7-4f03-ac1a-a66aed73d658",
    "endUrl": "https://www.heimat-info.de/beitraege/cfab84fa-85e7-4f03-ac1a-a66aed73d658",
-   "abgerufen": "2026-12-06T22:28:22.525Z",
+   "abgerufen": "2026-12-07T16:59:55.001Z",
    "status": 200,
    "titel": "5 Kegelbillard Weltmeisterschaft - Merzenich - Heimat-Info",
    "meta": {
@@ -5745,7 +5745,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/07e54f75-23ce-4b10-905a-55687805f82b",
    "endUrl": "https://www.heimat-info.de/beitraege/07e54f75-23ce-4b10-905a-55687805f82b",
-   "abgerufen": "2026-12-06T22:28:24.129Z",
+   "abgerufen": "2026-12-07T16:59:56.545Z",
    "status": 200,
    "titel": "Kreismeisterschaft Cadre 35/2 - Merzenich - Heimat-Info",
    "meta": {
@@ -5777,7 +5777,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/48619bc4-2d30-43f5-809d-835a0cc109c1",
    "endUrl": "https://www.heimat-info.de/beitraege/48619bc4-2d30-43f5-809d-835a0cc109c1",
-   "abgerufen": "2026-12-06T22:28:25.709Z",
+   "abgerufen": "2026-12-07T16:59:58.127Z",
    "status": 200,
    "titel": "Glühweinabend in Morschenich am 13.12.2025 - Merzenich - Heimat-Info",
    "meta": {
@@ -5805,7 +5805,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/99a2c4a9-cdf6-4219-b2bb-9b4e93058dc4",
    "endUrl": "https://www.heimat-info.de/beitraege/99a2c4a9-cdf6-4219-b2bb-9b4e93058dc4",
-   "abgerufen": "2026-12-06T22:28:27.344Z",
+   "abgerufen": "2026-12-07T16:59:59.763Z",
    "status": 200,
    "titel": "🚨 +++ Letzter Einsatz +++ 🚨 🚒 Einsatz-Nr: 149/26 🗓️ Datum: 21.11.2026 📟 Stichwort: MDL... 📟 Meldung: Brandmeldeala... - Merzenich - Heimat-Info",
    "meta": {
@@ -5837,7 +5837,7 @@
      "title": ""
     },
     {
-     "src": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/916623024_1440640071615449_5277890765104651360_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=Grz0ELa9cg4Q7kNvwHKIzwo&_nc_oc=AdpVB1W4JJ9N2pZ7RWl0pUdGWeKYBXqg_9hmKlgdc9uAzcYDFojmPfXDaExGJafkZT8l1XFHY9A8vUaXCZ5nbQ5R&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=B0LR9x4sTCjM7L5VI7uyLQ&_nc_ss=7c389&oh=00_AQVsERd3UhUd0kpVI1yhc6A4uruDm1AmoRi4lcQ_hRCmMQ&oe=6B1BBA10",
+     "src": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/916623024_1440640071615449_5277890765104651360_n.jpg?stp=dst-jpg_p843x403_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=Grz0ELa9cg4Q7kNvwFzxAPM&_nc_oc=Adp7csxwDcXjWHWQtX0q731YDErV6DuWNIC56BxTFkyFqJ-47MvtGZwsdH5nBMCIR1YDq7eaAdXdSl3B13MpWYkf&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=79LSEGPqcFJptWH4LdpBBQ&_nc_ss=79389&oh=00_AQVZmeZn3N3H1bR1x8JN8V3OkxKf7iXYsTHK2MMvY_G8Ug&oe=6B1C9B10",
      "alt": "",
      "title": ""
     }
@@ -5846,7 +5846,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/244d1fe4-317b-4fb7-a3c3-4a598bd77832",
    "endUrl": "https://www.heimat-info.de/beitraege/244d1fe4-317b-4fb7-a3c3-4a598bd77832",
-   "abgerufen": "2026-12-06T22:28:28.901Z",
+   "abgerufen": "2026-12-07T17:00:01.303Z",
    "status": 200,
    "titel": "🚨 +++ Letzter Einsatz +++ 🚨 🚒 Einsatz-Nr: 148/26 🗓️ Datum: 19.11.2026 📟 Stichwort: PET... 📟 Meldung: Person hinter... - Merzenich - Heimat-Info",
    "meta": {
@@ -5878,7 +5878,7 @@
      "title": ""
     },
     {
-     "src": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/916822316_1438523615160428_4725939031975741072_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=ndtr0KXKxLUQ7kNvwGdEhsm&_nc_oc=AdpAqGIYwNx5minIIfP5K7YWNBiv3hmIm3uSvRkJNH1F05WHN_xVMsKjYfJjI2sOM6CsMw9RpxtketulrS2D4TGW&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=B0LR9x4sTCjM7L5VI7uyLQ&_nc_ss=7c389&oh=00_AQWQoKO4lOtAsvpDUxYhEYsKNNtnw3aFimyuEQUJbaWgeQ&oe=6B1B9B10",
+     "src": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/916822316_1438523615160428_4725939031975741072_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=1VTJyn2aAY4Q7kNvwEKek-n&_nc_oc=AdpklaTspA4yFbba7JkfbB2lr5kwhzf5yiov01fRXCbUEUHzJwyZbXMbKTJ081nOjmA5A9yWlzxzyGi87zuhntoA&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=79LSEGPqcFJptWH4LdpBBQ&_nc_ss=79389&oh=00_AQXPCUJ4hfzF1r9YMCccESr96Jr8EDxJUKsJaJIv1nGmMg&oe=6B1CB450",
      "alt": "",
      "title": ""
     }
@@ -5887,7 +5887,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/4c34e523-8088-4eec-a023-b3b4091d8003",
    "endUrl": "https://www.heimat-info.de/beitraege/4c34e523-8088-4eec-a023-b3b4091d8003",
-   "abgerufen": "2026-12-06T22:28:30.480Z",
+   "abgerufen": "2026-12-07T17:00:02.854Z",
    "status": 200,
    "titel": "🚨 +++ Letzter Einsatz +++ 🚨 🚒 Einsatz-Nr: 147/26 🗓️ Datum: 07.11.2026 📟 Stichwort: PET... 📟 Meldung: Person hinter... - Merzenich - Heimat-Info",
    "meta": {
@@ -5919,7 +5919,7 @@
      "title": ""
     },
     {
-     "src": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/897779509_1426434813035975_1415674590672484433_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=BnrqrX_lwGIQ7kNvwGYQwaT&_nc_oc=Adrdw2CufVjK_W1J7CsbRWLj7J_oc5PLVWxiRuFiH7LBV7kvDGwRqs_eiCZubDv-Cb2uFlM2ozQ8mFxTQmavLJ5K&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=B0LR9x4sTCjM7L5VI7uyLQ&_nc_ss=7c389&oh=00_AQVWduSTxXgSxNk1Zy_UFkRx9uvpYtfBnhr1bIrnKb3ATg&oe=6B1BC19E",
+     "src": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/897779509_1426434813035975_1415674590672484433_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=dBUj2x7JmxoQ7kNvwG5ycFC&_nc_oc=AdpMp9SaukFxug267Vr608m2l94IvkIxezzUUSn7KuzZvJIx88K4bTNZHMHqYzmPUI-VoMu2JDVjl6K3xSElyAIl&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=79LSEGPqcFJptWH4LdpBBQ&_nc_ss=79389&oh=00_AQXEkPl48E7dzolbCJ7DI9BgNvHdPZYg7Pyd9GJN3-pCLA&oe=6B1CA29E",
      "alt": "",
      "title": ""
     }
@@ -5928,7 +5928,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/978800db-8698-4711-860c-8283071b761f",
    "endUrl": "https://www.heimat-info.de/beitraege/978800db-8698-4711-860c-8283071b761f",
-   "abgerufen": "2026-12-06T22:28:32.095Z",
+   "abgerufen": "2026-12-07T17:00:04.542Z",
    "status": 200,
    "titel": "🚨 +++ Letzter Einsatz +++ 🚨 🚒 Einsatz-Nr: 146/26 🗓️ Datum: 05.11.2026 📟 Stichwort: TIF... 📟 Meldung: Zugelaufener... - Merzenich - Heimat-Info",
    "meta": {
@@ -5960,7 +5960,7 @@
      "title": ""
     },
     {
-     "src": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/888879757_1424946503184806_4544423570469036927_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=BKkl2RKYu8UQ7kNvwECmzVk&_nc_oc=AdroU8qrqQzMEJS0t9gDSFp-Zu408UYGRFMCzlqYJzpvAv9JO5lgnqkBwam-Uj-eyFE4sdx3Qoj4ldbuaBQxVAmZ&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=B0LR9x4sTCjM7L5VI7uyLQ&_nc_ss=7c389&oh=00_AQVLkWbTrYSeE-VEpjAc9ektuE78r7TRy7DAPQR9VOfAiQ&oe=6B1BB52C",
+     "src": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/888879757_1424946503184806_4544423570469036927_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ebae6b&_nc_ohc=ACQRne8m3o0Q7kNvwHBqzIo&_nc_oc=AdrORq7iiaHQubCsY_IV4-9XtNFGYvXkRKVzRP6MKEMFwwLLSsItDqtObaXEOUqiM5Ed4A-DqwATirXwdC1utudB&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=79LSEGPqcFJptWH4LdpBBQ&_nc_ss=79389&oh=00_AQWJ06CdrffVgdmIOm30SWUHoMGKWPwrh-gEzbEWeJSbog&oe=6B1C962C",
      "alt": "",
      "title": ""
     }
@@ -5969,7 +5969,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/7b525257-bcda-4521-b8a5-8704d5855ea7",
    "endUrl": "https://www.heimat-info.de/beitraege/7b525257-bcda-4521-b8a5-8704d5855ea7",
-   "abgerufen": "2026-12-06T22:28:33.640Z",
+   "abgerufen": "2026-12-07T17:00:06.219Z",
    "status": 200,
    "titel": "🚨 +++ Letzter Einsatz +++ 🚨 🚒 Einsatz-Nr: 145/26 🗓️ Datum: 05.11.2026 📟 Stichwort: TIN... 📟 Meldung: Hund im Garte... - Merzenich - Heimat-Info",
    "meta": {
@@ -6010,7 +6010,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/ccc978e5-2fc9-473e-bbf3-1b04af0adbf7",
    "endUrl": "https://www.heimat-info.de/beitraege/ccc978e5-2fc9-473e-bbf3-1b04af0adbf7",
-   "abgerufen": "2026-12-06T22:28:35.215Z",
+   "abgerufen": "2026-12-07T17:00:07.814Z",
    "status": 200,
    "titel": "🚨 +++ Letzter Einsatz +++ 🚨 🚒 Einsatz-Nr: 144/26 🗓️ Datum: 27.10.2026 📟 Stichwort: PE1... 📟 Meldung: Verkehrsunfal... - Merzenich - Heimat-Info",
    "meta": {
@@ -6051,7 +6051,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/3865a392-2ea9-4ac0-864e-7a32eb3ba895",
    "endUrl": "https://www.heimat-info.de/beitraege/3865a392-2ea9-4ac0-864e-7a32eb3ba895",
-   "abgerufen": "2026-12-06T22:28:36.760Z",
+   "abgerufen": "2026-12-07T17:00:10.340Z",
    "status": 200,
    "titel": "🚨 +++ Letzter Einsatz +++ 🚨 🚒 Einsatz-Nr: 143/26 🗓️ Datum: 23.10.2026 📟 Stichwort: TH... 📟 Meldung: Baum auf Straß... - Merzenich - Heimat-Info",
    "meta": {
@@ -6092,7 +6092,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/ea9cebd6-cb5d-4b20-88ed-1ee6babe60aa",
    "endUrl": "https://www.heimat-info.de/beitraege/ea9cebd6-cb5d-4b20-88ed-1ee6babe60aa",
-   "abgerufen": "2026-12-06T22:28:38.314Z",
+   "abgerufen": "2026-12-07T17:00:11.932Z",
    "status": 200,
    "titel": "🚨 +++ Letzter Einsatz +++ 🚨 🚒 Einsatz-Nr: 142/26 🗓️ Datum: 23.10.2026 📟 Stichwort: TH... 📟 Meldung: Ast auf Straße... - Merzenich - Heimat-Info",
    "meta": {
@@ -6133,7 +6133,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/c21ea3fb-4f5d-4225-b455-90541c6d492b",
    "endUrl": "https://www.heimat-info.de/beitraege/c21ea3fb-4f5d-4225-b455-90541c6d492b",
-   "abgerufen": "2026-12-06T22:28:39.906Z",
+   "abgerufen": "2026-12-07T17:00:13.686Z",
    "status": 200,
    "titel": "🚨 +++ Letzter Einsatz +++ 🚨 🚒 Einsatz-Nr: 141/26 🗓️ Datum: 19.10.2026 📟 Stichwort: OES... 📟 Meldung: Ölspur 📍Eins... - Merzenich - Heimat-Info",
    "meta": {
@@ -6174,7 +6174,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/bac4e458-d7a6-4657-970b-6d9e657203a4",
    "endUrl": "https://www.heimat-info.de/beitraege/bac4e458-d7a6-4657-970b-6d9e657203a4",
-   "abgerufen": "2026-12-06T22:28:41.496Z",
+   "abgerufen": "2026-12-07T17:00:15.276Z",
    "status": 200,
    "titel": "🚨 +++ Letzter Einsatz +++ 🚨 🚒 Einsatz-Nr: 140/26 🗓️ Datum: 16.10.2026 📟 Stichwort: PET... 📟 Meldung: Person hinter... - Merzenich - Heimat-Info",
    "meta": {
@@ -6215,7 +6215,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/5a01a472-71f5-47af-a1f1-a4393c4e1869",
    "endUrl": "https://www.heimat-info.de/beitraege/5a01a472-71f5-47af-a1f1-a4393c4e1869",
-   "abgerufen": "2026-12-06T22:28:43.106Z",
+   "abgerufen": "2026-12-07T17:00:16.876Z",
    "status": 200,
    "titel": "Weihnachtskonzert am 2. Advent - Merzenich - Heimat-Info",
    "meta": {
@@ -6243,7 +6243,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/abaec4ff-23e4-43ac-a981-36e3a50de551",
    "endUrl": "https://www.heimat-info.de/beitraege/abaec4ff-23e4-43ac-a981-36e3a50de551",
-   "abgerufen": "2026-12-06T22:28:44.714Z",
+   "abgerufen": "2026-12-07T17:00:18.435Z",
    "status": 200,
    "titel": "Modelleisenbahn im Wasserturm Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -6275,7 +6275,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/db17e206-13c6-4e8a-b7bc-a754a86bb114",
    "endUrl": "https://www.heimat-info.de/beitraege/db17e206-13c6-4e8a-b7bc-a754a86bb114",
-   "abgerufen": "2026-12-06T22:28:46.261Z",
+   "abgerufen": "2026-12-07T17:00:20.471Z",
    "status": 200,
    "titel": "Adventmarkt im Heimatmuseum - Merzenich - Heimat-Info",
    "meta": {
@@ -6307,7 +6307,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/2a82286e-cec6-4507-a4b5-f522de57e497",
    "endUrl": "https://www.heimat-info.de/beitraege/2a82286e-cec6-4507-a4b5-f522de57e497",
-   "abgerufen": "2026-12-06T22:28:47.801Z",
+   "abgerufen": "2026-12-07T17:00:22.091Z",
    "status": 200,
    "titel": "Zeitreise beim Ortsfest - Merzenich - Heimat-Info",
    "meta": {
@@ -6339,7 +6339,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/a503152b-7a71-429c-bef8-f55546f3ba76",
    "endUrl": "https://www.heimat-info.de/beitraege/a503152b-7a71-429c-bef8-f55546f3ba76",
-   "abgerufen": "2026-12-06T22:28:49.429Z",
+   "abgerufen": "2026-12-07T17:00:23.988Z",
    "status": 200,
    "titel": "Tag des offenen Denkmals - Merzenich - Heimat-Info",
    "meta": {
@@ -6371,7 +6371,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/128c1a05-b80f-4a59-8ef5-4cdd50e2a174",
    "endUrl": "https://www.heimat-info.de/beitraege/128c1a05-b80f-4a59-8ef5-4cdd50e2a174",
-   "abgerufen": "2026-12-06T22:28:51.006Z",
+   "abgerufen": "2026-12-07T17:00:25.532Z",
    "status": 200,
    "titel": "Köln-Kaffee im Heimatmuseum - Merzenich - Heimat-Info",
    "meta": {
@@ -6403,7 +6403,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/a8ec2d70-4e8d-4316-a547-54faef0309f0",
    "endUrl": "https://www.heimat-info.de/beitraege/a8ec2d70-4e8d-4316-a547-54faef0309f0",
-   "abgerufen": "2026-12-06T22:28:52.594Z",
+   "abgerufen": "2026-12-07T17:00:27.341Z",
    "status": 200,
    "titel": "Kölnkaffee im Heimatmuseum - Merzenich - Heimat-Info",
    "meta": {
@@ -6435,7 +6435,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/ab8f328a-f5b3-4246-a387-be328dbee7b2",
    "endUrl": "https://www.heimat-info.de/beitraege/ab8f328a-f5b3-4246-a387-be328dbee7b2",
-   "abgerufen": "2026-12-06T22:28:54.152Z",
+   "abgerufen": "2026-12-07T17:00:29.028Z",
    "status": 200,
    "titel": "Jazz-Dämmerschoppen 🎷 - Merzenich - Heimat-Info",
    "meta": {
@@ -6467,7 +6467,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/4c961fa1-8f92-43ca-99bd-f37c4c0cb1c5",
    "endUrl": "https://www.heimat-info.de/beitraege/4c961fa1-8f92-43ca-99bd-f37c4c0cb1c5",
-   "abgerufen": "2026-12-06T22:28:55.760Z",
+   "abgerufen": "2026-12-07T17:00:31.184Z",
    "status": 200,
    "titel": "Großalarm für die Feuerwehr - Merzenich - Heimat-Info",
    "meta": {
@@ -6495,7 +6495,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/320a3096-83f8-4b42-a7c8-a736b4d65fa4",
    "endUrl": "https://www.heimat-info.de/beitraege/320a3096-83f8-4b42-a7c8-a736b4d65fa4",
-   "abgerufen": "2026-12-06T22:28:57.335Z",
+   "abgerufen": "2026-12-07T17:00:32.810Z",
    "status": 200,
    "titel": "Container an der Maarhalle - Merzenich - Heimat-Info",
    "meta": {
@@ -6523,7 +6523,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/fd687ced-7b19-46cd-a45b-68b5aeed282c",
    "endUrl": "https://www.heimat-info.de/beitraege/fd687ced-7b19-46cd-a45b-68b5aeed282c",
-   "abgerufen": "2026-12-06T22:28:58.880Z",
+   "abgerufen": "2026-12-07T17:00:34.439Z",
    "status": 200,
    "titel": "Garagentrödel in Girbelsrath - Merzenich - Heimat-Info",
    "meta": {
@@ -6551,7 +6551,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/d2b318ca-79f0-499b-bdbd-ab886e6d1afe",
    "endUrl": "https://www.heimat-info.de/beitraege/d2b318ca-79f0-499b-bdbd-ab886e6d1afe",
-   "abgerufen": "2026-12-06T22:29:00.483Z",
+   "abgerufen": "2026-12-07T17:00:36.011Z",
    "status": 200,
    "titel": "Bürgerenergie - Merzenich - Heimat-Info",
    "meta": {
@@ -6579,7 +6579,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/9ef3eb0d-7adc-4839-a51a-8d2473fd3ba3",
    "endUrl": "https://www.heimat-info.de/beitraege/9ef3eb0d-7adc-4839-a51a-8d2473fd3ba3",
-   "abgerufen": "2026-12-06T22:29:02.057Z",
+   "abgerufen": "2026-12-07T17:00:37.576Z",
    "status": 200,
    "titel": "Infoabend Bürgerenergie - Merzenich - Heimat-Info",
    "meta": {
@@ -6607,7 +6607,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/84c69383-f0ed-43db-8bd2-fb673c50e08d",
    "endUrl": "https://www.heimat-info.de/beitraege/84c69383-f0ed-43db-8bd2-fb673c50e08d",
-   "abgerufen": "2026-12-06T22:29:03.620Z",
+   "abgerufen": "2026-12-07T17:00:39.291Z",
    "status": 200,
    "titel": "Karnevalistischer Seniorennachmittag im Bürgerhaus - Merzenich - Heimat-Info",
    "meta": {
@@ -6635,7 +6635,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/e8a4a0d6-02dd-461f-83f9-afec4342942c",
    "endUrl": "https://www.heimat-info.de/beitraege/e8a4a0d6-02dd-461f-83f9-afec4342942c",
-   "abgerufen": "2026-12-06T22:29:05.180Z",
+   "abgerufen": "2026-12-07T17:00:40.891Z",
    "status": 200,
    "titel": "Garagentödel in Girbelsrath - Merzenich - Heimat-Info",
    "meta": {
@@ -6663,7 +6663,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/e50f154c-d857-413d-9dda-7b12a9b6e5ae",
    "endUrl": "https://www.heimat-info.de/beitraege/e50f154c-d857-413d-9dda-7b12a9b6e5ae",
-   "abgerufen": "2026-12-06T22:29:06.763Z",
+   "abgerufen": "2026-12-07T17:00:42.492Z",
    "status": 200,
    "titel": "Infoabend Bürgerenergie - Merzenich - Heimat-Info",
    "meta": {
@@ -6691,7 +6691,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/0fe41da9-7ac4-4a1c-8e54-ac44a6694fd3",
    "endUrl": "https://www.heimat-info.de/beitraege/0fe41da9-7ac4-4a1c-8e54-ac44a6694fd3",
-   "abgerufen": "2026-12-06T22:29:08.326Z",
+   "abgerufen": "2026-12-07T17:00:44.036Z",
    "status": 200,
    "titel": "St. Martin in Girbelsrath - Merzenich - Heimat-Info",
    "meta": {
@@ -6719,7 +6719,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/75056bea-225b-4585-9134-11670f657eba",
    "endUrl": "https://www.heimat-info.de/beitraege/75056bea-225b-4585-9134-11670f657eba",
-   "abgerufen": "2026-12-06T22:29:09.952Z",
+   "abgerufen": "2026-12-07T17:00:45.747Z",
    "status": 200,
    "titel": "Erste Hilfe - Kurs am 14.11. - noch wenige Plötze frei - Merzenich - Heimat-Info",
    "meta": {
@@ -6751,7 +6751,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/4239aa15-d060-4df3-b72c-7f2f823eede0",
    "endUrl": "https://www.heimat-info.de/beitraege/4239aa15-d060-4df3-b72c-7f2f823eede0",
-   "abgerufen": "2026-12-06T22:29:11.545Z",
+   "abgerufen": "2026-12-07T17:00:47.322Z",
    "status": 200,
    "titel": "Garagentrödel in Golzheim am 13.09.2026 - Merzenich - Heimat-Info",
    "meta": {
@@ -6795,7 +6795,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/46e59ace-e4be-41b8-afb1-19a4e05a7894",
    "endUrl": "https://www.heimat-info.de/beitraege/46e59ace-e4be-41b8-afb1-19a4e05a7894",
-   "abgerufen": "2026-12-06T22:29:13.128Z",
+   "abgerufen": "2026-12-07T17:00:48.982Z",
    "status": 200,
    "titel": "Inklusionslauf am 11.09.2026 - Merzenich - Heimat-Info",
    "meta": {
@@ -6831,7 +6831,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/a7393702-a7ca-407e-a07d-2b4d2695d33a",
    "endUrl": "https://www.heimat-info.de/beitraege/a7393702-a7ca-407e-a07d-2b4d2695d33a",
-   "abgerufen": "2026-12-06T22:29:14.716Z",
+   "abgerufen": "2026-12-07T17:00:50.707Z",
    "status": 200,
    "titel": "Frohes neues Jahr 2026 - Merzenich - Heimat-Info",
    "meta": {
@@ -6863,7 +6863,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/65d0fc2a-b328-4377-9793-88b30c9c41a5",
    "endUrl": "https://www.heimat-info.de/beitraege/65d0fc2a-b328-4377-9793-88b30c9c41a5",
-   "abgerufen": "2026-12-06T22:29:16.281Z",
+   "abgerufen": "2026-12-07T17:00:52.230Z",
    "status": 200,
    "titel": "Guten Rutsch ins Jahr 2026 - Merzenich - Heimat-Info",
    "meta": {
@@ -6895,7 +6895,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/b64f5cc8-3eb5-4480-8df3-91d1b6d3049d",
    "endUrl": "https://www.heimat-info.de/beitraege/b64f5cc8-3eb5-4480-8df3-91d1b6d3049d",
-   "abgerufen": "2026-12-06T22:29:17.883Z",
+   "abgerufen": "2026-12-07T17:00:53.866Z",
    "status": 200,
    "titel": "Frohe Weihnachten - Merzenich - Heimat-Info",
    "meta": {
@@ -6927,7 +6927,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/c2ac1b13-95ff-440e-8d3d-289dbfd435e0",
    "endUrl": "https://www.heimat-info.de/beitraege/c2ac1b13-95ff-440e-8d3d-289dbfd435e0",
-   "abgerufen": "2026-12-06T22:29:19.442Z",
+   "abgerufen": "2026-12-07T17:00:55.449Z",
    "status": 200,
    "titel": "Karnevalsveranstaltungen in Merzenich 2026 - Merzenich - Heimat-Info",
    "meta": {
@@ -6959,7 +6959,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/15479d58-2bf3-4c03-b1c9-2b7c502c1796",
    "endUrl": "https://www.heimat-info.de/beitraege/15479d58-2bf3-4c03-b1c9-2b7c502c1796",
-   "abgerufen": "2026-12-06T22:29:20.999Z",
+   "abgerufen": "2026-12-07T17:00:57.037Z",
    "status": 200,
    "titel": "Anmeldung zum Rosenmontagszug der KG Jonge vom Berg am 16.02.2026 - Merzenich - Heimat-Info",
    "meta": {
@@ -6991,7 +6991,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/034d18c0-0d7c-4972-82b9-720720fb62d2",
    "endUrl": "https://www.heimat-info.de/beitraege/034d18c0-0d7c-4972-82b9-720720fb62d2",
-   "abgerufen": "2026-12-06T22:29:22.555Z",
+   "abgerufen": "2026-12-07T17:00:58.624Z",
    "status": 200,
    "titel": "Adventsfenster der KG Jonge vom Berg am 06.12.2025 - Merzenich - Heimat-Info",
    "meta": {
@@ -7023,7 +7023,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/0b8667dd-505f-4b58-af3a-ecd1d388fc5d",
    "endUrl": "https://www.heimat-info.de/beitraege/0b8667dd-505f-4b58-af3a-ecd1d388fc5d",
-   "abgerufen": "2026-12-06T22:29:24.151Z",
+   "abgerufen": "2026-12-07T17:01:00.428Z",
    "status": 200,
    "titel": "Willkommen - Merzenich - Heimat-Info",
    "meta": {
@@ -7055,7 +7055,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/5259a2bd-05f3-4924-8dea-b87f39288d6e",
    "endUrl": "https://www.heimat-info.de/beitraege/5259a2bd-05f3-4924-8dea-b87f39288d6e",
-   "abgerufen": "2026-12-06T22:29:25.729Z",
+   "abgerufen": "2026-12-07T17:01:02.532Z",
    "status": 200,
    "titel": "KG Jubiläums-Sitzung - Merzenich - Heimat-Info",
    "meta": {
@@ -7087,7 +7087,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/143a3be1-8fe8-4f5e-83db-31b685116d64",
    "endUrl": "https://www.heimat-info.de/beitraege/143a3be1-8fe8-4f5e-83db-31b685116d64",
-   "abgerufen": "2026-12-06T22:29:27.357Z",
+   "abgerufen": "2026-12-07T17:01:04.106Z",
    "status": 200,
    "titel": "RABAUE WEIHNACHTS-SHOW - Merzenich - Heimat-Info",
    "meta": {
@@ -7119,7 +7119,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/bfd3d677-774b-45cf-be97-64ad099b9aee",
    "endUrl": "https://www.heimat-info.de/beitraege/bfd3d677-774b-45cf-be97-64ad099b9aee",
-   "abgerufen": "2026-12-06T22:29:28.939Z",
+   "abgerufen": "2026-12-07T17:01:05.910Z",
    "status": 200,
    "titel": "Digitale Schießanlage - Merzenich - Heimat-Info",
    "meta": {
@@ -7151,7 +7151,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/33bf28c7-c12d-449a-8921-003b781be5fe",
    "endUrl": "https://www.heimat-info.de/beitraege/33bf28c7-c12d-449a-8921-003b781be5fe",
-   "abgerufen": "2026-12-06T22:29:30.588Z",
+   "abgerufen": "2026-12-07T17:01:07.611Z",
    "status": 200,
    "titel": "Dorfmeisterschaft 2025 - Merzenich - Heimat-Info",
    "meta": {
@@ -7183,7 +7183,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/a8056d05-e2ed-4b9f-ba47-523a65e6ac67",
    "endUrl": "https://www.heimat-info.de/beitraege/a8056d05-e2ed-4b9f-ba47-523a65e6ac67",
-   "abgerufen": "2026-12-06T22:29:32.174Z",
+   "abgerufen": "2026-12-07T17:01:09.535Z",
    "status": 200,
    "titel": "LESEMENTOR Düren stellt sich dem Landrat vom Kreis Düren vor - Merzenich - Heimat-Info",
    "meta": {
@@ -7219,7 +7219,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/dc875ebc-57cb-49b1-a0fd-d6a49e3b18b3",
    "endUrl": "https://www.heimat-info.de/beitraege/dc875ebc-57cb-49b1-a0fd-d6a49e3b18b3",
-   "abgerufen": "2026-12-06T22:29:33.780Z",
+   "abgerufen": "2026-12-07T17:01:11.436Z",
    "status": 200,
    "titel": "Ehrenamtsfest 2026: Würdigung für zwei starke Säulen unserer Tennisabteilung - Merzenich - Heimat-Info",
    "meta": {
@@ -7251,7 +7251,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/826d31e1-326b-4cb4-9565-be25acd9ca19",
    "endUrl": "https://www.heimat-info.de/beitraege/826d31e1-326b-4cb4-9565-be25acd9ca19",
-   "abgerufen": "2026-12-06T22:29:35.333Z",
+   "abgerufen": "2026-12-07T17:01:13.036Z",
    "status": 200,
    "titel": "AUFSTIEG! Unsere Damen 30 steigen auf! 🍾🎾 - Merzenich - Heimat-Info",
    "meta": {
@@ -7283,7 +7283,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/f89cd2e7-c990-403b-aa63-a4cfb7e80c09",
    "endUrl": "https://www.heimat-info.de/beitraege/f89cd2e7-c990-403b-aa63-a4cfb7e80c09",
-   "abgerufen": "2026-12-06T22:29:36.894Z",
+   "abgerufen": "2026-12-07T17:01:14.651Z",
    "status": 200,
    "titel": "Die Tennisabteilung trauert um ihr Gründungsmitglied Paul Böhr 🕯️ - Merzenich - Heimat-Info",
    "meta": {
@@ -7315,7 +7315,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/f15d492f-cad0-4de0-b40d-308a5b096486",
    "endUrl": "https://www.heimat-info.de/beitraege/f15d492f-cad0-4de0-b40d-308a5b096486",
-   "abgerufen": "2026-12-06T22:29:38.438Z",
+   "abgerufen": "2026-12-07T17:01:16.265Z",
    "status": 200,
    "titel": "Mit dem Fahrrad zum Tag der offenen Tür des PFSV Düren - Merzenich - Heimat-Info",
    "meta": {
@@ -7347,7 +7347,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/422ade17-9a64-4ca8-a0b8-f4785c02f33b",
    "endUrl": "https://www.heimat-info.de/beitraege/422ade17-9a64-4ca8-a0b8-f4785c02f33b",
-   "abgerufen": "2026-12-06T22:29:39.993Z",
+   "abgerufen": "2026-12-07T17:01:18.001Z",
    "status": 200,
    "titel": "Merzenicher Tennismädels zu Besuch auf der Dürener Annakirmes 🎡🎾 - Merzenich - Heimat-Info",
    "meta": {
@@ -7379,7 +7379,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/01b6dfa1-33ae-4aa8-a1fb-2eedf303e9da",
    "endUrl": "https://www.heimat-info.de/beitraege/01b6dfa1-33ae-4aa8-a1fb-2eedf303e9da",
-   "abgerufen": "2026-12-06T22:29:41.578Z",
+   "abgerufen": "2026-12-07T17:01:19.652Z",
    "status": 200,
    "titel": "Tennisabteilung zu Gast beim Lebendkicker-Turnier der Jugendsportwoche des SC Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -7411,7 +7411,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/d27534d7-1d5e-4ad3-b0d7-16e1e40b019c",
    "endUrl": "https://www.heimat-info.de/beitraege/d27534d7-1d5e-4ad3-b0d7-16e1e40b019c",
-   "abgerufen": "2026-12-06T22:29:43.248Z",
+   "abgerufen": "2026-12-07T17:01:21.299Z",
    "status": 200,
    "titel": "Vom Nachwuchs bis zu den Erwachsenen – gemeinsam im neuen Vereinslook - Merzenich - Heimat-Info",
    "meta": {
@@ -7443,7 +7443,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/51f2a29f-f045-4b7f-9e24-ac4593068bc7",
    "endUrl": "https://www.heimat-info.de/beitraege/51f2a29f-f045-4b7f-9e24-ac4593068bc7",
-   "abgerufen": "2026-12-06T22:29:44.803Z",
+   "abgerufen": "2026-12-07T17:01:23.002Z",
    "status": 200,
    "titel": "Offener Spieltag beim SC Merzenich – Tennis einfach ausprobieren! 🎾 - Merzenich - Heimat-Info",
    "meta": {
@@ -7475,7 +7475,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/3023fef8-dedf-47e6-bfb7-bd35964713d2",
    "endUrl": "https://www.heimat-info.de/beitraege/3023fef8-dedf-47e6-bfb7-bd35964713d2",
-   "abgerufen": "2026-12-06T22:29:46.363Z",
+   "abgerufen": "2026-12-07T17:01:24.628Z",
    "status": 200,
    "titel": "Schnuppertag auf der Tennisanlage des SC Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -7507,7 +7507,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/f7f70c4a-d601-4143-b99f-37349449d4be",
    "endUrl": "https://www.heimat-info.de/beitraege/f7f70c4a-d601-4143-b99f-37349449d4be",
-   "abgerufen": "2026-12-06T22:29:47.962Z",
+   "abgerufen": "2026-12-07T17:01:26.436Z",
    "status": 200,
    "titel": "🍷 Der SCM lädt zum Glühwein-Pokalabend! - Merzenich - Heimat-Info",
    "meta": {
@@ -7539,7 +7539,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/6881efae-38af-4360-85d7-f908b2b602a4",
    "endUrl": "https://www.heimat-info.de/beitraege/6881efae-38af-4360-85d7-f908b2b602a4",
-   "abgerufen": "2026-12-06T22:29:49.538Z",
+   "abgerufen": "2026-12-07T17:01:28.060Z",
    "status": 200,
    "titel": "Glühweinabend in Morschenich am 13.12.2025 - Merzenich - Heimat-Info",
    "meta": {
@@ -7571,7 +7571,7 @@
   {
    "url": "https://www.heimat-info.de/beitraege/fc982a38-5177-4b87-9ee7-4579a4cf3cb8",
    "endUrl": "https://www.heimat-info.de/beitraege/fc982a38-5177-4b87-9ee7-4579a4cf3cb8",
-   "abgerufen": "2026-12-06T22:29:51.099Z",
+   "abgerufen": "2026-12-07T17:01:29.634Z",
    "status": 200,
    "titel": "Digitale Schießanlage - Merzenich - Heimat-Info",
    "meta": {
@@ -7604,7 +7604,7 @@
  "kalender": {
   "url": "https://www.heimat-info.de/gemeinden/merzenich/veranstaltungen",
   "endUrl": "https://www.heimat-info.de/gemeinden/merzenich/veranstaltungen",
-  "abgerufen": "2026-12-06T22:29:52.784Z",
+  "abgerufen": "2026-12-07T17:01:31.962Z",
   "status": 200,
   "titel": "Veranstaltungen - Merzenich - Heimat-Info",
   "meta": {
@@ -7614,35 +7614,11 @@
    "og:image:width": "1024",
    "og:image:height": "1024"
   },
-  "text": "Zurück\nVeranstaltungen\n2026 KW 49 1 Veranstaltung\nSo. 06 Dezember 2026\nSt. Lambertus Schützenbruderschaft Morschenich e.V.\nVereine\nWeihnachtsfeier\nSonntag, 06. Dezember 2026, 15:30 Uhr\nBWZ\nzum Kalender hinzufügen\nmehr anzeigen\n2026 KW 50 5 Veranstaltungen\nMi. 09 Dezember 2026\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nMännergruppe / Skatrunde für Senioren\nMittwoch, 09. Dezember 2026, 09:00 bis 11:00 Uhr\nEv. Gemeindehaus, Severin-Böhr-Str. 15\nzum Kalender hinzufügen\nmehr anzeigen\nMi. 09 Dezember 2026\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nFrühstücks- und Spieletreff für Senior:innen\nMittwoch, 09. Dezember 2026, 09:00 bis 11:00 Uhr\nEv. Gemeindehaus Sverin-Böhr-Str. 15\nzum Kalender hinzufügen\nmehr anzeigen\nMi. 09 Dezember 2026\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nSenior:innenadventsfeier\nMittwoch, 09. Dezember 2026, 15:00 bis 17:30 Uhr\nEv. Gemeindehaus, Severin-Böhr-Str. 15\nzum Kalender hinzufügen\nmehr anzeigen\nDo. 10 Dezember 2026\nGruppe Regenbogen\nVereine\nLebendiger Adventskalender in der Gemeinde Merzenich\nDonnerstag, 10. Dezember 2026, 18:00 Uhr\nZehntstr. 2, Merzenich\nzum Kalender hinzufügen\nmehr anzeigen\nSo. 13 Dezember 2026\nPfadfinder Merzenich (DPSG St. Laurentius)\nJugend\nAussendungsfeier Friedenslicht\nSonntag, 13. Dezember 2026, 18:00 Uhr\nAlte Kirche / Pfarrkirche St. Laurentius\nzum Kalender hinzufügen\nmehr anzeigen\n2026 KW 51 2 Veranstaltungen\nMi. 16 Dezember 2026\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nMännergruppe / Skatrunde für Senioren\nMittwoch, 16. Dezember 2026, 09:00 bis 11:00 Uhr\nEv. Gemeindehaus, Severin-Böhr-Str. 15\nzum Kalender hinzufügen\nmehr anzeigen\nMi. 16 Dezember 2026\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nFrühstücks- und Spieletreff für Senior:innen\nMittwoch, 16. Dezember 2026, 09:00 bis 11:00 Uhr\nEv. Gemeindehaus Sverin-Böhr-Str. 15\nzum Kalender hinzufügen\nmehr anzeigen\n2026 KW 52 2 Veranstaltungen\nMi. 23 Dezember 2026\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nMännergruppe / Skatrunde für Senioren\nMittwoch, 23. Dezember 2026, 09:00 bis 11:00 Uhr\nEv. Gemeindehaus, Severin-Böhr-Str. 15\nzum Kalender hinzufügen\nmehr anzeigen\nMi. 23 Dezember 2026\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nFrühstücks- und Spieletreff für Senior:innen\nMittwoch, 23. Dezember 2026, 09:00 bis 11:00 Uhr\nEv. Gemeindehaus Sverin-Böhr-Str. 15\nzum Kalender hinzufügen\nmehr anzeigen\nKlicken Sie auf ein Profil, um mehr zu erfahren\nDie Rathaus-Infos\nGemeinde Merzenich\nDie Rathaus-Infos\nGewerbe\nArnold Pütz& Sohn Recycling GmbH\nGewerbe\nAutohaus Klosterhalfen GmbH\nGewerbe\nAutohaus Klosterhalfen GmbH\nGewerbe\nBlumen Hüffelmann\nGewerbe\nBlumen Hüffelmann\nGewerbe\nFußpflegeservice Esther Hülsen\nGewerbe\nIdeen Manufacture UG\nGewerbe\nImmospekto GmbH&Co.KG\nGewerbe\nMauerwerkhaus GmbH&Co.KG\nGewerbe\nMerzenicher Brauhaus\nGewerbe\nProvinzial Dominik Mroz\nGewerbe\nROSCH Industrie- & Gebäudetechnik GmbH\nGewerbe\nUrologie Merzenich\nGewerbe\nWürttembergische Versicherung, Christopher Schoenen\nGewerbe\nJugend\nPfadfinder Merzenich (DPSG St. Laurentius)\nJugend\nKirchen\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nSt. Lambertus Kapelle Morschenich\nKirchen\nÖffentliches\nAmprion GmbH\nÖffentliches\nHeimat-Info für Merzenich\nÖffentliches\nLAG Rheinisches Revier an Inde und Rur e.V. (Gemeinde Merzenich)\nÖffentliches\nVeranstaltungen Merzenich\nÖffentliches\nVolkshochschule Rur-Eifel – Zweigstelle Merzenich\nÖffentliches\nWarnmeldungen Kreis Düren - Merzenich\nÖffentliches\nZweckverband Entsorgungsregion West (ZEW) f. Merzenich\nÖffentliches\nSchule/Kita\nKGS Am Weinberg Merzenich\nSchule/Kita\nKindertagesstätte Windmühle\nSchule/Kita\nSenioren\nFreie Alten- und Krankenpflege e.V. Tagespflege Merzenich\nSenioren\nVereine\n1.FC Köln Fanclub Merzenich 1967\nVereine\nBillardsportclub Merzenich 1970 e.V.\nVereine\nDorfgemeinschaft Morschenich\nVereine\nFC Golzheim 1928 e.V\nVereine\nFC Rhenania Girbelsrath 1931 e.V.\nVereine\nFreiwillige Feuerwehr Merzenich\nVereine\nFreunde der Musik Merzenich\nVereine\nGeschichts- und Heimatverein Merzenich e.V.\nVereine\nGirbelsrath 2.0 Die Dorfwerkstatt\nVereine\nGruppe Regenbogen\nVereine\nGut Schuss Merzenich\nVereine\nIG Golzheim Aktiv\nVereine\nInklusives Soziales Miteinander Merzenich e.V. (ISM)\nVereine\nKG Jonge vom Berg 1975 e.V.\nVereine\nKG Mir hahle Poohl Golzheim 1905 e.V.\nVereine\nKK Klub Waldesgrün Morschenich 1973 e.V.\nVereine\nLandFrauenverband e.V. – Kreisverband Düren-Jülich (Merzenich)\nVereine\nLESEMENTOR Düren e. V. (Merzenich)\nVereine\nSC Merzenich Tennisabteilung\nVereine\nSC1919Merzenich e.V.\nVereine\nSCM Badminton Merzenich\nVereine\nSt. Lambertus Schützenbruderschaft Morschenich e.V.\nVereine\nTreckerfreunde Merzenich\nVereine\nTV Merzenich 1882 e.V\nVereine\nTV1910e.V.Girbelsrath\nVereine\nUL-Aero-Club Morschenich e.V.\nVereine\nVereinigung der Freunde und Förderer der Johann-Kasper-Kratz Grundschule Merzenich- Golzheim e.V.\nVereine",
+  "text": "Zurück\nVeranstaltungen\n2026 KW 50 5 Veranstaltungen\nMi. 09 Dezember 2026\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nFrühstücks- und Spieletreff für Senior:innen\nMittwoch, 09. Dezember 2026, 09:00 bis 11:00 Uhr\nEv. Gemeindehaus Sverin-Böhr-Str. 15\nzum Kalender hinzufügen\nmehr anzeigen\nMi. 09 Dezember 2026\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nMännergruppe / Skatrunde für Senioren\nMittwoch, 09. Dezember 2026, 09:00 bis 11:00 Uhr\nEv. Gemeindehaus, Severin-Böhr-Str. 15\nzum Kalender hinzufügen\nmehr anzeigen\nMi. 09 Dezember 2026\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nSenior:innenadventsfeier\nMittwoch, 09. Dezember 2026, 15:00 bis 17:30 Uhr\nEv. Gemeindehaus, Severin-Böhr-Str. 15\nzum Kalender hinzufügen\nmehr anzeigen\nDo. 10 Dezember 2026\nGruppe Regenbogen\nVereine\nLebendiger Adventskalender in der Gemeinde Merzenich\nDonnerstag, 10. Dezember 2026, 18:00 Uhr\nZehntstr. 2, Merzenich\nzum Kalender hinzufügen\nmehr anzeigen\nSo. 13 Dezember 2026\nPfadfinder Merzenich (DPSG St. Laurentius)\nJugend\nAussendungsfeier Friedenslicht\nSonntag, 13. Dezember 2026, 18:00 Uhr\nAlte Kirche / Pfarrkirche St. Laurentius\nzum Kalender hinzufügen\nmehr anzeigen\n2026 KW 51 2 Veranstaltungen\nMi. 16 Dezember 2026\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nFrühstücks- und Spieletreff für Senior:innen\nMittwoch, 16. Dezember 2026, 09:00 bis 11:00 Uhr\nEv. Gemeindehaus Sverin-Böhr-Str. 15\nzum Kalender hinzufügen\nmehr anzeigen\nMi. 16 Dezember 2026\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nMännergruppe / Skatrunde für Senioren\nMittwoch, 16. Dezember 2026, 09:00 bis 11:00 Uhr\nEv. Gemeindehaus, Severin-Böhr-Str. 15\nzum Kalender hinzufügen\nmehr anzeigen\n2026 KW 52 2 Veranstaltungen\nMi. 23 Dezember 2026\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nMännergruppe / Skatrunde für Senioren\nMittwoch, 23. Dezember 2026, 09:00 bis 11:00 Uhr\nEv. Gemeindehaus, Severin-Böhr-Str. 15\nzum Kalender hinzufügen\nmehr anzeigen\nMi. 23 Dezember 2026\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nFrühstücks- und Spieletreff für Senior:innen\nMittwoch, 23. Dezember 2026, 09:00 bis 11:00 Uhr\nEv. Gemeindehaus Sverin-Böhr-Str. 15\nzum Kalender hinzufügen\nmehr anzeigen\n2027 KW 1 1 Veranstaltung\nMi. 06 Januar 2027\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nFrühstücks- und Spieletreff für Senior:innen\nMittwoch, 06. Januar 2027, 09:00 bis 11:00 Uhr\nEv. Gemeindehaus Severin-Böhr-Str. 15\nzum Kalender hinzufügen\nmehr anzeigen\nKlicken Sie auf ein Profil, um mehr zu erfahren\nDie Rathaus-Infos\nGemeinde Merzenich\nDie Rathaus-Infos\nGewerbe\nArnold Pütz& Sohn Recycling GmbH\nGewerbe\nAutohaus Klosterhalfen GmbH\nGewerbe\nAutohaus Klosterhalfen GmbH\nGewerbe\nBlumen Hüffelmann\nGewerbe\nBlumen Hüffelmann\nGewerbe\nFußpflegeservice Esther Hülsen\nGewerbe\nIdeen Manufacture UG\nGewerbe\nImmospekto GmbH&Co.KG\nGewerbe\nMauerwerkhaus GmbH&Co.KG\nGewerbe\nMerzenicher Brauhaus\nGewerbe\nProvinzial Dominik Mroz\nGewerbe\nROSCH Industrie- & Gebäudetechnik GmbH\nGewerbe\nUrologie Merzenich\nGewerbe\nWürttembergische Versicherung, Christopher Schoenen\nGewerbe\nJugend\nPfadfinder Merzenich (DPSG St. Laurentius)\nJugend\nKirchen\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nSt. Lambertus Kapelle Morschenich\nKirchen\nÖffentliches\nAmprion GmbH\nÖffentliches\nHeimat-Info für Merzenich\nÖffentliches\nLAG Rheinisches Revier an Inde und Rur e.V. (Gemeinde Merzenich)\nÖffentliches\nVeranstaltungen Merzenich\nÖffentliches\nVolkshochschule Rur-Eifel – Zweigstelle Merzenich\nÖffentliches\nWarnmeldungen Kreis Düren - Merzenich\nÖffentliches\nZweckverband Entsorgungsregion West (ZEW) f. Merzenich\nÖffentliches\nSchule/Kita\nKGS Am Weinberg Merzenich\nSchule/Kita\nKindertagesstätte Windmühle\nSchule/Kita\nSenioren\nFreie Alten- und Krankenpflege e.V. Tagespflege Merzenich\nSenioren\nVereine\n1.FC Köln Fanclub Merzenich 1967\nVereine\nBillardsportclub Merzenich 1970 e.V.\nVereine\nDorfgemeinschaft Morschenich\nVereine\nFC Golzheim 1928 e.V\nVereine\nFC Rhenania Girbelsrath 1931 e.V.\nVereine\nFreiwillige Feuerwehr Merzenich\nVereine\nFreunde der Musik Merzenich\nVereine\nGeschichts- und Heimatverein Merzenich e.V.\nVereine\nGirbelsrath 2.0 Die Dorfwerkstatt\nVereine\nGruppe Regenbogen\nVereine\nGut Schuss Merzenich\nVereine\nIG Golzheim Aktiv\nVereine\nInklusives Soziales Miteinander Merzenich e.V. (ISM)\nVereine\nKG Jonge vom Berg 1975 e.V.\nVereine\nKG Mir hahle Poohl Golzheim 1905 e.V.\nVereine\nKK Klub Waldesgrün Morschenich 1973 e.V.\nVereine\nLandFrauenverband e.V. – Kreisverband Düren-Jülich (Merzenich)\nVereine\nLESEMENTOR Düren e. V. (Merzenich)\nVereine\nSC Merzenich Tennisabteilung\nVereine\nSC1919Merzenich e.V.\nVereine\nSCM Badminton Merzenich\nVereine\nSt. Lambertus Schützenbruderschaft Morschenich e.V.\nVereine\nTreckerfreunde Merzenich\nVereine\nTV Merzenich 1882 e.V\nVereine\nTV1910e.V.Girbelsrath\nVereine\nUL-Aero-Club Morschenich e.V.\nVereine\nVereinigung der Freunde und Förderer der Johann-Kasper-Kratz Grundschule Merzenich- Golzheim e.V.\nVereine",
   "links": [
    {
     "text": "Zurück",
     "href": "https://www.heimat-info.de/gemeinden/merzenich"
-   },
-   {
-    "text": "St. Lambertus Schützenbruderschaft Morschenich e.V. Vereine",
-    "href": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/st-lambertus-schuetzenbruderschaft-morschenich-e-v"
-   },
-   {
-    "text": "Weihnachtsfeier",
-    "href": "https://www.heimat-info.de/veranstaltungen/1e0ecb73-2d3e-4763-ab13-613cf1188cc2"
-   },
-   {
-    "text": "mehr anzeigen",
-    "href": "https://www.heimat-info.de/veranstaltungen/1e0ecb73-2d3e-4763-ab13-613cf1188cc2"
-   },
-   {
-    "text": "Evangelisches Gemeindezentrum Merzenich Kirchen",
-    "href": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/evangelische-gemeinde-1"
-   },
-   {
-    "text": "Männergruppe / Skatrunde für Senioren",
-    "href": "https://www.heimat-info.de/veranstaltungen/de9ceabc-49ef-4b18-9b1a-c142d59af3cc"
-   },
-   {
-    "text": "mehr anzeigen",
-    "href": "https://www.heimat-info.de/veranstaltungen/de9ceabc-49ef-4b18-9b1a-c142d59af3cc"
    },
    {
     "text": "Evangelisches Gemeindezentrum Merzenich Kirchen",
@@ -7655,6 +7631,18 @@
    {
     "text": "mehr anzeigen",
     "href": "https://www.heimat-info.de/veranstaltungen/c66dc70a-9721-497b-816d-3bab9eab2fcc"
+   },
+   {
+    "text": "Evangelisches Gemeindezentrum Merzenich Kirchen",
+    "href": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/evangelische-gemeinde-1"
+   },
+   {
+    "text": "Männergruppe / Skatrunde für Senioren",
+    "href": "https://www.heimat-info.de/veranstaltungen/de9ceabc-49ef-4b18-9b1a-c142d59af3cc"
+   },
+   {
+    "text": "mehr anzeigen",
+    "href": "https://www.heimat-info.de/veranstaltungen/de9ceabc-49ef-4b18-9b1a-c142d59af3cc"
    },
    {
     "text": "Evangelisches Gemeindezentrum Merzenich Kirchen",
@@ -7697,24 +7685,24 @@
     "href": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/evangelische-gemeinde-1"
    },
    {
-    "text": "Männergruppe / Skatrunde für Senioren",
-    "href": "https://www.heimat-info.de/veranstaltungen/64f218bc-fc04-44aa-b333-2284658cc951"
-   },
-   {
-    "text": "mehr anzeigen",
-    "href": "https://www.heimat-info.de/veranstaltungen/64f218bc-fc04-44aa-b333-2284658cc951"
-   },
-   {
-    "text": "Evangelisches Gemeindezentrum Merzenich Kirchen",
-    "href": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/evangelische-gemeinde-1"
-   },
-   {
     "text": "Frühstücks- und Spieletreff für Senior:innen",
     "href": "https://www.heimat-info.de/veranstaltungen/1e7ef287-4294-47cc-9365-72b1c4876a98"
    },
    {
     "text": "mehr anzeigen",
     "href": "https://www.heimat-info.de/veranstaltungen/1e7ef287-4294-47cc-9365-72b1c4876a98"
+   },
+   {
+    "text": "Evangelisches Gemeindezentrum Merzenich Kirchen",
+    "href": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/evangelische-gemeinde-1"
+   },
+   {
+    "text": "Männergruppe / Skatrunde für Senioren",
+    "href": "https://www.heimat-info.de/veranstaltungen/64f218bc-fc04-44aa-b333-2284658cc951"
+   },
+   {
+    "text": "mehr anzeigen",
+    "href": "https://www.heimat-info.de/veranstaltungen/64f218bc-fc04-44aa-b333-2284658cc951"
    },
    {
     "text": "Evangelisches Gemeindezentrum Merzenich Kirchen",
@@ -7739,6 +7727,18 @@
    {
     "text": "mehr anzeigen",
     "href": "https://www.heimat-info.de/veranstaltungen/f1c88624-628e-4a62-b0e7-67756d6cf9ec"
+   },
+   {
+    "text": "Evangelisches Gemeindezentrum Merzenich Kirchen",
+    "href": "https://www.heimat-info.de/gemeinden/merzenich/organisationen/evangelische-gemeinde-1"
+   },
+   {
+    "text": "Frühstücks- und Spieletreff für Senior:innen",
+    "href": "https://www.heimat-info.de/veranstaltungen/3c744348-3ca1-43a1-a0ea-91ce019d98ca"
+   },
+   {
+    "text": "mehr anzeigen",
+    "href": "https://www.heimat-info.de/veranstaltungen/3c744348-3ca1-43a1-a0ea-91ce019d98ca"
    },
    {
     "text": "Gemeinde Merzenich Die Rathaus-Infos",
@@ -7963,11 +7963,6 @@
   ],
   "bilder": [
    {
-    "src": "https://heimatinfo-service-imgproxy.azurewebsites.net/Mx2ivDXnR15isf6o2kqWmR1wHgUttNzoJvrXunWZjyw/rt:fill/w:0/h:0/g:no/el:1/f:webp/h:96/aHR0cHM6Ly9oZWltYXRpbmZvLmJsb2IuY29yZS53aW5kb3dzLm5ldC9wdWJsaWMvZDAwZDcxNWUtZTU3OS00MzhlLTlhZjItMThkNDA4ODE1YmQzLmpwZw",
-    "alt": "",
-    "title": ""
-   },
-   {
     "src": "https://heimatinfo-service-imgproxy.azurewebsites.net/1e2Nh1ImCr1fOcca3kImoj6m1XBUYPsF1PUJ11ckXFE/rt:fill/w:0/h:0/g:no/el:1/f:webp/h:96/aHR0cHM6Ly9oZWltYXRpbmZvLmJsb2IuY29yZS53aW5kb3dzLm5ldC9wdWJsaWMvZGRkYmRjN2QtOTZiMC00YjY2LWIxMGYtNzJjODE3NjZiYTExLmpwZw",
     "alt": "",
     "title": ""
@@ -7984,6 +7979,11 @@
    },
    {
     "src": "https://heimatinfo-service-imgproxy.azurewebsites.net/E76mwUtCUpiwtJ3QAL2Xq2M7Ovsx94xVOErUeXlcQsI/rt:fill/w:0/h:0/g:no/el:1/f:webp/h:96/aHR0cHM6Ly9oZWltYXRpbmZvLmJsb2IuY29yZS53aW5kb3dzLm5ldC9wdWJsaWMvN2VhZDQxYjktZTI3Mi00NDQ0LWIzMzctNWIzYTNmNGY4ZjYwLnBuZw",
+    "alt": "",
+    "title": ""
+   },
+   {
+    "src": "https://heimatinfo-service-imgproxy.azurewebsites.net/1e2Nh1ImCr1fOcca3kImoj6m1XBUYPsF1PUJ11ckXFE/rt:fill/w:0/h:0/g:no/el:1/f:webp/h:96/aHR0cHM6Ly9oZWltYXRpbmZvLmJsb2IuY29yZS53aW5kb3dzLm5ldC9wdWJsaWMvZGRkYmRjN2QtOTZiMC00YjY2LWIxMGYtNzJjODE3NjZiYTExLmpwZw",
     "alt": "",
     "title": ""
    },
@@ -8156,83 +8156,9 @@
  },
  "veranstaltungen": [
   {
-   "url": "https://www.heimat-info.de/veranstaltungen/1e0ecb73-2d3e-4763-ab13-613cf1188cc2",
-   "endUrl": "https://www.heimat-info.de/veranstaltungen/1e0ecb73-2d3e-4763-ab13-613cf1188cc2",
-   "abgerufen": "2026-12-06T22:29:54.411Z",
-   "status": 200,
-   "titel": "Weihnachtsfeier - Merzenich - Heimat-Info",
-   "meta": {
-    "description": "Heimat-Info",
-    "og:image": "https://www.heimat-info.de/images/og_share_social_image.png",
-    "og:image:type": "image/png",
-    "og:image:width": "1024",
-    "og:image:height": "1024"
-   },
-   "text": "Zurück\nWeihnachtsfeier\nSt. Lambertus Schützenbruderschaft Morschenich e.V.\n29.11.2026, 16:06\n06.12.2026 15:30\nBWZ\nSt. Lambertus Schützenbruderschaft Morschenich e.V.\nVereine\nWeitere Beiträge des Profils\nBilder (1)\nBeschreibung\nSt. Lambertus Schützenbruderschaft Morschenich 1458 e.V.\nKontakt\nMichael Dohmes\nmichael.dohmes@gmx.de\nAdresse\nAm Berghof 11, 52399 Morschenich\nWebseite\nwww.schuetzen-morschenich.de",
-   "links": [
-    {
-     "text": "Weitere Beiträge des Profils",
-     "href": "https://www.heimat-info.de/gemeinden/091cd4d7-c6db-4ee9-a2f0-85bf0e6f2621/organisationen/st-lambertus-schuetzenbruderschaft-morschenich-e-v/beitraege"
-    },
-    {
-     "text": "www.schuetzen-morschenich.de",
-     "href": "https://www.schuetzen-morschenich.de/"
-    }
-   ],
-   "bilder": [
-    {
-     "src": "https://heimatinfo.blob.core.windows.net/public/d00d715e-e579-438e-9af2-18d408815bd3.jpg",
-     "alt": "",
-     "title": ""
-    },
-    {
-     "src": "https://heimatinfo-service-imgproxy.azurewebsites.net/nOiwOaTZegGob2aKfqQ2qs0Ue0ynd9g91SM5eeircf0/rt:fill/w:0/h:0/g:no/el:1/f:webp/h:330/w:330/aHR0cHM6Ly9oZWltYXRpbmZvLmJsb2IuY29yZS53aW5kb3dzLm5ldC9wdWJsaWMvZDAwZDcxNWUtZTU3OS00MzhlLTlhZjItMThkNDA4ODE1YmQzLmpwZw",
-     "alt": "",
-     "title": ""
-    }
-   ]
-  },
-  {
-   "url": "https://www.heimat-info.de/veranstaltungen/de9ceabc-49ef-4b18-9b1a-c142d59af3cc",
-   "endUrl": "https://www.heimat-info.de/veranstaltungen/de9ceabc-49ef-4b18-9b1a-c142d59af3cc",
-   "abgerufen": "2026-12-06T22:29:56.063Z",
-   "status": 200,
-   "titel": "Männergruppe / Skatrunde für Senioren - Merzenich - Heimat-Info",
-   "meta": {
-    "description": "Heimat-Info",
-    "og:image": "https://www.heimat-info.de/images/og_share_social_image.png",
-    "og:image:type": "image/png",
-    "og:image:width": "1024",
-    "og:image:height": "1024"
-   },
-   "text": "Zurück\nMännergruppe / Skatrunde für Senioren\nEvangelisches Gemeindezentrum Merzenich\n02.12.2026, 10:11\n09.12.2026 09:00 - 09.12.2026 11:00\nEv. Gemeindehaus, Severin-Böhr-Str. 15\nMittwochs von 9 – 11 Uhr\nKontakt: Küsterin Inge Eismar\nWir freuen uns über weitere Mitspieler!\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nWeitere Beiträge des Profils\nBeschreibung\nEvangelische Gemeinde Düren Bezirk Merzenich\nKontakt\nDr. Erika Kim\nerika.kim@ekir.de\n0179 523 6631\nKüsterin Inge Eisma\ninge.eismar@ekir.de\n02421 377 13\nAdresse\nSeverin-Böhr-Str. 15, 52399 Merzenich\nWebseite\nhttps://evangelischegemeinde-dueren.ekir.de",
-   "links": [
-    {
-     "text": "Weitere Beiträge des Profils",
-     "href": "https://www.heimat-info.de/gemeinden/091cd4d7-c6db-4ee9-a2f0-85bf0e6f2621/organisationen/evangelische-gemeinde-1/beitraege"
-    },
-    {
-     "text": "https://evangelischegemeinde-dueren.ekir.de",
-     "href": "https://evangelischegemeinde-dueren.ekir.de/"
-    }
-   ],
-   "bilder": [
-    {
-     "src": "https://heimatinfo.blob.core.windows.net/public/dddbdc7d-96b0-4b66-b10f-72c81766ba11.jpg",
-     "alt": "",
-     "title": ""
-    },
-    {
-     "src": "https://heimatinfo-service-imgproxy.azurewebsites.net/JtOPC9eKxoTJCutVBbmH96OSOypTEt0JKc99H3vNXtE/rt:fill/w:0/h:0/g:no/el:1/f:webp/h:330/w:330/aHR0cHM6Ly9oZWltYXRpbmZvLmJsb2IuY29yZS53aW5kb3dzLm5ldC9wdWJsaWMvZGRkYmRjN2QtOTZiMC00YjY2LWIxMGYtNzJjODE3NjZiYTExLmpwZw",
-     "alt": "",
-     "title": ""
-    }
-   ]
-  },
-  {
    "url": "https://www.heimat-info.de/veranstaltungen/c66dc70a-9721-497b-816d-3bab9eab2fcc",
    "endUrl": "https://www.heimat-info.de/veranstaltungen/c66dc70a-9721-497b-816d-3bab9eab2fcc",
-   "abgerufen": "2026-12-06T22:29:57.634Z",
+   "abgerufen": "2026-12-07T17:01:33.923Z",
    "status": 200,
    "titel": "Frühstücks- und Spieletreff für Senior:innen - Merzenich - Heimat-Info",
    "meta": {
@@ -8267,9 +8193,46 @@
    ]
   },
   {
+   "url": "https://www.heimat-info.de/veranstaltungen/de9ceabc-49ef-4b18-9b1a-c142d59af3cc",
+   "endUrl": "https://www.heimat-info.de/veranstaltungen/de9ceabc-49ef-4b18-9b1a-c142d59af3cc",
+   "abgerufen": "2026-12-07T17:01:35.714Z",
+   "status": 200,
+   "titel": "Männergruppe / Skatrunde für Senioren - Merzenich - Heimat-Info",
+   "meta": {
+    "description": "Heimat-Info",
+    "og:image": "https://www.heimat-info.de/images/og_share_social_image.png",
+    "og:image:type": "image/png",
+    "og:image:width": "1024",
+    "og:image:height": "1024"
+   },
+   "text": "Zurück\nMännergruppe / Skatrunde für Senioren\nEvangelisches Gemeindezentrum Merzenich\n02.12.2026, 10:11\n09.12.2026 09:00 - 09.12.2026 11:00\nEv. Gemeindehaus, Severin-Böhr-Str. 15\nMittwochs von 9 – 11 Uhr\nKontakt: Küsterin Inge Eismar\nWir freuen uns über weitere Mitspieler!\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nWeitere Beiträge des Profils\nBeschreibung\nEvangelische Gemeinde Düren Bezirk Merzenich\nKontakt\nDr. Erika Kim\nerika.kim@ekir.de\n0179 523 6631\nKüsterin Inge Eisma\ninge.eismar@ekir.de\n02421 377 13\nAdresse\nSeverin-Böhr-Str. 15, 52399 Merzenich\nWebseite\nhttps://evangelischegemeinde-dueren.ekir.de",
+   "links": [
+    {
+     "text": "Weitere Beiträge des Profils",
+     "href": "https://www.heimat-info.de/gemeinden/091cd4d7-c6db-4ee9-a2f0-85bf0e6f2621/organisationen/evangelische-gemeinde-1/beitraege"
+    },
+    {
+     "text": "https://evangelischegemeinde-dueren.ekir.de",
+     "href": "https://evangelischegemeinde-dueren.ekir.de/"
+    }
+   ],
+   "bilder": [
+    {
+     "src": "https://heimatinfo.blob.core.windows.net/public/dddbdc7d-96b0-4b66-b10f-72c81766ba11.jpg",
+     "alt": "",
+     "title": ""
+    },
+    {
+     "src": "https://heimatinfo-service-imgproxy.azurewebsites.net/JtOPC9eKxoTJCutVBbmH96OSOypTEt0JKc99H3vNXtE/rt:fill/w:0/h:0/g:no/el:1/f:webp/h:330/w:330/aHR0cHM6Ly9oZWltYXRpbmZvLmJsb2IuY29yZS53aW5kb3dzLm5ldC9wdWJsaWMvZGRkYmRjN2QtOTZiMC00YjY2LWIxMGYtNzJjODE3NjZiYTExLmpwZw",
+     "alt": "",
+     "title": ""
+    }
+   ]
+  },
+  {
    "url": "https://www.heimat-info.de/veranstaltungen/65540fac-77fa-4a66-885c-b5dc02273332",
    "endUrl": "https://www.heimat-info.de/veranstaltungen/65540fac-77fa-4a66-885c-b5dc02273332",
-   "abgerufen": "2026-12-06T22:29:59.238Z",
+   "abgerufen": "2026-12-07T17:01:37.548Z",
    "status": 200,
    "titel": "Senior:innenadventsfeier - Merzenich - Heimat-Info",
    "meta": {
@@ -8306,7 +8269,7 @@
   {
    "url": "https://www.heimat-info.de/veranstaltungen/4977edfd-8a20-425e-ab0e-8ed7df247b01",
    "endUrl": "https://www.heimat-info.de/veranstaltungen/4977edfd-8a20-425e-ab0e-8ed7df247b01",
-   "abgerufen": "2026-12-06T22:30:00.827Z",
+   "abgerufen": "2026-12-07T17:01:39.545Z",
    "status": 200,
    "titel": "Lebendiger Adventskalender in der Gemeinde Merzenich - Merzenich - Heimat-Info",
    "meta": {
@@ -8338,7 +8301,7 @@
   {
    "url": "https://www.heimat-info.de/veranstaltungen/042c28a0-75d0-4b9a-a5a0-1a9f7b715def",
    "endUrl": "https://www.heimat-info.de/veranstaltungen/042c28a0-75d0-4b9a-a5a0-1a9f7b715def",
-   "abgerufen": "2026-12-06T22:30:02.497Z",
+   "abgerufen": "2026-12-07T17:01:41.321Z",
    "status": 200,
    "titel": "Aussendungsfeier Friedenslicht - Merzenich - Heimat-Info",
    "meta": {
@@ -8377,46 +8340,9 @@
    ]
   },
   {
-   "url": "https://www.heimat-info.de/veranstaltungen/64f218bc-fc04-44aa-b333-2284658cc951",
-   "endUrl": "https://www.heimat-info.de/veranstaltungen/64f218bc-fc04-44aa-b333-2284658cc951",
-   "abgerufen": "2026-12-06T22:30:04.080Z",
-   "status": 200,
-   "titel": "Männergruppe / Skatrunde für Senioren - Merzenich - Heimat-Info",
-   "meta": {
-    "description": "Heimat-Info",
-    "og:image": "https://www.heimat-info.de/images/og_share_social_image.png",
-    "og:image:type": "image/png",
-    "og:image:width": "1024",
-    "og:image:height": "1024"
-   },
-   "text": "Zurück\nMännergruppe / Skatrunde für Senioren\nEvangelisches Gemeindezentrum Merzenich\n05.11.2026, 12:34\n16.12.2026 09:00 - 16.12.2026 11:00\nEv. Gemeindehaus, Severin-Böhr-Str. 15\nMittwochs von 9 – 11 Uhr\nKontakt: Küsterin Inge Eismar\nWir freuen uns über weitere Mitspieler!\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nWeitere Beiträge des Profils\nBeschreibung\nEvangelische Gemeinde Düren Bezirk Merzenich\nKontakt\nDr. Erika Kim\nerika.kim@ekir.de\n0179 523 6631\nKüsterin Inge Eisma\ninge.eismar@ekir.de\n02421 377 13\nAdresse\nSeverin-Böhr-Str. 15, 52399 Merzenich\nWebseite\nhttps://evangelischegemeinde-dueren.ekir.de",
-   "links": [
-    {
-     "text": "Weitere Beiträge des Profils",
-     "href": "https://www.heimat-info.de/gemeinden/091cd4d7-c6db-4ee9-a2f0-85bf0e6f2621/organisationen/evangelische-gemeinde-1/beitraege"
-    },
-    {
-     "text": "https://evangelischegemeinde-dueren.ekir.de",
-     "href": "https://evangelischegemeinde-dueren.ekir.de/"
-    }
-   ],
-   "bilder": [
-    {
-     "src": "https://heimatinfo.blob.core.windows.net/public/dddbdc7d-96b0-4b66-b10f-72c81766ba11.jpg",
-     "alt": "",
-     "title": ""
-    },
-    {
-     "src": "https://heimatinfo-service-imgproxy.azurewebsites.net/JtOPC9eKxoTJCutVBbmH96OSOypTEt0JKc99H3vNXtE/rt:fill/w:0/h:0/g:no/el:1/f:webp/h:330/w:330/aHR0cHM6Ly9oZWltYXRpbmZvLmJsb2IuY29yZS53aW5kb3dzLm5ldC9wdWJsaWMvZGRkYmRjN2QtOTZiMC00YjY2LWIxMGYtNzJjODE3NjZiYTExLmpwZw",
-     "alt": "",
-     "title": ""
-    }
-   ]
-  },
-  {
    "url": "https://www.heimat-info.de/veranstaltungen/1e7ef287-4294-47cc-9365-72b1c4876a98",
    "endUrl": "https://www.heimat-info.de/veranstaltungen/1e7ef287-4294-47cc-9365-72b1c4876a98",
-   "abgerufen": "2026-12-06T22:30:05.635Z",
+   "abgerufen": "2026-12-07T17:01:42.904Z",
    "status": 200,
    "titel": "Frühstücks- und Spieletreff für Senior:innen - Merzenich - Heimat-Info",
    "meta": {
@@ -8451,9 +8377,46 @@
    ]
   },
   {
+   "url": "https://www.heimat-info.de/veranstaltungen/64f218bc-fc04-44aa-b333-2284658cc951",
+   "endUrl": "https://www.heimat-info.de/veranstaltungen/64f218bc-fc04-44aa-b333-2284658cc951",
+   "abgerufen": "2026-12-07T17:01:44.510Z",
+   "status": 200,
+   "titel": "Männergruppe / Skatrunde für Senioren - Merzenich - Heimat-Info",
+   "meta": {
+    "description": "Heimat-Info",
+    "og:image": "https://www.heimat-info.de/images/og_share_social_image.png",
+    "og:image:type": "image/png",
+    "og:image:width": "1024",
+    "og:image:height": "1024"
+   },
+   "text": "Zurück\nMännergruppe / Skatrunde für Senioren\nEvangelisches Gemeindezentrum Merzenich\n05.11.2026, 12:34\n16.12.2026 09:00 - 16.12.2026 11:00\nEv. Gemeindehaus, Severin-Böhr-Str. 15\nMittwochs von 9 – 11 Uhr\nKontakt: Küsterin Inge Eismar\nWir freuen uns über weitere Mitspieler!\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nWeitere Beiträge des Profils\nBeschreibung\nEvangelische Gemeinde Düren Bezirk Merzenich\nKontakt\nDr. Erika Kim\nerika.kim@ekir.de\n0179 523 6631\nKüsterin Inge Eisma\ninge.eismar@ekir.de\n02421 377 13\nAdresse\nSeverin-Böhr-Str. 15, 52399 Merzenich\nWebseite\nhttps://evangelischegemeinde-dueren.ekir.de",
+   "links": [
+    {
+     "text": "Weitere Beiträge des Profils",
+     "href": "https://www.heimat-info.de/gemeinden/091cd4d7-c6db-4ee9-a2f0-85bf0e6f2621/organisationen/evangelische-gemeinde-1/beitraege"
+    },
+    {
+     "text": "https://evangelischegemeinde-dueren.ekir.de",
+     "href": "https://evangelischegemeinde-dueren.ekir.de/"
+    }
+   ],
+   "bilder": [
+    {
+     "src": "https://heimatinfo.blob.core.windows.net/public/dddbdc7d-96b0-4b66-b10f-72c81766ba11.jpg",
+     "alt": "",
+     "title": ""
+    },
+    {
+     "src": "https://heimatinfo-service-imgproxy.azurewebsites.net/JtOPC9eKxoTJCutVBbmH96OSOypTEt0JKc99H3vNXtE/rt:fill/w:0/h:0/g:no/el:1/f:webp/h:330/w:330/aHR0cHM6Ly9oZWltYXRpbmZvLmJsb2IuY29yZS53aW5kb3dzLm5ldC9wdWJsaWMvZGRkYmRjN2QtOTZiMC00YjY2LWIxMGYtNzJjODE3NjZiYTExLmpwZw",
+     "alt": "",
+     "title": ""
+    }
+   ]
+  },
+  {
    "url": "https://www.heimat-info.de/veranstaltungen/054a4496-208b-4583-8edb-b22ca8c51843",
    "endUrl": "https://www.heimat-info.de/veranstaltungen/054a4496-208b-4583-8edb-b22ca8c51843",
-   "abgerufen": "2026-12-06T22:30:07.176Z",
+   "abgerufen": "2026-12-07T17:01:46.332Z",
    "status": 200,
    "titel": "Männergruppe / Skatrunde für Senioren - Merzenich - Heimat-Info",
    "meta": {
@@ -8490,7 +8453,7 @@
   {
    "url": "https://www.heimat-info.de/veranstaltungen/f1c88624-628e-4a62-b0e7-67756d6cf9ec",
    "endUrl": "https://www.heimat-info.de/veranstaltungen/f1c88624-628e-4a62-b0e7-67756d6cf9ec",
-   "abgerufen": "2026-12-06T22:30:08.728Z",
+   "abgerufen": "2026-12-07T17:01:47.911Z",
    "status": 200,
    "titel": "Frühstücks- und Spieletreff für Senior:innen - Merzenich - Heimat-Info",
    "meta": {
@@ -8501,6 +8464,43 @@
     "og:image:height": "1024"
    },
    "text": "Zurück\nFrühstücks- und Spieletreff für Senior:innen\nEvangelisches Gemeindezentrum Merzenich\n05.11.2026, 12:29\n23.12.2026 09:00 - 23.12.2026 11:00\nEv. Gemeindehaus Sverin-Böhr-Str. 15\nMittwochs von 9 - 11 Uhr\nKontakt: Küsterin Inge Eismar, Tel.: 37713\nGerne zum Frühstück anmelden!\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nWeitere Beiträge des Profils\nBeschreibung\nEvangelische Gemeinde Düren Bezirk Merzenich\nKontakt\nDr. Erika Kim\nerika.kim@ekir.de\n0179 523 6631\nKüsterin Inge Eisma\ninge.eismar@ekir.de\n02421 377 13\nAdresse\nSeverin-Böhr-Str. 15, 52399 Merzenich\nWebseite\nhttps://evangelischegemeinde-dueren.ekir.de",
+   "links": [
+    {
+     "text": "Weitere Beiträge des Profils",
+     "href": "https://www.heimat-info.de/gemeinden/091cd4d7-c6db-4ee9-a2f0-85bf0e6f2621/organisationen/evangelische-gemeinde-1/beitraege"
+    },
+    {
+     "text": "https://evangelischegemeinde-dueren.ekir.de",
+     "href": "https://evangelischegemeinde-dueren.ekir.de/"
+    }
+   ],
+   "bilder": [
+    {
+     "src": "https://heimatinfo.blob.core.windows.net/public/dddbdc7d-96b0-4b66-b10f-72c81766ba11.jpg",
+     "alt": "",
+     "title": ""
+    },
+    {
+     "src": "https://heimatinfo-service-imgproxy.azurewebsites.net/JtOPC9eKxoTJCutVBbmH96OSOypTEt0JKc99H3vNXtE/rt:fill/w:0/h:0/g:no/el:1/f:webp/h:330/w:330/aHR0cHM6Ly9oZWltYXRpbmZvLmJsb2IuY29yZS53aW5kb3dzLm5ldC9wdWJsaWMvZGRkYmRjN2QtOTZiMC00YjY2LWIxMGYtNzJjODE3NjZiYTExLmpwZw",
+     "alt": "",
+     "title": ""
+    }
+   ]
+  },
+  {
+   "url": "https://www.heimat-info.de/veranstaltungen/3c744348-3ca1-43a1-a0ea-91ce019d98ca",
+   "endUrl": "https://www.heimat-info.de/veranstaltungen/3c744348-3ca1-43a1-a0ea-91ce019d98ca",
+   "abgerufen": "2026-12-07T17:01:49.748Z",
+   "status": 200,
+   "titel": "Frühstücks- und Spieletreff für Senior:innen - Merzenich - Heimat-Info",
+   "meta": {
+    "description": "Heimat-Info",
+    "og:image": "https://www.heimat-info.de/images/og_share_social_image.png",
+    "og:image:type": "image/png",
+    "og:image:width": "1024",
+    "og:image:height": "1024"
+   },
+   "text": "Zurück\nFrühstücks- und Spieletreff für Senior:innen\nEvangelisches Gemeindezentrum Merzenich\n05.11.2026, 12:28\n06.01.2027 09:00 - 06.01.2027 11:00\nEv. Gemeindehaus Severin-Böhr-Str. 15\nMittwochs von 9 - 11 Uhr\nKontakt: Küsterin Inge Eismar, Tel.: 37713\nGerne zum Frühstück anmelden!\nEvangelisches Gemeindezentrum Merzenich\nKirchen\nWeitere Beiträge des Profils\nBeschreibung\nEvangelische Gemeinde Düren Bezirk Merzenich\nKontakt\nDr. Erika Kim\nerika.kim@ekir.de\n0179 523 6631\nKüsterin Inge Eisma\ninge.eismar@ekir.de\n02421 377 13\nAdresse\nSeverin-Böhr-Str. 15, 52399 Merzenich\nWebseite\nhttps://evangelischegemeinde-dueren.ekir.de",
    "links": [
     {
      "text": "Weitere Beiträge des Profils",
