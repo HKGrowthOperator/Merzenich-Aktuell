@@ -1,22 +1,23 @@
 # Offene Themen aus dem Register
 
-Automatisch aus [register.json](register.json) erzeugt (deploy/register-pflege.mjs). Stand des Registers: dossiers/2026-11-28-mittags.md. Nicht von Hand bearbeiten; Status im Register pflegen, dann neu erzeugen.
+Automatisch aus [register.json](register.json) erzeugt (deploy/register-pflege.mjs). Stand des Registers: dossiers/2026-12-07-mittags.md. Nicht von Hand bearbeiten; Status im Register pflegen, dann neu erzeugen.
 
 ## Zahlen
 
 | Status | Themen |
 |---|---:|
 | archiv_refresh_noetig | 96 |
-| uebernommen | 79 |
+| uebernommen | 80 |
 | gesperrt | 41 |
+| recherche_gesperrt | 16 |
 | neu | 5 |
 | zur_abnahme | 5 |
 | in_bearbeitung | 2 |
-| recherche_gesperrt | 2 |
 | veraltet | 1 |
 | offen | 1 |
 | recherchiert | 1 |
 | recherchiert_terminhinweis | 1 |
+| korrektur_offen | 1 |
 
 ## Offen (12)
 
@@ -136,7 +137,7 @@ Textstatus: T1 belegter Entwurf (Endabnahme nötig), T1-B Bestandsentwurf ohne e
 
 ## Jüngste Läufe
 
-- 2026-11-28 mittags (ChatGPT): Keine zusätzliche Themenkarte. Neu dokumentierter Wortgottesdienst-Termin28.11.17:30 aus heutiger Einladung und älterem Pfarrbrief. DWD-Listeneinträge nach Warnablauf fehlen, keine explizite Entwarnung. Bahn/Ehrenamtsfest/HFA unverändert. Zwei bekannte Bestandskorrekturen offen.
-- 2026-11-28 morgens (ChatGPT): Neu:Ehrenamtsfest/Gemeinde-undTennisberichte (T1 begrenzter Textkern/B0), lokales Frostfenster (T2), veränderter Weichenmeldungsstand (T2). Neue Adventmarkt-Verbreitung ohne Terminänderung. Zwei bekannte Korrekturen weiterliveoffen.
-- 2026-11-27 mittags (ChatGPT): Neu verfügbare HFA-Ergebnisse: Übernachtungssteuer-Prüfungsverzicht, widersprüchliche Kita-Befristung und Sammelkarte weiterer Voten; alleT2. Keine zusätzlich neuen Termine/Korrekturen.
-- 2026-11-27 morgens (ChatGPT): Neu:Frost-NachtwarnungfürMerzenich;GlühweinabendmitOrtsabweichung;Orange-Day-Gemeinderückblick,alleT2. NeueKita-Windmühle-Einladung7.12.18UhralsT0-Terminhinweis. ErstmalskonkreterWochenvorschau-NachtragSchlichAusfall;bekannteMotorradcaptionoffen.
+- 2026-12-07 mittags (ChatGPT): Geänderter DWD-Warnstand: Morgenwarnung nicht aktuell fortschreiben. Vier neue regionale Polizeivolltexte ohne konkreten Gemeindeanlass. Keine neue Themenkarte und keine neuen/geänderten Termine; bekannte Korrekturen/Sperren und Quellenlücken offen.
+- 2026-12-07 morgens (ChatGPT): Neue Frostwarnung für Merzenich, T2-Karte. Erneuerter Friedenslicht-Beitrag/Plakat bestätigt Bestandstermin, kein neuer Beginn; Endzeit des Aktionsportals lokal unbestätigt. Bekannte Korrekturen und Prüfgrenzen offen.
+- 2026-12-06 mittags (ChatGPT): Geänderter DWD-Warnstand: Morgenwarnung nicht aktuell fortschreiben. Neuer Kapellenbeitrag bestätigt vorhandenen Taizé-Termin, keine Neuansetzung. Keine neue Themenkarte; bekannte Korrekturen/Sperren und Quellenlücken offen.
+- 2026-12-06 morgens (ChatGPT): Neue DWD-Warnlage für Merzenich/Kreis, eine T2-Karte mit räumlicher Differenzierung und Aktualitätsvorbehalt. Neuer regionaler Linnich-Polizeibericht und neu im Kreisindex gelesener älterer Nideggen-Beitrag ohne zusätzlichen Gemeindebezug. Keine neuen Termine, bekannte Sperren/Korrekturen offen.
