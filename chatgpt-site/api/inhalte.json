@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-28T10:30:00+01:00",
- "anzahl": 240,
+ "generated": "2026-12-07T18:15:00+01:00",
+ "anzahl": 241,
  "bestand": {
-  "gesamt": 240,
+  "gesamt": 241,
   "ressorts": {
    "nachrichten": 0,
    "blaulicht": 74,
-   "sport": 33,
+   "sport": 34,
    "rathaus": 46,
    "leben": 53,
    "wirtschaft": 9,
@@ -16,7 +16,7 @@
    "kultur": 0
   },
   "ortsteile": {
-   "merzenich": 168,
+   "merzenich": 169,
    "golzheim": 27,
    "girbelsrath": 23,
    "morschenich": 13,
@@ -25,7 +25,7 @@
   },
   "listen": {
    "/nachrichten/": {
-    "anzahl": 240,
+    "anzahl": 241,
     "liste": "gepflegt"
    },
    "/blaulicht/": {
@@ -33,7 +33,7 @@
     "liste": "gepflegt"
    },
    "/sport/": {
-    "anzahl": 33,
+    "anzahl": 34,
     "liste": "gepflegt"
    },
    "/rathaus/": {
@@ -65,7 +65,7 @@
     "liste": "keine Seite"
    },
    "/merzenich/": {
-    "anzahl": 168,
+    "anzahl": 169,
     "liste": "gepflegt"
    },
    "/golzheim/": {
@@ -101,6 +101,44 @@
  },
  "hinweis": "Kanonischer Inhaltsindex, erzeugt von deploy/inhaltsindex.mjs aus den Artikelseiten. Alle Listen, Feeds und die Startseite werden daraus gebaut.",
  "artikel": [
+  {
+   "id": "2026-12-07-narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06",
+   "url": "/sport/narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06/",
+   "titel": "Von Merzenich zum Titel: SCM-Spieler Narciso Lubaça gewinnt mit Two Stripes United die Icon League",
+   "teaser": "Narciso Lubaça vom SC 1919 Merzenich hat als Co-Trainer von Two Stripes United die fünfte Saison der Icon League gewonnen. Das Finale fiel am Sonntag in Oberhausen.",
+   "kicker": "Sport · Icon League",
+   "ressort": "sport",
+   "ressortLabel": "Sport",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-07T18:15:00+01:00",
+   "aktualisiert": "2026-12-07T18:15:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "sc-merzenich",
+     "label": "SC Merzenich"
+    },
+    {
+     "slug": "fussball",
+     "label": "Fußball"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/themen/themen-31-01fca591cb.jpg",
+    "srcset": "/assets/editorial-pools/themen/themen-31-01fca591cb-480.webp 480w, /assets/editorial-pools/themen/themen-31-01fca591cb-800.webp 800w, /assets/editorial-pools/themen/themen-31-01fca591cb-1200.webp 1200w, /assets/editorial-pools/themen/themen-31-01fca591cb.jpg 1200w",
+    "alt": "Narciso Lubaça mit dem Pokal der Icon League in der Kabine",
+    "width": 1200,
+    "height": 1323,
+    "fit": "",
+    "badge": "Foto des Vereins",
+    "credit": "SC Merzenich",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
   {
    "id": "2026-11-28-gluehweinabend-sc-merzenich-buergerhaus-nachbericht-2026-11-27",
    "url": "/leben/gluehweinabend-sc-merzenich-buergerhaus-nachbericht-2026-11-27/",
@@ -9903,15 +9941,20 @@
   }
  ],
  "aufmacher": {
-  "id": "2026-11-25-bau-turbo-merzenich-leitlinien-fassung-2-mehr-als-sechs-wohnungen-buergewald-ausgenommen",
-  "url": "/rathaus/bau-turbo-merzenich-leitlinien-fassung-2-mehr-als-sechs-wohnungen-buergewald-ausgenommen/",
-  "titel": "Bau-Turbo in Merzenich: Politik soll schon bei mehr als sechs Wohnungen entscheiden, Bürgewald bekommt eigene Regeln"
+  "id": "2026-08-17-feuerwehr-einsatzbilanz-sommer",
+  "url": "/blaulicht/feuerwehr-einsatzbilanz-sommer/",
+  "titel": "119 Einsätze bis Mitte August"
  },
  "nebenmeldungen": [
   {
    "id": "2026-11-28-buergermeister-gelhausen-eroeffnet-merzenich-aktuell-2026-11-27",
    "url": "/leben/buergermeister-gelhausen-eroeffnet-merzenich-aktuell-2026-11-27/",
    "titel": "Bürgermeister Gelhausen gibt den Startschuss für Merzenich Aktuell"
+  },
+  {
+   "id": "2026-11-25-bau-turbo-merzenich-leitlinien-fassung-2-mehr-als-sechs-wohnungen-buergewald-ausgenommen",
+   "url": "/rathaus/bau-turbo-merzenich-leitlinien-fassung-2-mehr-als-sechs-wohnungen-buergewald-ausgenommen/",
+   "titel": "Bau-Turbo in Merzenich: Politik soll schon bei mehr als sechs Wohnungen entscheiden, Bürgewald bekommt eigene Regeln"
   },
   {
    "id": "2026-11-24-gemeinderat-merzenich-3-dezember-2026-tagesordnung-hundesteuer-haushaltsentwurf-dorfauto",
@@ -9922,11 +9965,6 @@
    "id": "2026-11-21-einsatz-149-brandmeldealarm-merzenich",
    "url": "/blaulicht/einsatz-149-brandmeldealarm-merzenich/",
    "titel": "Feuerwehr Merzenich: Waffeln lösen Brandmeldealarm am Wasserturm aus (Einsatz 149/26)"
-  },
-  {
-   "id": "2026-11-21-merzenich-23-bis-29-november-2026-buergewald-ausschuss-tannenbaumschmuecken-adventmarkt",
-   "url": "/leben/merzenich-23-bis-29-november-2026-buergewald-ausschuss-tannenbaumschmuecken-adventmarkt/",
-   "titel": "Merzenich vom 23. bis 29. November: Bürgewald-Ausschuss, Tannenbaumschmücken und Adventmarkt"
   }
  ],
  "startseitenMotive": {
@@ -9962,7 +10000,6 @@
   "editorial-pools/themen/themen-15-30a6b323da": 2,
   "editorial-pools/themen/themen-20-72a84de410": 1,
   "editorial-pools/themen/themen-23-f5560260b4": 2,
-  "editorial-pools/themen/themen-24-960e0101ba": 1,
   "editorial-pools/themen/themen-25-7e1a7afdf3": 2,
   "editorial-pools/themen/themen-26-299418b5e9": 1,
   "editorial-pools/themen/themen-27-a5e20eb2ff": 1,
@@ -9979,14 +10016,15 @@
   "responsive/0f626136429ef9": 1,
   "responsive/37c79d0e603f3a": 1,
   "responsive/49833d3edfa958": 1,
-  "responsive/5191bb10b6a3de": 1
+  "responsive/5191bb10b6a3de": 1,
+  "responsive/84ed91de205162": 1
  },
  "buehnenMotive": [
   "editorial-pools/aktuell/aktuell-07-d923824479",
   "editorial-pools/aktuell/aktuell-31-57ea8000a6",
   "editorial-pools/aktuell/aktuell-32-24be9a0c1c",
   "editorial-pools/digitaldetail/digitaldetail-01-8758d856d5",
-  "editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43"
+  "responsive/84ed91de205162"
  ],
  "motivMax": 2
 }

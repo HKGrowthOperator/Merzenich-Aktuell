@@ -1,6 +1,11 @@
 # Merzenich Aktuell – Lieferung und Prüfstand
 
-27. November 2026 · Theme 21.30.11 · Core-Plugin 1.50.11 · live: siehe `/?ma_api=update-status`, Selbst-Update aktiv (Historie unten)
+27. November 2026 · Theme 21.30.11 · Core-Plugin 1.50.12 · live: siehe `/?ma_api=update-status`, Selbst-Update aktiv (Historie unten)
+
+## Neu am 07.12.2026: Plugin 1.50.12, Vereinsfoto zur Icon-League-Meldung
+
+- Neues Poolbild `web-themen-31-01fca591` (Foto des SC Merzenich aus dem Instagram-Beitrag vom 07.12.2026, Narciso Lubaça mit dem Pokal), Bildklasse `sport.icon-league-sc-merzenich`, nur für diesen Beitrag.
+- Veranstalterbilder tragen jetzt ein eigenes Etikett (`etikett`, sonst „Plakat des Veranstalters“); `wordpress-import.mjs` ordnet „Foto des Vereins“ dem Bildtyp `official` zu.
 
 ## Neu am 30.11.2026: Plugin 1.50.11, neue Rathausbilder der Gemeinde
 

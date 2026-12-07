@@ -7,10 +7,21 @@
 <language>de-DE</language>
 <copyright>© 2026 Merzenich Aktuell</copyright>
 <managingEditor>redaktion@merzenich-aktuell.de (Redaktion Merzenich Aktuell)</managingEditor>
-<lastBuildDate>Sat, 28 Nov 2026 09:30:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 17:15:00 GMT</lastBuildDate>
 <image><url>https://merzenichaktuell.hk-growthoperator.de/assets/img/avatar-1024.png</url><title>Merzenich Aktuell – Merzenich</title><link>https://merzenichaktuell.hk-growthoperator.de/merzenich/</link></image>
 <atom:link href="https://merzenichaktuell.hk-growthoperator.de/merzenich/feed.xml" rel="self" type="application/rss+xml"/>
 <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+<item>
+<title>Von Merzenich zum Titel: SCM-Spieler Narciso Lubaça gewinnt mit Two Stripes United die Icon League</title>
+<link>https://merzenichaktuell.hk-growthoperator.de/sport/narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06/</link>
+<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/sport/narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06/</guid>
+<pubDate>Mon, 07 Dec 2026 17:15:00 GMT</pubDate>
+<category>Sport</category>
+<category>Merzenich</category>
+<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
+<description>Narciso Lubaça vom SC 1919 Merzenich hat als Co-Trainer von Two Stripes United die fünfte Saison der Icon League gewonnen. Das Finale fiel am Sonntag in Oberhausen.</description>
+<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/themen/themen-31-01fca591cb.jpg" medium="image"><media:credit>SC Merzenich</media:credit><media:description>Narciso Lubaça mit dem Pokal der Icon League in der Kabine</media:description></media:content>
+</item>
 <item>
 <title>Glühweinabend des SC Merzenich: Der Ort stimmt sich vor dem Bürgerhaus auf den Advent ein</title>
 <link>https://merzenichaktuell.hk-growthoperator.de/leben/gluehweinabend-sc-merzenich-buergerhaus-nachbericht-2026-11-27/</link>
@@ -329,17 +340,6 @@
 <dc:creator>Redaktion Merzenich Aktuell</dc:creator>
 <description>Seit Samstagmorgen war die S19 wegen eines defekten Stellwerks zwischen Köln Messe/Deutz und Troisdorf umgeleitet und hielt nicht am Flughafen. Am Sonntagabend meldete das Verkehrsportal mobil.nrw die Reparatur; am Montagabend war dort keine Störung mehr verzeichnet.</description>
 <media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/themen/themen-24-960e0101ba.jpg" medium="image"><media:credit>Qualle / Wikimedia Commons · CC BY 2.5</media:credit><media:description>S-Bahn EMU Class 423 at Porz-Wahn</media:description></media:content>
-</item>
-<item>
-<title>Pluriversum der Gemeinde Merzenich zieht um: Abend am 17. November in der Gesamtschule Niederzier</title>
-<link>https://merzenichaktuell.hk-growthoperator.de/leben/pluriversum-merzenich-17-november-2026-gesamtschule-niederzier-neuer-ort/</link>
-<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/leben/pluriversum-merzenich-17-november-2026-gesamtschule-niederzier-neuer-ort/</guid>
-<pubDate>Sun, 08 Nov 2026 11:56:00 GMT</pubDate>
-<category>Leben</category>
-<category>Merzenich</category>
-<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
-<description>Die Gemeinde Merzenich hat Ort und Zeiten ihres zweiten „Pluriversum“ geändert. Statt an der Schulstraße in Merzenich treffen sich die Gäste in der Aula am Standort Niederzier, der Workshop am Tag danach beginnt eine Stunde später.</description>
-<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/kultur/kultur-01-8826d38c5d.jpg" medium="image"><media:credit>Foto: Bernd Schwabe in Hannover / Wikimedia Commons · CC BY-SA 3.0</media:credit><media:description>Impressionen vom und im Theater am Küchengarten (TAK) in Hannover, der Kabarettbühne im denkmalgeschützten Sockelgeschoss der 1927 unter Karl Elkart erbauten Städtischen Bäder in H</media:description></media:content>
 </item>
 </channel>
 </rss>

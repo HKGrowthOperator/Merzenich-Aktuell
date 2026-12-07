@@ -24332,6 +24332,34 @@
       "locality": "NRW",
       "geprueft": true,
       "checksum": "5aa0a2465df5b5c11a76222f257749f65f415fea1911e3ab07634577384f06f6"
+    },
+    {
+      "id": "web-themen-31-01fca591",
+      "pool": "themen",
+      "src": "/assets/editorial-pools/themen/themen-31-01fca591cb.jpg",
+      "alt": "Narciso Lubaça mit dem Pokal der Icon League in der Kabine",
+      "credit": "SC Merzenich",
+      "source": "SC 1919 Merzenich, Instagram-Beitrag vom 07.12.2026, übermittelt von Luis Kummer zur Veröffentlichung",
+      "sourceUrl": "https://www.instagram.com/scmerzenich/",
+      "sourceTitle": "Verein:SC 1919 Merzenich Icon League Champion 2026 Narciso Lubaca",
+      "license": "Veranstalterbild, zur Veröffentlichung überlassen",
+      "rightsCheckedAt": "2026-12-07",
+      "tags": [
+        "veranstalter",
+        "sc-merzenich",
+        "icon-league",
+        "sport"
+      ],
+      "width": 1200,
+      "height": 1323,
+      "format": "jpg",
+      "symbol": false,
+      "photo": true,
+      "veranstalter": true,
+      "etikett": "Foto des Vereins",
+      "locality": "Merzenich",
+      "geprueft": true,
+      "checksum": "01fca591cb51606d33e93772dd0bdddde7a865f6efb236d1e91f698614b60d58"
     }
   ]
 }

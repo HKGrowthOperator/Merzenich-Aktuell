@@ -7,10 +7,21 @@
 <language>de-DE</language>
 <copyright>© 2026 Merzenich Aktuell</copyright>
 <managingEditor>redaktion@merzenich-aktuell.de (Redaktion Merzenich Aktuell)</managingEditor>
-<lastBuildDate>Sat, 28 Nov 2026 09:30:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 17:15:00 GMT</lastBuildDate>
 <image><url>https://merzenichaktuell.hk-growthoperator.de/assets/img/avatar-1024.png</url><title>Merzenich Aktuell – Aktuell</title><link>https://merzenichaktuell.hk-growthoperator.de/nachrichten/</link></image>
 <atom:link href="https://merzenichaktuell.hk-growthoperator.de/nachrichten/feed.xml" rel="self" type="application/rss+xml"/>
 <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+<item>
+<title>Von Merzenich zum Titel: SCM-Spieler Narciso Lubaça gewinnt mit Two Stripes United die Icon League</title>
+<link>https://merzenichaktuell.hk-growthoperator.de/sport/narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06/</link>
+<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/sport/narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06/</guid>
+<pubDate>Mon, 07 Dec 2026 17:15:00 GMT</pubDate>
+<category>Sport</category>
+<category>Merzenich</category>
+<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
+<description>Narciso Lubaça vom SC 1919 Merzenich hat als Co-Trainer von Two Stripes United die fünfte Saison der Icon League gewonnen. Das Finale fiel am Sonntag in Oberhausen.</description>
+<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/themen/themen-31-01fca591cb.jpg" medium="image"><media:credit>SC Merzenich</media:credit><media:description>Narciso Lubaça mit dem Pokal der Icon League in der Kabine</media:description></media:content>
+</item>
 <item>
 <title>Glühweinabend des SC Merzenich: Der Ort stimmt sich vor dem Bürgerhaus auf den Advent ein</title>
 <link>https://merzenichaktuell.hk-growthoperator.de/leben/gluehweinabend-sc-merzenich-buergerhaus-nachbericht-2026-11-27/</link>
@@ -329,17 +340,6 @@
 <dc:creator>Redaktion Merzenich Aktuell</dc:creator>
 <description>Die Verwaltung legt dem Haupt- und Finanzausschuss am 19. November ihre Vorschläge für die Abgaben im kommenden Jahr vor. Eine Musterfamilie soll für Abwasser fast 72 Euro mehr zahlen, Hundehalter in drei Schritten bis 2029 mehr. Entscheiden wird der Gemeinderat am 3. Dezember.</description>
 <media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c.jpg" medium="image"><media:credit>Gemeinde Merzenich</media:credit><media:description>Rathaus Merzenich mit Fahnen und Vorplatz</media:description></media:content>
-</item>
-<item>
-<title>Bauausschuss in Merzenich am Donnerstag: Grundschule Golzheim, zwei Solarparks und der Bau-Turbo</title>
-<link>https://merzenichaktuell.hk-growthoperator.de/rathaus/bauausschuss-merzenich-12-november-2026-vorschau-grundschule-golzheim-solarparks-bau-turbo/</link>
-<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/rathaus/bauausschuss-merzenich-12-november-2026-vorschau-grundschule-golzheim-solarparks-bau-turbo/</guid>
-<pubDate>Tue, 10 Nov 2026 13:48:00 GMT</pubDate>
-<category>Rathaus &amp; Politik</category>
-<category>Merzenich</category>
-<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
-<description>Am 12. November berät der Bau-, Planungs- und Umweltausschuss öffentlich über einige der größten Vorhaben der Gemeinde. Ein Überblick über die Tagesordnung und was zu jedem Punkt bekannt ist.</description>
-<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/aktuell/aktuell-31-57ea8000a6.jpg" medium="image"><media:credit>Gemeinde Merzenich</media:credit><media:description>Eingang des Rathauses Merzenich mit Schriftzug und Bronzefigur</media:description></media:content>
 </item>
 </channel>
 </rss>

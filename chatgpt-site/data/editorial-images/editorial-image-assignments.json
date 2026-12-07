@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T12:25:07.079Z",
+  "updatedAt": "2026-12-07T17:17:10.243Z",
   "assignments": {
     "/vereine/feuerwehr-girbelsrath-10-jahre/": {
       "imageId": "web-feuerwehr-01-cacd4041",
@@ -1862,6 +1862,15 @@
       "assignedAt": "2026-11-30T12:25:07.079Z",
       "articleId": "2026-11-25-bau-turbo-merzenich-leitlinien-fassung-2-mehr-als-sechs-wohnungen-buergewald-ausgenommen",
       "articleDate": "2026-11-25T09:20:00+01:00"
+    },
+    "/sport/narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06/": {
+      "imageId": "web-themen-31-01fca591",
+      "pool": "themen",
+      "motiv": "icon-league-sc-merzenich",
+      "regel": "sport.icon-league-sc-merzenich",
+      "assignedAt": "2026-12-07T17:17:10.242Z",
+      "articleId": "2026-12-07-narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06",
+      "articleDate": "2026-12-07T18:15:00+01:00"
     }
   }
 }

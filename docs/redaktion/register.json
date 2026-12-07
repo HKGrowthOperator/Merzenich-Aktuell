@@ -15821,6 +15821,20 @@
           "implementation": "keine_Artikelumsetzung"
         }
       ]
+    },
+    {
+      "id": "MA-SPORT-ICON-LEAGUE-LUBACA-0612",
+      "priority": "P2",
+      "location_section": "Merzenich · Sport",
+      "change_type": "Neuer Artikel (Einsendung SC über Betreiber)",
+      "text_status": "T2",
+      "image_status": "B1",
+      "dossier": null,
+      "workflow_status": "uebernommen",
+      "article_path": "/sport/narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06/",
+      "article_id": null,
+      "implementation_commit": null,
+      "notes": "Instagram-Beitrag des SC 07.12. (Text als Bildschirmfoto), Finale 6:5 laut Sports Illustrated, Ort/Datum laut Sky. Bild: Foto des Vereins aus dem Post (themen-31). Anfrage Ordin über Luis Kummer."
     }
   ],
   "archive": {

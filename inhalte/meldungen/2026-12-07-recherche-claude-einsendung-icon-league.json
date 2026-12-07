@@ -1,0 +1,113 @@
+{
+ "hinweis": "Einsendung vom 07.12.2026 (Claude): Beitrag des SC 1919 Merzenich auf Instagram (07.12.2026) zum Titel von Narciso Lubaça mit Two Stripes United in der Icon League, von Luis Kummer weitergeleitet (Anfrage von Ordin). Finalergebnis und Austragungsort mit Sports Illustrated und Sky abgeglichen. Kein erfundenes Zitat.",
+ "redaktionsstandard": 2,
+ "meldungen": [
+  {
+   "slug": "narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06",
+   "ressort": "sport",
+   "ortsteil": "merzenich",
+   "kicker": "Sport · Icon League",
+   "titel": "Von Merzenich zum Titel: SCM-Spieler Narciso Lubaça gewinnt mit Two Stripes United die Icon League",
+   "dek": "Narciso Lubaça vom SC 1919 Merzenich hat als Co-Trainer von Two Stripes United die fünfte Saison der Icon League gewonnen. Das Finale fiel am Sonntag in Oberhausen.",
+   "datum": "2026-12-07T18:15:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Narciso Lubaça spielt für den SC 1919 Merzenich; der Merzenicher Verein hat seinen Titel öffentlich gewürdigt.",
+   "themen": [
+    [
+     "sc-merzenich",
+     "SC Merzenich"
+    ],
+    [
+     "fussball",
+     "Fußball"
+    ]
+   ],
+   "bildklasse": "sport.icon-league-sc-merzenich",
+   "absaetze": [
+    "Großer Erfolg für einen Spieler des SC 1919 Merzenich: Narciso Lubaça hat am Sonntag, 6. Dezember, mit dem Team Two Stripes United die fünfte Saison der Icon League gewonnen. Lubaça stand dabei als Co-Trainer an der Seitenlinie. Der SC Merzenich hat den Erfolg seines Spielers am Montag auf Instagram gefeiert.",
+    "Die Icon League ist eine Kleinfeld-Fußballliga, die von Toni Kroos und dem Streamer Elias Nerlich gegründet wurde. Gespielt wird fünf gegen fünf in der Halle, die Spiele laufen im Livestream. Die Saison begann im Oktober in der Messe Berlin; zum Abschluss trafen sich die besten sechs Mannschaften zum „Final 6“ in der Rudolf Weber-Arena in Oberhausen, wo sonst große Konzerte stattfinden. In K.-o.-Spielen ging es dort um den Titel.",
+    "Two Stripes United setzte sich im Endspiel mit 6:5 gegen DNA Athletics durch. Das Team gehört zu den Mannschaften der Liga, die von bekannten Fußballern betreut werden; bei Two Stripes United sind das Felix Kroos und Robert Andrich.",
+    "Der SC Merzenich spricht von einer herausragenden sportlichen Leistung auf großer Bühne. Verein und Mannschaft seien sehr stolz auf Narciso Lubaça und diesen besonderen Erfolg, schreibt der Club und gratuliert dem gesamten Team von Two Stripes United. Im Ligaalltag spielt die erste Mannschaft des SC Merzenich in der Kreisliga A; umso größer ist die Freude im Verein, wenn einer der eigenen Leute auf so einer Bühne einen Titel holt.",
+    "Fotos vom Finaltag hat der Verein auf seinem Instagram-Kanal veröffentlicht. Hinweise auf weitere Erfolge von Sportlerinnen und Sportlern aus Merzenich nimmt die Redaktion gern unter redaktion@merzenich-aktuell.de entgegen."
+   ],
+   "fakten": [
+    "Wann: Sonntag, 6. Dezember 2026, Final 6 der Icon League",
+    "Wo: Rudolf Weber-Arena, Oberhausen",
+    "Finale: Two Stripes United gegen DNA Athletics 6:5",
+    "Narciso Lubaça (SC 1919 Merzenich) war Co-Trainer von Two Stripes United"
+   ],
+   "pruefung": [
+    {
+     "aussage": "SC 1919 Merzenich auf Instagram (07.12.2026): Am Sonntag, 6. Dezember 2026, krönte sich SCM-Spieler Narciso Lubaça als Co-Trainer mit Two Stripes United zum Champion der Season 5 der Icon League; Final 6 in der Rudolf Weber-Arena in Oberhausen mit sechs Mannschaften in K.-o.-Spielen; Verein und Mannschaft stolz, Glückwunsch an das Team.",
+     "belege": [
+      "https://www.instagram.com/scmerzenich/"
+     ],
+     "stelle": "Beitrag „Von Merzenich zum Icon League Champion“, Text als Bildschirmfoto vom Betreiber übermittelt",
+     "selbstauskunft": "Angaben des SC 1919 Merzenich über seinen Spieler, von Luis Kummer am 07.12.2026 an die Redaktion übermittelt"
+    },
+    {
+     "aussage": "Icon League Season 5: Two Stripes United gegen DNA Athletics 6:5, Sieger Season 5 Two Stripes United; Saisonstart 18. Oktober 2026 in der Messe Berlin, Final-Event am 6. Dezember in Oberhausen.",
+     "belege": [
+      "https://www.sportsillustrated.de/fussball/icon-league-2026-spielplan-ergebnisse-und-livestream",
+      "https://sport.sky.de/fussball/artikel/icon-league-live-auf-sky-sport-spielplan-tabelle-ergebnisse/13526745/33895"
+     ],
+     "stelle": "Sports Illustrated, Ergebnisse Season 5; Sky Sport, Final 6 am 6. Dezember in Oberhausen ab 16:30 Uhr"
+    },
+    {
+     "aussage": "Icon League gegründet von Toni Kroos und Elias Nerlich, 5 gegen 5 in der Halle; Two Stripes United geführt von Felix Kroos und Robert Andrich.",
+     "belege": [
+      "https://www.redbull.com/de-de/was-ist-the-icon-league-guide",
+      "https://www.sportsillustrated.de/fussball/icon-league-alle-teams-regeln-formate-und-kapitaene"
+     ],
+     "stelle": "Überblicksartikel zur Liga und zu den Teams"
+    },
+    {
+     "aussage": "Erste Mannschaft des SC 1919 Merzenich spielt in der Kreisliga A.",
+     "belege": [
+      "https://www.fussball.de/mannschaft/sc-1919-merzenich-sc-merzenich-mittelrhein/-/saison/2627/team-id/011MIEKMN4000000VTVG0001VTR8C1K7",
+      "https://www.scmerzenich.de/"
+     ],
+     "stelle": "fussball.de, Mannschaftsseite Saison 2026/27"
+    }
+   ],
+   "quelle": {
+    "name": "SC 1919 Merzenich, Instagram-Beitrag „Von Merzenich zum Icon League Champion“ vom 07.12.2026",
+    "url": "https://www.instagram.com/scmerzenich/",
+    "stand": "2026-12-07"
+   },
+   "weitereQuellen": [
+    {
+     "name": "Sports Illustrated: Icon League 2026, Spielplan und Ergebnisse",
+     "url": "https://www.sportsillustrated.de/fussball/icon-league-2026-spielplan-ergebnisse-und-livestream",
+     "stand": "2026-12-07"
+    },
+    {
+     "name": "Sky Sport: Icon League live, Final 6",
+     "url": "https://sport.sky.de/fussball/artikel/icon-league-live-auf-sky-sport-spielplan-tabelle-ergebnisse/13526745/33895",
+     "stand": "2026-12-07"
+    },
+    {
+     "name": "Red Bull: Was ist die Icon League?",
+     "url": "https://www.redbull.com/de-de/was-ist-the-icon-league-guide",
+     "stand": "2026-12-07"
+    },
+    {
+     "name": "Sports Illustrated: Icon League, alle Teams, Regeln, Formate und Kapitäne",
+     "url": "https://www.sportsillustrated.de/fussball/icon-league-alle-teams-regeln-formate-und-kapitaene",
+     "stand": "2026-12-07"
+    },
+    {
+     "name": "fussball.de: SC 1919 Merzenich (Herren)",
+     "url": "https://www.fussball.de/mannschaft/sc-1919-merzenich-sc-merzenich-mittelrhein/-/saison/2627/team-id/011MIEKMN4000000VTVG0001VTR8C1K7",
+     "stand": "2026-12-07"
+    },
+    {
+     "name": "SC 1919 Merzenich, Vereinswebsite",
+     "url": "https://www.scmerzenich.de/",
+     "stand": "2026-12-07"
+    }
+   ]
+  }
+ ]
+}
