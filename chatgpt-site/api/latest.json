@@ -1,7 +1,16 @@
 {
-  "generated": "2026-12-07T18:15:00+01:00",
-  "stand": "2026-12-07T18:15:00+01:00",
+  "generated": "2026-12-08T17:43:00+01:00",
+  "stand": "2026-12-08T17:43:00+01:00",
   "items": [
+    {
+      "title": "Feuerwehr Merzenich: Person hinter Tür in Merzenich (Einsatz 150/26)",
+      "url": "https://merzenichaktuell.hk-growthoperator.de/blaulicht/einsatz-150-person-hinter-tuer-merzenich/",
+      "date": "2026-12-08T17:43:00+01:00",
+      "ressort": "blaulicht",
+      "ort": "merzenich",
+      "teaser": "Die Freiwillige Feuerwehr Merzenich ist am Montag, 7. Dezember 2026, nach Merzenich alarmiert worden. Die Meldung lautete „Person hinter Tür“.",
+      "image": "https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/feuerwehr/feuerwehr-01-cacd404127.jpg"
+    },
     {
       "title": "Von Merzenich zum Titel: SCM-Spieler Narciso Lubaça gewinnt mit Two Stripes United die Icon League",
       "url": "https://merzenichaktuell.hk-growthoperator.de/sport/narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06/",
@@ -172,15 +181,6 @@
       "ort": "merzenich",
       "teaser": "Die Verwaltung hält die Steuer für eine realistische Einnahmequelle, kommt bei einer ersten Recherche aber nur auf vier Beherbergungsbetriebe in der Gemeinde. Der Haupt- und Finanzausschuss soll am 19. November zwischen zwei Wegen wählen.",
       "image": "https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/aktuell/aktuell-31-57ea8000a6.jpg"
-    },
-    {
-      "title": "SC Merzenich verliert 0:1 in Frenz, Morschenich schlägt Tabellenführer Inden/Altdorf 4:3",
-      "url": "https://merzenichaktuell.hk-growthoperator.de/sport/fussball-merzenich-0-1-frenz-morschenich-4-3-inden-altdorf-golzheim-2-2-sw-dueren-2026-11-15/",
-      "date": "2026-11-16T09:23:00+01:00",
-      "ressort": "sport",
-      "ort": "merzenich",
-      "teaser": "Golzheim spielt 2:2 bei SW Düren und bleibt mit dem SC punktgleich, Girbelsrath verliert 0:3 in Langerwehe.",
-      "image": "https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/sport/sport-19-d26a753635.jpg"
     }
   ],
   "events": [

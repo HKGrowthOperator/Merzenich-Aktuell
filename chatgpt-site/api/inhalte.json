@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T18:15:00+01:00",
- "anzahl": 241,
+ "generated": "2026-12-08T17:43:00+01:00",
+ "anzahl": 242,
  "bestand": {
-  "gesamt": 241,
+  "gesamt": 242,
   "ressorts": {
    "nachrichten": 0,
-   "blaulicht": 74,
+   "blaulicht": 75,
    "sport": 34,
    "rathaus": 46,
    "leben": 53,
@@ -16,7 +16,7 @@
    "kultur": 0
   },
   "ortsteile": {
-   "merzenich": 169,
+   "merzenich": 170,
    "golzheim": 27,
    "girbelsrath": 23,
    "morschenich": 13,
@@ -25,11 +25,11 @@
   },
   "listen": {
    "/nachrichten/": {
-    "anzahl": 241,
+    "anzahl": 242,
     "liste": "gepflegt"
    },
    "/blaulicht/": {
-    "anzahl": 74,
+    "anzahl": 75,
     "liste": "gepflegt"
    },
    "/sport/": {
@@ -65,7 +65,7 @@
     "liste": "keine Seite"
    },
    "/merzenich/": {
-    "anzahl": 169,
+    "anzahl": 170,
     "liste": "gepflegt"
    },
    "/golzheim/": {
@@ -101,6 +101,44 @@
  },
  "hinweis": "Kanonischer Inhaltsindex, erzeugt von deploy/inhaltsindex.mjs aus den Artikelseiten. Alle Listen, Feeds und die Startseite werden daraus gebaut.",
  "artikel": [
+  {
+   "id": "2026-12-08-einsatz-150-person-hinter-tuer-merzenich",
+   "url": "/blaulicht/einsatz-150-person-hinter-tuer-merzenich/",
+   "titel": "Feuerwehr Merzenich: Person hinter Tür in Merzenich (Einsatz 150/26)",
+   "teaser": "Die Freiwillige Feuerwehr Merzenich ist am Montag, 7. Dezember 2026, nach Merzenich alarmiert worden. Die Meldung lautete „Person hinter Tür“.",
+   "kicker": "Feuerwehr · 150/26",
+   "ressort": "blaulicht",
+   "ressortLabel": "Blaulicht",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-08T17:43:00+01:00",
+   "aktualisiert": "2026-12-08T17:43:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "feuerwehr",
+     "label": "Feuerwehr"
+    },
+    {
+     "slug": "rettungsdienst",
+     "label": "Rettungsdienst"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/feuerwehr/feuerwehr-01-cacd404127.jpg",
+    "srcset": "/assets/editorial-pools/feuerwehr/feuerwehr-01-cacd404127-480.webp 480w, /assets/editorial-pools/feuerwehr/feuerwehr-01-cacd404127-800.webp 800w, /assets/editorial-pools/feuerwehr/feuerwehr-01-cacd404127-1200.webp 1200w, /assets/editorial-pools/feuerwehr/feuerwehr-01-cacd404127.jpg 1920w",
+    "alt": "Feuerwehrhaus mit Einsatzfahrzeugen",
+    "width": 1920,
+    "height": 1080,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Raimond Spekking / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
   {
    "id": "2026-12-07-narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06",
    "url": "/sport/narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06/",
@@ -9941,9 +9979,9 @@
   }
  ],
  "aufmacher": {
-  "id": "2026-08-17-feuerwehr-einsatzbilanz-sommer",
-  "url": "/blaulicht/feuerwehr-einsatzbilanz-sommer/",
-  "titel": "119 Einsätze bis Mitte August"
+  "id": "2026-12-08-einsatz-150-person-hinter-tuer-merzenich",
+  "url": "/blaulicht/einsatz-150-person-hinter-tuer-merzenich/",
+  "titel": "Feuerwehr Merzenich: Person hinter Tür in Merzenich (Einsatz 150/26)"
  },
  "nebenmeldungen": [
   {
@@ -9988,6 +10026,7 @@
   "editorial-pools/blaulicht/blaulicht-10-85fcb93e91": 1,
   "editorial-pools/blaulicht/blaulicht-13-f2236bb05e": 1,
   "editorial-pools/digitaldetail/digitaldetail-01-8758d856d5": 1,
+  "editorial-pools/feuerwehr/feuerwehr-01-cacd404127": 1,
   "editorial-pools/feuerwehr/feuerwehr-05-64a62b437a": 1,
   "editorial-pools/feuerwehr/feuerwehr-17-06a888ad36": 1,
   "editorial-pools/feuerwehr/feuerwehr-19-1b61ac5382": 1,
@@ -10016,15 +10055,14 @@
   "responsive/0f626136429ef9": 1,
   "responsive/37c79d0e603f3a": 1,
   "responsive/49833d3edfa958": 1,
-  "responsive/5191bb10b6a3de": 1,
-  "responsive/84ed91de205162": 1
+  "responsive/5191bb10b6a3de": 1
  },
  "buehnenMotive": [
   "editorial-pools/aktuell/aktuell-07-d923824479",
   "editorial-pools/aktuell/aktuell-31-57ea8000a6",
   "editorial-pools/aktuell/aktuell-32-24be9a0c1c",
   "editorial-pools/digitaldetail/digitaldetail-01-8758d856d5",
-  "responsive/84ed91de205162"
+  "editorial-pools/feuerwehr/feuerwehr-01-cacd404127"
  ],
  "motivMax": 2
 }

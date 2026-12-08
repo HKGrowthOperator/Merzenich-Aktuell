@@ -7,10 +7,21 @@
 <language>de-DE</language>
 <copyright>© 2026 Merzenich Aktuell</copyright>
 <managingEditor>redaktion@merzenich-aktuell.de (Redaktion Merzenich Aktuell)</managingEditor>
-<lastBuildDate>Mon, 07 Dec 2026 17:15:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 16:43:00 GMT</lastBuildDate>
 <image><url>https://merzenichaktuell.hk-growthoperator.de/assets/img/avatar-1024.png</url><title>Merzenich Aktuell – Merzenich</title><link>https://merzenichaktuell.hk-growthoperator.de/merzenich/</link></image>
 <atom:link href="https://merzenichaktuell.hk-growthoperator.de/merzenich/feed.xml" rel="self" type="application/rss+xml"/>
 <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+<item>
+<title>Feuerwehr Merzenich: Person hinter Tür in Merzenich (Einsatz 150/26)</title>
+<link>https://merzenichaktuell.hk-growthoperator.de/blaulicht/einsatz-150-person-hinter-tuer-merzenich/</link>
+<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/blaulicht/einsatz-150-person-hinter-tuer-merzenich/</guid>
+<pubDate>Tue, 08 Dec 2026 16:43:00 GMT</pubDate>
+<category>Blaulicht</category>
+<category>Merzenich</category>
+<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
+<description>Die Freiwillige Feuerwehr Merzenich ist am Montag, 7. Dezember 2026, nach Merzenich alarmiert worden. Die Meldung lautete „Person hinter Tür“.</description>
+<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/feuerwehr/feuerwehr-01-cacd404127.jpg" medium="image"><media:credit>Raimond Spekking / Wikimedia Commons · CC BY-SA 4.0</media:credit><media:description>Feuerwehrhaus mit Einsatzfahrzeugen</media:description></media:content>
+</item>
 <item>
 <title>Von Merzenich zum Titel: SCM-Spieler Narciso Lubaça gewinnt mit Two Stripes United die Icon League</title>
 <link>https://merzenichaktuell.hk-growthoperator.de/sport/narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06/</link>
@@ -329,17 +340,6 @@
 <dc:creator>Redaktion Merzenich Aktuell</dc:creator>
 <description>Der Aufsteiger aus Merzenich ist seit sechs Spielen ungeschlagen, Golzheim fällt nach dem Remis gegen Welldorf-Güsten auf Platz fünf zurück. Das Ortsderby in Girbelsrath fand nicht statt: Die Gastgeber traten nicht an.</description>
 <media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/sport/sport-19-d26a753635.jpg" medium="image"><media:credit>Dietmar Rabich / Wikimedia Commons · CC BY-SA 4.0</media:credit><media:description>Fußballplatz</media:description></media:content>
-</item>
-<item>
-<title>S19 aus Merzenich: Stellwerk in Köln repariert, Züge fahren wieder über den Flughafen</title>
-<link>https://merzenichaktuell.hk-growthoperator.de/leben/s19-merzenich-flughafen-koeln-bonn-stellwerk-stoerung-umleitung-november-2026/</link>
-<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/leben/s19-merzenich-flughafen-koeln-bonn-stellwerk-stoerung-umleitung-november-2026/</guid>
-<pubDate>Sun, 08 Nov 2026 13:47:00 GMT</pubDate>
-<category>Leben</category>
-<category>Merzenich</category>
-<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
-<description>Seit Samstagmorgen war die S19 wegen eines defekten Stellwerks zwischen Köln Messe/Deutz und Troisdorf umgeleitet und hielt nicht am Flughafen. Am Sonntagabend meldete das Verkehrsportal mobil.nrw die Reparatur; am Montagabend war dort keine Störung mehr verzeichnet.</description>
-<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/themen/themen-24-960e0101ba.jpg" medium="image"><media:credit>Qualle / Wikimedia Commons · CC BY 2.5</media:credit><media:description>S-Bahn EMU Class 423 at Porz-Wahn</media:description></media:content>
 </item>
 </channel>
 </rss>

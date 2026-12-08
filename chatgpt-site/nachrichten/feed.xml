@@ -7,10 +7,21 @@
 <language>de-DE</language>
 <copyright>© 2026 Merzenich Aktuell</copyright>
 <managingEditor>redaktion@merzenich-aktuell.de (Redaktion Merzenich Aktuell)</managingEditor>
-<lastBuildDate>Mon, 07 Dec 2026 17:15:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 16:43:00 GMT</lastBuildDate>
 <image><url>https://merzenichaktuell.hk-growthoperator.de/assets/img/avatar-1024.png</url><title>Merzenich Aktuell – Aktuell</title><link>https://merzenichaktuell.hk-growthoperator.de/nachrichten/</link></image>
 <atom:link href="https://merzenichaktuell.hk-growthoperator.de/nachrichten/feed.xml" rel="self" type="application/rss+xml"/>
 <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+<item>
+<title>Feuerwehr Merzenich: Person hinter Tür in Merzenich (Einsatz 150/26)</title>
+<link>https://merzenichaktuell.hk-growthoperator.de/blaulicht/einsatz-150-person-hinter-tuer-merzenich/</link>
+<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/blaulicht/einsatz-150-person-hinter-tuer-merzenich/</guid>
+<pubDate>Tue, 08 Dec 2026 16:43:00 GMT</pubDate>
+<category>Blaulicht</category>
+<category>Merzenich</category>
+<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
+<description>Die Freiwillige Feuerwehr Merzenich ist am Montag, 7. Dezember 2026, nach Merzenich alarmiert worden. Die Meldung lautete „Person hinter Tür“.</description>
+<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/feuerwehr/feuerwehr-01-cacd404127.jpg" medium="image"><media:credit>Raimond Spekking / Wikimedia Commons · CC BY-SA 4.0</media:credit><media:description>Feuerwehrhaus mit Einsatzfahrzeugen</media:description></media:content>
+</item>
 <item>
 <title>Von Merzenich zum Titel: SCM-Spieler Narciso Lubaça gewinnt mit Two Stripes United die Icon League</title>
 <link>https://merzenichaktuell.hk-growthoperator.de/sport/narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06/</link>
@@ -329,17 +340,6 @@
 <dc:creator>Redaktion Merzenich Aktuell</dc:creator>
 <description>Der überarbeitete Brandschutzbedarfsplan liegt dem Haupt- und Finanzausschuss am 19. November vor. Er legt fest, wie schnell die Feuerwehr in den Ortsteilen sein soll, zeigt Lücken bei den Mitgliedern und nennt Fahrzeuge und Gebäude, die bis 2031 anstehen. Die Verwaltung schätzt die zusätzlichen Kosten auf gut vier Millionen Euro.</description>
 <media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/feuerwehr/feuerwehr-19-1b61ac5382.jpg" medium="image"><media:credit>Dietmar Rabich / Wikimedia Commons · CC BY-SA 4.0</media:credit><media:description>Feuerwehrhaus mit Einsatzfahrzeugen</media:description></media:content>
-</item>
-<item>
-<title>Merzenich 2027: Abwasser teurer, Hundesteuer steigt, Grundsteuer B soll auf 1.077 Punkte</title>
-<link>https://merzenichaktuell.hk-growthoperator.de/rathaus/merzenich-abgaben-2027-abwassergebuehren-hundesteuer-grundsteuer-b-1077-vorschlag-verwaltung/</link>
-<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/rathaus/merzenich-abgaben-2027-abwassergebuehren-hundesteuer-grundsteuer-b-1077-vorschlag-verwaltung/</guid>
-<pubDate>Wed, 11 Nov 2026 08:21:00 GMT</pubDate>
-<category>Rathaus &amp; Politik</category>
-<category>Merzenich</category>
-<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
-<description>Die Verwaltung legt dem Haupt- und Finanzausschuss am 19. November ihre Vorschläge für die Abgaben im kommenden Jahr vor. Eine Musterfamilie soll für Abwasser fast 72 Euro mehr zahlen, Hundehalter in drei Schritten bis 2029 mehr. Entscheiden wird der Gemeinderat am 3. Dezember.</description>
-<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c.jpg" medium="image"><media:credit>Gemeinde Merzenich</media:credit><media:description>Rathaus Merzenich mit Fahnen und Vorplatz</media:description></media:content>
 </item>
 </channel>
 </rss>

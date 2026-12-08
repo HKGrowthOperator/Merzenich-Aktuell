@@ -1,6 +1,6 @@
 {
  "hinweis": "Erzeugt von deploy/umkreis.mjs aus inhalte/umkreis/. Nicht von Hand ändern.",
- "stand": "2026-12-07",
+ "stand": "2026-12-08",
  "tage": 30,
  "orte": [
   "Düren",
@@ -11,6 +11,22 @@
   "Kreis Düren"
  ],
  "eintraege": [
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Rucksack entrissen und geflüchtet - Die Polizei sucht Zeugen",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6405829",
+   "datum": "2026-12-08",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Zeugensuche nach Körperverletzung am Haus der Stadt",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6405830",
+   "datum": "2026-12-08",
+   "quelle": "Polizei Düren"
+  },
   {
    "ort": "Kreis Düren",
    "rubrik": "Blaulicht",

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07T17:17:10.243Z",
+  "updatedAt": "2026-12-08T16:44:55.927Z",
   "assignments": {
     "/vereine/feuerwehr-girbelsrath-10-jahre/": {
       "imageId": "web-feuerwehr-01-cacd4041",
@@ -1871,6 +1871,15 @@
       "assignedAt": "2026-12-07T17:17:10.242Z",
       "articleId": "2026-12-07-narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06",
       "articleDate": "2026-12-07T18:15:00+01:00"
+    },
+    "/blaulicht/einsatz-150-person-hinter-tuer-merzenich/": {
+      "imageId": "web-feuerwehr-01-cacd4041",
+      "pool": "feuerwehr",
+      "motiv": "feuerwehrhaus",
+      "regel": "blaulicht.rettung.tuer",
+      "assignedAt": "2026-12-08T16:44:55.927Z",
+      "articleId": "2026-12-08-einsatz-150-person-hinter-tuer-merzenich",
+      "articleDate": "2026-12-08T17:43:00+01:00"
     }
   }
 }

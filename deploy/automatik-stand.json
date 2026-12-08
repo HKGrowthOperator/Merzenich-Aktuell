@@ -40,6 +40,11 @@
       "slug": "einsatz-149-brandmeldealarm-merzenich",
       "datei": "inhalte/meldungen/2026-11-21-feuerwehr-automatik.json",
       "am": "2026-11-21"
+    },
+    "150/26": {
+      "slug": "einsatz-150-person-hinter-tuer-merzenich",
+      "datei": "inhalte/meldungen/2026-12-08-feuerwehr-automatik.json",
+      "am": "2026-12-08"
     }
   },
   "termine": {
@@ -482,6 +487,14 @@
     "https://www.presseportal.de/blaulicht/pm/8/6405114": {
       "datei": "inhalte/umkreis/2026-12-07-polizei-automatik.json",
       "am": "2026-12-07"
+    },
+    "https://www.presseportal.de/blaulicht/pm/8/6405830": {
+      "datei": "inhalte/umkreis/2026-12-08-polizei-automatik.json",
+      "am": "2026-12-08"
+    },
+    "https://www.presseportal.de/blaulicht/pm/8/6405829": {
+      "datei": "inhalte/umkreis/2026-12-08-polizei-automatik.json",
+      "am": "2026-12-08"
     }
   }
 }
