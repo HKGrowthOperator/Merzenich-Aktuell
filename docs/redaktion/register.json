@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-12-08-morgens.md",
+  "latest_dossier": "dossiers/2026-12-08-mittags.md",
   "source_check_window": {
-    "start": "2026-12-08T06:57:19+01:00",
-    "end": "2026-12-08T07:02:21+01:00",
+    "start": "2026-12-08T12:05:10+01:00",
+    "end": "2026-12-08T12:11:54+01:00",
     "timezone": "Europe/Berlin"
   },
   "note": "Bearbeitungsregister ab 25.10.2026; kein vollständiges Inventar bereits veröffentlichter Artikel. Nullwerte sind ungeprüft.",
@@ -11867,7 +11867,15 @@
           "integration": "nicht_erfolgt"
         },
         "implementation": "keine_Artikelumsetzung"
-      }
+      },
+      "research_verifications": [
+        {
+          "checked_at": "2026-12-08T12:11:54+01:00",
+          "dossier": "dossiers/2026-12-08-mittags.md",
+          "note": "Begrenzter Originalabgleich, historische Status/Umsetzung erhalten. Morgenwarnung im aktuellen Abruf nicht mehr enthalten; bekannte Korrekturen/Prüfgrenzen offen. Corhelper nur neuer Text zum Bestand, kein neuer Ehrungsfall; Schiedsamtquellen widersprüchlich.",
+          "implementation": "keine_Artikelumsetzung"
+        }
+      ]
     },
     {
       "id": "MA-FUSSBALL-GIRB-SWD-2911",
@@ -12383,6 +12391,12 @@
           "checked_at": "2026-12-08T07:02:21+01:00",
           "dossier": "dossiers/2026-12-08-morgens.md",
           "note": "Erneuter begrenzter Originalabgleich, bekannte Prüfgrenzen/Sperren wie im Dossier erhalten; keine Artikelumsetzung. Frühere Frostphase historisch, neue Glättephase separat.",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-08T12:11:54+01:00",
+          "dossier": "dossiers/2026-12-08-mittags.md",
+          "note": "Begrenzter Originalabgleich, historische Status/Umsetzung erhalten. Morgenwarnung im aktuellen Abruf nicht mehr enthalten; bekannte Korrekturen/Prüfgrenzen offen. Corhelper nur neuer Text zum Bestand, kein neuer Ehrungsfall; Schiedsamtquellen widersprüchlich.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -13696,6 +13710,12 @@
           "dossier": "dossiers/2026-12-08-morgens.md",
           "note": "Erneuter begrenzter Originalabgleich, bekannte Prüfgrenzen/Sperren wie im Dossier erhalten; keine Artikelumsetzung. Frühere Frostphase historisch, neue Glättephase separat.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-08T12:11:54+01:00",
+          "dossier": "dossiers/2026-12-08-mittags.md",
+          "note": "Begrenzter Originalabgleich, historische Status/Umsetzung erhalten. Morgenwarnung im aktuellen Abruf nicht mehr enthalten; bekannte Korrekturen/Prüfgrenzen offen. Corhelper nur neuer Text zum Bestand, kein neuer Ehrungsfall; Schiedsamtquellen widersprüchlich.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -14206,6 +14226,12 @@
           "checked_at": "2026-12-08T07:02:21+01:00",
           "dossier": "dossiers/2026-12-08-morgens.md",
           "note": "Erneuter begrenzter Originalabgleich, bekannte Prüfgrenzen/Sperren wie im Dossier erhalten; keine Artikelumsetzung. Frühere Frostphase historisch, neue Glättephase separat.",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-08T12:11:54+01:00",
+          "dossier": "dossiers/2026-12-08-mittags.md",
+          "note": "Begrenzter Originalabgleich, historische Status/Umsetzung erhalten. Morgenwarnung im aktuellen Abruf nicht mehr enthalten; bekannte Korrekturen/Prüfgrenzen offen. Corhelper nur neuer Text zum Bestand, kein neuer Ehrungsfall; Schiedsamtquellen widersprüchlich.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -14828,6 +14854,12 @@
           "dossier": "dossiers/2026-12-08-morgens.md",
           "note": "Erneuter begrenzter Originalabgleich, bekannte Prüfgrenzen/Sperren wie im Dossier erhalten; keine Artikelumsetzung. Frühere Frostphase historisch, neue Glättephase separat.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-08T12:11:54+01:00",
+          "dossier": "dossiers/2026-12-08-mittags.md",
+          "note": "Begrenzter Originalabgleich, historische Status/Umsetzung erhalten. Morgenwarnung im aktuellen Abruf nicht mehr enthalten; bekannte Korrekturen/Prüfgrenzen offen. Corhelper nur neuer Text zum Bestand, kein neuer Ehrungsfall; Schiedsamtquellen widersprüchlich.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -15149,6 +15181,12 @@
           "checked_at": "2026-12-08T07:02:21+01:00",
           "dossier": "dossiers/2026-12-08-morgens.md",
           "note": "Erneuter begrenzter Originalabgleich, bekannte Prüfgrenzen/Sperren wie im Dossier erhalten; keine Artikelumsetzung. Frühere Frostphase historisch, neue Glättephase separat.",
+          "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-08T12:11:54+01:00",
+          "dossier": "dossiers/2026-12-08-mittags.md",
+          "note": "Begrenzter Originalabgleich, historische Status/Umsetzung erhalten. Morgenwarnung im aktuellen Abruf nicht mehr enthalten; bekannte Korrekturen/Prüfgrenzen offen. Corhelper nur neuer Text zum Bestand, kein neuer Ehrungsfall; Schiedsamtquellen widersprüchlich.",
           "implementation": "keine_Artikelumsetzung"
         }
       ]
@@ -15691,6 +15729,12 @@
           "dossier": "dossiers/2026-12-08-morgens.md",
           "note": "Erneuter begrenzter Originalabgleich, bekannte Prüfgrenzen/Sperren wie im Dossier erhalten; keine Artikelumsetzung. Frühere Frostphase historisch, neue Glättephase separat.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-08T12:11:54+01:00",
+          "dossier": "dossiers/2026-12-08-mittags.md",
+          "note": "Begrenzter Originalabgleich, historische Status/Umsetzung erhalten. Morgenwarnung im aktuellen Abruf nicht mehr enthalten; bekannte Korrekturen/Prüfgrenzen offen. Corhelper nur neuer Text zum Bestand, kein neuer Ehrungsfall; Schiedsamtquellen widersprüchlich.",
+          "implementation": "keine_Artikelumsetzung"
         }
       ]
     },
@@ -15921,7 +15965,45 @@
       "article_path": null,
       "article_id": null,
       "implementation_commit": null,
-      "notes": "Neue gemeindescharfe Glättephase bis08.12.10:00. Kreisfrost abweichend bis11:00, örtliche Frostzeile zunächst nurbis07:00. DWD-Wege ein Herausgeber; unabhängige Bestätigung fehlt. Aktualität vor Umsetzung prüfen. Commons-Metadaten, visuelle Originalprüfung offen/B0."
+      "notes": "Neue gemeindescharfe Glättephase bis08.12.10:00. Kreisfrost abweichend bis11:00, örtliche Frostzeile zunächst nurbis07:00. DWD-Wege ein Herausgeber; unabhängige Bestätigung fehlt. Aktualität vor Umsetzung prüfen. Commons-Metadaten, visuelle Originalprüfung offen/B0.",
+      "research_verifications": [
+        {
+          "checked_at": "2026-12-08T12:11:54+01:00",
+          "dossier": "dossiers/2026-12-08-mittags.md",
+          "note": "Begrenzter Originalabgleich, historische Status/Umsetzung erhalten. Morgenwarnung im aktuellen Abruf nicht mehr enthalten; bekannte Korrekturen/Prüfgrenzen offen. Corhelper nur neuer Text zum Bestand, kein neuer Ehrungsfall; Schiedsamtquellen widersprüchlich.",
+          "implementation": "keine_Artikelumsetzung"
+        }
+      ]
+    },
+    {
+      "id": "MA-AMTSBLATT13-FRIST-08122026",
+      "priority": "P2",
+      "location_section": "Gemeinde / Merzenich",
+      "change_type": "Neu",
+      "text_status": "T2",
+      "image_status": "B0",
+      "dossier": "dossiers/2026-12-08-mittags.md",
+      "workflow_status": "recherche_gesperrt",
+      "last_checked_at": "2026-12-08T12:11:54+01:00",
+      "article_path": null,
+      "article_id": null,
+      "implementation_commit": null,
+      "notes": "Neue Onlineausgabe13 mit künftiger Deckdatierung und widersprüchlicher Januar-Abgabe; unabhängige Bestätigung fehlt."
+    },
+    {
+      "id": "MA-FW-150-07122026",
+      "priority": "P2",
+      "location_section": "Gemeinde / Merzenich",
+      "change_type": "Neu",
+      "text_status": "T2",
+      "image_status": "B0",
+      "dossier": "dossiers/2026-12-08-mittags.md",
+      "workflow_status": "recherche_gesperrt",
+      "last_checked_at": "2026-12-08T12:11:54+01:00",
+      "article_path": null,
+      "article_id": null,
+      "implementation_commit": null,
+      "notes": "Neuer Türöffnungsbericht, unabhängige Ereignisbestätigung/Drittquelle fehlen."
     }
   ],
   "archive": {
@@ -20248,6 +20330,68 @@
       "planned_deadline_hint": "Unveränderter Haushaltsfahrplan ohne gelesene Bekanntmachung",
       "repository_refresh_note": "Neue Icon-League-Einsendung, Januar-Automatiktermin, Polizei-Umkreisdatei vollständig read-only gelesen; latest/Claude-Dossier älter.",
       "new_event_hints": []
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "mittags",
+      "by": "ChatGPT",
+      "dossier": "dossiers/2026-12-08-mittags.md",
+      "compared_with": "dossiers/2026-12-08-morgens.md",
+      "compared_with_claude": "dossiers/2026-11-25-claude-morgens.md",
+      "base_commit": "afade6e5c9c21fe2b45a8a181dce1d23f84e8d48",
+      "implementation_commit": null,
+      "summary": "Amtsblatt13 jetzt200, künftiges Deckdatum und widersprüchliche Januar-Abgabefrist; neuer Feuerwehrbericht150. Zwei T2-Karten. Neue gesperrte Weihnachtsfestangabe/Anmeldehinweis. Schiedsamt-Rollenwidersprüche, Corhelper-Bestand ohne neue Ehrung. Warnobjekte nicht mehr aktuell vorhanden.",
+      "topics": 2,
+      "new_topics": 2,
+      "updated_topics": 0,
+      "blocked_T2": 2,
+      "corrections_required": 3,
+      "new_corrections_required": 0,
+      "new_corrections": [],
+      "known_corrections_still_open": [
+        "MA-KORR-GIRB-SCHLICH-AUSFALL-2711",
+        "MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411",
+        "MA-KORR-GLUEH-NACHBERICHT-2911"
+      ],
+      "repository_article_files_read": 68,
+      "repository_event_files_read": 32,
+      "repository_area_files_read": 36,
+      "new_or_changed_events": 2,
+      "complete_drafts": 0,
+      "prepared_at": "2026-12-08T12:11:54+01:00",
+      "deadline": "2026-12-08T14:15:00+01:00",
+      "deadline_met": null,
+      "deadline_note": "Tatsächliche bestätigte Bereitstellung/Frist im main-Uploadabschluss; prepared_at ist kein Uploadnachweis.",
+      "publication": "keine",
+      "source_check_status": "documented_partial_coverage",
+      "open_checks": [
+        "Amtsblatt13 Zukunftsdatum/Januar-Abgabefrist, Rollenabweichung Schiedsamt",
+        "Feuerwehr unabhängige Ereignisbestätigung/Drittquelle",
+        "Weihnachtsfestadresse und Frühstücksanmeldefrist bestätigen",
+        "Icon-Originale/Verbandsfelder und bekannte Korrekturen offen",
+        "Zwei Altwege404, Icon/Commons403, Gericht410, Kalender-Anmeldeseite; vollständige neue Ausgabe-/Artikel-/Anlagen-/Bildrechteprüfung fehlt"
+      ],
+      "rechecked_existing_events": [
+        "Friedenslicht-Endzeit lokal unbestätigt",
+        "Kindergottesdienst neuer Anmeldehinweis aus Ausgabe13, T2"
+      ],
+      "planned_deadline_hint": "Unveränderter Haushaltsfahrplan ohne gelesene Bekanntmachung",
+      "repository_refresh_note": "main seit Morgencommit unverändert, 68 Meldungs-/32 Termin-/36 Umkreisdateien vollständig read-only gelesen.",
+      "new_event_hints": [
+        {
+          "date": "2026-12-19",
+          "event": "Weihnachtsfest Merzenicher Ukraine-Hilfe",
+          "status": "T2",
+          "reason": "Adresse/Termin unabhängig unbestätigt, Quelle künftige Ausgabe13",
+          "dossier": "dossiers/2026-12-08-mittags.md"
+        },
+        {
+          "event": "Kindergottesdienst13.12.: neuer Frühstücks-Anmeldehinweis",
+          "status": "T2",
+          "reason": "Zuordnung/Frist aus künftiger Ausgabe13 bestätigen",
+          "dossier": "dossiers/2026-12-08-mittags.md"
+        }
+      ]
     }
   ]
 }
