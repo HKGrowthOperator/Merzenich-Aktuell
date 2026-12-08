@@ -1,11 +1,11 @@
 {
  "quelle": "jobs",
- "abgerufen": "2026-12-07T17:02:29.408Z",
+ "abgerufen": "2026-12-08T16:43:48.690Z",
  "listen": [
   {
    "url": "https://www.gemeinde-merzenich.de/politik/stellenanngebote.php",
    "endUrl": "https://www.gemeinde-merzenich.de/politik/stellenanngebote.php",
-   "abgerufen": "2026-12-07T17:02:23.632Z",
+   "abgerufen": "2026-12-08T16:43:43.227Z",
    "status": 200,
    "titel": "Stellenangebote | Gemeinde Merzenich",
    "meta": {
@@ -25,7 +25,7 @@
     },
     {
      "text": "",
-     "href": "https://www.gemeinde-merzenich.de/politik/stellenanngebote.php#OTU2MTMyOTc0"
+     "href": "https://www.gemeinde-merzenich.de/politik/stellenanngebote.php#OTM5MTYzNTI3"
     },
     {
      "text": "FINALE Stellenausschreibung FBL III ab Oktober 2026.pdf PDF -Datei 150,02 kB",
@@ -57,7 +57,7 @@
   {
    "url": "https://www.kreis-dueren.de/karriere",
    "endUrl": "https://www.kreis-dueren.de/karriere",
-   "abgerufen": "2026-12-07T17:02:26.307Z",
+   "abgerufen": "2026-12-08T16:43:45.562Z",
    "status": 200,
    "titel": "Arbeitgeber Kreis Düren – Dein JOB unser KREIS | Kreis Düren",
    "meta": {
@@ -73,7 +73,7 @@
    "links": [
     {
      "text": "",
-     "href": "https://www.kreis-dueren.de/karriere#ODI0MDUyNjky"
+     "href": "https://www.kreis-dueren.de/karriere#MjE0ODkzOA"
     },
     {
      "text": "PDF -Datei 243,12 kB Stellenausschreibung der Kindertagesbetreuung Kreismäuse AöR: Gruppenleitung Mäusebande, Vettweiß Bewerbungsfrist: 17.12.2026",
@@ -109,7 +109,7 @@
     },
     {
      "text": "",
-     "href": "https://www.kreis-dueren.de/karriere#NTU5OTEyMzMy"
+     "href": "https://www.kreis-dueren.de/karriere#MjkyMTIyMA"
     },
     {
      "text": "Arbeitgeber Kreis Düren Duales Studium und Ausbildung Jetzt informieren und bewerben.",
@@ -117,7 +117,7 @@
     },
     {
      "text": "",
-     "href": "https://www.kreis-dueren.de/karriere#NzAzMzUyODUy"
+     "href": "https://www.kreis-dueren.de/karriere#MzExNzc2MzI4"
     },
     {
      "text": "Jobs & Karriere Kreisverwaltung Düren vorgestellt Was sind die Aufgaben einer Kreisverwaltung? Was die Vorteile des öffentlichen Dienstes? Wir als Arbeitgeber \"Kreis Düren\" bieten...",
@@ -125,7 +125,7 @@
     },
     {
      "text": "",
-     "href": "https://www.kreis-dueren.de/karriere#NTk3ODAyNzE3"
+     "href": "https://www.kreis-dueren.de/karriere#ODYyMjAyOTY4"
     },
     {
      "text": "Leitbild für die Kreisverwaltung Düren PDF -Datei 2,02 MB",
@@ -173,7 +173,7 @@
   {
    "url": "https://www.jobsdn.de/jobportal",
    "endUrl": "https://www.jobsdn.de/jobportal",
-   "abgerufen": "2026-12-07T17:02:28.208Z",
+   "abgerufen": "2026-12-08T16:43:47.489Z",
    "status": 200,
    "titel": "Jobs im Kreis Düren – Stellenangebote & Ausbildung | jobsDN.de",
    "meta": {
