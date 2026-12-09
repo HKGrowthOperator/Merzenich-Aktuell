@@ -7,39 +7,6 @@ X-WR-CALNAME:Merzenich Aktuell Termine
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:kindergottesdienst-ev-gemeindehaus-2026-11-08@merzenich-aktuell.de
-DTSTAMP:20261105T060000Z
-DTSTART:20261108T100000Z
-SUMMARY:Kindergottesdienst mit Frühstück im Evangelischen Gemeindehaus
-DESCRIPTION:Pfarrerin Karin Heucher feiert am Sonntag\, 8. November\, um 11
-  Uhr einen Kindergottesdienst im Evangelischen Gemeindehaus Merzenich. Ab 
- 10.30 Uhr gibt es vorher ein gemeinsames Frühstück\; für die Anmeldung 
- dazu nennen Amtsblatt und Heimat-Info zwei verschiedene Fristen.\nVeransta
- lter: Evangelische Gemeinde zu Düren\, Bezirk Merzenich\nhttps://merzenic
- haktuell.hk-growthoperator.de/termine/kindergottesdienst-ev-gemeindehaus-2
- 026-11-08/
-LOCATION:Evangelisches Gemeindehaus Merzenich
-URL:https://merzenichaktuell.hk-growthoperator.de/termine/kindergottesdiens
- t-ev-gemeindehaus-2026-11-08/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:inthronisation-kbf-girbelsrath-2026-11-08@merzenich-aktuell.de
-DTSTAMP:20261103T060000Z
-DTSTART:20261108T101100Z
-SUMMARY:Inthronisation der Tollitäten der Karnevals- und Bühnenfreunde Gi
- rbelsrath
-DESCRIPTION:Die Karnevals- und Bühnenfreunde Girbelsrath setzen am Sonntag
- \, 8. November\, um 11:11 Uhr in der Maarhalle ihre Tollitäten für die n
- eue Session ein. Der Eintritt ist frei.\nVeranstalter: Karnevals- und Büh
- nenfreunde Girbelsrath\nhttps://merzenichaktuell.hk-growthoperator.de/term
- ine/inthronisation-kbf-girbelsrath-2026-11-08/
-LOCATION:Maarhalle Girbelsrath
-URL:https://merzenichaktuell.hk-growthoperator.de/termine/inthronisation-kb
- f-girbelsrath-2026-11-08/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:vhs-bildvortrag-paris-marienhof-2026-11-10@merzenich-aktuell.de
 DTSTAMP:20261108T060000Z
 DTSTART:20261110T143000Z
