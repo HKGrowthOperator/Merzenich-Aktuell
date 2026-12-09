@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-12-08-mittags.md",
+  "latest_dossier": "dossiers/2026-12-09-morgens.md",
   "source_check_window": {
-    "start": "2026-12-08T12:05:10+01:00",
-    "end": "2026-12-08T12:11:54+01:00",
+    "start": "2026-12-09T07:05:37+01:00",
+    "end": "2026-12-09T07:10:14+01:00",
     "timezone": "Europe/Berlin"
   },
   "note": "Bearbeitungsregister ab 25.10.2026; kein vollständiges Inventar bereits veröffentlichter Artikel. Nullwerte sind ungeprüft.",
@@ -12398,6 +12398,12 @@
           "dossier": "dossiers/2026-12-08-mittags.md",
           "note": "Begrenzter Originalabgleich, historische Status/Umsetzung erhalten. Morgenwarnung im aktuellen Abruf nicht mehr enthalten; bekannte Korrekturen/Prüfgrenzen offen. Corhelper nur neuer Text zum Bestand, kein neuer Ehrungsfall; Schiedsamtquellen widersprüchlich.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-09T07:10:14+01:00",
+          "dossier": "dossiers/2026-12-09-morgens.md",
+          "note": "Livebild heute erneut visuell Polizeimotorrad, bekannte Motivkorrektur offen; keine Rechtefreigabe.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -14233,6 +14239,12 @@
           "dossier": "dossiers/2026-12-08-mittags.md",
           "note": "Begrenzter Originalabgleich, historische Status/Umsetzung erhalten. Morgenwarnung im aktuellen Abruf nicht mehr enthalten; bekannte Korrekturen/Prüfgrenzen offen. Corhelper nur neuer Text zum Bestand, kein neuer Ehrungsfall; Schiedsamtquellen widersprüchlich.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-09T07:10:14+01:00",
+          "dossier": "dossiers/2026-12-09-morgens.md",
+          "note": "Bekannte Vorlagen/Rollenabweichungen unverändert, kein neuer Ergebnisnachweis.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -14860,6 +14872,12 @@
           "dossier": "dossiers/2026-12-08-mittags.md",
           "note": "Begrenzter Originalabgleich, historische Status/Umsetzung erhalten. Morgenwarnung im aktuellen Abruf nicht mehr enthalten; bekannte Korrekturen/Prüfgrenzen offen. Corhelper nur neuer Text zum Bestand, kein neuer Ehrungsfall; Schiedsamtquellen widersprüchlich.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-09T07:10:14+01:00",
+          "dossier": "dossiers/2026-12-09-morgens.md",
+          "note": "Bekannter Metadatenhinweis/technisch unlesbare Hauptfelder, kein neuer bestätigter Ersatztermin.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -15188,6 +15206,12 @@
           "dossier": "dossiers/2026-12-08-mittags.md",
           "note": "Begrenzter Originalabgleich, historische Status/Umsetzung erhalten. Morgenwarnung im aktuellen Abruf nicht mehr enthalten; bekannte Korrekturen/Prüfgrenzen offen. Corhelper nur neuer Text zum Bestand, kein neuer Ehrungsfall; Schiedsamtquellen widersprüchlich.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-09T07:10:14+01:00",
+          "dossier": "dossiers/2026-12-09-morgens.md",
+          "note": "Bekannter Belegauftrag zu Uhrzeit/Ortsfolge weiter offen.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -15972,6 +15996,12 @@
           "dossier": "dossiers/2026-12-08-mittags.md",
           "note": "Begrenzter Originalabgleich, historische Status/Umsetzung erhalten. Morgenwarnung im aktuellen Abruf nicht mehr enthalten; bekannte Korrekturen/Prüfgrenzen offen. Corhelper nur neuer Text zum Bestand, kein neuer Ehrungsfall; Schiedsamtquellen widersprüchlich.",
           "implementation": "keine_Artikelumsetzung"
+        },
+        {
+          "checked_at": "2026-12-09T07:10:14+01:00",
+          "dossier": "dossiers/2026-12-09-morgens.md",
+          "note": "Alte Phase historisch erhalten; neue Windphase09.12. getrennt dokumentiert. Kreisglätte nicht pauschal auf Gemeinde übertragen.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -15988,7 +16018,15 @@
       "article_path": null,
       "article_id": null,
       "implementation_commit": null,
-      "notes": "Neue Onlineausgabe13 mit künftiger Deckdatierung und widersprüchlicher Januar-Abgabe; unabhängige Bestätigung fehlt."
+      "notes": "Neue Onlineausgabe13 mit künftiger Deckdatierung und widersprüchlicher Januar-Abgabe; unabhängige Bestätigung fehlt.",
+      "research_verifications": [
+        {
+          "checked_at": "2026-12-09T07:10:14+01:00",
+          "dossier": "dossiers/2026-12-09-morgens.md",
+          "note": "PDF/Index unverändert; Zukunftsdatum/Fristwiderspruch weiterhin offen. T2.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        }
+      ]
     },
     {
       "id": "MA-FW-150-07122026",
@@ -16003,7 +16041,30 @@
       "article_path": null,
       "article_id": null,
       "implementation_commit": null,
-      "notes": "Neuer Türöffnungsbericht, unabhängige Ereignisbestätigung/Drittquelle fehlen."
+      "notes": "Neuer Türöffnungsbericht, unabhängige Ereignisbestätigung/Drittquelle fehlen.",
+      "research_verifications": [
+        {
+          "checked_at": "2026-12-09T07:10:14+01:00",
+          "dossier": "dossiers/2026-12-09-morgens.md",
+          "note": "Jetzt im Artikelbestand: inhalte/meldungen/2026-12-08-feuerwehr-automatik.json, Slug einsatz-150-person-hinter-tuer-merzenich. Livehaupttext gegen Feuerwehroriginal abgeglichen, Kerndaten stimmig; keine unabhängige Ereignisbestätigung, historische Status erhalten.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        }
+      ]
+    },
+    {
+      "id": "MA-WETTER-WIND-09122026",
+      "priority": "P1",
+      "location_section": "Merzenich / Gemeinde",
+      "change_type": "Neu",
+      "text_status": "T2",
+      "image_status": "B0",
+      "dossier": "dossiers/2026-12-09-morgens.md",
+      "workflow_status": "recherche_gesperrt",
+      "last_checked_at": "2026-12-09T07:10:14+01:00",
+      "article_path": null,
+      "article_id": null,
+      "implementation_commit": null,
+      "notes": "Neue Windwarnung Gemeinde09.12.08–15Uhr bis55km/h. Kreisobjekt zusätzlich markante Glätte/Frost, im gelesenen Gemeindeblock nicht enthalten; nicht pauschal örtlich übertragen. Drei DWD-Wege, ein Herausgeber; unabhängige Bestätigung fehlt. Bildvorschlag Sommermotiv/B0, visuelle Originalprüfung und saisonale Eignung offen."
     }
   ],
   "archive": {
@@ -20392,6 +20453,54 @@
           "dossier": "dossiers/2026-12-08-mittags.md"
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "edition": "morgens",
+      "by": "ChatGPT",
+      "dossier": "dossiers/2026-12-09-morgens.md",
+      "compared_with": "dossiers/2026-12-08-mittags.md",
+      "compared_with_claude": "dossiers/2026-11-25-claude-morgens.md",
+      "base_commit": "f6df89021965f05f5ef1cae9721fe62d6961176f",
+      "implementation_commit": null,
+      "summary": "Neue gemeindescharfe Windwarnung, T2; Kreisglätte/Frost nicht pauschal örtlich übertragen. Neuer Feuerwehrartikel150 geprüft, keine neue Ereigniskarte. Chor-Terminseite bestätigt bekannten Merzenicher Adventsfensterort; keine Neuansetzung. Alte Frist-/Rollen-/Originalbelegfragen offen.",
+      "topics": 1,
+      "new_topics": 1,
+      "updated_topics": 0,
+      "blocked_T2": 1,
+      "corrections_required": 3,
+      "new_corrections_required": 0,
+      "new_corrections": [],
+      "known_corrections_still_open": [
+        "MA-KORR-GIRB-SCHLICH-AUSFALL-2711",
+        "MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411",
+        "MA-KORR-GLUEH-NACHBERICHT-2911"
+      ],
+      "repository_article_files_read": 69,
+      "repository_event_files_read": 32,
+      "repository_area_files_read": 37,
+      "new_or_changed_events": 0,
+      "complete_drafts": 0,
+      "prepared_at": "2026-12-09T07:10:14+01:00",
+      "deadline": "2026-12-09T08:45:00+01:00",
+      "deadline_met": null,
+      "deadline_note": "Tatsächliche bestätigte Bereitstellung/Frist im main-Uploadabschluss; prepared_at ist kein Uploadnachweis.",
+      "publication": "keine",
+      "source_check_status": "documented_partial_coverage",
+      "open_checks": [
+        "DWD unabhängige Bestätigung/Abruf vor Umsetzung; Kreis-/Gemeindeumfang unterscheiden",
+        "Amtsblatt-Fristen/Schiedsamtrollen und gesperrte Weihnachts-/Frühstücksangaben",
+        "Icon-Originale, bekannte Korrekturen, technische Sportfelder",
+        "Zwei Altwege404, Icon/Commons403, Gericht410, Kalender-Anmeldeseite; keine vollständige Altartikel-/Anlagen-/Bildrechteprüfung"
+      ],
+      "rechecked_existing_events": [
+        "Adventsfenster10.12.: Veranstalterwege nennen übereinstimmend Merzenich; keine neue Ansetzung",
+        "Gesperrte Angaben aus Ausgabe13 ohne neue Bestätigung",
+        "Friedenslicht-Endzeit lokal unbestätigt"
+      ],
+      "planned_deadline_hint": "Unveränderter Haushaltsfahrplan ohne gelesene Bekanntmachung",
+      "repository_refresh_note": "Neue Feuerwehr-Automatikmeldung150 und Polizei-Umkreisdatei vollständig gelesen; 69 Meldungs-/32 Termin-/37 Umkreisdateien read-only.",
+      "new_event_hints": []
     }
   ]
 }
