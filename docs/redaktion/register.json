@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-12-09-morgens.md",
+  "latest_dossier": "dossiers/2026-12-09-mittags.md",
   "source_check_window": {
-    "start": "2026-12-09T07:05:37+01:00",
-    "end": "2026-12-09T07:10:14+01:00",
+    "start": "2026-12-09T11:56:34+01:00",
+    "end": "2026-12-09T12:02:48+01:00",
     "timezone": "Europe/Berlin"
   },
   "note": "Bearbeitungsregister ab 25.10.2026; kein vollständiges Inventar bereits veröffentlichter Artikel. Nullwerte sind ungeprüft.",
@@ -12404,6 +12404,12 @@
           "dossier": "dossiers/2026-12-09-morgens.md",
           "note": "Livebild heute erneut visuell Polizeimotorrad, bekannte Motivkorrektur offen; keine Rechtefreigabe.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-09T12:02:48+01:00",
+          "dossier": "dossiers/2026-12-09-mittags.md",
+          "note": "Bekannte falsche Polizeiwache-Beschreibung live unverändert; Livebild im Mittagslauf erneut visuell als Polizeimotorrad geprüft. Keine Rechtefreigabe.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -14245,6 +14251,12 @@
           "dossier": "dossiers/2026-12-09-morgens.md",
           "note": "Bekannte Vorlagen/Rollenabweichungen unverändert, kein neuer Ergebnisnachweis.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-09T12:02:48+01:00",
+          "dossier": "dossiers/2026-12-09-mittags.md",
+          "note": "Bekannte Vorlagenkerne unverändert; keine neue Ergebnisniederschrift/Haushaltsbekanntmachung gelesen.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -14878,6 +14890,12 @@
           "dossier": "dossiers/2026-12-09-morgens.md",
           "note": "Bekannter Metadatenhinweis/technisch unlesbare Hauptfelder, kein neuer bestätigter Ersatztermin.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-09T12:02:48+01:00",
+          "dossier": "dossiers/2026-12-09-mittags.md",
+          "note": "Bekannter Korrekturauftrag weiter offen; Ersatztermin und technisch unlesbare Hauptfelder nicht bestätigt.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -15211,6 +15229,12 @@
           "checked_at": "2026-12-09T07:10:14+01:00",
           "dossier": "dossiers/2026-12-09-morgens.md",
           "note": "Bekannter Belegauftrag zu Uhrzeit/Ortsfolge weiter offen.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-09T12:02:48+01:00",
+          "dossier": "dossiers/2026-12-09-mittags.md",
+          "note": "Bekannter Belegauftrag zur genauen Uhrzeit/Ortsfolge unverändert offen; kein neu bewiesener falscher tatsächlicher Ort.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
@@ -16025,6 +16049,12 @@
           "dossier": "dossiers/2026-12-09-morgens.md",
           "note": "PDF/Index unverändert; Zukunftsdatum/Fristwiderspruch weiterhin offen. T2.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-09T12:02:48+01:00",
+          "dossier": "dossiers/2026-12-09-mittags.md",
+          "note": "PDF/Index unverändert; Frist-/Zukunftsdatum- und Rollenwidersprüche offen, T2 bleibt.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -16048,6 +16078,12 @@
           "dossier": "dossiers/2026-12-09-morgens.md",
           "note": "Jetzt im Artikelbestand: inhalte/meldungen/2026-12-08-feuerwehr-automatik.json, Slug einsatz-150-person-hinter-tuer-merzenich. Livehaupttext gegen Feuerwehroriginal abgeglichen, Kerndaten stimmig; keine unabhängige Ereignisbestätigung, historische Status erhalten.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-09T12:02:48+01:00",
+          "dossier": "dossiers/2026-12-09-mittags.md",
+          "note": "Bestehender Liveartikel150 nach anfänglichem503 erfolgreich erneut gegen Originalkerne geprüft; kein neuer Einsatz, keine unabhängige Bestätigung.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -16064,7 +16100,15 @@
       "article_path": null,
       "article_id": null,
       "implementation_commit": null,
-      "notes": "Neue Windwarnung Gemeinde09.12.08–15Uhr bis55km/h. Kreisobjekt zusätzlich markante Glätte/Frost, im gelesenen Gemeindeblock nicht enthalten; nicht pauschal örtlich übertragen. Drei DWD-Wege, ein Herausgeber; unabhängige Bestätigung fehlt. Bildvorschlag Sommermotiv/B0, visuelle Originalprüfung und saisonale Eignung offen."
+      "notes": "Neue Windwarnung Gemeinde09.12.08–15Uhr bis55km/h. Kreisobjekt zusätzlich markante Glätte/Frost, im gelesenen Gemeindeblock nicht enthalten; nicht pauschal örtlich übertragen. Drei DWD-Wege, ein Herausgeber; unabhängige Bestätigung fehlt. Bildvorschlag Sommermotiv/B0, visuelle Originalprüfung und saisonale Eignung offen.",
+      "research_verifications": [
+        {
+          "checked_at": "2026-12-09T12:02:48+01:00",
+          "dossier": "dossiers/2026-12-09-mittags.md",
+          "note": "Gemeindewindwarnung unverändert08–15Uhr/bis55km/h; Kreisobjekt jetzt nur Wind, keine Straßenentwarnung. Ein Herausgeber, T2 bleibt. Keine erneute Karte/Bildfreigabe.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        }
+      ]
     }
   ],
   "archive": {
@@ -20501,6 +20545,62 @@
       "planned_deadline_hint": "Unveränderter Haushaltsfahrplan ohne gelesene Bekanntmachung",
       "repository_refresh_note": "Neue Feuerwehr-Automatikmeldung150 und Polizei-Umkreisdatei vollständig gelesen; 69 Meldungs-/32 Termin-/37 Umkreisdateien read-only.",
       "new_event_hints": []
+    },
+    {
+      "date": "2026-12-09",
+      "edition": "mittags",
+      "by": "ChatGPT",
+      "dossier": "dossiers/2026-12-09-mittags.md",
+      "compared_with": "dossiers/2026-12-09-morgens.md",
+      "compared_with_claude": "dossiers/2026-11-25-claude-morgens.md",
+      "base_commit": "3e45ea2f68c339c0e40cf0b268905ba9e9f5c110",
+      "implementation_commit": null,
+      "summary": "Keine neue Themenkarte. Windwarnung unverändert; Kreisglätte/Frost nicht mehr enthalten, keine Straßenentwarnung. Neue Becherbitte beim bestehenden Rathaus-Adventsfenster als T2-Hinweis. Zwei Seniorentermine wiederveröffentlicht, keine Neuansetzung. Neue Polizeifälle außerhalb der Gemeinde. Bekannte Korrekturen/Originalprüfungen offen.",
+      "topics": 0,
+      "new_topics": 0,
+      "updated_topics": 0,
+      "blocked_T2": 0,
+      "corrections_required": 3,
+      "new_corrections_required": 0,
+      "new_corrections": [],
+      "known_corrections_still_open": [
+        "MA-KORR-GIRB-SCHLICH-AUSFALL-2711",
+        "MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411",
+        "MA-KORR-GLUEH-NACHBERICHT-2911"
+      ],
+      "repository_article_files_read": 69,
+      "repository_event_files_read": 32,
+      "repository_area_files_read": 37,
+      "new_or_changed_events": 1,
+      "complete_drafts": 0,
+      "prepared_at": "2026-12-09T12:02:48+01:00",
+      "deadline": "2026-12-09T14:15:00+01:00",
+      "deadline_met": null,
+      "deadline_note": "Tatsächliche bestätigte Bereitstellung/Frist im main-Uploadabschluss; prepared_at ist kein Uploadnachweis.",
+      "publication": "keine",
+      "source_check_status": "documented_partial_coverage",
+      "open_checks": [
+        "Rathaus-Becherhinweis: unabhängige Bestätigung/Drittquelle fehlen, T2; kein neuer Termin",
+        "DWD unabhängige Bestätigung/Aktualität vor Umsetzung, Kreisumfang nicht als Straßenlage deuten",
+        "Amtsblatt-Frist-/Rollenwidersprüche, Weihnachts-/Frühstücksangaben",
+        "Icon-Originalbelege; zwei Altwege404, Icon/Commons403, Gericht410, Kalender-Anmeldeseite",
+        "Keine vollständige Altartikel-/Anlagen-/Amtsblatt-/Bildrechteprüfung"
+      ],
+      "rechecked_existing_events": [
+        "Rathaus-Adventsfenster15.12.: bekannte Ansetzung, neue Becherbitte in Erinnerung, T2",
+        "Seniorentermine16.12. bereits seit26.11. im Bestand, keine Dubletten",
+        "Bekannte Amtsblattangaben/Friedenslicht-Endzeit weiter unbestätigt"
+      ],
+      "planned_deadline_hint": "Unveränderter Haushaltsfahrplan ohne gelesene Bekanntmachung",
+      "repository_refresh_note": "main unverändert zum Morgencommit; 69 Meldungs-,32 Termin-,37 Umkreisdateien vollständig read-only gelesen.",
+      "new_event_hints": [
+        {
+          "slug": "weihnachtsfenster-lebendiger-adventskalender-rathaus-merzenich-2026-12-15",
+          "change": "Neue Becherbitte in Gemeinde-Erinnerung; bestehende Ansetzung unverändert",
+          "status": "T2",
+          "reason": "Dritte Quelle und unabhängige Bestätigung des neuen Hinweises fehlen"
+        }
+      ]
     }
   ]
 }
