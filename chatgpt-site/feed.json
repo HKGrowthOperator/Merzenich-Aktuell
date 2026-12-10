@@ -15,6 +15,21 @@
   ],
   "items": [
     {
+      "id": "https://merzenichaktuell.hk-growthoperator.de/blaulicht/einsatz-151-oelspur-golzheim/",
+      "url": "https://merzenichaktuell.hk-growthoperator.de/blaulicht/einsatz-151-oelspur-golzheim/",
+      "title": "Feuerwehr Merzenich: Ölspur in Golzheim (Einsatz 151/26)",
+      "summary": "Die Freiwillige Feuerwehr Merzenich ist am Mittwoch, 9. Dezember 2026, nach Golzheim alarmiert worden. Die Meldung lautete „Ölspur“.",
+      "content_html": "<p>Die Freiwillige Feuerwehr Merzenich ist am Mittwoch, 9. Dezember 2026, nach Golzheim alarmiert worden. Die Meldung lautete „Ölspur“.</p>",
+      "date_published": "2026-12-10T21:54:00+01:00",
+      "date_modified": "2026-12-10T21:54:00+01:00",
+      "image": "https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/technik/technik-04-149fab0f23.jpg",
+      "tags": [
+        "Blaulicht",
+        "Golzheim",
+        "Feuerwehr"
+      ]
+    },
+    {
       "id": "https://merzenichaktuell.hk-growthoperator.de/blaulicht/einsatz-150-person-hinter-tuer-merzenich/",
       "url": "https://merzenichaktuell.hk-growthoperator.de/blaulicht/einsatz-150-person-hinter-tuer-merzenich/",
       "title": "Feuerwehr Merzenich: Person hinter Tür in Merzenich (Einsatz 150/26)",
@@ -483,23 +498,6 @@
         "Merzenich",
         "Haushalt",
         "Steuern und Gebühren"
-      ]
-    },
-    {
-      "id": "https://merzenichaktuell.hk-growthoperator.de/rathaus/brandschutzbedarfsplan-merzenich-2026-schutzziel-feuerwehrhaus-golzheim-buergewald-hilfsfrist-kosten/",
-      "url": "https://merzenichaktuell.hk-growthoperator.de/rathaus/brandschutzbedarfsplan-merzenich-2026-schutzziel-feuerwehrhaus-golzheim-buergewald-hilfsfrist-kosten/",
-      "title": "Brandschutzplan für Merzenich: Feuerwehr verfehlt Zeitziel, Golzheim soll neues Feuerwehrhaus bekommen",
-      "summary": "Der überarbeitete Brandschutzbedarfsplan liegt dem Haupt- und Finanzausschuss am 19. November vor. Er legt fest, wie schnell die Feuerwehr in den Ortsteilen sein soll, zeigt Lücken bei den Mitgliedern und nennt Fahrzeuge und Gebäude, die bis 2031 anstehen. Die Verwaltung schätzt die zusätzlichen Kosten auf gut vier Millionen Euro.",
-      "content_html": "<p>Der überarbeitete Brandschutzbedarfsplan liegt dem Haupt- und Finanzausschuss am 19. November vor. Er legt fest, wie schnell die Feuerwehr in den Ortsteilen sein soll, zeigt Lücken bei den Mitgliedern und nennt Fahrzeuge und Gebäude, die bis 2031 anstehen. Die Verwaltung schätzt die zusätzlichen Kosten auf gut vier Millionen Euro.</p>",
-      "date_published": "2026-11-11T14:48:00+01:00",
-      "date_modified": "2026-11-11T14:48:00+01:00",
-      "image": "https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/feuerwehr/feuerwehr-19-1b61ac5382.jpg",
-      "tags": [
-        "Rathaus & Politik",
-        "Merzenich",
-        "Feuerwehr",
-        "Brandschutz",
-        "Haushalt"
       ]
     }
   ]

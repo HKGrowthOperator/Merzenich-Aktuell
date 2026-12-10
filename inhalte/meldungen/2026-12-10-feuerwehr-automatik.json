@@ -1,0 +1,41 @@
+{
+  "hinweis": "Automatisch aus den Quellen der Feuerwehr Merzenich angelegt (deploy/automatik-feuerwehr.mjs). Text nur aus den Feldern der Quelle und einem gekennzeichneten Zitat. Erscheint direkt auf der Seite, sortiert nach relevanz (Entscheidung Luis Kummer 03.11.2026); die Redaktion prüft im nächsten Lauf nach.",
+  "redaktionsstandard": 2,
+  "meldungen": [
+    {
+      "slug": "einsatz-151-oelspur-golzheim",
+      "ressort": "blaulicht",
+      "ortsteil": "golzheim",
+      "kicker": "Feuerwehr · 151/26",
+      "titel": "Feuerwehr Merzenich: Ölspur in Golzheim (Einsatz 151/26)",
+      "dek": "Die Freiwillige Feuerwehr Merzenich ist am Mittwoch, 9. Dezember 2026, nach Golzheim alarmiert worden. Die Meldung lautete „Ölspur“.",
+      "datum": "2026-12-10T21:54:00+01:00",
+      "artikeltyp": "kurzmeldung",
+      "relevanz": 3,
+      "fakten": [
+        "Einsatz 151/26 der Freiwilligen Feuerwehr Merzenich",
+        "Alarmierung: Mittwoch, 9. Dezember 2026",
+        "Einsatzort: Golzheim, Buirer Straße",
+        "Meldung: Ölspur",
+        "Eingesetzte Kräfte: Löschgruppe Golzheim, Löschgruppe Girbelsrath, Tagesalarmgruppe"
+      ],
+      "absaetze": [
+        "Einsatzort war Golzheim, Buirer Straße. Das Einsatzstichwort lautete „OES“. Im Einsatz waren: Löschgruppe Golzheim, Löschgruppe Girbelsrath und Tagesalarmgruppe.",
+        "Die Feuerwehr schreibt dazu: „Zu einer Ölspur wurde am Mittwoch Vormittag die Feuerwehr in die Ortslage Golzheim alarmiert.“ Es war der 151. Einsatz der Freiwilligen Feuerwehr Merzenich im Jahr 2026.",
+        "Grundlage dieser Meldung ist der Beitrag der Feuerwehr in der Heimat-Info-App vom 10. Dezember 2026; daraus stammen Einsatzort, Meldebild, Kräfte und die zitierten Sätze. Die Redaktion ergänzt die Meldung, wenn Feuerwehr oder Polizei mehr mitteilen."
+      ],
+      "themen": [
+        [
+          "feuerwehr",
+          "Feuerwehr"
+        ]
+      ],
+      "bildklasse": "blaulicht.technik.oelspur",
+      "quelle": {
+        "name": "Freiwillige Feuerwehr Merzenich, Beitrag in der Heimat-Info-App vom 10.12.2026",
+        "url": "https://www.heimat-info.de/beitraege/fd8d28e4-c892-424a-b12a-7d9ffbfd75fa",
+        "stand": "2026-12-10"
+      }
+    }
+  ]
+}

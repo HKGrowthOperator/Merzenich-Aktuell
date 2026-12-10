@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Glühweinschoppeln
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:gluehweinschoppeln-merzenich-2027-02-13@merzenich-aktuell.de
+DTSTAMP:20261210T060000Z
+DTSTART:20270213T150000Z
+DTEND:20270213T230000Z
+SUMMARY:Glühweinschoppeln
+DESCRIPTION:„Glühweinschoppeln“ am Samstag\, 13. Februar\, 16:00 Uhr. 
+ Ort: Tennisheim: Bahnstraße 11a\, 52399 Merzenich.\nVeranstalter: SC Merz
+ enich Tennisabteilung\nhttps://merzenichaktuell.hk-growthoperator.de/termi
+ ne/gluehweinschoppeln-merzenich-2027-02-13/
+LOCATION:Tennisheim: Bahnstraße 11a\, 52399 Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/gluehweinschoppel
+ n-merzenich-2027-02-13/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+{
+  "hinweis": "Automatisch aus dem Veranstaltungskalender der Gemeinde in der Heimat-Info-App angelegt (deploy/automatik-termine.mjs). Die Termine erscheinen direkt (Entscheidung Luis Kummer 03.11.2026); die Redaktion prüft sie in der Kalenderpflege nach. Titel, Beginn, Ort und Veranstalter laut Quelle; private Termine werden nie angelegt.",
+  "termine": [
+    {
+      "slug": "gluehweinschoppeln-merzenich-2027-02-13",
+      "titel": "Glühweinschoppeln",
+      "start": "2027-02-13T16:00:00+01:00",
+      "ende": "2027-02-14T00:00:00+01:00",
+      "ort": "Tennisheim: Bahnstraße 11a, 52399 Merzenich",
+      "adresse": "Tennisheim: Bahnstraße 11a, 52399 Merzenich",
+      "ortsteil": "Merzenich",
+      "kategorie": "Vereine",
+      "veranstalter": "SC Merzenich Tennisabteilung",
+      "beschreibung": "„Glühweinschoppeln“ am Samstag, 13. Februar, 16:00 Uhr. Ort: Tennisheim: Bahnstraße 11a, 52399 Merzenich.",
+      "absaetze": [
+        "SC Merzenich Tennisabteilung lädt am Samstag, 13. Februar 2027, 16:00 Uhr zu „Glühweinschoppeln“ ein. Ort: Tennisheim: Bahnstraße 11a, 52399 Merzenich.",
+        "Aus der Ankündigung im Veranstaltungskalender: „Februar 2027, laden wir euch zum Glühweinschoppeln ins Tennisheim ein! Zum Auftakt ins Vereinsjahr 2027 möchten wir mit euch einen gemütlichen Abend in unserem Clubheim verbringen. Ob ihr bei uns Tennis spielt, in einem Merzenicher Ortsverein aktiv seid, unsere Abteilung unterstützt oder einfach mal vorbeischauen möchtet – ihr seid herzlich willkommen.“"
+      ],
+      "quelle": {
+        "name": "Heimat-Info, Veranstaltungskalender der Gemeinde Merzenich",
+        "url": "https://www.heimat-info.de/veranstaltungen/8193548a-72ba-4d11-8192-3d9ff628a0da",
+        "stand": "2026-12-10"
+      }
+    }
+  ]
+}

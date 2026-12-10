@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T16:44:55.927Z",
+  "updatedAt": "2026-12-10T20:56:26.198Z",
   "assignments": {
     "/vereine/feuerwehr-girbelsrath-10-jahre/": {
       "imageId": "web-feuerwehr-01-cacd4041",
@@ -1880,6 +1880,15 @@
       "assignedAt": "2026-12-08T16:44:55.927Z",
       "articleId": "2026-12-08-einsatz-150-person-hinter-tuer-merzenich",
       "articleDate": "2026-12-08T17:43:00+01:00"
+    },
+    "/blaulicht/einsatz-151-oelspur-golzheim/": {
+      "imageId": "web-technik-04-149fab0f",
+      "pool": "technik",
+      "motiv": "oelspur",
+      "regel": "blaulicht.technik.oelspur",
+      "assignedAt": "2026-12-10T20:56:26.198Z",
+      "articleId": "2026-12-10-einsatz-151-oelspur-golzheim",
+      "articleDate": "2026-12-10T21:54:00+01:00"
     }
   }
 }

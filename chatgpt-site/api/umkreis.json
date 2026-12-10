@@ -1,6 +1,6 @@
 {
  "hinweis": "Erzeugt von deploy/umkreis.mjs aus inhalte/umkreis/. Nicht von Hand ändern.",
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "tage": 30,
  "orte": [
   "Düren",
@@ -11,6 +11,30 @@
   "Kreis Düren"
  ],
  "eintraege": [
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "E-Scooter-Fahrer bei Pkw-Kollision schwer verletzt",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6407268",
+   "datum": "2026-12-10",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Jülich: Falscher Handwerker erbeutet Schmuck und Bargeld - Die Polizei sucht Zeugen",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6407269",
+   "datum": "2026-12-10",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Niederzier",
+   "rubrik": "Blaulicht",
+   "titel": "Unfallaufnahme gestört und Einsatzkräfte angegriffen",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6407267",
+   "datum": "2026-12-10",
+   "quelle": "Polizei Düren"
+  },
   {
    "ort": "Kreis Düren",
    "rubrik": "Blaulicht",

@@ -1,7 +1,16 @@
 {
-  "generated": "2026-12-08T17:43:00+01:00",
-  "stand": "2026-12-08T17:43:00+01:00",
+  "generated": "2026-12-10T21:54:00+01:00",
+  "stand": "2026-12-10T21:54:00+01:00",
   "items": [
+    {
+      "title": "Feuerwehr Merzenich: Ölspur in Golzheim (Einsatz 151/26)",
+      "url": "https://merzenichaktuell.hk-growthoperator.de/blaulicht/einsatz-151-oelspur-golzheim/",
+      "date": "2026-12-10T21:54:00+01:00",
+      "ressort": "blaulicht",
+      "ort": "golzheim",
+      "teaser": "Die Freiwillige Feuerwehr Merzenich ist am Mittwoch, 9. Dezember 2026, nach Golzheim alarmiert worden. Die Meldung lautete „Ölspur“.",
+      "image": "https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/technik/technik-04-149fab0f23.jpg"
+    },
     {
       "title": "Feuerwehr Merzenich: Person hinter Tür in Merzenich (Einsatz 150/26)",
       "url": "https://merzenichaktuell.hk-growthoperator.de/blaulicht/einsatz-150-person-hinter-tuer-merzenich/",
@@ -172,15 +181,6 @@
       "ort": "merzenich",
       "teaser": "Die Wünsche vom Ortsfest stehen jetzt fest: Das Gremium bittet Rat und Verwaltung einstimmig, sie zu prüfen. Der Gemeinderat berät am 3. Dezember.",
       "image": "https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c.jpg"
-    },
-    {
-      "title": "Übernachtungssteuer für Merzenich? Ausschuss entscheidet, ob die Verwaltung weiter prüft",
-      "url": "https://merzenichaktuell.hk-growthoperator.de/rathaus/merzenich-uebernachtungssteuer-pruefung-haupt-finanzausschuss-19-november-2026/",
-      "date": "2026-11-16T14:50:00+01:00",
-      "ressort": "rathaus",
-      "ort": "merzenich",
-      "teaser": "Die Verwaltung hält die Steuer für eine realistische Einnahmequelle, kommt bei einer ersten Recherche aber nur auf vier Beherbergungsbetriebe in der Gemeinde. Der Haupt- und Finanzausschuss soll am 19. November zwischen zwei Wegen wählen.",
-      "image": "https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/aktuell/aktuell-31-57ea8000a6.jpg"
     }
   ],
   "events": [
