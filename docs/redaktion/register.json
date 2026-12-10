@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-12-10-morgens.md",
+  "latest_dossier": "dossiers/2026-12-10-mittags.md",
   "source_check_window": {
-    "start": "2026-12-10T07:06:08+01:00",
-    "end": "2026-12-10T07:12:20+01:00",
+    "start": "2026-12-10T11:57:42+01:00",
+    "end": "2026-12-10T12:01:59+01:00",
     "timezone": "Europe/Berlin"
   },
   "note": "Bearbeitungsregister ab 25.10.2026; kein vollständiges Inventar bereits veröffentlichter Artikel. Nullwerte sind ungeprüft.",
@@ -12416,6 +12416,12 @@
           "dossier": "dossiers/2026-12-10-morgens.md",
           "note": "Bekannte falsche Polizeiwache-Beschreibung live unverändert; Livebild heute erneut visuell Polizeimotorrad. Keine neue Rechtefreigabe.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-10T12:01:59+01:00",
+          "dossier": "dossiers/2026-12-10-mittags.md",
+          "note": "Falsche Polizeiwache-Beschreibung live unverändert, Livebild erneut visuell Polizeimotorrad. Keine neue Rechtefreigabe.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -14914,6 +14920,12 @@
           "dossier": "dossiers/2026-12-10-morgens.md",
           "note": "Bekannter Korrekturauftrag offen, kein neuer bestätigter Ersatztermin.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-10T12:01:59+01:00",
+          "dossier": "dossiers/2026-12-10-mittags.md",
+          "note": "Bekannter Korrekturauftrag offen; kein neuer bestätigter Ersatztermin.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -15259,6 +15271,12 @@
           "checked_at": "2026-12-10T07:12:20+01:00",
           "dossier": "dossiers/2026-12-10-morgens.md",
           "note": "Bekannter Belegauftrag zur genauen Uhrzeit/Ortsfolge offen; kein neuer bewiesener falscher tatsächlicher Ort.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-10T12:01:59+01:00",
+          "dossier": "dossiers/2026-12-10-mittags.md",
+          "note": "Bekannter Belegauftrag zur genauen Uhrzeit/Ortsfolge weiter offen.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
@@ -16085,6 +16103,12 @@
           "dossier": "dossiers/2026-12-10-morgens.md",
           "note": "PDF/Index unverändert, künftiges Deckdatum sowie Abgabe-/Rollenwidersprüche offen. T2 bleibt.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-10T12:01:59+01:00",
+          "dossier": "dossiers/2026-12-10-mittags.md",
+          "note": "PDF/Index unverändert, künftiges Deckdatum und bekannte Frist-/Rollenwidersprüche offen.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -16120,6 +16144,12 @@
           "dossier": "dossiers/2026-12-10-morgens.md",
           "note": "Bestehender Artikel erneut gegen Feuerwehroriginalkerne geprüft, unverändert; keine unabhängige Ereignisbestätigung.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-10T12:01:59+01:00",
+          "dossier": "dossiers/2026-12-10-mittags.md",
+          "note": "Bestehender Liveartikel erneut gegen Feuerwehroriginalkerne geprüft, unverändert; neuer Einsatz151 ist anderer Fall.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -16149,6 +16179,12 @@
           "dossier": "dossiers/2026-12-10-morgens.md",
           "note": "Gestrige gemeindescharfe Phase historisch; heute kein Merzenich-Block in Gemeindeübersicht. Kreis-Windobjekt allein kein lokaler Warnnachweis. Keine Entwarnung/Straßenzustandsaussage.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-10T12:01:59+01:00",
+          "dossier": "dossiers/2026-12-10-mittags.md",
+          "note": "Kein Merzenich-Block in gelesener Gemeindeübersicht; Kreis-Windobjekt allein kein lokaler Warnnachweis. Keine Entwarnung/Straßenzustandsaussage.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -16165,7 +16201,15 @@
       "article_path": null,
       "article_id": null,
       "implementation_commit": null,
-      "notes": "Gemeindeaufruf Ideenwerkstatt16.12., Umsetzungstermin offen. GHV/Land nur Hintergrund, konkrete unabhängige Projekt-/Förderbestätigung fehlt. Commons-Spraydosen CC0/B0, Original403."
+      "notes": "Gemeindeaufruf Ideenwerkstatt16.12., Umsetzungstermin offen. GHV/Land nur Hintergrund, konkrete unabhängige Projekt-/Förderbestätigung fehlt. Commons-Spraydosen CC0/B0, Original403.",
+      "research_verifications": [
+        {
+          "checked_at": "2026-12-10T12:01:59+01:00",
+          "dossier": "dossiers/2026-12-10-mittags.md",
+          "note": "Gemeindeaufruf/GHV-/Landeshintergrund unverändert; konkrete unabhängige Projekt-/Förderbestätigung fehlt, T2 bleibt.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        }
+      ]
     },
     {
       "id": "MA-BAHN-HORREM-SIGNAL-10122026",
@@ -16180,7 +16224,30 @@
       "article_path": null,
       "article_id": null,
       "implementation_commit": null,
-      "notes": "Signalstörung Horrem, Feedbeginn10.12.06:30, Endfeld09:00 gegen unbestimmten Text. S19/Merzenicher Fahrtausfall nicht bestätigt, nur ein Ereignisbeleg. S-Bahn-Bildvorschlag B0."
+      "notes": "Signalstörung Horrem, Feedbeginn10.12.06:30, Endfeld09:00 gegen unbestimmten Text. S19/Merzenicher Fahrtausfall nicht bestätigt, nur ein Ereignisbeleg. S-Bahn-Bildvorschlag B0.",
+      "research_verifications": [
+        {
+          "checked_at": "2026-12-10T12:01:59+01:00",
+          "dossier": "dossiers/2026-12-10-mittags.md",
+          "note": "Horrem-Signaleintrag im gelesenen Feed nicht mehr enthalten; kein ausdrücklicher Reparaturabschluss, keine bestätigte S19/Merzenich-Fahrt. T0 historisch erhalten, keine neue Karte.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        }
+      ]
+    },
+    {
+      "id": "MA-FW-151-09122026",
+      "priority": "P2",
+      "location_section": "Golzheim",
+      "change_type": "Neu",
+      "text_status": "T2",
+      "image_status": "B0",
+      "dossier": "dossiers/2026-12-10-mittags.md",
+      "workflow_status": "recherche_gesperrt",
+      "last_checked_at": "2026-12-10T12:01:59+01:00",
+      "article_path": null,
+      "article_id": null,
+      "implementation_commit": null,
+      "notes": "Feuerwehr meldet Einsatz151/26 vom09.12. in Golzheim/Buirer Straße, etwa300m Ölspur mittels Bioversal beseitigt. Nur ein Herausgeber; unabhängige Bestätigung und zusätzliche konkrete Ereignisquelle fehlen. Kein Artikel im gelesenen Bestand. Bildvorschlag Smear of oil.jpg, Flominator, CC BY-SA3.0,1075px, B0/Original403."
     }
   ],
   "archive": {
@@ -20727,6 +20794,54 @@
           "reason": "Konkrete unabhängige Projektbestätigung fehlt"
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "edition": "mittags",
+      "by": "ChatGPT",
+      "dossier": "dossiers/2026-12-10-mittags.md",
+      "compared_with": "dossiers/2026-12-10-morgens.md",
+      "compared_with_claude": "dossiers/2026-11-25-claude-morgens.md",
+      "base_commit": "ff81a190f7f30f73da4db3e684d02b17b780cf63",
+      "implementation_commit": null,
+      "summary": "Neu Feuerwehr151: Ölspur Golzheim, T2, unabhängige Ereignisbestätigung fehlt. Horremer Eintrag nicht mehr im Feed, keine ausdrückliche Entstörung/S19-Betroffenheit bestätigt. Container-/Terminangaben unverändert. Bekannte Korrekturen/Quellenkonflikte und Originalprüfungen offen.",
+      "topics": 1,
+      "new_topics": 1,
+      "updated_topics": 0,
+      "blocked_T2": 1,
+      "corrections_required": 3,
+      "new_corrections_required": 0,
+      "new_corrections": [],
+      "known_corrections_still_open": [
+        "MA-KORR-GIRB-SCHLICH-AUSFALL-2711",
+        "MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411",
+        "MA-KORR-GLUEH-NACHBERICHT-2911"
+      ],
+      "repository_article_files_read": 69,
+      "repository_event_files_read": 32,
+      "repository_area_files_read": 38,
+      "new_or_changed_events": 0,
+      "complete_drafts": 0,
+      "prepared_at": "2026-12-10T12:01:59+01:00",
+      "deadline": "2026-12-10T14:15:00+01:00",
+      "deadline_met": null,
+      "deadline_note": "Tatsächliche bestätigte Bereitstellung/Frist im main-Uploadabschluss; prepared_at ist kein Uploadnachweis.",
+      "publication": "keine",
+      "source_check_status": "documented_partial_coverage",
+      "open_checks": [
+        "Ölspur151: unabhängige Bestätigung und zusätzliche konkrete Ereignisquelle fehlen; Bildoriginal403/B0",
+        "Horrem: keine ausdrückliche Entstörung oder bestätigte S19/Merzenich-Fahrt",
+        "Container: konkrete unabhängige Projektbestätigung, Förderbescheid, Künstler und Umsetzungstermin fehlen",
+        "Amtsblatt-/Rollen-/Fristkonflikte, bekannte Korrekturen, Icon-Originale",
+        "Zwei Altwege404, Icon/Commons403, Gericht410, Kalender-Anmeldeseite; keine vollständige Altartikel-/Anlagen-/Bildprüfung"
+      ],
+      "rechecked_existing_events": [
+        "Werkstatt-/Chor-/Senioren-/Rathausangaben unverändert",
+        "Bekannte Weihnachtsfest-/Frühstücks-/Friedenslicht-Angaben weiter unbestätigt"
+      ],
+      "planned_deadline_hint": "Unveränderter Haushaltsfahrplan ohne gelesene Bekanntmachung",
+      "repository_refresh_note": "main unverändert zum Morgencommit;69 Meldungs-,32 Termin-,38 Umkreisdateien und Motivkatalog vollständig read-only gelesen.",
+      "new_event_hints": []
     }
   ]
 }
