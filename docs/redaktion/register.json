@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-12-09-mittags.md",
+  "latest_dossier": "dossiers/2026-12-10-morgens.md",
   "source_check_window": {
-    "start": "2026-12-09T11:56:34+01:00",
-    "end": "2026-12-09T12:02:48+01:00",
+    "start": "2026-12-10T07:06:08+01:00",
+    "end": "2026-12-10T07:12:20+01:00",
     "timezone": "Europe/Berlin"
   },
   "note": "Bearbeitungsregister ab 25.10.2026; kein vollständiges Inventar bereits veröffentlichter Artikel. Nullwerte sind ungeprüft.",
@@ -12410,6 +12410,12 @@
           "dossier": "dossiers/2026-12-09-mittags.md",
           "note": "Bekannte falsche Polizeiwache-Beschreibung live unverändert; Livebild im Mittagslauf erneut visuell als Polizeimotorrad geprüft. Keine Rechtefreigabe.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-10T07:12:20+01:00",
+          "dossier": "dossiers/2026-12-10-morgens.md",
+          "note": "Bekannte falsche Polizeiwache-Beschreibung live unverändert; Livebild heute erneut visuell Polizeimotorrad. Keine neue Rechtefreigabe.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -14257,6 +14263,12 @@
           "dossier": "dossiers/2026-12-09-mittags.md",
           "note": "Bekannte Vorlagenkerne unverändert; keine neue Ergebnisniederschrift/Haushaltsbekanntmachung gelesen.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-10T07:12:20+01:00",
+          "dossier": "dossiers/2026-12-10-morgens.md",
+          "note": "Bekannte Vorlagenkerne unverändert; vollständige Ergebnis-/Anlagenprüfung weiterhin offen.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -14896,6 +14908,12 @@
           "dossier": "dossiers/2026-12-09-mittags.md",
           "note": "Bekannter Korrekturauftrag weiter offen; Ersatztermin und technisch unlesbare Hauptfelder nicht bestätigt.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-10T07:12:20+01:00",
+          "dossier": "dossiers/2026-12-10-morgens.md",
+          "note": "Bekannter Korrekturauftrag offen, kein neuer bestätigter Ersatztermin.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -15235,6 +15253,12 @@
           "checked_at": "2026-12-09T12:02:48+01:00",
           "dossier": "dossiers/2026-12-09-mittags.md",
           "note": "Bekannter Belegauftrag zur genauen Uhrzeit/Ortsfolge unverändert offen; kein neu bewiesener falscher tatsächlicher Ort.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-10T07:12:20+01:00",
+          "dossier": "dossiers/2026-12-10-morgens.md",
+          "note": "Bekannter Belegauftrag zur genauen Uhrzeit/Ortsfolge offen; kein neuer bewiesener falscher tatsächlicher Ort.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
@@ -16055,6 +16079,12 @@
           "dossier": "dossiers/2026-12-09-mittags.md",
           "note": "PDF/Index unverändert; Frist-/Zukunftsdatum- und Rollenwidersprüche offen, T2 bleibt.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-10T07:12:20+01:00",
+          "dossier": "dossiers/2026-12-10-morgens.md",
+          "note": "PDF/Index unverändert, künftiges Deckdatum sowie Abgabe-/Rollenwidersprüche offen. T2 bleibt.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -16084,6 +16114,12 @@
           "dossier": "dossiers/2026-12-09-mittags.md",
           "note": "Bestehender Liveartikel150 nach anfänglichem503 erfolgreich erneut gegen Originalkerne geprüft; kein neuer Einsatz, keine unabhängige Bestätigung.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-10T07:12:20+01:00",
+          "dossier": "dossiers/2026-12-10-morgens.md",
+          "note": "Bestehender Artikel erneut gegen Feuerwehroriginalkerne geprüft, unverändert; keine unabhängige Ereignisbestätigung.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -16107,8 +16143,44 @@
           "dossier": "dossiers/2026-12-09-mittags.md",
           "note": "Gemeindewindwarnung unverändert08–15Uhr/bis55km/h; Kreisobjekt jetzt nur Wind, keine Straßenentwarnung. Ein Herausgeber, T2 bleibt. Keine erneute Karte/Bildfreigabe.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-10T07:12:20+01:00",
+          "dossier": "dossiers/2026-12-10-morgens.md",
+          "note": "Gestrige gemeindescharfe Phase historisch; heute kein Merzenich-Block in Gemeindeübersicht. Kreis-Windobjekt allein kein lokaler Warnnachweis. Keine Entwarnung/Straßenzustandsaussage.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
+    },
+    {
+      "id": "MA-GHV-CONTAINER-GRAFFITI-10122026",
+      "priority": "P2",
+      "location_section": "Merzenich",
+      "change_type": "Neu",
+      "text_status": "T2",
+      "image_status": "B0",
+      "dossier": "dossiers/2026-12-10-morgens.md",
+      "workflow_status": "recherche_gesperrt",
+      "last_checked_at": "2026-12-10T07:12:20+01:00",
+      "article_path": null,
+      "article_id": null,
+      "implementation_commit": null,
+      "notes": "Gemeindeaufruf Ideenwerkstatt16.12., Umsetzungstermin offen. GHV/Land nur Hintergrund, konkrete unabhängige Projekt-/Förderbestätigung fehlt. Commons-Spraydosen CC0/B0, Original403."
+    },
+    {
+      "id": "MA-BAHN-HORREM-SIGNAL-10122026",
+      "priority": "P2",
+      "location_section": "Gemeinde / örtliche Auswirkung offen",
+      "change_type": "Neu",
+      "text_status": "T0",
+      "image_status": "B0",
+      "dossier": "dossiers/2026-12-10-morgens.md",
+      "workflow_status": "hinweis_unbestaetigt",
+      "last_checked_at": "2026-12-10T07:12:20+01:00",
+      "article_path": null,
+      "article_id": null,
+      "implementation_commit": null,
+      "notes": "Signalstörung Horrem, Feedbeginn10.12.06:30, Endfeld09:00 gegen unbestimmten Text. S19/Merzenicher Fahrtausfall nicht bestätigt, nur ein Ereignisbeleg. S-Bahn-Bildvorschlag B0."
     }
   ],
   "archive": {
@@ -20599,6 +20671,60 @@
           "change": "Neue Becherbitte in Gemeinde-Erinnerung; bestehende Ansetzung unverändert",
           "status": "T2",
           "reason": "Dritte Quelle und unabhängige Bestätigung des neuen Hinweises fehlen"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "edition": "morgens",
+      "by": "ChatGPT",
+      "dossier": "dossiers/2026-12-10-morgens.md",
+      "compared_with": "dossiers/2026-12-09-mittags.md",
+      "compared_with_claude": "dossiers/2026-11-25-claude-morgens.md",
+      "base_commit": "d555d00cc51a37746c260e2001f6dbb1bc516d99",
+      "implementation_commit": null,
+      "summary": "Neue Container-Ideenwerkstatt der Gemeinde/GHV, T2; neue Horremer Signalstörung, örtliche S19-Auswirkung nicht bestätigt, T0. Kein gemeindescharfer heutiger DWD-Windblock. Bekannte Korrekturen/Quellenkonflikte und Originalprüfungen offen.",
+      "topics": 2,
+      "new_topics": 2,
+      "updated_topics": 0,
+      "blocked_T2": 1,
+      "corrections_required": 3,
+      "new_corrections_required": 0,
+      "new_corrections": [],
+      "known_corrections_still_open": [
+        "MA-KORR-GIRB-SCHLICH-AUSFALL-2711",
+        "MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411",
+        "MA-KORR-GLUEH-NACHBERICHT-2911"
+      ],
+      "repository_article_files_read": 69,
+      "repository_event_files_read": 32,
+      "repository_area_files_read": 38,
+      "new_or_changed_events": 1,
+      "complete_drafts": 0,
+      "prepared_at": "2026-12-10T07:12:20+01:00",
+      "deadline": "2026-12-10T08:45:00+01:00",
+      "deadline_met": null,
+      "deadline_note": "Tatsächliche bestätigte Bereitstellung/Frist im main-Uploadabschluss; prepared_at ist kein Uploadnachweis.",
+      "publication": "keine",
+      "source_check_status": "documented_partial_coverage",
+      "open_checks": [
+        "Container: konkrete unabhängige Bestätigung, Förderbescheid, Künstler und Umsetzungstermin fehlen",
+        "Horrem: heutige S19/Merzenich-Auswirkung, unabhängige Bestätigung und tatsächliches Ende offen",
+        "Amtsblatt-Rollen-/Fristwidersprüche, bekannte Korrekturen, Icon-Originale",
+        "Zwei Altwege404, Icon/Commons403, Gericht410 und Kalender-Anmeldeseite; keine vollständige Altartikel-/Anlagen-/Bildprüfung"
+      ],
+      "rechecked_existing_events": [
+        "Senioren-/Rathaus-/Chortermine unverändert, rollierendes Fenster keine Neuansetzung",
+        "Weihnachtsfest-Adresse, Frühstücks-Anmeldeschlusszuordnung und Friedenslicht-Endzeit offen"
+      ],
+      "planned_deadline_hint": "Unveränderter Haushaltsfahrplan ohne gelesene Bekanntmachung",
+      "repository_refresh_note": "Drei main-Commits seit Recherche, neue Umkreisdatei mit bekannten Polizeifällen sowie technische Änderungen. 69 Meldungs-,32 Termin-,38 Umkreisdateien vollständig read-only.",
+      "new_event_hints": [
+        {
+          "id": "MA-GHV-CONTAINER-GRAFFITI-10122026",
+          "change": "Ideenwerkstatt16.12. neu erfasst",
+          "status": "T2",
+          "reason": "Konkrete unabhängige Projektbestätigung fehlt"
         }
       ]
     }
