@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-10T21:54:00+01:00",
- "anzahl": 243,
+ "generated": "2026-12-11T13:25:00+01:00",
+ "anzahl": 249,
  "bestand": {
-  "gesamt": 243,
+  "gesamt": 249,
   "ressorts": {
    "nachrichten": 0,
    "blaulicht": 76,
    "sport": 34,
-   "rathaus": 46,
-   "leben": 53,
+   "rathaus": 49,
+   "leben": 54,
    "wirtschaft": 9,
    "tipp": 0,
    "menschen": 7,
-   "vereine": 18,
+   "vereine": 20,
    "kultur": 0
   },
   "ortsteile": {
-   "merzenich": 170,
+   "merzenich": 176,
    "golzheim": 28,
    "girbelsrath": 23,
    "morschenich": 13,
@@ -25,7 +25,7 @@
   },
   "listen": {
    "/nachrichten/": {
-    "anzahl": 243,
+    "anzahl": 249,
     "liste": "gepflegt"
    },
    "/blaulicht/": {
@@ -37,11 +37,11 @@
     "liste": "gepflegt"
    },
    "/rathaus/": {
-    "anzahl": 46,
+    "anzahl": 49,
     "liste": "gepflegt"
    },
    "/leben/": {
-    "anzahl": 53,
+    "anzahl": 54,
     "liste": "gepflegt"
    },
    "/wirtschaft/": {
@@ -57,7 +57,7 @@
     "liste": "gepflegt"
    },
    "/vereine/": {
-    "anzahl": 18,
+    "anzahl": 20,
     "liste": "kein Feed"
    },
    "/kultur/": {
@@ -65,7 +65,7 @@
     "liste": "keine Seite"
    },
    "/merzenich/": {
-    "anzahl": 170,
+    "anzahl": 176,
     "liste": "gepflegt"
    },
    "/golzheim/": {
@@ -101,6 +101,270 @@
  },
  "hinweis": "Kanonischer Inhaltsindex, erzeugt von deploy/inhaltsindex.mjs aus den Artikelseiten. Alle Listen, Feeds und die Startseite werden daraus gebaut.",
  "artikel": [
+  {
+   "id": "2026-12-11-merzenich-ellebachwinkel-baustart-erste-vier-einfamilienhaeuser-alter-sportplatz-c8",
+   "url": "/rathaus/merzenich-ellebachwinkel-baustart-erste-vier-einfamilienhaeuser-alter-sportplatz-c8/",
+   "titel": "Baustart am Ellebachwinkel in Merzenich: Erste vier Häuser auf dem alten Sportplatz",
+   "teaser": "Auf dem früheren Sportplatz am Distelrather Weg entstehen die ersten Einfamilienhäuser des Baugebiets C8. Die Gemeinde meldet den Baustart, ihre eigenen Angaben zum Gebiet passen aber nicht in allen Punkten zusammen.",
+   "kicker": "Rathaus · Bauen",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-11T13:25:00+01:00",
+   "aktualisiert": "2026-12-11T13:25:00+01:00",
+   "lesezeit": "2 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "bauen",
+     "label": "Bauen und Wohnen"
+    },
+    {
+     "slug": "wohnen",
+     "label": "Wohnen"
+    },
+    {
+     "slug": "sc-merzenich",
+     "label": "SC Merzenich"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c-800.webp 800w, /assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c-1200.webp 1200w, /assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c.jpg 1200w",
+    "alt": "Rathaus Merzenich mit Fahnen und Vorplatz",
+    "width": 1200,
+    "height": 900,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Gemeinde Merzenich",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-11-merzenich-kreisumlage-2027-2028-buergermeister-verweigern-benehmen-kreis-dueren",
+   "url": "/rathaus/merzenich-kreisumlage-2027-2028-buergermeister-verweigern-benehmen-kreis-dueren/",
+   "titel": "Kreisumlage: Merzenichs Bürgermeister und Amtskollegen verweigern dem Kreis Düren das Benehmen",
+   "teaser": "Der Kreis Düren plant für 2027 und 2028 einen höheren Hebesatz der Kreisumlage. Die Bürgermeister der Städte und Gemeinden im Kreis, darunter Georg Gelhausen für Merzenich, lehnen das ab und verlangen Einsparungen. Beschlossen ist der Kreishaushalt noch nicht.",
+   "kicker": "Rathaus · Finanzen",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-11T13:25:00+01:00",
+   "aktualisiert": "2026-12-11T13:25:00+01:00",
+   "lesezeit": "2 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "haushalt",
+     "label": "Haushalt"
+    },
+    {
+     "slug": "kreis-dueren",
+     "label": "Kreis Düren"
+    },
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-31-57ea8000a6.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-31-57ea8000a6-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-31-57ea8000a6-800.webp 800w, /assets/editorial-pools/aktuell/aktuell-31-57ea8000a6-1200.webp 1200w, /assets/editorial-pools/aktuell/aktuell-31-57ea8000a6.jpg 1600w",
+    "alt": "Eingang des Rathauses Merzenich mit Schriftzug und Bronzefigur",
+    "width": 1600,
+    "height": 1067,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Gemeinde Merzenich",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-11-s-bahnhof-merzenich-p-r-anlage-parkgebuehren-zweckbindung-go-rheinland-m157-2026",
+   "url": "/rathaus/s-bahnhof-merzenich-p-r-anlage-parkgebuehren-zweckbindung-go-rheinland-m157-2026/",
+   "titel": "S-Bahnhof Merzenich: Parkgebühren am P+R-Platz wären laut Verwaltung jetzt erlaubt",
+   "teaser": "Die Gemeinde hat beantragt, auf einen teilweisen Widerruf der alten Fördermittel zu verzichten, und nach eigener Darstellung einen positiven Bescheid bekommen. Ob, ab wann und wie viel Parken am S-Bahnhof kosten soll, steht nicht fest.",
+   "kicker": "Rathaus · Verkehr",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-11T13:25:00+01:00",
+   "aktualisiert": "2026-12-11T13:25:00+01:00",
+   "lesezeit": "2 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "s-bahn",
+     "label": "S-Bahn"
+    },
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    },
+    {
+     "slug": "foerderung",
+     "label": "Förderung"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/themen/themen-24-960e0101ba.jpg",
+    "srcset": "/assets/editorial-pools/themen/themen-24-960e0101ba-480.webp 480w, /assets/editorial-pools/themen/themen-24-960e0101ba-800.webp 800w, /assets/editorial-pools/themen/themen-24-960e0101ba-1200.webp 1200w, /assets/editorial-pools/themen/themen-24-960e0101ba.jpg 1600w",
+    "alt": "S-Bahn EMU Class 423 at Porz-Wahn",
+    "width": 1600,
+    "height": 1200,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Qualle / Wikimedia Commons · CC BY 2.5",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-11-merzenich-14-bis-20-dezember-2026-weihnachtsfenster-rathaus-funky-monkeys-weinberghalle",
+   "url": "/leben/merzenich-14-bis-20-dezember-2026-weihnachtsfenster-rathaus-funky-monkeys-weinberghalle/",
+   "titel": "Merzenich vom 14. bis 20. Dezember: Weihnachtsfenster am Rathaus, Funky Monkeys in der Weinberghalle",
+   "teaser": "Die Gemeindeverwaltung öffnet am Dienstag ihr Fenster im Lebendigen Adventskalender, die evangelische Gemeinde trifft sich am Mittwoch zu Skat und Frühstück, und am Wochenende kommen Breakdance-Workshops und eine Weihnachtsshow in die Weinberghalle. Politische Sitzungen gibt es in dieser Woche keine.",
+   "kicker": "Termine · Wochenvorschau",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-11T13:25:00+01:00",
+   "aktualisiert": "2026-12-11T13:25:00+01:00",
+   "lesezeit": "4 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "termine",
+     "label": "Termine"
+    },
+    {
+     "slug": "advent",
+     "label": "Advent"
+    },
+    {
+     "slug": "weinberghalle",
+     "label": "Weinberghalle"
+    },
+    {
+     "slug": "senioren",
+     "label": "Senioren"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43.jpg",
+    "srcset": "/assets/editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43-480.webp 480w, /assets/editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43-800.webp 800w, /assets/editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43-1200.webp 1200w, /assets/editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43.jpg 1920w",
+    "alt": "Mittelalterlicher Weihnachtsmarkt auf Schloss Merode bei Düren. Westseite 2015",
+    "width": 1920,
+    "height": 1161,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Cyberolm / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-11-ehrenamtsfest-merzenich-2026-heimatpreis-kg-golzheim-tennis-ehrennadeln",
+   "url": "/vereine/ehrenamtsfest-merzenich-2026-heimatpreis-kg-golzheim-tennis-ehrennadeln/",
+   "titel": "Ehrenamtsfest in Merzenich: Heimatpreis geht an die KG Mir hahle Poohl Golzheim",
+   "teaser": "Knapp 30 Ehrungen für mehr als 250 Menschen hat die Gemeinde in der Weinberghalle vergeben. Platz eins beim Heimatpreis und 2.500 Euro gingen nach Golzheim, die Tennisabteilung des SC Merzenich bekam zwei Ehrennadeln.",
+   "kicker": "Vereine · Ehrenamt",
+   "ressort": "vereine",
+   "ressortLabel": "Vereine",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-11T13:25:00+01:00",
+   "aktualisiert": "2026-12-11T13:25:00+01:00",
+   "lesezeit": "2 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "ehrenamt",
+     "label": "Ehrenamt"
+    },
+    {
+     "slug": "vereine",
+     "label": "Vereine"
+    },
+    {
+     "slug": "weinberghalle",
+     "label": "Weinberghalle"
+    },
+    {
+     "slug": "kg-golzheim",
+     "label": "KG Mir hahle Poohl Golzheim"
+    },
+    {
+     "slug": "sc-merzenich",
+     "label": "SC Merzenich"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/themen/themen-19-deb8f481da.jpg",
+    "srcset": "/assets/editorial-pools/themen/themen-19-deb8f481da-480.webp 480w, /assets/editorial-pools/themen/themen-19-deb8f481da-800.webp 800w, /assets/editorial-pools/themen/themen-19-deb8f481da-1200.webp 1200w, /assets/editorial-pools/themen/themen-19-deb8f481da.jpg 1920w",
+    "alt": "Das Dominikanerkloster Sankt Albert in der Rheindorfer Burg, Bornheim - Walberberg – Seminarraum",
+    "width": 1920,
+    "height": 1440,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Eckhard Henkel / Wikimedia Commons · CC BY-SA 3.0 de",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-11-merzenich-neuer-buergerbus-vereine-folierung-vermietung-anfang-2027",
+   "url": "/vereine/merzenich-neuer-buergerbus-vereine-folierung-vermietung-anfang-2027/",
+   "titel": "Neuer Bürgerbus für Merzenicher Vereine: Vermietung voraussichtlich ab Anfang 2027",
+   "teaser": "Die Gemeinde Merzenich hat einen neuen Mercedes Sprinter als Bürgerbus übernommen. Bevor Vereine und soziale Einrichtungen ihn mieten können, wird er mit den Werbefolien der Sponsoren beklebt.",
+   "kicker": "Vereine · Bürgerbus",
+   "ressort": "vereine",
+   "ressortLabel": "Vereine",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-11T13:25:00+01:00",
+   "aktualisiert": "2026-12-11T13:25:00+01:00",
+   "lesezeit": "2 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "buergerbus",
+     "label": "Bürgerbus"
+    },
+    {
+     "slug": "vereine",
+     "label": "Vereine"
+    },
+    {
+     "slug": "ehrenamt",
+     "label": "Ehrenamt"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c-800.webp 800w, /assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c-1200.webp 1200w, /assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c.jpg 1200w",
+    "alt": "Rathaus Merzenich mit Fahnen und Vorplatz",
+    "width": 1200,
+    "height": 900,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Gemeinde Merzenich",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
   {
    "id": "2026-12-10-einsatz-151-oelspur-golzheim",
    "url": "/blaulicht/einsatz-151-oelspur-golzheim/",
@@ -10013,30 +10277,30 @@
   }
  ],
  "aufmacher": {
-  "id": "2026-12-08-einsatz-150-person-hinter-tuer-merzenich",
-  "url": "/blaulicht/einsatz-150-person-hinter-tuer-merzenich/",
-  "titel": "Feuerwehr Merzenich: Person hinter Tür in Merzenich (Einsatz 150/26)"
+  "id": "2026-12-11-merzenich-ellebachwinkel-baustart-erste-vier-einfamilienhaeuser-alter-sportplatz-c8",
+  "url": "/rathaus/merzenich-ellebachwinkel-baustart-erste-vier-einfamilienhaeuser-alter-sportplatz-c8/",
+  "titel": "Baustart am Ellebachwinkel in Merzenich: Erste vier Häuser auf dem alten Sportplatz"
  },
  "nebenmeldungen": [
+  {
+   "id": "2026-12-11-merzenich-kreisumlage-2027-2028-buergermeister-verweigern-benehmen-kreis-dueren",
+   "url": "/rathaus/merzenich-kreisumlage-2027-2028-buergermeister-verweigern-benehmen-kreis-dueren/",
+   "titel": "Kreisumlage: Merzenichs Bürgermeister und Amtskollegen verweigern dem Kreis Düren das Benehmen"
+  },
+  {
+   "id": "2026-12-11-s-bahnhof-merzenich-p-r-anlage-parkgebuehren-zweckbindung-go-rheinland-m157-2026",
+   "url": "/rathaus/s-bahnhof-merzenich-p-r-anlage-parkgebuehren-zweckbindung-go-rheinland-m157-2026/",
+   "titel": "S-Bahnhof Merzenich: Parkgebühren am P+R-Platz wären laut Verwaltung jetzt erlaubt"
+  },
+  {
+   "id": "2026-12-11-merzenich-14-bis-20-dezember-2026-weihnachtsfenster-rathaus-funky-monkeys-weinberghalle",
+   "url": "/leben/merzenich-14-bis-20-dezember-2026-weihnachtsfenster-rathaus-funky-monkeys-weinberghalle/",
+   "titel": "Merzenich vom 14. bis 20. Dezember: Weihnachtsfenster am Rathaus, Funky Monkeys in der Weinberghalle"
+  },
   {
    "id": "2026-12-10-einsatz-151-oelspur-golzheim",
    "url": "/blaulicht/einsatz-151-oelspur-golzheim/",
    "titel": "Feuerwehr Merzenich: Ölspur in Golzheim (Einsatz 151/26)"
-  },
-  {
-   "id": "2026-11-28-buergermeister-gelhausen-eroeffnet-merzenich-aktuell-2026-11-27",
-   "url": "/leben/buergermeister-gelhausen-eroeffnet-merzenich-aktuell-2026-11-27/",
-   "titel": "Bürgermeister Gelhausen gibt den Startschuss für Merzenich Aktuell"
-  },
-  {
-   "id": "2026-11-25-bau-turbo-merzenich-leitlinien-fassung-2-mehr-als-sechs-wohnungen-buergewald-ausgenommen",
-   "url": "/rathaus/bau-turbo-merzenich-leitlinien-fassung-2-mehr-als-sechs-wohnungen-buergewald-ausgenommen/",
-   "titel": "Bau-Turbo in Merzenich: Politik soll schon bei mehr als sechs Wohnungen entscheiden, Bürgewald bekommt eigene Regeln"
-  },
-  {
-   "id": "2026-11-24-gemeinderat-merzenich-3-dezember-2026-tagesordnung-hundesteuer-haushaltsentwurf-dorfauto",
-   "url": "/rathaus/gemeinderat-merzenich-3-dezember-2026-tagesordnung-hundesteuer-haushaltsentwurf-dorfauto/",
-   "titel": "Gemeinderat Merzenich am 3. Dezember: Hundesteuer soll stärker steigen, Haushaltsentwurf fehlt auf der Tagesordnung"
   }
  ],
  "startseitenMotive": {
@@ -10056,12 +10320,11 @@
   "editorial-pools/aktuell/aktuell-13-33d9d347f2": 1,
   "editorial-pools/aktuell/aktuell-31-57ea8000a6": 2,
   "editorial-pools/aktuell/aktuell-32-24be9a0c1c": 2,
-  "editorial-pools/blaulicht/blaulicht-05-ec25c697b3": 2,
+  "editorial-pools/blaulicht/blaulicht-05-ec25c697b3": 1,
   "editorial-pools/blaulicht/blaulicht-10-85fcb93e91": 1,
   "editorial-pools/blaulicht/blaulicht-13-f2236bb05e": 1,
   "editorial-pools/digitaldetail/digitaldetail-01-8758d856d5": 1,
   "editorial-pools/feuerwehr/feuerwehr-01-cacd404127": 1,
-  "editorial-pools/feuerwehr/feuerwehr-05-64a62b437a": 1,
   "editorial-pools/feuerwehr/feuerwehr-17-06a888ad36": 1,
   "editorial-pools/feuerwehr/feuerwehr-19-1b61ac5382": 1,
   "editorial-pools/kultur/kultur-01-8826d38c5d": 1,
@@ -10073,12 +10336,13 @@
   "editorial-pools/themen/themen-15-30a6b323da": 2,
   "editorial-pools/themen/themen-20-72a84de410": 1,
   "editorial-pools/themen/themen-23-f5560260b4": 2,
+  "editorial-pools/themen/themen-24-960e0101ba": 1,
   "editorial-pools/themen/themen-25-7e1a7afdf3": 2,
   "editorial-pools/themen/themen-26-299418b5e9": 1,
   "editorial-pools/themen/themen-27-a5e20eb2ff": 1,
   "editorial-pools/themen/themen-28-0db85162b4": 1,
   "editorial-pools/unfall/unfall-01-d28ac4c922": 1,
-  "editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43": 1,
+  "editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43": 2,
   "editorial-pools/veranstaltungen/veranstaltungen-15-ab46720923": 1,
   "editorial-pools/veranstaltungen/veranstaltungen-18-246e60a7fc": 2,
   "places/buergewald": 1,
@@ -10094,9 +10358,9 @@
  "buehnenMotive": [
   "editorial-pools/aktuell/aktuell-31-57ea8000a6",
   "editorial-pools/aktuell/aktuell-32-24be9a0c1c",
-  "editorial-pools/digitaldetail/digitaldetail-01-8758d856d5",
-  "editorial-pools/feuerwehr/feuerwehr-01-cacd404127",
-  "editorial-pools/technik/technik-04-149fab0f23"
+  "editorial-pools/technik/technik-04-149fab0f23",
+  "editorial-pools/themen/themen-24-960e0101ba",
+  "editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43"
  ],
  "motivMax": 2
 }

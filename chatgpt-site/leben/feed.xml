@@ -7,10 +7,21 @@
 <language>de-DE</language>
 <copyright>© 2026 Merzenich Aktuell</copyright>
 <managingEditor>redaktion@merzenich-aktuell.de (Redaktion Merzenich Aktuell)</managingEditor>
-<lastBuildDate>Thu, 10 Dec 2026 20:54:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 12:25:00 GMT</lastBuildDate>
 <image><url>https://merzenichaktuell.hk-growthoperator.de/assets/img/avatar-1024.png</url><title>Merzenich Aktuell – Leben</title><link>https://merzenichaktuell.hk-growthoperator.de/leben/</link></image>
 <atom:link href="https://merzenichaktuell.hk-growthoperator.de/leben/feed.xml" rel="self" type="application/rss+xml"/>
 <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+<item>
+<title>Merzenich vom 14. bis 20. Dezember: Weihnachtsfenster am Rathaus, Funky Monkeys in der Weinberghalle</title>
+<link>https://merzenichaktuell.hk-growthoperator.de/leben/merzenich-14-bis-20-dezember-2026-weihnachtsfenster-rathaus-funky-monkeys-weinberghalle/</link>
+<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/leben/merzenich-14-bis-20-dezember-2026-weihnachtsfenster-rathaus-funky-monkeys-weinberghalle/</guid>
+<pubDate>Fri, 11 Dec 2026 12:25:00 GMT</pubDate>
+<category>Leben</category>
+<category>Merzenich</category>
+<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
+<description>Die Gemeindeverwaltung öffnet am Dienstag ihr Fenster im Lebendigen Adventskalender, die evangelische Gemeinde trifft sich am Mittwoch zu Skat und Frühstück, und am Wochenende kommen Breakdance-Workshops und eine Weihnachtsshow in die Weinberghalle. Politische Sitzungen gibt es in dieser Woche keine.</description>
+<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43.jpg" medium="image"><media:credit>Cyberolm / Wikimedia Commons · CC BY-SA 4.0</media:credit><media:description>Mittelalterlicher Weihnachtsmarkt auf Schloss Merode bei Düren. Westseite 2015</media:description></media:content>
+</item>
 <item>
 <title>Glühweinabend des SC Merzenich: Der Ort stimmt sich vor dem Bürgerhaus auf den Advent ein</title>
 <link>https://merzenichaktuell.hk-growthoperator.de/leben/gluehweinabend-sc-merzenich-buergerhaus-nachbericht-2026-11-27/</link>
@@ -329,17 +340,6 @@
 <dc:creator>Redaktion Merzenich Aktuell</dc:creator>
 <description>Der Netzbetreiber Leitungspartner verschickt ab Ende Oktober die Terminschreiben. Für Merzenich, Golzheim und Girbelsrath ist die Umrüstung etwa von Oktober 2026 bis Juni 2027 geplant.</description>
 <media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c.jpg" medium="image"><media:credit>Gemeinde Merzenich · Gemeindebild, zur Veröffentlichung überlassen</media:credit><media:description>Rathaus Merzenich mit Fahnen und Vorplatz</media:description></media:content>
-</item>
-<item>
-<title>Oldieabend und Ortsfest: Gemeinde blickt auf das Festwochenende im Ortskern zurück</title>
-<link>https://merzenichaktuell.hk-growthoperator.de/leben/rueckblick-oldieabend-ortsfest-merzenich-2026/</link>
-<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/leben/rueckblick-oldieabend-ortsfest-merzenich-2026/</guid>
-<pubDate>Tue, 13 Oct 2026 06:45:00 GMT</pubDate>
-<category>Leben</category>
-<category>Merzenich</category>
-<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
-<description>Die Gemeinde Merzenich hat am 6. Oktober Bilanz zu Oldieabend und Ortsfest vom 2. und 3. Oktober gezogen. Sie dankt Vereinen, Sponsoren und Gästen aus der Partnerstadt Quiévrechain.</description>
-<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/veranstaltungen/veranstaltungen-15-ab46720923.jpg" medium="image"><media:credit>Sir James / Wikimedia Commons · CC BY-SA 4.0</media:credit><media:description>Deutschland, Biedenkopf: Grenzgang; historisches Heimatfest. Großes Festzelt &quot;auf der Bleiche&quot;; Festplatz am Lahnufer</media:description></media:content>
 </item>
 </channel>
 </rss>

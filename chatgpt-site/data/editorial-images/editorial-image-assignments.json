@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10T20:56:26.198Z",
+  "updatedAt": "2026-12-11T12:28:45.897Z",
   "assignments": {
     "/vereine/feuerwehr-girbelsrath-10-jahre/": {
       "imageId": "web-feuerwehr-01-cacd4041",
@@ -1889,6 +1889,60 @@
       "assignedAt": "2026-12-10T20:56:26.198Z",
       "articleId": "2026-12-10-einsatz-151-oelspur-golzheim",
       "articleDate": "2026-12-10T21:54:00+01:00"
+    },
+    "/leben/merzenich-14-bis-20-dezember-2026-weihnachtsfenster-rathaus-funky-monkeys-weinberghalle/": {
+      "imageId": "web-veranstaltungen-10-5df0764e",
+      "pool": "veranstaltungen",
+      "motiv": "adventsmarkt",
+      "regel": "leben.brauchtum.advent",
+      "assignedAt": "2026-12-11T12:28:45.896Z",
+      "articleId": "2026-12-11-merzenich-14-bis-20-dezember-2026-weihnachtsfenster-rathaus-funky-monkeys-weinberghalle",
+      "articleDate": "2026-12-11T13:25:00+01:00"
+    },
+    "/rathaus/merzenich-ellebachwinkel-baustart-erste-vier-einfamilienhaeuser-alter-sportplatz-c8/": {
+      "imageId": "web-aktuell-32-24be9a0c",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-12-11T12:28:45.897Z",
+      "articleId": "2026-12-11-merzenich-ellebachwinkel-baustart-erste-vier-einfamilienhaeuser-alter-sportplatz-c8",
+      "articleDate": "2026-12-11T13:25:00+01:00"
+    },
+    "/rathaus/merzenich-kreisumlage-2027-2028-buergermeister-verweigern-benehmen-kreis-dueren/": {
+      "imageId": "web-aktuell-31-57ea8000",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-12-11T12:28:45.897Z",
+      "articleId": "2026-12-11-merzenich-kreisumlage-2027-2028-buergermeister-verweigern-benehmen-kreis-dueren",
+      "articleDate": "2026-12-11T13:25:00+01:00"
+    },
+    "/rathaus/s-bahnhof-merzenich-p-r-anlage-parkgebuehren-zweckbindung-go-rheinland-m157-2026/": {
+      "imageId": "web-themen-24-960e0101",
+      "pool": "themen",
+      "motiv": "s-bahn",
+      "regel": "verkehr.bahn",
+      "assignedAt": "2026-12-11T12:28:45.897Z",
+      "articleId": "2026-12-11-s-bahnhof-merzenich-p-r-anlage-parkgebuehren-zweckbindung-go-rheinland-m157-2026",
+      "articleDate": "2026-12-11T13:25:00+01:00"
+    },
+    "/vereine/ehrenamtsfest-merzenich-2026-heimatpreis-kg-golzheim-tennis-ehrennadeln/": {
+      "imageId": "web-themen-19-deb8f481",
+      "pool": "themen",
+      "motiv": "seminarraum",
+      "regel": "leben.veranstaltung",
+      "assignedAt": "2026-12-11T12:28:45.897Z",
+      "articleId": "2026-12-11-ehrenamtsfest-merzenich-2026-heimatpreis-kg-golzheim-tennis-ehrennadeln",
+      "articleDate": "2026-12-11T13:25:00+01:00"
+    },
+    "/vereine/merzenich-neuer-buergerbus-vereine-folierung-vermietung-anfang-2027/": {
+      "imageId": "web-aktuell-32-24be9a0c",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-12-11T12:28:45.897Z",
+      "articleId": "2026-12-11-merzenich-neuer-buergerbus-vereine-folierung-vermietung-anfang-2027",
+      "articleDate": "2026-12-11T13:25:00+01:00"
     }
   }
 }
