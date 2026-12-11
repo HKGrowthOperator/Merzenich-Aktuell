@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-12-11-morgens.md",
+  "latest_dossier": "dossiers/2026-12-11-mittags.md",
   "source_check_window": {
-    "start": "2026-12-11T06:58:10+01:00",
-    "end": "2026-12-11T07:03:00+01:00",
+    "start": "2026-12-11T12:04:51+01:00",
+    "end": "2026-12-11T12:08:00+01:00",
     "timezone": "Europe/Berlin"
   },
   "note": "Bearbeitungsregister ab 25.10.2026; kein vollständiges Inventar bereits veröffentlichter Artikel. Nullwerte sind ungeprüft.",
@@ -12428,6 +12428,12 @@
           "dossier": "dossiers/2026-12-11-morgens.md",
           "note": "Bekannte falsche Polizeiwache-Beschreibung unverändert; Livebild im Morgenlauf visuell Polizeimotorrad. Keine neue Rechtefreigabe.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-11T12:08:00+01:00",
+          "dossier": "dossiers/2026-12-11-mittags.md",
+          "note": "Falsche Polizeiwache-Beschreibung weiterhin live; Livebild im Mittagslauf erneut visuell Polizeimotorrad. Keine neue Rechtefreigabe.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -14938,6 +14944,12 @@
           "dossier": "dossiers/2026-12-11-morgens.md",
           "note": "Freitags-Pflichtprüfung erfolgt; historischer Korrekturauftrag offen, neue Ansetzungsmetadaten ersetzen keinen Nachtrag zum Ausfall.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-11T12:08:00+01:00",
+          "dossier": "dossiers/2026-12-11-mittags.md",
+          "note": "Erneuter Freitagsabgleich, historischer Korrekturauftrag offen. Keine neue bestätigte Spieländerung für Gemeinde-Spiele.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -15295,6 +15307,12 @@
           "checked_at": "2026-12-11T07:03:00+01:00",
           "dossier": "dossiers/2026-12-11-morgens.md",
           "note": "Bekannter Belegauftrag zu genauer Uhrzeit/Ortsfolge offen, kein neuer bewiesener falscher tatsächlicher Ort.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-11T12:08:00+01:00",
+          "dossier": "dossiers/2026-12-11-mittags.md",
+          "note": "Nachbericht zunächst503, Wiederabruf200. Bekannter Belegauftrag zu Uhrzeit/Ortsfolge offen.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
@@ -16133,6 +16151,12 @@
           "dossier": "dossiers/2026-12-11-morgens.md",
           "note": "Zusätzlicher Gemeindehinweis vom10.12.11:06 bestätigt18.12.2026 für Januarheft08.01.2027. PDF unverändert, Online-Tabelle29.12.2027 weiter abweichend. Ein Herausgeber, unabhängige Bestätigung fehlt, T2 bleibt. Deckdatum11.12. nun erreicht, keine Zustellprüfung.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-11T12:08:00+01:00",
+          "dossier": "dossiers/2026-12-11-mittags.md",
+          "note": "Expliziter Gemeindehinweis/PDF/Index unverändert zum Morgenlauf. Tabellenabweichung und fehlende Unabhängigkeit bleiben; keine neue Karte.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -16215,6 +16239,12 @@
           "dossier": "dossiers/2026-12-11-morgens.md",
           "note": "Kein Merzenich-Block, Kreiswarnkennung ohne aktuelles Objekt. Keine örtliche Entwarnung/Straßenzustandsaussage.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-11T12:08:00+01:00",
+          "dossier": "dossiers/2026-12-11-mittags.md",
+          "note": "Kein Merzenich-Block/aktuelles Kreiswarnobjekt. Keine örtliche Gefahrlosigkeit aus Listenabwesenheit ableiten.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -16243,6 +16273,12 @@
           "checked_at": "2026-12-11T07:03:00+01:00",
           "dossier": "dossiers/2026-12-11-morgens.md",
           "note": "Gemeinde-/Vereins-/Programmhintergrund unverändert; konkrete unabhängige Projektbestätigung fehlt, T2 bleibt.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-11T12:08:00+01:00",
+          "dossier": "dossiers/2026-12-11-mittags.md",
+          "note": "Bekannte Quellenkerne unverändert, konkrete unabhängige Projektbestätigung/Förderbescheid fehlen.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
@@ -16273,6 +16309,12 @@
           "dossier": "dossiers/2026-12-11-morgens.md",
           "note": "Kein neuer ausdrücklicher Entstörungsnachweis oder bestätigte Merzenicher Einzelfahrt; historische T0-Karte erhalten.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-11T12:08:00+01:00",
+          "dossier": "dossiers/2026-12-11-mittags.md",
+          "note": "Keine neue ausdrückliche Entstörung oder bestätigte Merzenicher Einzelfahrt; regionale Feedmeldungen nicht als örtlichen Ausfall ausgeben.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
     },
@@ -16295,6 +16337,12 @@
           "checked_at": "2026-12-11T07:03:00+01:00",
           "dossier": "dossiers/2026-12-11-morgens.md",
           "note": "Jetzt Artikelbestand: inhalte/meldungen/2026-12-10-feuerwehr-automatik.json, Slug einsatz-151-oelspur-golzheim. Livekerne gegen Feuerwehroriginal abgeglichen, stimmig. Unabhängige Ereignisbestätigung/Nummerninterpretation/Bildrechte nicht vollständig geprüft; historischen T2-Status/Umsetzungsdaten erhalten.",
+          "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        },
+        {
+          "checked_at": "2026-12-11T12:08:00+01:00",
+          "dossier": "dossiers/2026-12-11-mittags.md",
+          "note": "Bestehender Artikel erneut gegen Feuerwehroriginalkerne geprüft, unverändert. Unabhängige Bestätigung/umfassende Bild-/Nummernprüfung offen.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
@@ -20940,6 +20988,54 @@
       ],
       "planned_deadline_hint": "Unveränderter Haushaltsfahrplan ohne gelesene Bekanntmachung",
       "repository_refresh_note": "Neu Feuerwehrartikel151, Februar-Termin und bekannte Polizei-Umkreisfälle;70 Meldungs-,33 Termin-,39 Umkreisdateien und Motivkatalog vollständig read-only gelesen.",
+      "new_event_hints": []
+    },
+    {
+      "date": "2026-12-11",
+      "edition": "mittags",
+      "by": "ChatGPT",
+      "dossier": "dossiers/2026-12-11-mittags.md",
+      "compared_with": "dossiers/2026-12-11-morgens.md",
+      "compared_with_claude": "dossiers/2026-11-25-claude-morgens.md",
+      "base_commit": "0951283f8249028130d704b7b41df108589f6ea6",
+      "implementation_commit": null,
+      "summary": "Keine neue Themenkarte oder bestätigte örtliche Terminänderung. Neue Polizei-/Kreisvolltexte ohne konkrete neue Gemeindezuordnung gelesen. Amtsblatt-/Fußball-/Containerkerne unverändert. Frühstücksterminartikel503/Original404 verhindert vollständige aktuelle Prüfung; bekannte Korrekturen und Originalbelegfragen offen.",
+      "topics": 0,
+      "new_topics": 0,
+      "updated_topics": 0,
+      "blocked_T2": 0,
+      "corrections_required": 3,
+      "new_corrections_required": 0,
+      "new_corrections": [],
+      "known_corrections_still_open": [
+        "MA-KORR-GIRB-SCHLICH-AUSFALL-2711",
+        "MA-KORR-MALWETTBEWERB-BILDBESCHREIBUNG-1411",
+        "MA-KORR-GLUEH-NACHBERICHT-2911"
+      ],
+      "repository_article_files_read": 70,
+      "repository_event_files_read": 33,
+      "repository_area_files_read": 39,
+      "new_or_changed_events": 0,
+      "complete_drafts": 0,
+      "prepared_at": "2026-12-11T12:08:00+01:00",
+      "deadline": "2026-12-11T14:15:00+01:00",
+      "deadline_met": null,
+      "deadline_note": "Tatsächliche bestätigte Bereitstellung/Frist im main-Uploadabschluss; prepared_at ist kein Uploadnachweis.",
+      "publication": "keine",
+      "source_check_status": "documented_partial_coverage",
+      "open_checks": [
+        "Frühstücksterminartikel aktuell503 auch nach Wiederholung, historischer Originalweg404; vollständige Prüfung fehlt",
+        "Bekannte Korrekturen, Amtsblatt-/Rollen-/Fristkonflikte und Icon-Originalbelege",
+        "Fußball: technische Hauptfelder/Spielstätten und Datenunabhängigkeit offen",
+        "Zwei Altwege404, Icon/Commons403, Gericht410 und Kalender-Anmeldeseite; keine vollständige Altartikel-/Anlagen-/Bildprüfung"
+      ],
+      "rechecked_existing_events": [
+        "Freitags-Sportabgleich erneut: gelesene Ansetzungen unverändert, keine neue Terminfreigabe",
+        "Bekannte Werkstatt-/Senioren-/Rathaus-/Abgabehinweise unverändert",
+        "Weihnachtsfest-/Frühstücks-/Friedenslichtangaben weiter unbestätigt"
+      ],
+      "planned_deadline_hint": "Unveränderter Haushaltsfahrplan ohne gelesene Bekanntmachung",
+      "repository_refresh_note": "main unverändert zum Morgencommit;70 Meldungs-,33 Termin-,39 Umkreisdateien und Motivkatalog vollständig read-only gelesen.",
       "new_event_hints": []
     }
   ]
