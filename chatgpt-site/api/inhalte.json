@@ -461,16 +461,16 @@
     }
    ],
    "bild": {
-    "src": "/assets/editorial-pools/themen/themen-31-01fca591cb.jpg",
-    "srcset": "/assets/editorial-pools/themen/themen-31-01fca591cb-480.webp 480w, /assets/editorial-pools/themen/themen-31-01fca591cb-800.webp 800w, /assets/editorial-pools/themen/themen-31-01fca591cb-1200.webp 1200w, /assets/editorial-pools/themen/themen-31-01fca591cb.jpg 1200w",
-    "alt": "Narciso Lubaça mit dem Pokal der Icon League in der Kabine",
-    "width": 1200,
-    "height": 1323,
+    "src": "/assets/places/merzenich-st-laurentius-1440.webp",
+    "srcset": "/assets/places/merzenich-st-laurentius-720.webp 720w, /assets/places/merzenich-st-laurentius-1440.webp 1440w",
+    "alt": "St. Laurentius in Merzenich von Südosten",
+    "width": 1440,
+    "height": 960,
     "fit": "",
-    "badge": "Foto des Vereins",
-    "credit": "SC Merzenich",
+    "badge": "Ortsansicht",
+    "credit": "Kilind / Wikimedia Commons (bearbeitet) · CC BY-SA 4.0",
     "symbol": true,
-    "stufe": "B"
+    "stufe": "O"
    },
    "undatiert": false,
    "abgerufen": ""
