@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Adventsfenster im Heimatmuseum
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:adventsfenster-im-heimatmuseum-merzenich-2026-12-12@merzenich-aktuell.d
+ e
+DTSTAMP:20261211T060000Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
+SUMMARY:Adventsfenster im Heimatmuseum
+DESCRIPTION:„Adventsfenster im Heimatmuseum“ am Samstag\, 12. Dezember\
+ , 18:00 Uhr. Ort: Heimatmuseum.\nVeranstalter: Geschichts- und Heimatverei
+ n Merzenich e.V.\nhttps://merzenichaktuell.hk-growthoperator.de/termine/ad
+ ventsfenster-im-heimatmuseum-merzenich-2026-12-12/
+LOCATION:Heimatmuseum
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/adventsfenster-im
+ -heimatmuseum-merzenich-2026-12-12/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

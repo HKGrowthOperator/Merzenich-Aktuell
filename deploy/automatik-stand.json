@@ -127,6 +127,11 @@
       "slug": "gluehweinschoppeln-merzenich-2027-02-13",
       "datei": "inhalte/termine/2026-12-10-heimatinfo-automatik.json",
       "am": "2026-12-10"
+    },
+    "https://www.heimat-info.de/veranstaltungen/c71252cd-306e-424f-ba86-655e006499cf": {
+      "slug": "adventsfenster-im-heimatmuseum-merzenich-2026-12-12",
+      "datei": "inhalte/termine/2026-12-11-heimatinfo-automatik.json",
+      "am": "2026-12-11"
     }
   },
   "umkreis": {
@@ -529,6 +534,22 @@
     "https://www.presseportal.de/blaulicht/pm/8/6407267": {
       "datei": "inhalte/umkreis/2026-12-10-polizei-automatik.json",
       "am": "2026-12-10"
+    },
+    "https://www.presseportal.de/blaulicht/pm/8/6408223": {
+      "datei": "inhalte/umkreis/2026-12-11-polizei-automatik.json",
+      "am": "2026-12-11"
+    },
+    "https://www.presseportal.de/blaulicht/pm/8/6408222": {
+      "datei": "inhalte/umkreis/2026-12-11-polizei-automatik.json",
+      "am": "2026-12-11"
+    },
+    "https://www.presseportal.de/blaulicht/pm/8/6408220": {
+      "datei": "inhalte/umkreis/2026-12-11-polizei-automatik.json",
+      "am": "2026-12-11"
+    },
+    "https://www.presseportal.de/blaulicht/pm/8/6408218": {
+      "datei": "inhalte/umkreis/2026-12-11-polizei-automatik.json",
+      "am": "2026-12-11"
     }
   }
 }

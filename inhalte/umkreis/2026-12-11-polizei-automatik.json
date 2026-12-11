@@ -1,0 +1,37 @@
+{
+  "hinweis": "Automatisch aus der Liste der Polizei Düren im Presseportal angelegt (deploy/automatik-umkreis.mjs): amtliche Schlagzeile, Ort, Datum und Link zur Einzelmeldung, kein eigener Text. Meldungen aus Merzenich und den Ortsteilen werden hier nie angelegt.",
+  "eintraege": [
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Alkoholisiert einen Pkw touchiert",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6408223",
+      "datum": "2026-12-11",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Verkehrsunfall sorgt für erhebliche Verkehrsbehinderungen im Berufsverkehr",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6408222",
+      "datum": "2026-12-11",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Linnich: Pkw von Privatgrundstück entwendet",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6408220",
+      "datum": "2026-12-11",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Wohnungseinbruch in Heimbach - Die Polizei sucht Zeugen",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6408218",
+      "datum": "2026-12-11",
+      "quelle": "Polizei Düren"
+    }
+  ]
+}

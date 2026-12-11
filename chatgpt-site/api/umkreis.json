@@ -1,6 +1,6 @@
 {
  "hinweis": "Erzeugt von deploy/umkreis.mjs aus inhalte/umkreis/. Nicht von Hand ändern.",
- "stand": "2026-12-10",
+ "stand": "2026-12-11",
  "tage": 30,
  "orte": [
   "Düren",
@@ -11,6 +11,38 @@
   "Kreis Düren"
  ],
  "eintraege": [
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Alkoholisiert einen Pkw touchiert",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6408223",
+   "datum": "2026-12-11",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Linnich: Pkw von Privatgrundstück entwendet",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6408220",
+   "datum": "2026-12-11",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Verkehrsunfall sorgt für erhebliche Verkehrsbehinderungen im Berufsverkehr",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6408222",
+   "datum": "2026-12-11",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Wohnungseinbruch in Heimbach - Die Polizei sucht Zeugen",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6408218",
+   "datum": "2026-12-11",
+   "quelle": "Polizei Düren"
+  },
   {
    "ort": "Düren",
    "rubrik": "Blaulicht",
@@ -616,14 +648,6 @@
    "rubrik": "Blaulicht",
    "titel": "Pkw-Brand greift auf weitere Fahrzeuge über",
    "url": "https://www.presseportal.de/blaulicht/pm/8/6388372",
-   "datum": "2026-11-11",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Niederzier",
-   "rubrik": "Blaulicht",
-   "titel": "Polizei warnt vor Betrugsmasche durch falsche Spendensammler - 1490 Euro erbeutet",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6388353",
    "datum": "2026-11-11",
    "quelle": "Polizei Düren"
   }

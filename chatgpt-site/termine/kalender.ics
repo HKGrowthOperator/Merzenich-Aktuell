@@ -7,23 +7,6 @@ X-WR-CALNAME:Merzenich Aktuell Termine
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:martinszug-golzheim-2026-11-11@merzenich-aktuell.de
-DTSTAMP:20261111T060000Z
-DTSTART:20261111T163000Z
-SUMMARY:Martinszug in Golzheim
-DESCRIPTION:Um 17.30 Uhr Wortgottesdienst in der Pfarrkirche Golzheim\, um 
- 18 Uhr Start des Martinszugs auf der Buirer Straße vor der Kirche\, danac
- h Ausklang an der Grundschule. So kündigt es der Förderverein der Grunds
- chule an\; das Amtsblatt nannte den Start gegen 17.45 Uhr.\nVeranstalter: 
- Förderverein der KGS Johann-Kaspar-Kratz Golzheim (Vereinigung der Freund
- e und Förderer)\nhttps://merzenichaktuell.hk-growthoperator.de/termine/ma
- rtinszug-golzheim-2026-11-11/
-LOCATION:Pfarrkirche Golzheim
-URL:https://merzenichaktuell.hk-growthoperator.de/termine/martinszug-golzhe
- im-2026-11-11/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:bauausschuss-sitzung-2026-11-12@merzenich-aktuell.de
 DTSTAMP:20261112T060000Z
 DTSTART:20261112T170000Z
@@ -748,6 +731,22 @@ DESCRIPTION:Die AWO Merzenich lädt die Seniorinnen und Senioren der Gemein
 LOCATION:Merzenicher Brauhaus
 URL:https://merzenichaktuell.hk-growthoperator.de/termine/awo-weihnachtsfei
  er-senioren-brauhaus-merzenich-2026-12-11/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:adventsfenster-im-heimatmuseum-merzenich-2026-12-12@merzenich-aktuell.d
+ e
+DTSTAMP:20261211T060000Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
+SUMMARY:Adventsfenster im Heimatmuseum
+DESCRIPTION:„Adventsfenster im Heimatmuseum“ am Samstag\, 12. Dezember\
+ , 18:00 Uhr. Ort: Heimatmuseum.\nVeranstalter: Geschichts- und Heimatverei
+ n Merzenich e.V.\nhttps://merzenichaktuell.hk-growthoperator.de/termine/ad
+ ventsfenster-im-heimatmuseum-merzenich-2026-12-12/
+LOCATION:Heimatmuseum
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/adventsfenster-im
+ -heimatmuseum-merzenich-2026-12-12/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

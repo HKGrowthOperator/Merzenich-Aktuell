@@ -1,0 +1,25 @@
+{
+  "hinweis": "Automatisch aus dem Veranstaltungskalender der Gemeinde in der Heimat-Info-App angelegt (deploy/automatik-termine.mjs). Die Termine erscheinen direkt (Entscheidung Luis Kummer 03.11.2026); die Redaktion prüft sie in der Kalenderpflege nach. Titel, Beginn, Ort und Veranstalter laut Quelle; private Termine werden nie angelegt.",
+  "termine": [
+    {
+      "slug": "adventsfenster-im-heimatmuseum-merzenich-2026-12-12",
+      "titel": "Adventsfenster im Heimatmuseum",
+      "start": "2026-12-12T18:00:00+01:00",
+      "ende": "2026-12-12T20:00:00+01:00",
+      "ort": "Heimatmuseum",
+      "ortsteil": "Merzenich",
+      "kategorie": "Vereine",
+      "veranstalter": "Geschichts- und Heimatverein Merzenich e.V.",
+      "beschreibung": "„Adventsfenster im Heimatmuseum“ am Samstag, 12. Dezember, 18:00 Uhr. Ort: Heimatmuseum.",
+      "absaetze": [
+        "Geschichts- und Heimatverein Merzenich e.V. lädt am Samstag, 12. Dezember 2026, 18:00 Uhr zu „Adventsfenster im Heimatmuseum“ ein. Ort: Heimatmuseum.",
+        "Aus der Ankündigung im Veranstaltungskalender: „Adventsfenster - herzliche Einladung ins Heimatmuseum in Merzenich!“"
+      ],
+      "quelle": {
+        "name": "Heimat-Info, Veranstaltungskalender der Gemeinde Merzenich",
+        "url": "https://www.heimat-info.de/veranstaltungen/c71252cd-306e-424f-ba86-655e006499cf",
+        "stand": "2026-12-11"
+      }
+    }
+  ]
+}
