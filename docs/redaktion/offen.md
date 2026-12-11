@@ -1,23 +1,22 @@
 # Offene Themen aus dem Register
 
-Automatisch aus [register.json](register.json) erzeugt (deploy/register-pflege.mjs). Stand des Registers: dossiers/2026-12-07-mittags.md. Nicht von Hand bearbeiten; Status im Register pflegen, dann neu erzeugen.
+Automatisch aus [register.json](register.json) erzeugt (deploy/register-pflege.mjs). Stand des Registers: dossiers/2026-12-11-claude-nachmittags.md. Nicht von Hand bearbeiten; Status im Register pflegen, dann neu erzeugen.
 
 ## Zahlen
 
 | Status | Themen |
 |---|---:|
 | archiv_refresh_noetig | 96 |
-| uebernommen | 80 |
+| uebernommen | 87 |
 | gesperrt | 41 |
-| recherche_gesperrt | 16 |
+| recherche_gesperrt | 18 |
 | neu | 5 |
 | zur_abnahme | 5 |
 | in_bearbeitung | 2 |
 | veraltet | 1 |
 | offen | 1 |
-| recherchiert | 1 |
 | recherchiert_terminhinweis | 1 |
-| korrektur_offen | 1 |
+| hinweis_unbestaetigt | 1 |
 
 ## Offen (12)
 
@@ -33,6 +32,7 @@ Textstatus: T1 belegter Entwurf (Endabnahme nötig), T1-B Bestandsentwurf ohne e
 - Artikelpfad: inhalte/meldungen/2026-10-25-recherche-claude.json → /rathaus/sitzungstermine-gemeinderat-3-dezember-2026/
 - Möglicher Bestand (gleiche Quelle): `strukturausschuss-15-oktober-ruhbens-rwe-neuland-hambach` – Strukturausschuss am Donnerstag: CO2-Leitung „Ruhbens“, RWE und Neuland Hambach auf der Tagesordnung (2026-10-14, inhalte/meldungen/2026-10-14-recherche-chatgpt.json)
 - Möglicher Bestand (gleiche Quelle): `einsatzleitwagen-feuerwehr-merzenich-ratsbeschluss-257000-euro-2026` – Neuer Einsatzleitwagen für die Feuerwehr: Rat gibt bis zu 257.000 Euro frei (2026-10-26, inhalte/meldungen/2026-10-26-recherche-claude-nachmittags.json)
+- Möglicher Bestand (gleiche Quelle): `merzenich-14-bis-20-dezember-2026-weihnachtsfenster-rathaus-funky-monkeys-weinberghalle` – Merzenich vom 14. bis 20. Dezember: Weihnachtsfenster am Rathaus, Funky Monkeys in der Weinberghalle (2026-12-11, inhalte/meldungen/2026-12-11-recherche-claude-nachmittags.json)
 - Notiz: Aus Morgendossier übernommen; Artikelbestand und Quellen vor Umsetzung erneut abgleichen. | Claude 25.10.: Sitzungskalender (termine.ics) umgesetzt; Niederschriften/Vorlagen weiter offen
 
 ### MA-ELW1-116-2026 · P1 · T1/B0 · zur_abnahme
@@ -64,6 +64,7 @@ Textstatus: T1 belegter Entwurf (Endabnahme nötig), T1-B Bestandsentwurf ohne e
 - Quelle: https://www.amprion.net/Netzausbau/Unsere-Projekte/Oberzier-Pkt.-Blatzheim/ (Amprion GmbH)
 - Artikelpfad: inhalte/meldungen/2026-10-26-recherche-claude-nachlauf.json → /leben/amprion-stromtrasse-oberzier-blatzheim-bauarbeiten-merzenich-radweg-s-bahnhof-2026/
 - Möglicher Bestand (gleiche Quelle): `amprion-stromtrasse-oberzier-blatzheim-bauarbeiten-merzenich-radweg-s-bahnhof-2026` – Neue 380-kV-Leitung: Amprion baut bei Merzenich, Radweg am S-Bahnhof gesperrt (2026-10-26, inhalte/meldungen/2026-10-26-recherche-claude-nachlauf.json)
+- Möglicher Bestand (Stichwort): `merzenich-ellebachwinkel-baustart-erste-vier-einfamilienhaeuser-alter-sportplatz-c8` – Baustart am Ellebachwinkel in Merzenich: Erste vier Häuser auf dem alten Sportplatz (2026-12-11, inhalte/meldungen/2026-12-11-recherche-claude-nachmittags.json)
 - Notiz: Aus Morgendossier übernommen; Artikelbestand und Quellen vor Umsetzung erneut abgleichen. | Claude 26.10. (Nachlauf): Standard-Artikel (436 Wörter, 6 Fakten) aus Gemeindemitteilung 28.07. und Amprion-Projektseite; „zwei neue Masten“ aus dem Dossier auf keiner Quelle belegt und nicht übernommen. Offe
 
 ### NH-BIZ-SOPHIENHOEHE-2026 · P2 · T1/B0 · zur_abnahme
@@ -137,7 +138,7 @@ Textstatus: T1 belegter Entwurf (Endabnahme nötig), T1-B Bestandsentwurf ohne e
 
 ## Jüngste Läufe
 
-- 2026-12-07 mittags (ChatGPT): Geänderter DWD-Warnstand: Morgenwarnung nicht aktuell fortschreiben. Vier neue regionale Polizeivolltexte ohne konkreten Gemeindeanlass. Keine neue Themenkarte und keine neuen/geänderten Termine; bekannte Korrekturen/Sperren und Quellenlücken offen.
-- 2026-12-07 morgens (ChatGPT): Neue Frostwarnung für Merzenich, T2-Karte. Erneuerter Friedenslicht-Beitrag/Plakat bestätigt Bestandstermin, kein neuer Beginn; Endzeit des Aktionsportals lokal unbestätigt. Bekannte Korrekturen und Prüfgrenzen offen.
-- 2026-12-06 mittags (ChatGPT): Geänderter DWD-Warnstand: Morgenwarnung nicht aktuell fortschreiben. Neuer Kapellenbeitrag bestätigt vorhandenen Taizé-Termin, keine Neuansetzung. Keine neue Themenkarte; bekannte Korrekturen/Sperren und Quellenlücken offen.
-- 2026-12-06 morgens (ChatGPT): Neue DWD-Warnlage für Merzenich/Kreis, eine T2-Karte mit räumlicher Differenzierung und Aktualitätsvorbehalt. Neuer regionaler Linnich-Polizeibericht und neu im Kreisindex gelesener älterer Nideggen-Beitrag ohne zusätzlichen Gemeindebezug. Keine neuen Termine, bekannte Sperren/Korrekturen offen.
+- 2026-12-11 nachmittags (Claude): Sonderlauf auf Auftrag des Betreibers: 6 neue Meldungen (Ellebachwinkel, Bürgerbus, Kreisumlage, P+R Bahnhof, Ehrenamtsfest, Woche 14.–20.12.) und 1 Korrektur (Glühwein-Nachbericht). – Commit 4689b95
+- 2026-12-11 mittags (ChatGPT): Keine neue Themenkarte oder bestätigte örtliche Terminänderung. Neue Polizei-/Kreisvolltexte ohne konkrete neue Gemeindezuordnung gelesen. Amtsblatt-/Fußball-/Containerkerne unverändert. Frühstücksterminartikel503/Original404 verhindert vollständige aktuelle Prüfung; bekannte Korrekturen und Originalbelegfragen offen.
+- 2026-12-11 morgens (ChatGPT): Zusätzlicher Gemeindehinweis bestätigt vorgezogene Amtsblatt-Abgabe18.12., Online-Tabelle weiter widersprüchlich, bestehende Karte T2 aktualisiert. Neuer Artikel151 gegen Originalkerne geprüft. Freitags-Fußballabgleich mit gesperrten Ansetzungshinweisen, keine neue Änderungs-/Absagekarte.
+- 2026-12-10 mittags (ChatGPT): Neu Feuerwehr151: Ölspur Golzheim, T2, unabhängige Ereignisbestätigung fehlt. Horremer Eintrag nicht mehr im Feed, keine ausdrückliche Entstörung/S19-Betroffenheit bestätigt. Container-/Terminangaben unverändert. Bekannte Korrekturen/Quellenkonflikte und Originalprüfungen offen.

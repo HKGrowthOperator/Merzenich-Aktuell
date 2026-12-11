@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-12-11-mittags.md",
+  "latest_dossier": "dossiers/2026-12-11-claude-nachmittags.md",
   "source_check_window": {
     "start": "2026-12-11T12:04:51+01:00",
     "end": "2026-12-11T12:08:00+01:00",
@@ -14990,11 +14990,11 @@
       "text_status": "T1",
       "image_status": "B0",
       "dossier": "dossiers/2026-11-28-morgens.md",
-      "workflow_status": "recherchiert",
-      "article_path": null,
+      "workflow_status": "uebernommen",
+      "article_path": "/vereine/ehrenamtsfest-merzenich-2026-heimatpreis-kg-golzheim-tennis-ehrennadeln/",
       "article_id": null,
-      "implementation_commit": null,
-      "notes": "Neu:unabhängige Gemeindemeldung und eigener Tennisbericht, drei Primär-URLs plus Förderkontext. T1 nur zugeschriebener Fest-/Tennisrückblick; Einzelpreisdetails nicht unabhängig bestätigt, exakter Veranstaltungstag offen; BildB0.",
+      "implementation_commit": "4689b95",
+      "notes": "Neu:unabhängige Gemeindemeldung und eigener Tennisbericht, drei Primär-URLs plus Förderkontext. T1 nur zugeschriebener Fest-/Tennisrückblick; Einzelpreisdetails nicht unabhängig bestätigt, exakter Veranstaltungstag offen; BildB0. | Claude-Lauf 11.12. nachmittags umgesetzt (Kurzmeldung bzw. Korrektur).",
       "research_verifications": [
         {
           "dossier": "dossiers/2026-11-28-morgens.md",
@@ -15147,11 +15147,11 @@
       "text_status": "T2",
       "image_status": "B0",
       "dossier": "dossiers/2026-11-29-morgens.md",
-      "workflow_status": "korrektur_offen",
-      "article_path": "inhalte/meldungen/2026-11-28-recherche-claude-einsendung-gluehweinabend.json → /leben/gluehweinabend-sc-merzenich-buergerhaus-nachbericht-2026-11-27/",
+      "workflow_status": "uebernommen",
+      "article_path": "/leben/gluehweinabend-sc-merzenich-buergerhaus-nachbericht-2026-11-27/",
       "article_id": null,
-      "implementation_commit": null,
-      "notes": "Neu gelesener Nachbericht berichtet OrtsfolgeLindenplatz/Bürgerhausalsgeschehen. Originale belegen Ankündigung, neuereGemeindemeldung nenntbereitsBürgerhausvorplatz. TatsächlicherAblaufnichtwiderlegt, unabhängigerDurchführungsbelegfehlt. NurbelegteDurchführungoderalsAnkündigungkennzeichnen. EröffnunglautRepoBetreiberangabe, ImpressumbelegtnichtdasEreignis. KeineArtikeländerungdurchRecherche.",
+      "implementation_commit": "4689b95",
+      "notes": "Neu gelesener Nachbericht berichtet OrtsfolgeLindenplatz/Bürgerhausalsgeschehen. Originale belegen Ankündigung, neuereGemeindemeldung nenntbereitsBürgerhausvorplatz. TatsächlicherAblaufnichtwiderlegt, unabhängigerDurchführungsbelegfehlt. NurbelegteDurchführungoderalsAnkündigungkennzeichnen. EröffnunglautRepoBetreiberangabe, ImpressumbelegtnichtdasEreignis. KeineArtikeländerungdurchRecherche. | Claude-Lauf 11.12. nachmittags umgesetzt (Kurzmeldung bzw. Korrektur).",
       "research_verifications": [
         {
           "dossier": "dossiers/2026-11-29-morgens.md",
@@ -15664,12 +15664,12 @@
       "text_status": "T2",
       "image_status": "B0",
       "dossier": "dossiers/2026-12-02-mittags.md",
-      "workflow_status": "recherche_gesperrt",
+      "workflow_status": "uebernommen",
       "last_checked_at": "2026-12-02T12:02:03+01:00",
-      "article_path": null,
+      "article_path": "/vereine/merzenich-neuer-buergerbus-vereine-folierung-vermietung-anfang-2027/",
       "article_id": null,
-      "implementation_commit": null,
-      "notes": "Neuer Bürgerbus angekommen laut Gemeinde; Vermietung voraussichtlich Anfang 2027 nach Folierung. Unabhängige Übergabe-/Fahrzeugbestätigung, Sitzplatzzählung, Freigabetermin und Bildprüfung offen. Kein Linienverkehr/keine aktuelle Mietfreigabe behaupten.",
+      "implementation_commit": "4689b95",
+      "notes": "Neuer Bürgerbus angekommen laut Gemeinde; Vermietung voraussichtlich Anfang 2027 nach Folierung. Unabhängige Übergabe-/Fahrzeugbestätigung, Sitzplatzzählung, Freigabetermin und Bildprüfung offen. Kein Linienverkehr/keine aktuelle Mietfreigabe behaupten. | Claude-Lauf 11.12. nachmittags umgesetzt (Kurzmeldung bzw. Korrektur).",
       "research_verifications": [
         {
           "checked_at": "2026-12-02T12:02:03+01:00",
@@ -15700,12 +15700,12 @@
       "text_status": "T2",
       "image_status": "B0",
       "dossier": "dossiers/2026-12-03-morgens.md",
-      "workflow_status": "recherche_gesperrt",
+      "workflow_status": "uebernommen",
       "last_checked_at": "2026-12-03T07:17:39+01:00",
-      "article_path": null,
+      "article_path": "/rathaus/s-bahnhof-merzenich-p-r-anlage-parkgebuehren-zweckbindung-go-rheinland-m157-2026/",
       "article_id": null,
-      "implementation_commit": null,
-      "notes": "Neue Verwaltungsantwort: aktuelle Zustimmung zu Gebühren/Altanlage behauptet, gesonderter aktueller Bescheid nicht gelesen. Historische Originale bestätigen nur Vorgeschichte; Gebührensatz/Start/Umfang offen. T2/B0.",
+      "implementation_commit": "4689b95",
+      "notes": "Neue Verwaltungsantwort: aktuelle Zustimmung zu Gebühren/Altanlage behauptet, gesonderter aktueller Bescheid nicht gelesen. Historische Originale bestätigen nur Vorgeschichte; Gebührensatz/Start/Umfang offen. T2/B0. | Claude-Lauf 11.12. nachmittags umgesetzt (Kurzmeldung bzw. Korrektur).",
       "research_verifications": [
         {
           "checked_at": "2026-12-03T07:17:39+01:00",
@@ -15872,12 +15872,12 @@
       "text_status": "T2",
       "image_status": "B0",
       "dossier": "dossiers/2026-12-04-morgens.md",
-      "workflow_status": "recherche_gesperrt",
+      "workflow_status": "uebernommen",
       "last_checked_at": "2026-12-04T07:15:12+01:00",
-      "article_path": null,
+      "article_path": "/rathaus/merzenich-kreisumlage-2027-2028-buergermeister-verweigern-benehmen-kreis-dueren/",
       "article_id": null,
-      "implementation_commit": null,
-      "notes": "Neu gelesene M160 mit Original-Kreisbrief und kommunalen Stellungnahmen. Unterschiedliche Planstände und Chronologie der zweiten Stellungnahme offen; maßgeblicher aktueller Stand und Merzenicher Zahlbetrag fehlen. T2/B0.",
+      "implementation_commit": "4689b95",
+      "notes": "Neu gelesene M160 mit Original-Kreisbrief und kommunalen Stellungnahmen. Unterschiedliche Planstände und Chronologie der zweiten Stellungnahme offen; maßgeblicher aktueller Stand und Merzenicher Zahlbetrag fehlen. T2/B0. | Claude-Lauf 11.12. nachmittags umgesetzt (Kurzmeldung bzw. Korrektur).",
       "research_verifications": [
         {
           "checked_at": "2026-12-04T07:15:12+01:00",
@@ -15943,12 +15943,12 @@
       "text_status": "T2",
       "image_status": "B0",
       "dossier": "dossiers/2026-12-04-mittags.md",
-      "workflow_status": "recherche_gesperrt",
+      "workflow_status": "uebernommen",
       "last_checked_at": "2026-12-04T12:06:01+01:00",
-      "article_path": null,
+      "article_path": "/rathaus/merzenich-ellebachwinkel-baustart-erste-vier-einfamilienhaeuser-alter-sportplatz-c8/",
       "article_id": null,
-      "implementation_commit": null,
-      "notes": "Neuer Gemeindebericht zum Baustart der ersten Häuser. Mindestens drei Gemeinde-Primärwege, keine unabhängige Bestätigung; alte/neue Projektpartner und Grundstücksgrößen ungeklärt. Exakter Ereignis-/Fertigstellungstermin und aktuelle Bewerbungsbedingungen fehlen. Commons-Vorschlag mit Metadaten, Original HTTP403, visuelle Vollprüfung offen. T2/B0.",
+      "implementation_commit": "4689b95",
+      "notes": "Neuer Gemeindebericht zum Baustart der ersten Häuser. Mindestens drei Gemeinde-Primärwege, keine unabhängige Bestätigung; alte/neue Projektpartner und Grundstücksgrößen ungeklärt. Exakter Ereignis-/Fertigstellungstermin und aktuelle Bewerbungsbedingungen fehlen. Commons-Vorschlag mit Metadaten, Original HTTP403, visuelle Vollprüfung offen. T2/B0. | Claude-Lauf 11.12. nachmittags umgesetzt (Kurzmeldung bzw. Korrektur).",
       "research_verifications": [
         {
           "checked_at": "2026-12-04T12:06:01+01:00",
@@ -16346,6 +16346,20 @@
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
         }
       ]
+    },
+    {
+      "id": "MA-WOCHE-1412-2012",
+      "priority": "P2",
+      "location_section": "Gemeinde · Termine",
+      "change_type": "Neuer Artikel (Wochenvorschau)",
+      "text_status": "T1",
+      "image_status": "B1",
+      "dossier": "dossiers/2026-12-11-claude-nachmittags.md",
+      "workflow_status": "uebernommen",
+      "article_path": "/leben/merzenich-14-bis-20-dezember-2026-weihnachtsfenster-rathaus-funky-monkeys-weinberghalle/",
+      "article_id": null,
+      "implementation_commit": "4689b95",
+      "notes": "Claude-Lauf 11.12. nachmittags."
     }
   ],
   "archive": {
@@ -21037,6 +21051,19 @@
       "planned_deadline_hint": "Unveränderter Haushaltsfahrplan ohne gelesene Bekanntmachung",
       "repository_refresh_note": "main unverändert zum Morgencommit;70 Meldungs-,33 Termin-,39 Umkreisdateien und Motivkatalog vollständig read-only gelesen.",
       "new_event_hints": []
+    },
+    {
+      "date": "2026-12-11",
+      "edition": "nachmittags",
+      "by": "Claude",
+      "dossier": "dossiers/2026-12-11-claude-nachmittags.md",
+      "compared_with": "dossiers/2026-12-11-mittags.md",
+      "compared_with_claude": "dossiers/2026-11-25-claude-morgens.md",
+      "base_commit": "7756cb8",
+      "implementation_commit": "4689b95",
+      "summary": "Sonderlauf auf Auftrag des Betreibers: 6 neue Meldungen (Ellebachwinkel, Bürgerbus, Kreisumlage, P+R Bahnhof, Ehrenamtsfest, Woche 14.–20.12.) und 1 Korrektur (Glühwein-Nachbericht).",
+      "new_articles": 6,
+      "corrections": 1
     }
   ]
 }
