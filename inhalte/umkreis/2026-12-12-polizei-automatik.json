@@ -1,0 +1,21 @@
+{
+  "hinweis": "Automatisch aus der Liste der Polizei Düren im Presseportal angelegt (deploy/automatik-umkreis.mjs): amtliche Schlagzeile, Ort, Datum und Link zur Einzelmeldung, kein eigener Text. Meldungen aus Merzenich und den Ortsteilen werden hier nie angelegt.",
+  "eintraege": [
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Aldenhoven: Betrunkener PKW-Fahrer fährt gegen eine Laterne",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6408980",
+      "datum": "2026-12-12",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Verkehrsunfall zwischen PKW und Fußgänger",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6408979",
+      "datum": "2026-12-12",
+      "quelle": "Polizei Düren"
+    }
+  ]
+}

@@ -550,6 +550,14 @@
     "https://www.presseportal.de/blaulicht/pm/8/6408218": {
       "datei": "inhalte/umkreis/2026-12-11-polizei-automatik.json",
       "am": "2026-12-11"
+    },
+    "https://www.presseportal.de/blaulicht/pm/8/6408980": {
+      "datei": "inhalte/umkreis/2026-12-12-polizei-automatik.json",
+      "am": "2026-12-12"
+    },
+    "https://www.presseportal.de/blaulicht/pm/8/6408979": {
+      "datei": "inhalte/umkreis/2026-12-12-polizei-automatik.json",
+      "am": "2026-12-12"
     }
   }
 }

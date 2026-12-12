@@ -1,6 +1,6 @@
 {
  "hinweis": "Erzeugt von deploy/umkreis.mjs aus inhalte/umkreis/. Nicht von Hand ändern.",
- "stand": "2026-12-11",
+ "stand": "2026-12-12",
  "tage": 30,
  "orte": [
   "Düren",
@@ -11,6 +11,22 @@
   "Kreis Düren"
  ],
  "eintraege": [
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Aldenhoven: Betrunkener PKW-Fahrer fährt gegen eine Laterne",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6408980",
+   "datum": "2026-12-12",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Verkehrsunfall zwischen PKW und Fußgänger",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6408979",
+   "datum": "2026-12-12",
+   "quelle": "Polizei Düren"
+  },
   {
    "ort": "Düren",
    "rubrik": "Blaulicht",
