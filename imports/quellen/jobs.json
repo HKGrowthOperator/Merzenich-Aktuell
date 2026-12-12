@@ -1,11 +1,11 @@
 {
  "quelle": "jobs",
- "abgerufen": "2026-12-11T22:02:49.772Z",
+ "abgerufen": "2026-12-12T20:47:24.514Z",
  "listen": [
   {
    "url": "https://www.gemeinde-merzenich.de/politik/stellenanngebote.php",
    "endUrl": "https://www.gemeinde-merzenich.de/politik/stellenanngebote.php",
-   "abgerufen": "2026-12-11T22:02:22.375Z",
+   "abgerufen": "2026-12-12T20:46:57.351Z",
    "status": 200,
    "titel": "Stellenangebote | Gemeinde Merzenich",
    "meta": {
@@ -25,7 +25,7 @@
     },
     {
      "text": "",
-     "href": "https://www.gemeinde-merzenich.de/politik/stellenanngebote.php#ODgxODk5NTUz"
+     "href": "https://www.gemeinde-merzenich.de/politik/stellenanngebote.php#NzcwMTY3MjQ1"
     },
     {
      "text": "FINALE Stellenausschreibung FBL III ab Oktober 2026.pdf PDF -Datei 150,02 kB",
@@ -57,13 +57,13 @@
   {
    "url": "https://www.kreis-dueren.de/karriere",
    "endUrl": "https://www.kreis-dueren.de/karriere",
-   "abgerufen": "2026-12-11T22:02:46.565Z",
+   "abgerufen": "2026-12-12T20:47:21.543Z",
    "status": "fehler: UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "url": "https://www.jobsdn.de/jobportal",
    "endUrl": "https://www.jobsdn.de/jobportal",
-   "abgerufen": "2026-12-11T22:02:48.571Z",
+   "abgerufen": "2026-12-12T20:47:23.313Z",
    "status": 200,
    "titel": "Jobs im Kreis Düren – Stellenangebote & Ausbildung | jobsDN.de",
    "meta": {
