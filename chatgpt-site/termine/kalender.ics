@@ -7,33 +7,6 @@ X-WR-CALNAME:Merzenich Aktuell Termine
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:bauausschuss-sitzung-2026-11-12@merzenich-aktuell.de
-DTSTAMP:20261112T060000Z
-DTSTART:20261112T170000Z
-SUMMARY:5. Sitzung des Bau-\, Planungs- und Umweltausschusses
-DESCRIPTION:Der Bau-\, Planungs- und Umweltausschuss tagt am Donnerstag\, 1
- 2. November\, um 18 Uhr im Ratssaal. Es ist seine 5. Sitzung.\nVeranstalte
- r: Gemeinde Merzenich\nhttps://merzenichaktuell.hk-growthoperator.de/termi
- ne/bauausschuss-sitzung-2026-11-12/
-LOCATION:Ratssaal der Gemeinde Merzenich
-URL:https://merzenichaktuell.hk-growthoperator.de/termine/bauausschuss-sitz
- ung-2026-11-12/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:martinszug-merzenich-2026-11-12@merzenich-aktuell.de
-DTSTAMP:20261108T060000Z
-DTSTART:20261112T170000Z
-SUMMARY:Martinszug in Merzenich
-DESCRIPTION:Der Martinszug startet um 18 Uhr an der Kirche an der Schulstra
- ße.\nVeranstalter: Ortschaft Merzenich\nhttps://merzenichaktuell.hk-growt
- hoperator.de/termine/martinszug-merzenich-2026-11-12/
-LOCATION:Kirche St. Laurentius
-URL:https://merzenichaktuell.hk-growthoperator.de/termine/martinszug-merzen
- ich-2026-11-12/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:ttc-merzenich-jugend-vereinsmeisterschaften-2026-11-13@merzenich-aktuel
  l.de
 DTSTAMP:20261112T060000Z
