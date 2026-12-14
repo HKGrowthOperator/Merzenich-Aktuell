@@ -1,0 +1,37 @@
+{
+  "hinweis": "Automatisch aus der Liste der Polizei Düren im Presseportal angelegt (deploy/automatik-umkreis.mjs): amtliche Schlagzeile, Ort, Datum und Link zur Einzelmeldung, kein eigener Text. Meldungen aus Merzenich und den Ortsteilen werden hier nie angelegt.",
+  "eintraege": [
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Gemeinsamer Schwerpunkteinsatz am Dürener Bahnhof - 93 Personen kontrolliert",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6409706",
+      "datum": "2026-12-14",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Nach Unfall offenbar Plätze getauscht - 23-Jährige ohne Fahrerlaubnis unterwegs",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6409700",
+      "datum": "2026-12-14",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Betrunken den Bordstein touchiert",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6409699",
+      "datum": "2026-12-14",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Jülich: E-Scooter-Fahrer flüchtet nach Fußgängerkollision - die Polizei sucht Zeugen",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6409695",
+      "datum": "2026-12-14",
+      "quelle": "Polizei Düren"
+    }
+  ]
+}
