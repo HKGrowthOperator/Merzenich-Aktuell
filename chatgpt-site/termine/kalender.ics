@@ -7,53 +7,6 @@ X-WR-CALNAME:Merzenich Aktuell Termine
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:ttc-merzenich-jugend-vereinsmeisterschaften-2026-11-13@merzenich-aktuel
- l.de
-DTSTAMP:20261112T060000Z
-DTSTART:20261113T163000Z
-DTEND:20261113T190000Z
-SUMMARY:Jugend-Vereinsmeisterschaften des TTC Merzenich (U15\, U19)
-DESCRIPTION:Der Tischtennisclub Merzenich trägt am Freitag\, 13. November\
- , von 17:30 bis 20 Uhr seine Jugend-Vereinsmeisterschaften der Altersklass
- en U15 und U19 in der Turnhalle Merzenich aus.\nVeranstalter: TTC Merzenic
- h\nhttps://merzenichaktuell.hk-growthoperator.de/termine/ttc-merzenich-jug
- end-vereinsmeisterschaften-2026-11-13/
-LOCATION:Turnhalle Merzenich
-URL:https://merzenichaktuell.hk-growthoperator.de/termine/ttc-merzenich-jug
- end-vereinsmeisterschaften-2026-11-13/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:martinsfeier-girbelsrath-2026-11-13@merzenich-aktuell.de
-DTSTAMP:20261108T060000Z
-DTSTART:20261113T163000Z
-SUMMARY:Martinsfeier und Lichterfest in Girbelsrath
-DESCRIPTION:Martinsfeier um 17.30 Uhr in der Kirche\, danach Lichterfest mi
- t Weckmannausgabe\, Kakao und Glühwein am Kindergarten.\nVeranstalter: Or
- tschaft Girbelsrath\nhttps://merzenichaktuell.hk-growthoperator.de/termine
- /martinsfeier-girbelsrath-2026-11-13/
-LOCATION:Kirche Girbelsrath
-URL:https://merzenichaktuell.hk-growthoperator.de/termine/martinsfeier-girb
- elsrath-2026-11-13/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:erste-hilfe-kurs-golzheim-2026-11-14@merzenich-aktuell.de
-DTSTAMP:20261112T060000Z
-DTSTART:20261114T080000Z
-DTEND:20261114T160000Z
-SUMMARY:Erste-Hilfe-Kurs der IG Golzheim aktiv im Pfarrheim Golzheim
-DESCRIPTION:Die IG Golzheim aktiv bietet am Samstag\, 14. November\, von 9 
- bis 17 Uhr einen Erste-Hilfe-Kurs im Pfarrheim Golzheim an\; laut Verein s
- ind noch wenige Plätze frei.\nVeranstalter: IG Golzheim aktiv\nhttps://me
- rzenichaktuell.hk-growthoperator.de/termine/erste-hilfe-kurs-golzheim-2026
- -11-14/
-LOCATION:Pfarrheim Golzheim
-URL:https://merzenichaktuell.hk-growthoperator.de/termine/erste-hilfe-kurs-
- golzheim-2026-11-14/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:ism-inklusiver-spielenachmittag-buergerhaus-merzenich-2026-11-14@merzen
  ich-aktuell.de
 DTSTAMP:20261112T060000Z
