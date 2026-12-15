@@ -7,10 +7,21 @@
 <language>de-DE</language>
 <copyright>© 2026 Merzenich Aktuell</copyright>
 <managingEditor>redaktion@merzenich-aktuell.de (Redaktion Merzenich Aktuell)</managingEditor>
-<lastBuildDate>Fri, 11 Dec 2026 12:25:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 17:55:00 GMT</lastBuildDate>
 <image><url>https://merzenichaktuell.hk-growthoperator.de/assets/img/avatar-1024.png</url><title>Merzenich Aktuell – Merzenich</title><link>https://merzenichaktuell.hk-growthoperator.de/merzenich/</link></image>
 <atom:link href="https://merzenichaktuell.hk-growthoperator.de/merzenich/feed.xml" rel="self" type="application/rss+xml"/>
 <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+<item>
+<title>Adventsfenster am Rathaus Merzenich: Bläser, Glühwein und eine leuchtende 15 am Giebel</title>
+<link>https://merzenichaktuell.hk-growthoperator.de/leben/adventsfenster-rathaus-merzenich-2026-12-15-lebendiger-adventskalender/</link>
+<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/leben/adventsfenster-rathaus-merzenich-2026-12-15-lebendiger-adventskalender/</guid>
+<pubDate>Tue, 15 Dec 2026 17:55:00 GMT</pubDate>
+<category>Leben</category>
+<category>Merzenich</category>
+<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
+<description>Am Dienstagabend hat die Gemeinde Merzenich ihr Fenster im Lebendigen Adventskalender geöffnet. Vor dem bunt angestrahlten Rathaus kamen viele Menschen aus dem Ort zusammen.</description>
+<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/themen/themen-32-afa00764e4.jpg" medium="image"><media:credit>Arun (eingesandt)</media:credit><media:description>Das Rathaus Merzenich am Abend des Adventsfensters, rot und grün angestrahlt, oben am Giebel die projizierte Zahl 15</media:description></media:content>
+</item>
 <item>
 <title>Baustart am Ellebachwinkel in Merzenich: Erste vier Häuser auf dem alten Sportplatz</title>
 <link>https://merzenichaktuell.hk-growthoperator.de/rathaus/merzenich-ellebachwinkel-baustart-erste-vier-einfamilienhaeuser-alter-sportplatz-c8/</link>
@@ -329,17 +340,6 @@
 <dc:creator>Redaktion Merzenich Aktuell</dc:creator>
 <description>In der Woche nach dem Volkstrauertag lädt die Gemeinde zum zweiten Pluriversum, der Haupt- und Finanzausschuss berät über höhere Abgaben und den neuen Brandschutzplan, im Wasserturm fahren die Modellbahnen. Ein Überblick über die Termine der Woche.</description>
 <media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/kultur/kultur-01-8826d38c5d.jpg" medium="image"><media:credit>Foto: Bernd Schwabe in Hannover / Wikimedia Commons · CC BY-SA 3.0</media:credit><media:description>Impressionen vom und im Theater am Küchengarten (TAK) in Hannover, der Kabarettbühne im denkmalgeschützten Sockelgeschoss der 1927 unter Karl Elkart erbauten Städtischen Bäder in H</media:description></media:content>
-</item>
-<item>
-<title>Heiraten in der Alten Kirche Merzenich soll teurer werden: 150 Euro für Paare aus dem Ort, 250 Euro für Auswärtige</title>
-<link>https://merzenichaktuell.hk-growthoperator.de/rathaus/merzenich-alte-kirche-trauung-entgelt-2027-150-250-euro-vorschlag/</link>
-<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/rathaus/merzenich-alte-kirche-trauung-entgelt-2027-150-250-euro-vorschlag/</guid>
-<pubDate>Fri, 13 Nov 2026 08:17:00 GMT</pubDate>
-<category>Rathaus &amp; Politik</category>
-<category>Merzenich</category>
-<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
-<description>Die Alte Kirche ist als Trauort gefragt wie nie, inzwischen kommen mehr Paare von außerhalb als aus der Gemeinde. Die Verwaltung schlägt ab 2027 höhere Entgelte vor und rechnet mit rund 5.000 Euro Mehreinnahmen im Jahr.</description>
-<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c.jpg" medium="image"><media:credit>Gemeinde Merzenich</media:credit><media:description>Rathaus Merzenich mit Fahnen und Vorplatz</media:description></media:content>
 </item>
 </channel>
 </rss>

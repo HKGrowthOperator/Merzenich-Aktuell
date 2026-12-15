@@ -1,6 +1,10 @@
 # Merzenich Aktuell – Lieferung und Prüfstand
 
-27. November 2026 · Theme 21.30.11 · Core-Plugin 1.50.12 · live: siehe `/?ma_api=update-status`, Selbst-Update aktiv (Historie unten)
+27. November 2026 · Theme 21.30.11 · Core-Plugin 1.50.13 · live: siehe `/?ma_api=update-status`, Selbst-Update aktiv (Historie unten)
+
+## Neu am 15.12.2026: Plugin 1.50.13, Einsenderfoto zum Adventsfenster
+
+- Neues Poolbild `web-themen-32-afa00764` (Foto des Einsenders Arun vom Adventsfenster am Rathaus, 15.12.2026), Bildklasse `leben.brauchtum.adventsfenster-rathaus-2026`, Etikett „Foto des Einsenders“ (in `wordpress-import.mjs` als Bildtyp `official`).
 
 ## Neu am 07.12.2026: Plugin 1.50.12, Vereinsfoto zur Icon-League-Meldung
 

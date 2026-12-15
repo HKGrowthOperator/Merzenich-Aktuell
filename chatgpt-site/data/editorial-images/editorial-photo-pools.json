@@ -35,7 +35,7 @@
     "flaeche": 2,
     "verkehr": 20,
     "tipp": 21,
-    "themen": 30,
+    "themen": 31,
     "menschen": 20
   },
   "images": [
@@ -18060,6 +18060,34 @@
       "locality": "NRW",
       "geprueft": true,
       "checksum": "5aa0a2465df5b5c11a76222f257749f65f415fea1911e3ab07634577384f06f6"
+    },
+    {
+      "id": "web-themen-32-afa00764",
+      "pool": "themen",
+      "src": "/assets/editorial-pools/themen/themen-32-afa00764e4.jpg",
+      "alt": "Das Rathaus Merzenich am Abend des Adventsfensters, rot und grün angestrahlt, oben am Giebel die projizierte Zahl 15",
+      "credit": "Arun (eingesandt)",
+      "source": "Foto von Arun, übermittelt über Luis Kummer am 15.12.2026 zur Veröffentlichung",
+      "sourceUrl": "https://merzenichaktuell.hk-growthoperator.de/",
+      "sourceTitle": "Einsender:Arun Adventsfenster Rathaus Merzenich 15.12.2026",
+      "license": "Veranstalterbild, zur Veröffentlichung überlassen",
+      "rightsCheckedAt": "2026-12-15",
+      "tags": [
+        "veranstalter",
+        "advent",
+        "rathaus",
+        "adventsfenster"
+      ],
+      "width": 1600,
+      "height": 900,
+      "format": "jpg",
+      "symbol": false,
+      "photo": true,
+      "veranstalter": true,
+      "etikett": "Foto des Einsenders",
+      "locality": "Merzenich",
+      "geprueft": true,
+      "checksum": "afa00764e4ab2094250b414ef6c4a897f2bfbe68bfabf2b90e4e07a60ccc87a8"
     }
   ]
 }

@@ -16360,6 +16360,20 @@
       "article_id": null,
       "implementation_commit": "4689b95",
       "notes": "Claude-Lauf 11.12. nachmittags."
+    },
+    {
+      "id": "MA-ADVENTSFENSTER-RATHAUS-1512",
+      "priority": "P2",
+      "location_section": "Merzenich · Advent",
+      "change_type": "Neuer Artikel (Einsendung)",
+      "text_status": "T1",
+      "image_status": "B1",
+      "dossier": null,
+      "workflow_status": "uebernommen",
+      "article_path": "/leben/adventsfenster-rathaus-merzenich-2026-12-15-lebendiger-adventskalender/",
+      "article_id": null,
+      "implementation_commit": null,
+      "notes": "Fotos und Kurztext von Arun über Tivi/Luis Kummer; Programm laut Gemeinde (Heimat-Info 16.11., Kulturkalender, Amtsblatt 13 S. 6)."
     }
   ],
   "archive": {

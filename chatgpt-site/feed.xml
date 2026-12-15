@@ -7,10 +7,21 @@
 <language>de-DE</language>
 <copyright>© 2026 Merzenich Aktuell</copyright>
 <managingEditor>redaktion@merzenich-aktuell.de (Redaktion Merzenich Aktuell)</managingEditor>
-<lastBuildDate>Fri, 11 Dec 2026 12:25:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 17:55:00 GMT</lastBuildDate>
 <image><url>https://merzenichaktuell.hk-growthoperator.de/assets/img/avatar-1024.png</url><title>Merzenich Aktuell</title><link>https://merzenichaktuell.hk-growthoperator.de/</link></image>
 <atom:link href="https://merzenichaktuell.hk-growthoperator.de/feed.xml" rel="self" type="application/rss+xml"/>
 <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+<item>
+<title>Adventsfenster am Rathaus Merzenich: Bläser, Glühwein und eine leuchtende 15 am Giebel</title>
+<link>https://merzenichaktuell.hk-growthoperator.de/leben/adventsfenster-rathaus-merzenich-2026-12-15-lebendiger-adventskalender/</link>
+<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/leben/adventsfenster-rathaus-merzenich-2026-12-15-lebendiger-adventskalender/</guid>
+<pubDate>Tue, 15 Dec 2026 17:55:00 GMT</pubDate>
+<category>Leben</category>
+<category>Merzenich</category>
+<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
+<description>Am Dienstagabend hat die Gemeinde Merzenich ihr Fenster im Lebendigen Adventskalender geöffnet. Vor dem bunt angestrahlten Rathaus kamen viele Menschen aus dem Ort zusammen.</description>
+<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/themen/themen-32-afa00764e4.jpg" medium="image"><media:credit>Arun (eingesandt)</media:credit><media:description>Das Rathaus Merzenich am Abend des Adventsfensters, rot und grün angestrahlt, oben am Giebel die projizierte Zahl 15</media:description></media:content>
+</item>
 <item>
 <title>Baustart am Ellebachwinkel in Merzenich: Erste vier Häuser auf dem alten Sportplatz</title>
 <link>https://merzenichaktuell.hk-growthoperator.de/rathaus/merzenich-ellebachwinkel-baustart-erste-vier-einfamilienhaeuser-alter-sportplatz-c8/</link>
@@ -329,17 +340,6 @@
 <dc:creator>Redaktion Merzenich Aktuell</dc:creator>
 <description>Von der Seniorenweihnacht des Kreises über das Tannenbaumschmücken am Lindenplatz bis zur Weihnachtsshow in der Weinberghalle: In den Ortsteilen der Gemeinde stehen in den nächsten Wochen viele Adventsveranstaltungen an. Ein Überblick mit Zeiten, Orten und Eintrittspreisen.</description>
 <media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/veranstaltungen/veranstaltungen-18-246e60a7fc.jpg" medium="image"><media:credit>Dietmar Rabich / Wikimedia Commons · CC BY-SA 4.0</media:credit><media:description>Town hall (from the Marktstraße) with christmas decoration, Dülmen, North Rhine-Westphalia, Germany</media:description></media:content>
-</item>
-<item>
-<title>Kita-Gesellschaft der Gemeinde Merzenich überschuldet: Gemeinde soll unbegrenzt für Verluste einstehen</title>
-<link>https://merzenichaktuell.hk-growthoperator.de/rathaus/merzenich-kita-ggmbh-fehlbetrag-2024-patronatserklaerung-gemeinde-vorschlag/</link>
-<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/rathaus/merzenich-kita-ggmbh-fehlbetrag-2024-patronatserklaerung-gemeinde-vorschlag/</guid>
-<pubDate>Sun, 15 Nov 2026 08:16:00 GMT</pubDate>
-<category>Rathaus &amp; Politik</category>
-<category>Merzenich</category>
-<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
-<description>Die gemeindeeigene Kindertageseinrichtungen Merzenich gGmbH hat 2024 einen Fehlbetrag von gut 428.000 Euro gemacht und ist bilanziell überschuldet. Der Wirtschaftsprüfer verlangt deshalb eine Patronatserklärung der Gemeinde.</description>
-<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c.jpg" medium="image"><media:credit>Gemeinde Merzenich</media:credit><media:description>Rathaus Merzenich mit Fahnen und Vorplatz</media:description></media:content>
 </item>
 </channel>
 </rss>
