@@ -129,16 +129,16 @@
     }
    ],
    "bild": {
-    "src": "/assets/editorial-pools/themen/themen-32-afa00764e4.jpg",
-    "srcset": "/assets/editorial-pools/themen/themen-32-afa00764e4-480.webp 480w, /assets/editorial-pools/themen/themen-32-afa00764e4-800.webp 800w, /assets/editorial-pools/themen/themen-32-afa00764e4-1200.webp 1200w, /assets/editorial-pools/themen/themen-32-afa00764e4.jpg 1600w",
-    "alt": "Das Rathaus Merzenich am Abend des Adventsfensters, rot und grün angestrahlt, oben am Giebel die projizierte Zahl 15",
-    "width": 1600,
-    "height": 900,
+    "src": "/assets/places/merzenich-1440.webp",
+    "srcset": "/assets/places/merzenich-720.webp 720w, /assets/places/merzenich-1440.webp 1440w",
+    "alt": "Historisches Fachwerkhaus im Ortskern von Merzenich",
+    "width": 1440,
+    "height": 960,
     "fit": "",
-    "badge": "Foto des Einsenders",
-    "credit": "Arun (eingesandt)",
+    "badge": "Ortsansicht",
+    "credit": "Karl-Heinz Meurer / Wikimedia Commons · CC BY-SA 3.0",
     "symbol": true,
-    "stufe": "B"
+    "stufe": "O"
    },
    "undatiert": false,
    "abgerufen": ""
@@ -10319,16 +10319,11 @@
   }
  ],
  "aufmacher": {
-  "id": "2026-12-15-adventsfenster-rathaus-merzenich-2026-12-15-lebendiger-adventskalender",
-  "url": "/leben/adventsfenster-rathaus-merzenich-2026-12-15-lebendiger-adventskalender/",
-  "titel": "Adventsfenster am Rathaus Merzenich: Bläser, Glühwein und eine leuchtende 15 am Giebel"
+  "id": "2026-12-11-merzenich-ellebachwinkel-baustart-erste-vier-einfamilienhaeuser-alter-sportplatz-c8",
+  "url": "/rathaus/merzenich-ellebachwinkel-baustart-erste-vier-einfamilienhaeuser-alter-sportplatz-c8/",
+  "titel": "Baustart am Ellebachwinkel in Merzenich: Erste vier Häuser auf dem alten Sportplatz"
  },
  "nebenmeldungen": [
-  {
-   "id": "2026-12-11-merzenich-ellebachwinkel-baustart-erste-vier-einfamilienhaeuser-alter-sportplatz-c8",
-   "url": "/rathaus/merzenich-ellebachwinkel-baustart-erste-vier-einfamilienhaeuser-alter-sportplatz-c8/",
-   "titel": "Baustart am Ellebachwinkel in Merzenich: Erste vier Häuser auf dem alten Sportplatz"
-  },
   {
    "id": "2026-12-11-merzenich-kreisumlage-2027-2028-buergermeister-verweigern-benehmen-kreis-dueren",
    "url": "/rathaus/merzenich-kreisumlage-2027-2028-buergermeister-verweigern-benehmen-kreis-dueren/",
@@ -10343,6 +10338,11 @@
    "id": "2026-12-11-merzenich-14-bis-20-dezember-2026-weihnachtsfenster-rathaus-funky-monkeys-weinberghalle",
    "url": "/leben/merzenich-14-bis-20-dezember-2026-weihnachtsfenster-rathaus-funky-monkeys-weinberghalle/",
    "titel": "Merzenich vom 14. bis 20. Dezember: Weihnachtsfenster am Rathaus, Funky Monkeys in der Weinberghalle"
+  },
+  {
+   "id": "2026-12-10-einsatz-151-oelspur-golzheim",
+   "url": "/blaulicht/einsatz-151-oelspur-golzheim/",
+   "titel": "Feuerwehr Merzenich: Ölspur in Golzheim (Einsatz 151/26)"
   }
  ],
  "startseitenMotive": {
@@ -10369,7 +10369,6 @@
   "editorial-pools/feuerwehr/feuerwehr-01-cacd404127": 1,
   "editorial-pools/feuerwehr/feuerwehr-17-06a888ad36": 1,
   "editorial-pools/feuerwehr/feuerwehr-19-1b61ac5382": 1,
-  "editorial-pools/kultur/kultur-01-8826d38c5d": 1,
   "editorial-pools/polizei/polizei-10-b2dae76ca0": 1,
   "editorial-pools/schule/schule-03-dbb36132c8": 1,
   "editorial-pools/technik/technik-04-149fab0f23": 1,
@@ -10383,14 +10382,14 @@
   "editorial-pools/themen/themen-26-299418b5e9": 1,
   "editorial-pools/themen/themen-27-a5e20eb2ff": 1,
   "editorial-pools/themen/themen-28-0db85162b4": 1,
-  "editorial-pools/themen/themen-32-afa00764e4": 1,
+  "editorial-pools/unfall/unfall-01-d28ac4c922": 1,
   "editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43": 2,
   "editorial-pools/veranstaltungen/veranstaltungen-15-ab46720923": 1,
   "editorial-pools/veranstaltungen/veranstaltungen-18-246e60a7fc": 2,
   "places/buergewald": 1,
   "places/girbelsrath": 1,
   "places/golzheim": 1,
-  "places/merzenich": 1,
+  "places/merzenich": 2,
   "places/morschenich": 1,
   "responsive/0f626136429ef9": 1,
   "responsive/37c79d0e603f3a": 1,
@@ -10400,8 +10399,8 @@
  "buehnenMotive": [
   "editorial-pools/aktuell/aktuell-31-57ea8000a6",
   "editorial-pools/aktuell/aktuell-32-24be9a0c1c",
+  "editorial-pools/technik/technik-04-149fab0f23",
   "editorial-pools/themen/themen-24-960e0101ba",
-  "editorial-pools/themen/themen-32-afa00764e4",
   "editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43"
  ],
  "motivMax": 2
