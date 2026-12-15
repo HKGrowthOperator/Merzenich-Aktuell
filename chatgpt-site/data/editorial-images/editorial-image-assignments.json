@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T18:04:26.258Z",
+  "updatedAt": "2026-12-15T18:31:00.483Z",
   "assignments": {
     "/vereine/feuerwehr-girbelsrath-10-jahre/": {
       "imageId": "web-feuerwehr-01-cacd4041",
@@ -1934,6 +1934,24 @@
       "assignedAt": "2026-12-11T12:28:45.897Z",
       "articleId": "2026-12-11-merzenich-neuer-buergerbus-vereine-folierung-vermietung-anfang-2027",
       "articleDate": "2026-12-11T13:25:00+01:00"
+    },
+    "/sport/narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06/": {
+      "imageId": "web-themen-31-01fca591",
+      "pool": "themen",
+      "motiv": "icon-league-sc-merzenich",
+      "regel": "sport.icon-league-sc-merzenich",
+      "assignedAt": "2026-12-15T18:31:00.483Z",
+      "articleId": "2026-12-07-narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06",
+      "articleDate": "2026-12-07T18:15:00+01:00"
+    },
+    "/leben/adventsfenster-rathaus-merzenich-2026-12-15-lebendiger-adventskalender/": {
+      "imageId": "web-themen-32-afa00764",
+      "pool": "themen",
+      "motiv": "adventsfenster-rathaus-2026",
+      "regel": "leben.brauchtum.adventsfenster-rathaus-2026",
+      "assignedAt": "2026-12-15T18:31:00.483Z",
+      "articleId": "2026-12-15-adventsfenster-rathaus-merzenich-2026-12-15-lebendiger-adventskalender",
+      "articleDate": "2026-12-15T18:55:00+01:00"
     }
   }
 }
