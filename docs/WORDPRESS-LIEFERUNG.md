@@ -1,6 +1,10 @@
 # Merzenich Aktuell – Lieferung und Prüfstand
 
-27. November 2026 · Theme 21.30.11 · Core-Plugin 1.50.13 · live: siehe `/?ma_api=update-status`, Selbst-Update aktiv (Historie unten)
+27. November 2026 · Theme 21.30.11 · Core-Plugin 1.50.14 · live: siehe `/?ma_api=update-status`, Selbst-Update aktiv (Historie unten)
+
+## Neu am 15.12.2026: Plugin 1.50.14, Bildpools nicht mehr abgeschnitten
+
+- Der Workflow „Materialize Editorial Image System V2“ (`deploy/import-editorial-photos.mjs`) behielt je Pool nur `max` Fotos und warf neuere Einträge weg: so fielen das Vereinsfoto zur Icon-League-Meldung (`web-themen-31`) und zwei Rathausfotos der Gemeinde (`web-aktuell-33`, `-34`) heraus. `max` für `themen` auf 45 und für `aktuell` auf 24 angehoben, die drei Einträge wiederhergestellt.
 
 ## Neu am 15.12.2026: Plugin 1.50.13, Einsenderfoto zum Adventsfenster
 
