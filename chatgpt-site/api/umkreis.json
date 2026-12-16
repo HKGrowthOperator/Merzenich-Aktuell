@@ -1,6 +1,6 @@
 {
  "hinweis": "Erzeugt von deploy/umkreis.mjs aus inhalte/umkreis/. Nicht von Hand ändern.",
- "stand": "2026-12-14",
+ "stand": "2026-12-15",
  "tage": 30,
  "orte": [
   "Düren",
@@ -11,6 +11,38 @@
   "Kreis Düren"
  ],
  "eintraege": [
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Kreuzau: Fahrradfahrerin nach Kollision mit Pkw leicht verletzt",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6410344",
+   "datum": "2026-12-15",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Küchenbrand in Nideggen - Zwei Leichtverletzte",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6410343",
+   "datum": "2026-12-15",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Ladendieb auf frischer Tat ertappt - Polizei nimmt 35-Jährigen vorläufig fest",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6410346",
+   "datum": "2026-12-15",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Titz: Einbruch in Einfamilienhaus - Polizei sucht Zeugen",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6410340",
+   "datum": "2026-12-15",
+   "quelle": "Polizei Düren"
+  },
   {
    "ort": "Düren",
    "rubrik": "Blaulicht",
@@ -616,14 +648,6 @@
    "rubrik": "Blaulicht",
    "titel": "Jülich: Portemonnaie nach Bewusstlosigkeit verschwunden - Die Polizei bittet um Mithilfe",
    "url": "https://www.presseportal.de/blaulicht/pm/8/6391672",
-   "datum": "2026-11-16",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Zwei Personen nach Wohnungsbrand leichtverletzt",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6391325",
    "datum": "2026-11-16",
    "quelle": "Polizei Düren"
   }
