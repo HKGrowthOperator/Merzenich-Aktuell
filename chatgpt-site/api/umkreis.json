@@ -1,6 +1,6 @@
 {
  "hinweis": "Erzeugt von deploy/umkreis.mjs aus inhalte/umkreis/. Nicht von Hand ändern.",
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "tage": 30,
  "orte": [
   "Düren",
@@ -11,6 +11,54 @@
   "Kreis Düren"
  ],
  "eintraege": [
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Alleinunfall - Mofafahrer leichtverletzt",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6412444",
+   "datum": "2026-12-17",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Einbrüche in Lager und Container",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6412431",
+   "datum": "2026-12-17",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Geschubst und Handtasche geraubt - Polizei sucht Zeugen",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6412428",
+   "datum": "2026-12-17",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Kreuzau: Brand in Mehrfamilienhaus",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6412440",
+   "datum": "2026-12-17",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Verdächtiges Ansprechen von Kindern: Polizei bittet um besonnenen Umgang mit Warnungen in sozialen Medien",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6412437",
+   "datum": "2026-12-17",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Vettweiß: Unfall beim Linksabbiegen",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6412445",
+   "datum": "2026-12-17",
+   "quelle": "Polizei Düren"
+  },
   {
    "ort": "Düren",
    "rubrik": "Blaulicht",
@@ -601,54 +649,6 @@
    "titel": "Zeugensuche nach Raub in Düren",
    "url": "https://www.presseportal.de/blaulicht/pm/8/6393886",
    "datum": "2026-11-19",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Auffahrunfall im Kreuzungsbereich - eine Person leicht verletzt",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6392946",
-   "datum": "2026-11-18",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Kreis Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Jülich: Alkoholisierter Pkw-Fahrer übersieht Polizeikontrolle",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6392943",
-   "datum": "2026-11-18",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Kreis Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Kreuzau: Telefonbetrüger mit \"Schockanruf\" trotz Warnungen erneut erfolgreich",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6392944",
-   "datum": "2026-11-18",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Kreis Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Langerwehe: Einbruch in Baucontainer - Zeugen gesucht",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6392942",
-   "datum": "2026-11-18",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Kreis Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Langerwehe: Warnung Spendenaufforderung mittels EC-Karte - Die Polizei sucht Zeugen nach Betrugsversuch",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6392945",
-   "datum": "2026-11-18",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Radfahrer bei Verkehrsunfall auf der B56 leicht verletzt",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6391961",
-   "datum": "2026-11-17",
    "quelle": "Polizei Düren"
   }
  ]
