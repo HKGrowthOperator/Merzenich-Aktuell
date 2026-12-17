@@ -1,11 +1,11 @@
 {
  "quelle": "schulen",
- "abgerufen": "2026-12-17T11:45:16.384Z",
+ "abgerufen": "2026-12-17T19:50:56.138Z",
  "listen": [
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php",
-   "abgerufen": "2026-12-17T11:44:46.857Z",
+   "abgerufen": "2026-12-17T19:50:25.318Z",
    "status": 200,
    "titel": "Aktuelles | Startseite",
    "meta": {
@@ -24,7 +24,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NjkyNzExNTE3"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#ODE5MjU0"
     },
     {
      "text": "Aktuelles Bundesweiter Vorlesetag Am bundesweiten Vorlesetag am 20.11.2026 drehte sich auch an unserer Schule alles um die Freude am Lesen.",
@@ -32,7 +32,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MTAzMjc3NDE3OQ"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NjM1Njc0MDQ4"
     },
     {
      "text": "Aktuelles St. Martinsfest 27.11.2026 - Wie in jedem Jahr feierte unsere Schule auch in diesem Jahr am 12. November 2026 das traditionelle St. Martinsfest.",
@@ -40,7 +40,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NzM1NjYxOTIx"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MTIwMzEyMTI1"
     },
     {
      "text": "Aktuelles Weihnachten im Schuhkarton 27.11.2026 - Auch in diesem Jahr fand an der KGS Merzenich wieder die Aktion „Weihnachten im Schuhkarton“ statt.",
@@ -48,7 +48,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MjM1NTMwNjkw"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MTEwMDE1NDg5"
     },
     {
      "text": "Aktuelles Gemeinsam Erntedank feiern 09.11.2026 - Am 15. Oktober feierte unsere Schulgemeinschaft das Erntedankfest.",
@@ -56,7 +56,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#ODI2ODU1OTYx"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NzI2MzMxNDk2"
     },
     {
      "text": "Startseite Martinszug",
@@ -64,7 +64,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#Nzc1NzE1NDU5"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#Njc4MjYyNDQ5"
     },
     {
      "text": "Aktuelles Tag der offenen Tür an der KGS Merzenich Am 25. September öffnete die KGS Merzenich am Weinberg von 9.00 bis 12.30 Uhr ihre Türen für die zukünftigen Erstklässlerinnen und Erstklässler.",
@@ -72,7 +72,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NTEzNDI3MTQ"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NzgyNTIzNTk"
     },
     {
      "text": "Aktuelles Sauer macht sicher – Kinder der vierten 21.09.2026 - Mit Zitronen im Gepäck und einer wichtigen Botschaft machten sich auch in diesem Jahr SchülerInnen [...] für mehr Sicherheit stark.",
@@ -80,7 +80,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MTgzNDUyODkx"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#ODk3MDk5NzIz"
     },
     {
      "text": "Aktuelles Tag der offenen Tür Am 26.09.26 findet der Tag der offenen Tür statt.",
@@ -88,7 +88,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NDQzMjkxODQz"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NTMyMTkyODM"
     },
     {
      "text": "Aktuelles Eine große Show: Der Viertie-Gag 2026 Beim Abschluss-Gag der vierten Klassen am 10. Juli 2026 konnte das Kollegium der KGS mit seiner Performance bei der Lehrerprüfung überzeugen.",
@@ -96,7 +96,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NTI4Nzk1OTcy"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NTE0ODY1MDgw"
     },
     {
      "text": "Aktuelles Verabschiedung der Vierties 07.09.2026 - Am 16.07.2026 verabschiedete sich die KGS Merzenich von den diesjährigen Schulabgängerinnen und -abgängern.",
@@ -104,7 +104,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MzI3MjUzNzA3"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NzkzODY5MjU2"
     },
     {
      "text": "Aktuelles Die mutigen Acht 07.09.2026 - Anlässlich des vierten „Stoppt-Mobbing-Tags“ am 14. Juli 2026 brachten Schülerinnen der vierten Klassen ein [...] Theaterstück.",
@@ -112,7 +112,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MzUyMzU4Njcy"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#OTg4MDEwMTg5"
     },
     {
      "text": "Aktuelles Sporttag 2026: Ein Tag der Gemeinschaft 23.07.2026 - Am 8. Juli 2026 fand an der KGS Merzenich unser alljährlicher Sporttag statt. An diesem Tag stand nicht nur die Bewegung im Vordergrund.",
@@ -120,7 +120,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#OTQwOTU0NzUy"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#OTA4ODYzMzgz"
     },
     {
      "text": "Aktuelles Erstaunliches rund um die vier Elemente 23.07.2026 - Die Wissensshow der Physikanten zieht die Kinder in ihren Bann",
@@ -128,7 +128,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NzgyMjcyNzUz"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#OTk3ODA2Njk1"
     },
     {
      "text": "Aktuelles Barfuß unterwegs: Der Kollegiumsausflug 20.07.2026 - Am 6. Juli 2026 fand an der KGS Merzenich der jährliche Kollegiumsausflug statt.",
@@ -136,7 +136,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NDExMzUwOTUx"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MTA1NjM2NzY5NA"
     },
     {
      "text": "Aktuelles Grundschulmeisterschaften Fußball 17.07.26 - Am 8. Mai nahm unsere Grundschule mit 13 Kindern an den Fußball-Grundschulmeisterschaften in Düren teil.",
@@ -144,7 +144,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MjIyNTYxNjAz"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NjY1MTg2MjQ1"
     },
     {
      "text": "Aktuelles Die freiwillige Feuerwehr sorgt für Abkü 09.07.2026 - Am 26. Juni 2026 hieß es an der KGS Merzenich: Bücher zu, Badesachen an!",
@@ -152,7 +152,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NDQzOTIxNTA5"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MTQzOTMwODQx"
     },
     {
      "text": "Aktuelles Känguruwettbewerb 2026 19.05.2026 - Am 19. März 2026 nahmen 24 Kinder der dritten und vierten Klassen der KGS Merzenich am weltweiten Mathematikwettstreit teil.",
@@ -160,7 +160,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MTAxNTg0MDM3NA"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#OTk5NDIzODk4"
     },
     {
      "text": "Aktuelles Neues Klettergerüst für die KGS Merzenic 19.05.2026 - Endlich hat das Warten für die SchülerInnen der KGS Merzenich ein Ende.",
@@ -168,7 +168,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#Mzc1NzQ5OTA2"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#ODMxODUyOTYw"
     },
     {
      "text": "Aktuelles Kreismeisterschaften Schwimmen 2026 07.05.2026 - Am 24. März 2026 nahmen 15 SchülerInnen der ersten bis vierten Klasse an den Grundschulkreismeisterschaften im Dürener Rurbad teil.",
@@ -176,7 +176,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#Nzk1NzMwMDQw"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NzAyMjkzNzI5"
     },
     {
      "text": "Aktuelles Lernzeit an der KGS Merzenich geht in di 07.05.2026 - Seit dem 23. Februar 2026 werden die Hausaufgaben an der KGS Merzenich jeden Montag durch eine Projektlernzeit ersetzt.",
@@ -184,7 +184,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NjA5NzUwMjI3"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MzMyMzcwMzM1"
     },
     {
      "text": "Aktuelles Der Sponsorenlauf 2026 04.05.26 - der Sponsorenlauf wurde in diesem Jahr aufgrund der Witterungsverhältnisse auf den 24. April 2026 verlegt.",
@@ -192,7 +192,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#OTQ1NDM1OTYy"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MjI0OTk0NzIw"
     },
     {
      "text": "Aktuelles Karneval 2026: Ausgelassene Stimmung 03.05.26 - Mit ausgelassener Stimmung und bunten Kostümen trotzte die KGS Merzenich in diesem Jahr dem Regen und tristen Wetter an Karneval.",
@@ -200,7 +200,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#Mzk2NzgxOTc4"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NDEzNTA5MDk0"
     }
    ],
    "bilder": []
@@ -208,7 +208,7 @@
   {
    "url": "https://kgs-golzheim.gemeinde-merzenich.de/rubrik-unsere-schule/index.php",
    "endUrl": "https://kgs-golzheim.gemeinde-merzenich.de/rubrik-unsere-schule/index.php",
-   "abgerufen": "2026-12-17T11:44:48.688Z",
+   "abgerufen": "2026-12-17T19:50:27.219Z",
    "status": 200,
    "titel": "Unsere Schule | KGS Golzheim",
    "meta": {
@@ -226,7 +226,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs-golzheim.gemeinde-merzenich.de/rubrik-unsere-schule/index.php#ODI0NzkwNDcw"
+     "href": "https://kgs-golzheim.gemeinde-merzenich.de/rubrik-unsere-schule/index.php#ODY5MjgyMzE4"
     },
     {
      "text": "Unsere Schule AG's und Angebote an der KGS Golzheim",
@@ -234,7 +234,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs-golzheim.gemeinde-merzenich.de/rubrik-unsere-schule/index.php#Njc0ODY2NDUy"
+     "href": "https://kgs-golzheim.gemeinde-merzenich.de/rubrik-unsere-schule/index.php#NDc4MTk5NTE3"
     },
     {
      "text": "Unsere Schule Anmeldung",
@@ -250,7 +250,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs-golzheim.gemeinde-merzenich.de/rubrik-unsere-schule/index.php#MTkyOTExNDY"
+     "href": "https://kgs-golzheim.gemeinde-merzenich.de/rubrik-unsere-schule/index.php#Nzk1ODcxMDk0"
     },
     {
      "text": "Unsere Schule Betreuung (8-1) / Offene Ganztagsschule (OGS)",
@@ -262,7 +262,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs-golzheim.gemeinde-merzenich.de/rubrik-unsere-schule/index.php#Njk3OTgwNDcx"
+     "href": "https://kgs-golzheim.gemeinde-merzenich.de/rubrik-unsere-schule/index.php#OTg3NDc4OTk0"
     },
     {
      "text": "Unsere Schule Termine",
@@ -280,7 +280,7 @@
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/schneewittchens-geburtstag-ein-maerchenhaftes-theatererlebnis.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/schneewittchens-geburtstag-ein-maerchenhaftes-theatererlebnis.php",
-   "abgerufen": "2026-12-17T11:44:50.014Z",
+   "abgerufen": "2026-12-17T19:50:28.602Z",
    "status": 200,
    "titel": "Schneewittchens Geburtstag – ein märchenhaftes Theatererlebnis | Startseite",
    "meta": {
@@ -299,7 +299,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/schneewittchens-geburtstag-ein-maerchenhaftes-theatererlebnis.php#Mjc2ODc3MjAx"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/schneewittchens-geburtstag-ein-maerchenhaftes-theatererlebnis.php#NDk3NDk3MTgz"
     }
    ],
    "bilder": []
@@ -307,7 +307,7 @@
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php",
-   "abgerufen": "2026-12-17T11:44:51.391Z",
+   "abgerufen": "2026-12-17T19:50:30.056Z",
    "status": 200,
    "titel": "Aktuelles | Startseite",
    "meta": {
@@ -326,7 +326,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#Njk4MTgyOTc2"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#ODQ3MDQ2NjA2"
     },
     {
      "text": "Aktuelles Bundesweiter Vorlesetag Am bundesweiten Vorlesetag am 20.11.2026 drehte sich auch an unserer Schule alles um die Freude am Lesen.",
@@ -334,7 +334,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#ODgyMTI1NjYx"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NzAzNDg0Mjg1"
     },
     {
      "text": "Aktuelles St. Martinsfest 27.11.2026 - Wie in jedem Jahr feierte unsere Schule auch in diesem Jahr am 12. November 2026 das traditionelle St. Martinsfest.",
@@ -342,7 +342,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MTAxMjc4NzYzNg"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#Nzk3Mzc0NzUx"
     },
     {
      "text": "Aktuelles Weihnachten im Schuhkarton 27.11.2026 - Auch in diesem Jahr fand an der KGS Merzenich wieder die Aktion „Weihnachten im Schuhkarton“ statt.",
@@ -350,7 +350,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NzE3NzUxNTE3"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#Mjc3Mzk2NTcz"
     },
     {
      "text": "Aktuelles Gemeinsam Erntedank feiern 09.11.2026 - Am 15. Oktober feierte unsere Schulgemeinschaft das Erntedankfest.",
@@ -358,7 +358,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MzA4MjEyNzQ0"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NDkzMjIxNTQy"
     },
     {
      "text": "Startseite Martinszug",
@@ -366,7 +366,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NzI1MzMzNjQ2"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NDc4OTI0OTI"
     },
     {
      "text": "Aktuelles Tag der offenen Tür an der KGS Merzenich Am 25. September öffnete die KGS Merzenich am Weinberg von 9.00 bis 12.30 Uhr ihre Türen für die zukünftigen Erstklässlerinnen und Erstklässler.",
@@ -374,7 +374,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MTM2MTUwNzI5"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#Mjc3NTIwMDUw"
     },
     {
      "text": "Aktuelles Sauer macht sicher – Kinder der vierten 21.09.2026 - Mit Zitronen im Gepäck und einer wichtigen Botschaft machten sich auch in diesem Jahr SchülerInnen [...] für mehr Sicherheit stark.",
@@ -382,7 +382,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NDAzNzYxMDM1"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MzI0NzI4NTE4"
     },
     {
      "text": "Aktuelles Tag der offenen Tür Am 26.09.26 findet der Tag der offenen Tür statt.",
@@ -390,7 +390,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MzUwODQxNTU5"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MjQ3NTcyNDUx"
     },
     {
      "text": "Aktuelles Eine große Show: Der Viertie-Gag 2026 Beim Abschluss-Gag der vierten Klassen am 10. Juli 2026 konnte das Kollegium der KGS mit seiner Performance bei der Lehrerprüfung überzeugen.",
@@ -398,7 +398,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NTgyMjI2MjM1"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MTIwOTUxMTMx"
     },
     {
      "text": "Aktuelles Verabschiedung der Vierties 07.09.2026 - Am 16.07.2026 verabschiedete sich die KGS Merzenich von den diesjährigen Schulabgängerinnen und -abgängern.",
@@ -406,7 +406,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#ODk2NjU2MDQ0"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NzM4NTA1MjU4"
     },
     {
      "text": "Aktuelles Die mutigen Acht 07.09.2026 - Anlässlich des vierten „Stoppt-Mobbing-Tags“ am 14. Juli 2026 brachten Schülerinnen der vierten Klassen ein [...] Theaterstück.",
@@ -414,7 +414,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#Njg0NDMzMTkx"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NTI3MjYxNzY3"
     },
     {
      "text": "Aktuelles Sporttag 2026: Ein Tag der Gemeinschaft 23.07.2026 - Am 8. Juli 2026 fand an der KGS Merzenich unser alljährlicher Sporttag statt. An diesem Tag stand nicht nur die Bewegung im Vordergrund.",
@@ -422,7 +422,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#OTUxODY2MjI1"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NTc0Mzg4ODI0"
     },
     {
      "text": "Aktuelles Erstaunliches rund um die vier Elemente 23.07.2026 - Die Wissensshow der Physikanten zieht die Kinder in ihren Bann",
@@ -430,7 +430,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#Nzc5OTQ3Mjcx"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#ODM1MzgxNTYz"
     },
     {
      "text": "Aktuelles Barfuß unterwegs: Der Kollegiumsausflug 20.07.2026 - Am 6. Juli 2026 fand an der KGS Merzenich der jährliche Kollegiumsausflug statt.",
@@ -438,7 +438,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#Mjg5Nzc4MDE4"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#OTIwNjgwOTQ2"
     },
     {
      "text": "Aktuelles Grundschulmeisterschaften Fußball 17.07.26 - Am 8. Mai nahm unsere Grundschule mit 13 Kindern an den Fußball-Grundschulmeisterschaften in Düren teil.",
@@ -446,7 +446,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NjU4NjA1ODMx"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NTUwNTk0MDk3"
     },
     {
      "text": "Aktuelles Die freiwillige Feuerwehr sorgt für Abkü 09.07.2026 - Am 26. Juni 2026 hieß es an der KGS Merzenich: Bücher zu, Badesachen an!",
@@ -454,7 +454,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#ODI5ODE1NDM0"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#OTMxNDE4MzM4"
     },
     {
      "text": "Aktuelles Känguruwettbewerb 2026 19.05.2026 - Am 19. März 2026 nahmen 24 Kinder der dritten und vierten Klassen der KGS Merzenich am weltweiten Mathematikwettstreit teil.",
@@ -462,7 +462,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MTE0Njk1NDM0"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MTc3NjQ4MTU1"
     },
     {
      "text": "Aktuelles Neues Klettergerüst für die KGS Merzenic 19.05.2026 - Endlich hat das Warten für die SchülerInnen der KGS Merzenich ein Ende.",
@@ -470,7 +470,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#Nzk0OTU2NDE0"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MTUwNDkxODY4"
     },
     {
      "text": "Aktuelles Kreismeisterschaften Schwimmen 2026 07.05.2026 - Am 24. März 2026 nahmen 15 SchülerInnen der ersten bis vierten Klasse an den Grundschulkreismeisterschaften im Dürener Rurbad teil.",
@@ -478,7 +478,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#OTMzMDA4NTky"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NzY3NzQ1ODI0"
     },
     {
      "text": "Aktuelles Lernzeit an der KGS Merzenich geht in di 07.05.2026 - Seit dem 23. Februar 2026 werden die Hausaufgaben an der KGS Merzenich jeden Montag durch eine Projektlernzeit ersetzt.",
@@ -486,7 +486,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NjQ4NDkwNzc"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NTkzMjk2NjM5"
     },
     {
      "text": "Aktuelles Der Sponsorenlauf 2026 04.05.26 - der Sponsorenlauf wurde in diesem Jahr aufgrund der Witterungsverhältnisse auf den 24. April 2026 verlegt.",
@@ -494,7 +494,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MzA5NzExODc5"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#ODY0ODA0OTg5"
     },
     {
      "text": "Aktuelles Karneval 2026: Ausgelassene Stimmung 03.05.26 - Mit ausgelassener Stimmung und bunten Kostümen trotzte die KGS Merzenich in diesem Jahr dem Regen und tristen Wetter an Karneval.",
@@ -502,7 +502,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#NTI5MjA0NjA"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/index.php#MzczMDU5NjA"
     }
    ],
    "bilder": []
@@ -510,7 +510,7 @@
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/bundesweiter-vorlesetag.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/bundesweiter-vorlesetag.php",
-   "abgerufen": "2026-12-17T11:44:52.719Z",
+   "abgerufen": "2026-12-17T19:50:31.445Z",
    "status": 200,
    "titel": "Bundesweiter Vorlesetag | Startseite",
    "meta": {
@@ -529,7 +529,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/bundesweiter-vorlesetag.php#NzAxMjczODA5"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/bundesweiter-vorlesetag.php#ODI1NTQ0MzE2"
     }
    ],
    "bilder": []
@@ -537,7 +537,7 @@
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/st.martinsfest.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/st.martinsfest.php",
-   "abgerufen": "2026-12-17T11:44:54.036Z",
+   "abgerufen": "2026-12-17T19:50:32.825Z",
    "status": 200,
    "titel": "St. Martinsfest | Startseite",
    "meta": {
@@ -556,7 +556,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/st.martinsfest.php#NzM4ODY0NjEz"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/st.martinsfest.php#ODM5MjYxMzk1"
     }
    ],
    "bilder": []
@@ -564,7 +564,7 @@
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/weihnachten-im-schuhkarton.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/weihnachten-im-schuhkarton.php",
-   "abgerufen": "2026-12-17T11:44:55.354Z",
+   "abgerufen": "2026-12-17T19:50:34.211Z",
    "status": 200,
    "titel": "Weihnachten im Schuhkarton | Startseite",
    "meta": {
@@ -583,7 +583,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/weihnachten-im-schuhkarton.php#MjQzMjg5MzEx"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/weihnachten-im-schuhkarton.php#NzQ1NjIzOTA0"
     }
    ],
    "bilder": []
@@ -591,7 +591,7 @@
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/gemeinsam-erntedank-feiern.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/gemeinsam-erntedank-feiern.php",
-   "abgerufen": "2026-12-17T11:44:56.678Z",
+   "abgerufen": "2026-12-17T19:50:35.591Z",
    "status": 200,
    "titel": "Gemeinsam Erntedank feiern | Startseite",
    "meta": {
@@ -610,7 +610,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/gemeinsam-erntedank-feiern.php#MTkxMzQ1OTgx"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/gemeinsam-erntedank-feiern.php#NTM3MDA2ODMw"
     }
    ],
    "bilder": []
@@ -618,7 +618,7 @@
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/martinszug.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/martinszug.php",
-   "abgerufen": "2026-12-17T11:44:58.005Z",
+   "abgerufen": "2026-12-17T19:50:36.974Z",
    "status": 200,
    "titel": "Martinszug | Startseite",
    "meta": {
@@ -636,7 +636,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/martinszug.php#Mjc3ODI1ODM1"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/martinszug.php#ODAzODMxNjYz"
     }
    ],
    "bilder": []
@@ -644,7 +644,7 @@
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/tag-der-offenen-tuer-an-der-kgs-merzenich.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/tag-der-offenen-tuer-an-der-kgs-merzenich.php",
-   "abgerufen": "2026-12-17T11:44:59.333Z",
+   "abgerufen": "2026-12-17T19:50:38.357Z",
    "status": 200,
    "titel": "Tag der offenen Tür an der KGS Merzenich | Startseite",
    "meta": {
@@ -663,7 +663,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/tag-der-offenen-tuer-an-der-kgs-merzenich.php#Mzk0NDgwMTM5"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/tag-der-offenen-tuer-an-der-kgs-merzenich.php#Mzg5ODM2MTQz"
     }
    ],
    "bilder": []
@@ -671,7 +671,7 @@
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/sauer-macht-sicher-kinder-der-vierten-klassen-bei-der-zitronenaktion.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/sauer-macht-sicher-kinder-der-vierten-klassen-bei-der-zitronenaktion.php",
-   "abgerufen": "2026-12-17T11:45:00.656Z",
+   "abgerufen": "2026-12-17T19:50:39.738Z",
    "status": 200,
    "titel": "Sauer macht sicher – Kinder der vierten Klassen bei der Zitronenaktion | Startseite",
    "meta": {
@@ -690,7 +690,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/sauer-macht-sicher-kinder-der-vierten-klassen-bei-der-zitronenaktion.php#MzM0MzA3MzU4"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/sauer-macht-sicher-kinder-der-vierten-klassen-bei-der-zitronenaktion.php#MzU5NTExODEw"
     },
     {
      "text": "",
@@ -698,7 +698,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/sauer-macht-sicher-kinder-der-vierten-klassen-bei-der-zitronenaktion.php#ODMzNzk5MDUw"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/sauer-macht-sicher-kinder-der-vierten-klassen-bei-der-zitronenaktion.php#MjU4NDAyMTMz"
     },
     {
      "text": "Video auf Instagram ansehen: Zitronenaktion (Öffnet in einem neuen Tab)",
@@ -710,7 +710,7 @@
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/tag-der-offenen-tuer.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/tag-der-offenen-tuer.php",
-   "abgerufen": "2026-12-17T11:45:01.977Z",
+   "abgerufen": "2026-12-17T19:50:41.119Z",
    "status": 200,
    "titel": "Tag der offenen Tür | Startseite",
    "meta": {
@@ -729,7 +729,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/tag-der-offenen-tuer.php#NDgzNDUyNDQ"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/tag-der-offenen-tuer.php#MjU1MzIwNjAy"
     }
    ],
    "bilder": []
@@ -737,7 +737,7 @@
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/eine-grosse-show-der-viertie-gag-2026.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/eine-grosse-show-der-viertie-gag-2026.php",
-   "abgerufen": "2026-12-17T11:45:03.296Z",
+   "abgerufen": "2026-12-17T19:50:42.500Z",
    "status": 200,
    "titel": "Eine große Show: Der Viertie-Gag 2026 | Startseite",
    "meta": {
@@ -756,7 +756,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/eine-grosse-show-der-viertie-gag-2026.php#NzcxMDc0ODMy"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/eine-grosse-show-der-viertie-gag-2026.php#NDA0NDgzNDE1"
     },
     {
      "text": "",
@@ -764,7 +764,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/eine-grosse-show-der-viertie-gag-2026.php#NTk3ODY5NjU5"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/eine-grosse-show-der-viertie-gag-2026.php#MTY1ODEwMDUz"
     }
    ],
    "bilder": []
@@ -772,7 +772,7 @@
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/verabschiedung-der-vierties.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/verabschiedung-der-vierties.php",
-   "abgerufen": "2026-12-17T11:45:04.615Z",
+   "abgerufen": "2026-12-17T19:50:43.885Z",
    "status": 200,
    "titel": "Verabschiedung der Vierties | Startseite",
    "meta": {
@@ -791,7 +791,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/verabschiedung-der-vierties.php#NTI0MzIzODQ3"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/verabschiedung-der-vierties.php#NjM1MTE5Njkx"
     },
     {
      "text": "",
@@ -799,7 +799,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/verabschiedung-der-vierties.php#MTIxMzY5ODg1"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/verabschiedung-der-vierties.php#ODU4Mzg0NDM"
     }
    ],
    "bilder": []
@@ -807,7 +807,7 @@
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/die-mutigen-acht-theaterstueck-am-vierten-stoppt-mobbing-tag-zeigt-wie-man-sich-gegen-mobbing-verbuenden-kann.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/die-mutigen-acht-theaterstueck-am-vierten-stoppt-mobbing-tag-zeigt-wie-man-sich-gegen-mobbing-verbuenden-kann.php",
-   "abgerufen": "2026-12-17T11:45:05.935Z",
+   "abgerufen": "2026-12-17T19:50:45.271Z",
    "status": 200,
    "titel": "Die mutigen Acht: Theaterstück am vierten „Stoppt-Mobbing Tag“ zeigt, wie man sich gegen Mobbing verbünden kann | Startseite",
    "meta": {
@@ -826,7 +826,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/die-mutigen-acht-theaterstueck-am-vierten-stoppt-mobbing-tag-zeigt-wie-man-sich-gegen-mobbing-verbuenden-kann.php#ODk2MjU3Nzc1"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/die-mutigen-acht-theaterstueck-am-vierten-stoppt-mobbing-tag-zeigt-wie-man-sich-gegen-mobbing-verbuenden-kann.php#MTAwNDY3NTc4NQ"
     }
    ],
    "bilder": []
@@ -834,7 +834,7 @@
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/sporttag-2026-ein-tag-der-gemeinschaft-und-des-fairplays.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/sporttag-2026-ein-tag-der-gemeinschaft-und-des-fairplays.php",
-   "abgerufen": "2026-12-17T11:45:07.262Z",
+   "abgerufen": "2026-12-17T19:50:46.655Z",
    "status": 200,
    "titel": "Sporttag 2026: Ein Tag der Gemeinschaft und des Fairplays | Startseite",
    "meta": {
@@ -853,7 +853,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/sporttag-2026-ein-tag-der-gemeinschaft-und-des-fairplays.php#Nzg1ODUxNzEw"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/sporttag-2026-ein-tag-der-gemeinschaft-und-des-fairplays.php#OTAwMTYyNTk"
     },
     {
      "text": "",
@@ -861,7 +861,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/sporttag-2026-ein-tag-der-gemeinschaft-und-des-fairplays.php#NTkwMTQ3ODE0"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/sporttag-2026-ein-tag-der-gemeinschaft-und-des-fairplays.php#NjM1NDU1MTY0"
     },
     {
      "text": "",
@@ -869,7 +869,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/sporttag-2026-ein-tag-der-gemeinschaft-und-des-fairplays.php#MTAyOTgzMjAyNw"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/sporttag-2026-ein-tag-der-gemeinschaft-und-des-fairplays.php#NjU5Mzc2MDEy"
     }
    ],
    "bilder": []
@@ -877,7 +877,7 @@
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/erstaunliches-rund-um-die-vier-elemente.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/erstaunliches-rund-um-die-vier-elemente.php",
-   "abgerufen": "2026-12-17T11:45:08.581Z",
+   "abgerufen": "2026-12-17T19:50:48.035Z",
    "status": 200,
    "titel": "Erstaunliches rund um die vier Elemente | Startseite",
    "meta": {
@@ -896,7 +896,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/erstaunliches-rund-um-die-vier-elemente.php#NDM3NTY0MTA0"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/erstaunliches-rund-um-die-vier-elemente.php#NjYxMjE2OTIx"
     }
    ],
    "bilder": []
@@ -904,7 +904,7 @@
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/barfuss-unterwegs-der-kollegiumsausflug-2026.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/barfuss-unterwegs-der-kollegiumsausflug-2026.php",
-   "abgerufen": "2026-12-17T11:45:09.904Z",
+   "abgerufen": "2026-12-17T19:50:49.419Z",
    "status": 200,
    "titel": "Barfuß unterwegs: Der Kollegiumsausflug 2026 | Startseite",
    "meta": {
@@ -923,7 +923,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/barfuss-unterwegs-der-kollegiumsausflug-2026.php#Mjc2ODcyNzMy"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/barfuss-unterwegs-der-kollegiumsausflug-2026.php#NDk1MzYxMDA1"
     },
     {
      "text": "",
@@ -931,7 +931,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/barfuss-unterwegs-der-kollegiumsausflug-2026.php#MTAwMDIwMzM1NQ"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/barfuss-unterwegs-der-kollegiumsausflug-2026.php#NDg3MTY3ODcx"
     },
     {
      "text": "",
@@ -939,7 +939,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/barfuss-unterwegs-der-kollegiumsausflug-2026.php#NDkxODcyNjQy"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/barfuss-unterwegs-der-kollegiumsausflug-2026.php#MjY4MDUyNDI0"
     }
    ],
    "bilder": []
@@ -947,7 +947,7 @@
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/grundschulmeisterschaften-fussball.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/grundschulmeisterschaften-fussball.php",
-   "abgerufen": "2026-12-17T11:45:11.219Z",
+   "abgerufen": "2026-12-17T19:50:50.802Z",
    "status": 200,
    "titel": "Grundschulmeisterschaften Fußball | Startseite",
    "meta": {
@@ -966,7 +966,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/grundschulmeisterschaften-fussball.php#NzI0ODYxNzMz"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/grundschulmeisterschaften-fussball.php#NTY0MTA3OTg0"
     }
    ],
    "bilder": []
@@ -974,7 +974,7 @@
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/die-freiwillige-feuerwehr-sorgt-fuer-abkuehlung-an-der-kgs-merzenich.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/die-freiwillige-feuerwehr-sorgt-fuer-abkuehlung-an-der-kgs-merzenich.php",
-   "abgerufen": "2026-12-17T11:45:12.544Z",
+   "abgerufen": "2026-12-17T19:50:52.183Z",
    "status": 200,
    "titel": "Die freiwillige Feuerwehr sorgt für Abkühlung an der KGS Merzenich | Startseite",
    "meta": {
@@ -993,7 +993,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/die-freiwillige-feuerwehr-sorgt-fuer-abkuehlung-an-der-kgs-merzenich.php#NjM2OTgxOTcz"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/die-freiwillige-feuerwehr-sorgt-fuer-abkuehlung-an-der-kgs-merzenich.php#NzAxNzkzNzQz"
     },
     {
      "text": "",
@@ -1001,7 +1001,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/die-freiwillige-feuerwehr-sorgt-fuer-abkuehlung-an-der-kgs-merzenich.php#NjE0MDg4Njc0"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/die-freiwillige-feuerwehr-sorgt-fuer-abkuehlung-an-der-kgs-merzenich.php#OTU3OTI0NjQ3"
     }
    ],
    "bilder": []
@@ -1009,7 +1009,7 @@
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/kaenguruwettbewerb-2026.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/kaenguruwettbewerb-2026.php",
-   "abgerufen": "2026-12-17T11:45:13.863Z",
+   "abgerufen": "2026-12-17T19:50:53.561Z",
    "status": 200,
    "titel": "Känguruwettbewerb 2026 | Startseite",
    "meta": {
@@ -1028,7 +1028,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/kaenguruwettbewerb-2026.php#NjkyMzgwNzM4"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/kaenguruwettbewerb-2026.php#Njc3OTEwMTAw"
     }
    ],
    "bilder": []
@@ -1036,7 +1036,7 @@
   {
    "url": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/neues-klettergeruest-fuer-die-kgs-merzenich.php",
    "endUrl": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/neues-klettergeruest-fuer-die-kgs-merzenich.php",
-   "abgerufen": "2026-12-17T11:45:15.184Z",
+   "abgerufen": "2026-12-17T19:50:54.938Z",
    "status": 200,
    "titel": "Neues Klettergerüst für die KGS Merzenich | Startseite",
    "meta": {
@@ -1055,7 +1055,7 @@
     },
     {
      "text": "",
-     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/neues-klettergeruest-fuer-die-kgs-merzenich.php#MTA1ODkyOTk4MQ"
+     "href": "https://kgs.gemeinde-merzenich.de/aktuelles/news-2026/neues-klettergeruest-fuer-die-kgs-merzenich.php#NTQ1ODQ3NDg5"
     }
    ],
    "bilder": []
