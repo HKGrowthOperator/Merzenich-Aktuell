@@ -7,23 +7,6 @@ X-WR-CALNAME:Merzenich Aktuell Termine
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:pluriversum-gesamtschule-merzenich-2026-11-17@merzenich-aktuell.de
-DTSTAMP:20261117T060000Z
-DTSTART:20261117T170000Z
-SUMMARY:„Pluriversum“ der Gemeinde Merzenich in der Gesamtschule Nieder
- zier
-DESCRIPTION:Zweite Ausgabe des „Pluriversum“ der Gemeinde Merzenich mit
-  entwicklungspolitischen Impulsen\, Musik und Projektionen in der Aula der
-  Gesamtschule in Niederzier: laut Plakat im Amtsblatt Nr. 12 um 18 Uhr Ein
- lass und „Markt der Möglichkeiten“\, um 18.45 Uhr Beginn des Bühnenp
- rogramms.\nVeranstalter: Gemeinde Merzenich\nhttps://merzenichaktuell.hk-g
- rowthoperator.de/termine/pluriversum-gesamtschule-merzenich-2026-11-17/
-LOCATION:Aula der Gesamtschule\, Standort Niederzier
-URL:https://merzenichaktuell.hk-growthoperator.de/termine/pluriversum-gesam
- tschule-merzenich-2026-11-17/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:neu-fruehstuecks-und-spieletreff-fuer-senior-innen-merzenich-2026-11-18
  @merzenich-aktuell.de
 DTSTAMP:20261117T060000Z
