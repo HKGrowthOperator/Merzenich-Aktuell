@@ -1,6 +1,6 @@
 {
  "hinweis": "Erzeugt von deploy/umkreis.mjs aus inhalte/umkreis/. Nicht von Hand ändern.",
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "tage": 30,
  "orte": [
   "Düren",
@@ -11,6 +11,38 @@
   "Kreis Düren"
  ],
  "eintraege": [
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Jülich: Räuberischer Diebstahl in Supermarkt - 35-Jähriger vorläufig festgenommen",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6412963",
+   "datum": "2026-12-18",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Raubdelikte in Düren - die Polizei sucht Zeugen",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6412958",
+   "datum": "2026-12-18",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Sicherheitskonferenz 2026 der Kreispolizeibehörde Düren",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6412954",
+   "datum": "2026-12-18",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Zwei Verletzte bei Auffahrunfall auf der B56",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6412959",
+   "datum": "2026-12-18",
+   "quelle": "Polizei Düren"
+  },
   {
    "ort": "Düren",
    "rubrik": "Blaulicht",
@@ -617,38 +649,6 @@
    "titel": "Vettweiß: Wohnungseinbruch in Soller - Die Polizei sucht Zeugen",
    "url": "https://www.presseportal.de/blaulicht/pm/8/6394427",
    "datum": "2026-11-20",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Kreis Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Jülich: Bargeld aus Aufenthaltsraum gestohlen - die Polizei bittet um Hinweise",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6393890",
-   "datum": "2026-11-19",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Kreis Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Jülich: Einbruch in Einfamilienhaus - Die Polizei sucht Zeugen",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6393887",
-   "datum": "2026-11-19",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Kreis Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Jülich: Gebrauchtwagen von Händlerparkplatz entwendet",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6394002",
-   "datum": "2026-11-19",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Zeugensuche nach Raub in Düren",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6393886",
-   "datum": "2026-11-19",
    "quelle": "Polizei Düren"
   }
  ]

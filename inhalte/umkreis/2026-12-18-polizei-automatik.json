@@ -1,0 +1,37 @@
+{
+  "hinweis": "Automatisch aus der Liste der Polizei Düren im Presseportal angelegt (deploy/automatik-umkreis.mjs): amtliche Schlagzeile, Ort, Datum und Link zur Einzelmeldung, kein eigener Text. Meldungen aus Merzenich und den Ortsteilen werden hier nie angelegt.",
+  "eintraege": [
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Jülich: Räuberischer Diebstahl in Supermarkt - 35-Jähriger vorläufig festgenommen",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6412963",
+      "datum": "2026-12-18",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Zwei Verletzte bei Auffahrunfall auf der B56",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6412959",
+      "datum": "2026-12-18",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Raubdelikte in Düren - die Polizei sucht Zeugen",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6412958",
+      "datum": "2026-12-18",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Sicherheitskonferenz 2026 der Kreispolizeibehörde Düren",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6412954",
+      "datum": "2026-12-18",
+      "quelle": "Polizei Düren"
+    }
+  ]
+}

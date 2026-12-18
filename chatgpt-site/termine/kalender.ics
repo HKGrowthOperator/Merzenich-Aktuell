@@ -7,43 +7,6 @@ X-WR-CALNAME:Merzenich Aktuell Termine
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:neu-fruehstuecks-und-spieletreff-fuer-senior-innen-merzenich-2026-11-18
- @merzenich-aktuell.de
-DTSTAMP:20261117T060000Z
-DTSTART:20261118T080000Z
-DTEND:20261118T100000Z
-SUMMARY:Frühstücks- und Spieletreff für Seniorinnen und Senioren im Evan
- gelischen Gemeindehaus
-DESCRIPTION:Neu im Evangelischen Gemeindehaus Merzenich: ein Frühstücks- 
- und Spieletreff für Seniorinnen und Senioren\, mittwochs von 9 bis 11 Uhr
- \, im Kalender zum 18. November. Anmeldung zum Frühstück erbeten.\nVeran
- stalter: Evangelisches Gemeindezentrum Merzenich\nhttps://merzenichaktuell
- .hk-growthoperator.de/termine/neu-fruehstuecks-und-spieletreff-fuer-senior
- -innen-merzenich-2026-11-18/
-LOCATION:Ev. Gemeindehaus Merzenich\, Severin-Böhr-Str. 15
-URL:https://merzenichaktuell.hk-growthoperator.de/termine/neu-fruehstuecks-
- und-spieletreff-fuer-senior-innen-merzenich-2026-11-18/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:maennergruppe-skatrunde-fuer-senioren-merzenich-2026-11-18@merzenich-ak
- tuell.de
-DTSTAMP:20261118T060000Z
-DTSTART:20261118T080000Z
-DTEND:20261118T100000Z
-SUMMARY:Männergruppe und Skatrunde für Senioren im Evangelischen Gemeinde
- haus
-DESCRIPTION:Die Männergruppe mit Skatrunde für Senioren trifft sich mittw
- ochs von 9 bis 11 Uhr im Evangelischen Gemeindehaus Merzenich\, auch am 18
- . November. Weitere Mitspieler sind willkommen.\nVeranstalter: Evangelisch
- es Gemeindezentrum Merzenich\nhttps://merzenichaktuell.hk-growthoperator.d
- e/termine/maennergruppe-skatrunde-fuer-senioren-merzenich-2026-11-18/
-LOCATION:Evangelisches Gemeindehaus Merzenich
-URL:https://merzenichaktuell.hk-growthoperator.de/termine/maennergruppe-ska
- trunde-fuer-senioren-merzenich-2026-11-18/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:pluriversum-workshop-engagement-gesamtschule-merzenich-2026-11-18@merze
  nich-aktuell.de
 DTSTAMP:20261118T060000Z
