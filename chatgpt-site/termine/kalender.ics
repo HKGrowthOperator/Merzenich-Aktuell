@@ -7,43 +7,6 @@ X-WR-CALNAME:Merzenich Aktuell Termine
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:pluriversum-workshop-engagement-gesamtschule-merzenich-2026-11-18@merze
- nich-aktuell.de
-DTSTAMP:20261118T060000Z
-DTSTART:20261118T100000Z
-DTEND:20261118T120000Z
-SUMMARY:„Pluriversum“-Workshop der Gemeinde Merzenich zu sozialem und 
- ökologischem Engagement in der Gesamtschule Niederzier
-DESCRIPTION:Am Tag nach dem „Pluriversum“-Abend lädt die Gemeinde Merz
- enich am Mittwoch\, 18. November\, von 11 bis 13 Uhr zu einem Workshop in 
- die Gesamtschule in Niederzier ein. Er steht Schülerinnen und Schülern u
- nd allen Interessierten offen. Geändert: zunächst waren 10 bis 12 Uhr an
- gekündigt.\nVeranstalter: Gemeinde Merzenich\nhttps://merzenichaktuell.hk
- -growthoperator.de/termine/pluriversum-workshop-engagement-gesamtschule-me
- rzenich-2026-11-18/
-LOCATION:Gesamtschule\, Standort Niederzier
-URL:https://merzenichaktuell.hk-growthoperator.de/termine/pluriversum-works
- hop-engagement-gesamtschule-merzenich-2026-11-18/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:senioren-nachmittag-ev-gemeindehaus-2026-11-18@merzenich-aktuell.de
-DTSTAMP:20261118T060000Z
-DTSTART:20261118T140000Z
-DTEND:20261118T160000Z
-SUMMARY:Senioren-Nachmittag im Evangelischen Gemeindehaus
-DESCRIPTION:Die Evangelische Gemeinde lädt am Mittwoch\, 18. November\, vo
- n 15 bis 17 Uhr zum Senioren-Nachmittag ins Gemeindehaus an der Severin-B
- öhr-Straße ein. Weitere Interessierte sind willkommen.\nVeranstalter: Ev
- angelische Gemeinde zu Düren\, Bezirk Merzenich\nhttps://merzenichaktuell
- .hk-growthoperator.de/termine/senioren-nachmittag-ev-gemeindehaus-2026-11-
- 18/
-LOCATION:Evangelisches Gemeindehaus Merzenich
-URL:https://merzenichaktuell.hk-growthoperator.de/termine/senioren-nachmitt
- ag-ev-gemeindehaus-2026-11-18/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sprechstunde-betreuungsbehoerde-rathaus-2026-11-19@merzenich-aktuell.de
 DTSTAMP:20261119T060000Z
 DTSTART:20261119T090000Z
