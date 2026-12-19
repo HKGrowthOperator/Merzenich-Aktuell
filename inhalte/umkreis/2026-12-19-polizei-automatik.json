@@ -1,0 +1,13 @@
+{
+  "hinweis": "Automatisch aus der Liste der Polizei Düren im Presseportal angelegt (deploy/automatik-umkreis.mjs): amtliche Schlagzeile, Ort, Datum und Link zur Einzelmeldung, kein eigener Text. Meldungen aus Merzenich und den Ortsteilen werden hier nie angelegt.",
+  "eintraege": [
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Verkehrsunfall endet in körperlicher Auseinandersetzung - Pfefferspray gegen Autofahrer eingesetzt",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6413487",
+      "datum": "2026-12-19",
+      "quelle": "Polizei Düren"
+    }
+  ]
+}
