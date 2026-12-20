@@ -7,36 +7,6 @@ X-WR-CALNAME:Merzenich Aktuell Termine
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:sprechstunde-betreuungsbehoerde-rathaus-2026-11-19@merzenich-aktuell.de
-DTSTAMP:20261119T060000Z
-DTSTART:20261119T090000Z
-DTEND:20261119T110000Z
-SUMMARY:Sprechstunde der Betreuungsbehörde im Rathaus
-DESCRIPTION:Die Betreuungsbehörde des Kreises Düren berät am Donnerstag\
- , 19. November\, von 10 bis 12 Uhr im Rathaus Merzenich zu Betreuung\, Vor
- sorgevollmacht und Patientenverfügung. Eine Anmeldung ist nötig.\nVerans
- talter: Kreis Düren\, Betreuungsbehörde\nhttps://merzenichaktuell.hk-gro
- wthoperator.de/termine/sprechstunde-betreuungsbehoerde-rathaus-2026-11-19/
-LOCATION:Rathaus Merzenich\, Fraktionsraum B
-URL:https://merzenichaktuell.hk-growthoperator.de/termine/sprechstunde-betr
- euungsbehoerde-rathaus-2026-11-19/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:haupt-finanzausschuss-sitzung-2026-11-19@merzenich-aktuell.de
-DTSTAMP:20261119T060000Z
-DTSTART:20261119T170000Z
-SUMMARY:10. Sitzung des Haupt- und Finanzausschusses
-DESCRIPTION:Der Haupt- und Finanzausschuss trifft sich am Donnerstag\, 19. 
- November\, um 18 Uhr im Ratssaal zu seiner 10. Sitzung.\nVeranstalter: Gem
- einde Merzenich\nhttps://merzenichaktuell.hk-growthoperator.de/termine/hau
- pt-finanzausschuss-sitzung-2026-11-19/
-LOCATION:Ratssaal der Gemeinde Merzenich
-URL:https://merzenichaktuell.hk-growthoperator.de/termine/haupt-finanzaussc
- huss-sitzung-2026-11-19/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:wunschbaum-weihnachtsaktion-seniorenheime-fussballhalle-merzenich-2026-
  11-21@merzenich-aktuell.de
 DTSTAMP:20261121T060000Z
