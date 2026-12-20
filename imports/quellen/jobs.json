@@ -1,11 +1,11 @@
 {
  "quelle": "jobs",
- "abgerufen": "2026-12-19T19:14:08.776Z",
+ "abgerufen": "2026-12-20T10:53:37.609Z",
  "listen": [
   {
    "url": "https://www.gemeinde-merzenich.de/politik/stellenanngebote.php",
    "endUrl": "https://www.gemeinde-merzenich.de/politik/stellenanngebote.php",
-   "abgerufen": "2026-12-19T19:14:02.826Z",
+   "abgerufen": "2026-12-20T10:53:32.042Z",
    "status": 200,
    "titel": "Stellenangebote | Gemeinde Merzenich",
    "meta": {
@@ -25,7 +25,7 @@
     },
     {
      "text": "",
-     "href": "https://www.gemeinde-merzenich.de/politik/stellenanngebote.php#MjQxMzA2MTkw"
+     "href": "https://www.gemeinde-merzenich.de/politik/stellenanngebote.php#Mzg5NTc5OTE0"
     },
     {
      "text": "Hier können Sie die Stellenanzeige einsehen und herunterladen PDF -Datei 15,06 MB",
@@ -45,7 +45,7 @@
   {
    "url": "https://www.kreis-dueren.de/karriere",
    "endUrl": "https://www.kreis-dueren.de/karriere",
-   "abgerufen": "2026-12-19T19:14:05.647Z",
+   "abgerufen": "2026-12-20T10:53:34.486Z",
    "status": 200,
    "titel": "Arbeitgeber Kreis Düren – Dein JOB unser KREIS | Kreis Düren",
    "meta": {
@@ -61,7 +61,7 @@
    "links": [
     {
      "text": "",
-     "href": "https://www.kreis-dueren.de/karriere#MzIzOTQ2NjE1"
+     "href": "https://www.kreis-dueren.de/karriere#NTU0MDQzMTc1"
     },
     {
      "text": "PDF -Datei 109,30 kB Stellenausschreibung Förderschulzweckverband: Schulsozialarbeiterin/Schulsozialarbeiter (m/w/d) Bewerbungsfrist: 04.01.2027",
@@ -89,7 +89,7 @@
     },
     {
      "text": "",
-     "href": "https://www.kreis-dueren.de/karriere#OTA0MzUxMTkx"
+     "href": "https://www.kreis-dueren.de/karriere#NzQwNjYxNTc4"
     },
     {
      "text": "Arbeitgeber Kreis Düren Duales Studium und Ausbildung Jetzt informieren und bewerben.",
@@ -97,7 +97,7 @@
     },
     {
      "text": "",
-     "href": "https://www.kreis-dueren.de/karriere#NzYzMTY3MDk2"
+     "href": "https://www.kreis-dueren.de/karriere#OTQ0NTI2NTgy"
     },
     {
      "text": "Jobs & Karriere Kreisverwaltung Düren vorgestellt Was sind die Aufgaben einer Kreisverwaltung? Was die Vorteile des öffentlichen Dienstes? Wir als Arbeitgeber \"Kreis Düren\" bieten...",
@@ -105,7 +105,7 @@
     },
     {
      "text": "",
-     "href": "https://www.kreis-dueren.de/karriere#NjY0NDU0MjI1"
+     "href": "https://www.kreis-dueren.de/karriere#OTU4NDYzMTA0"
     },
     {
      "text": "Leitbild für die Kreisverwaltung Düren PDF -Datei 2,02 MB",
@@ -153,7 +153,7 @@
   {
    "url": "https://www.jobsdn.de/jobportal",
    "endUrl": "https://www.jobsdn.de/jobportal",
-   "abgerufen": "2026-12-19T19:14:07.575Z",
+   "abgerufen": "2026-12-20T10:53:36.409Z",
    "status": 200,
    "titel": "Jobs im Kreis Düren – Stellenangebote & Ausbildung | jobsDN.de",
    "meta": {
