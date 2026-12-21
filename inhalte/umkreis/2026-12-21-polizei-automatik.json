@@ -1,0 +1,45 @@
+{
+  "hinweis": "Automatisch aus der Liste der Polizei Düren im Presseportal angelegt (deploy/automatik-umkreis.mjs): amtliche Schlagzeile, Ort, Datum und Link zur Einzelmeldung, kein eigener Text. Meldungen aus Merzenich und den Ortsteilen werden hier nie angelegt.",
+  "eintraege": [
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "137 Fahrzeuge kontrolliert - Polizei zieht Bilanz des grenzüberschreitenden Einsatzes \"Euregio Protect\"",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6414234",
+      "datum": "2026-12-21",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Mit 2,26 Promille mit dem Sattelzug unterwegs",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6414216",
+      "datum": "2026-12-21",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Linnich: 16-Jährige Radfahrerin bei Unfall verletzt - Autofahrer und Zeugen gesucht",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6414192",
+      "datum": "2026-12-21",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Tankstelleneinbruch in Norddüren - Die Polizei sucht Zeugen",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6414182",
+      "datum": "2026-12-21",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Zwei Raubdelikte im Bahnhofsumfeld",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6414178",
+      "datum": "2026-12-21",
+      "quelle": "Polizei Düren"
+    }
+  ]
+}
