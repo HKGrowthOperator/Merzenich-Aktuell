@@ -1,11 +1,11 @@
 {
  "quelle": "polizei",
- "abgerufen": "2026-12-21T12:57:11.079Z",
+ "abgerufen": "2026-12-21T22:35:43.605Z",
  "listen": [
   {
    "url": "https://www.presseportal.de/blaulicht/r/Merzenich",
    "endUrl": "https://www.presseportal.de/blaulicht/r/Merzenich",
-   "abgerufen": "2026-12-21T12:55:30.802Z",
+   "abgerufen": "2026-12-21T22:34:04.815Z",
    "status": 200,
    "titel": "31 offizielle News aus Merzenich 2026 | Presseportal",
    "meta": {
@@ -315,7 +315,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/r/Golzheim",
    "endUrl": "https://www.presseportal.de/blaulicht/r/Golzheim",
-   "abgerufen": "2026-12-21T12:55:32.407Z",
+   "abgerufen": "2026-12-21T22:34:06.266Z",
    "status": 200,
    "titel": "Offizielle News aus Golzheim | Presseportal",
    "meta": {
@@ -404,7 +404,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/r/Girbelsrath",
    "endUrl": "https://www.presseportal.de/blaulicht/r/Girbelsrath",
-   "abgerufen": "2026-12-21T12:55:33.931Z",
+   "abgerufen": "2026-12-21T22:34:07.765Z",
    "status": 200,
    "titel": "Offizielle News aus Girbelsrath 2026 | Presseportal",
    "meta": {
@@ -471,7 +471,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/r/Morschenich",
    "endUrl": "https://www.presseportal.de/blaulicht/r/Morschenich",
-   "abgerufen": "2026-12-21T12:55:35.423Z",
+   "abgerufen": "2026-12-21T22:34:09.294Z",
    "status": 200,
    "titel": "Offizielle News aus Morschenich | Presseportal",
    "meta": {
@@ -560,7 +560,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/r/B%C3%BCrgewald",
    "endUrl": "https://www.presseportal.de/blaulicht/r/B%C3%BCrgewald",
-   "abgerufen": "2026-12-21T12:55:36.902Z",
+   "abgerufen": "2026-12-21T22:34:10.730Z",
    "status": 200,
    "titel": "Offizielle News aus Bürgewald | Presseportal",
    "meta": {
@@ -615,7 +615,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/nr/8",
    "endUrl": "https://www.presseportal.de/blaulicht/nr/8",
-   "abgerufen": "2026-12-21T12:55:38.401Z",
+   "abgerufen": "2026-12-21T22:34:12.235Z",
    "status": 200,
    "titel": "1032 News (2026) von Polizei Düren - Pressemeldungen | Presseportal",
    "meta": {
@@ -975,7 +975,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6382725",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6382725",
-   "abgerufen": "2026-12-21T12:55:39.952Z",
+   "abgerufen": "2026-12-21T22:34:13.689Z",
    "status": 200,
    "titel": "POL-DN: 22-Jähriger nach Verkehrsunfall auf der L264 verstorben | Presseportal",
    "meta": {
@@ -1233,7 +1233,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6382355",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6382355",
-   "abgerufen": "2026-12-21T12:55:41.457Z",
+   "abgerufen": "2026-12-21T22:34:15.256Z",
    "status": 200,
    "titel": "POL-DN: Zeugensuche nach drei Einbrüchen | Presseportal",
    "meta": {
@@ -1467,7 +1467,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6379066",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6379066",
-   "abgerufen": "2026-12-21T12:55:42.982Z",
+   "abgerufen": "2026-12-21T22:34:16.783Z",
    "status": 200,
    "titel": "POL-DN: Von der Fahrbahn abgekommen und schwer verletzt | Presseportal",
    "meta": {
@@ -1709,7 +1709,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6359466",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6359466",
-   "abgerufen": "2026-12-21T12:55:44.457Z",
+   "abgerufen": "2026-12-21T22:34:18.374Z",
    "status": 200,
    "titel": "POL-DN: Abbiegeunfall fordert schwer verletzten Zweiradfahrer | Presseportal",
    "meta": {
@@ -1979,7 +1979,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6353148",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6353148",
-   "abgerufen": "2026-12-21T12:55:45.977Z",
+   "abgerufen": "2026-12-21T22:34:19.866Z",
    "status": 200,
    "titel": "POL-DN: \"Zu schnell fahren macht uns sauer!\" - Viertklässler unterstützen ... | Presseportal",
    "meta": {
@@ -2250,7 +2250,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6349975",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6349975",
-   "abgerufen": "2026-12-21T12:55:47.501Z",
+   "abgerufen": "2026-12-21T22:34:21.366Z",
    "status": 200,
    "titel": "POL-DN: Zeugensuche nach Einbruch in Einfamilienhaus | Presseportal",
    "meta": {
@@ -2509,7 +2509,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6344030",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6344030",
-   "abgerufen": "2026-12-21T12:55:48.977Z",
+   "abgerufen": "2026-12-21T22:34:22.878Z",
    "status": 200,
    "titel": "POL-DN: Gegenstände von Fußgängerbrücke auf Fahrbahn geworfen - Polizei sucht Zeugen | Presseportal",
    "meta": {
@@ -2776,7 +2776,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6332060",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6332060",
-   "abgerufen": "2026-12-21T12:55:50.505Z",
+   "abgerufen": "2026-12-21T22:34:24.407Z",
    "status": 200,
    "titel": "POL-DN: Verkehrsunfall zwischen Pkw und Fahrradfahrer | Presseportal",
    "meta": {
@@ -3026,7 +3026,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6326148",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6326148",
-   "abgerufen": "2026-12-21T12:55:52.051Z",
+   "abgerufen": "2026-12-21T22:34:25.894Z",
    "status": 200,
    "titel": "POL-DN: Pkw entwendet - die Polizei bittet um Hinweise | Presseportal",
    "meta": {
@@ -3256,7 +3256,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6324912",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6324912",
-   "abgerufen": "2026-12-21T12:55:53.548Z",
+   "abgerufen": "2026-12-21T22:34:27.370Z",
    "status": 200,
    "titel": "POL-DN: Mit dem Pkw überschlagen | Presseportal",
    "meta": {
@@ -3506,7 +3506,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6324911",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6324911",
-   "abgerufen": "2026-12-21T12:55:55.080Z",
+   "abgerufen": "2026-12-21T22:34:28.840Z",
    "status": 200,
    "titel": "POL-DN: Tageswohnungseinbruch in Girbelsrath - die Polizei bittet um Hinweise | Presseportal",
    "meta": {
@@ -3752,7 +3752,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6323527",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6323527",
-   "abgerufen": "2026-12-21T12:55:56.595Z",
+   "abgerufen": "2026-12-21T22:34:30.322Z",
    "status": 200,
    "titel": "POL-DN: Radfahrerin kollidiert mit Radfahrerin | Presseportal",
    "meta": {
@@ -3990,7 +3990,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6314046",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6314046",
-   "abgerufen": "2026-12-21T12:55:58.176Z",
+   "abgerufen": "2026-12-21T22:34:31.798Z",
    "status": 200,
    "titel": "POL-DN: Schwerverletzt nach Auffahrunfall | Presseportal",
    "meta": {
@@ -4244,7 +4244,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6300033",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6300033",
-   "abgerufen": "2026-12-21T12:55:59.693Z",
+   "abgerufen": "2026-12-21T22:34:33.282Z",
    "status": 200,
    "titel": "POL-DN: Verkehrsunfall beim Abbiegen - Eine Person schwer verletzt | Presseportal",
    "meta": {
@@ -4460,7 +4460,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6296383",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6296383",
-   "abgerufen": "2026-12-21T12:56:01.189Z",
+   "abgerufen": "2026-12-21T22:34:34.730Z",
    "status": 200,
    "titel": "POL-DN: Solide Polizeiarbeit führt zur Festnahme mehrerer Pkw-Aufbrecher | Presseportal",
    "meta": {
@@ -4666,7 +4666,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6288735",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6288735",
-   "abgerufen": "2026-12-21T12:56:02.714Z",
+   "abgerufen": "2026-12-21T22:34:36.228Z",
    "status": 200,
    "titel": "POL-DN: Ablenkung führt zu Auffahrunfall mit drei Fahrzeugen | Presseportal",
    "meta": {
@@ -4920,7 +4920,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6286506",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6286506",
-   "abgerufen": "2026-12-21T12:56:04.277Z",
+   "abgerufen": "2026-12-21T22:34:37.711Z",
    "status": 200,
    "titel": "POL-DN: Verkehrsunfallflucht - 14-jähriger Radfahrer verletzt | Presseportal",
    "meta": {
@@ -5191,7 +5191,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6282600",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6282600",
-   "abgerufen": "2026-12-21T12:56:05.822Z",
+   "abgerufen": "2026-12-21T22:34:39.196Z",
    "status": 200,
    "titel": "POL-DN: Festnahme nach Unfall mit entwendetem Pkw | Presseportal",
    "meta": {
@@ -5474,7 +5474,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6269070",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6269070",
-   "abgerufen": "2026-12-21T12:56:07.338Z",
+   "abgerufen": "2026-12-21T22:34:40.668Z",
    "status": 200,
    "titel": "POL-DN: Schwer verletzt nach Auffahrunfall | Presseportal",
    "meta": {
@@ -5733,7 +5733,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6250459",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6250459",
-   "abgerufen": "2026-12-21T12:56:08.813Z",
+   "abgerufen": "2026-12-21T22:34:42.187Z",
    "status": 200,
    "titel": "POL-DN: Verkehrsunfall beim Abbiegen - ein Leichtverletzter | Presseportal",
    "meta": {
@@ -5979,7 +5979,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6248735",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6248735",
-   "abgerufen": "2026-12-21T12:56:10.282Z",
+   "abgerufen": "2026-12-21T22:34:43.674Z",
    "status": 200,
    "titel": "POL-DN: Leichtkraftrad entwendet - Die Polizei sucht Zeugen | Presseportal",
    "meta": {
@@ -6214,7 +6214,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6246258",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6246258",
-   "abgerufen": "2026-12-21T12:56:11.757Z",
+   "abgerufen": "2026-12-21T22:34:45.186Z",
    "status": 200,
    "titel": "POL-DN: Verkehrsunfall im Gegenverkehr | Presseportal",
    "meta": {
@@ -6460,7 +6460,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6238991",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6238991",
-   "abgerufen": "2026-12-21T12:56:13.405Z",
+   "abgerufen": "2026-12-21T22:34:46.756Z",
    "status": 200,
    "titel": "POL-DN: Drei Verletzte bei Frontalzusammenstoß auf der B264 - die Polizei sucht ... | Presseportal",
    "meta": {
@@ -6759,7 +6759,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6237118",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6237118",
-   "abgerufen": "2026-12-21T12:56:14.971Z",
+   "abgerufen": "2026-12-21T22:34:48.263Z",
    "status": 200,
    "titel": "POL-DN: Einbruch in Einfamilienhaus - die Polizei sucht Zeugen | Presseportal",
    "meta": {
@@ -6989,7 +6989,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6235029",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6235029",
-   "abgerufen": "2026-12-21T12:56:16.511Z",
+   "abgerufen": "2026-12-21T22:34:49.798Z",
    "status": 200,
    "titel": "POL-DN: Drei Leichtverletzte, ein Pkw-Brand und hoher Sachschaden nach Verkehrsunfall | Presseportal",
    "meta": {
@@ -7251,7 +7251,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6223425",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6223425",
-   "abgerufen": "2026-12-21T12:56:17.991Z",
+   "abgerufen": "2026-12-21T22:34:51.320Z",
    "status": 200,
    "titel": "POL-DN: Werkzeuge aus Fahrzeugen in Düren und Merzenich entwendet | Presseportal",
    "meta": {
@@ -7485,7 +7485,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6221790",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6221790",
-   "abgerufen": "2026-12-21T12:56:19.505Z",
+   "abgerufen": "2026-12-21T22:34:52.800Z",
    "status": 200,
    "titel": "POL-DN: Brand in Merzenich | Presseportal",
    "meta": {
@@ -7711,7 +7711,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6220661",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6220661",
-   "abgerufen": "2026-12-21T12:56:21.030Z",
+   "abgerufen": "2026-12-21T22:34:54.307Z",
    "status": 200,
    "titel": "POL-DN: Einbruch in Einfamilienhaus - Zeugen gesucht | Presseportal",
    "meta": {
@@ -7969,7 +7969,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6218373",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6218373",
-   "abgerufen": "2026-12-21T12:56:22.632Z",
+   "abgerufen": "2026-12-21T22:34:55.765Z",
    "status": 200,
    "titel": "POL-DN: Verkehrsunfall an Rosenmontag unter Alkoholeinfluss - Pkw in Grünstreifen | Presseportal",
    "meta": {
@@ -8252,7 +8252,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6207195",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6207195",
-   "abgerufen": "2026-12-21T12:56:24.207Z",
+   "abgerufen": "2026-12-21T22:34:57.224Z",
    "status": 200,
    "titel": "POL-DN: Zeugen nach Einbruch in Einfamilienhaus gesucht | Presseportal",
    "meta": {
@@ -8511,7 +8511,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/5775696",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/5775696",
-   "abgerufen": "2026-12-21T12:56:25.696Z",
+   "abgerufen": "2026-12-21T22:34:58.674Z",
    "status": 200,
    "titel": "POL-DN: Von der Straße abgekommen | Presseportal",
    "meta": {
@@ -8745,7 +8745,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/4285879",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/4285879",
-   "abgerufen": "2026-12-21T12:56:27.204Z",
+   "abgerufen": "2026-12-21T22:35:00.238Z",
    "status": 200,
    "titel": "POL-DN: Frontal in den Gegenverkehr | Presseportal",
    "meta": {
@@ -8960,7 +8960,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/2777591",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/2777591",
-   "abgerufen": "2026-12-21T12:56:28.731Z",
+   "abgerufen": "2026-12-21T22:35:01.696Z",
    "status": 200,
    "titel": "POL-DN: Einbruchsversuch | Presseportal",
    "meta": {
@@ -9166,7 +9166,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6330807",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6330807",
-   "abgerufen": "2026-12-21T12:56:30.291Z",
+   "abgerufen": "2026-12-21T22:35:03.267Z",
    "status": 200,
    "titel": "POL-DN: Feldbrand in Merzenich-Girbelsrath | Presseportal",
    "meta": {
@@ -9384,7 +9384,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/4054266",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/4054266",
-   "abgerufen": "2026-12-21T12:56:31.805Z",
+   "abgerufen": "2026-12-21T22:35:04.763Z",
    "status": 200,
    "titel": "POL-DN: Einbruch in eine Gaststätte misslungen | Presseportal",
    "meta": {
@@ -9600,7 +9600,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/5726458",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/5726458",
-   "abgerufen": "2026-12-21T12:56:33.292Z",
+   "abgerufen": "2026-12-21T22:35:06.317Z",
    "status": 200,
    "titel": "POL-DN: Junger Motorradfahrer bei Alleinunfall schwer verletzt | Presseportal",
    "meta": {
@@ -9867,7 +9867,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/11559/4955488",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/11559/4955488",
-   "abgerufen": "2026-12-21T12:56:34.803Z",
+   "abgerufen": "2026-12-21T22:35:07.825Z",
    "status": 200,
    "titel": "POL-AC: Steinwürfe auf Radlader am Hambacher Forst - Baggerführer bleibt unverletzt ... | Presseportal",
    "meta": {
@@ -10121,7 +10121,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/3612667",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/3612667",
-   "abgerufen": "2026-12-21T12:56:36.354Z",
+   "abgerufen": "2026-12-21T22:35:09.403Z",
    "status": 200,
    "titel": "POL-DN: Pkw überschlagen | Presseportal",
    "meta": {
@@ -10336,7 +10336,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6414234",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6414234",
-   "abgerufen": "2026-12-21T12:56:37.979Z",
+   "abgerufen": "2026-12-21T22:35:10.855Z",
    "status": 200,
    "titel": "POL-DN: 137 Fahrzeuge kontrolliert - Polizei zieht Bilanz des grenzüberschreitenden ... | Presseportal",
    "meta": {
@@ -10542,7 +10542,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6414216",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6414216",
-   "abgerufen": "2026-12-21T12:56:39.476Z",
+   "abgerufen": "2026-12-21T22:35:12.302Z",
    "status": 200,
    "titel": "POL-DN: Mit 2,26 Promille mit dem Sattelzug unterwegs | Presseportal",
    "meta": {
@@ -10768,7 +10768,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6414192",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6414192",
-   "abgerufen": "2026-12-21T12:56:41.030Z",
+   "abgerufen": "2026-12-21T22:35:13.755Z",
    "status": 200,
    "titel": "POL-DN: 16-Jährige Radfahrerin bei Unfall verletzt - Autofahrer und Zeugen gesucht | Presseportal",
    "meta": {
@@ -11022,7 +11022,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6414182",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6414182",
-   "abgerufen": "2026-12-21T12:56:42.551Z",
+   "abgerufen": "2026-12-21T22:35:15.274Z",
    "status": 200,
    "titel": "POL-DN: Tankstelleneinbruch in Norddüren - Die Polizei sucht Zeugen | Presseportal",
    "meta": {
@@ -11281,7 +11281,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6414178",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6414178",
-   "abgerufen": "2026-12-21T12:56:44.066Z",
+   "abgerufen": "2026-12-21T22:35:16.778Z",
    "status": 200,
    "titel": "POL-DN: Zwei Raubdelikte im Bahnhofsumfeld | Presseportal",
    "meta": {
@@ -11520,7 +11520,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6413487",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6413487",
-   "abgerufen": "2026-12-21T12:56:45.568Z",
+   "abgerufen": "2026-12-21T22:35:18.277Z",
    "status": 200,
    "titel": "POL-DN: Verkehrsunfall endet in körperlicher Auseinandersetzung - Pfefferspray gegen ... | Presseportal",
    "meta": {
@@ -11771,7 +11771,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6412971",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6412971",
-   "abgerufen": "2026-12-21T12:56:47.080Z",
+   "abgerufen": "2026-12-21T22:35:19.733Z",
    "status": 200,
    "titel": "POL-DN: Aktion Engel: Polizei Düren beschenkt Kinder aus Frauenhäuser | Presseportal",
    "meta": {
@@ -12052,7 +12052,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6412963",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6412963",
-   "abgerufen": "2026-12-21T12:56:48.643Z",
+   "abgerufen": "2026-12-21T22:35:21.184Z",
    "status": 200,
    "titel": "POL-DN: Räuberischer Diebstahl in Supermarkt - 35-Jähriger vorläufig festgenommen | Presseportal",
    "meta": {
@@ -12282,7 +12282,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6412959",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6412959",
-   "abgerufen": "2026-12-21T12:56:50.195Z",
+   "abgerufen": "2026-12-21T22:35:22.644Z",
    "status": 200,
    "titel": "POL-DN: Zwei Verletzte bei Auffahrunfall auf der B56 | Presseportal",
    "meta": {
@@ -12548,7 +12548,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6412958",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6412958",
-   "abgerufen": "2026-12-21T12:56:51.712Z",
+   "abgerufen": "2026-12-21T22:35:24.091Z",
    "status": 200,
    "titel": "POL-DN: Raubdelikte in Düren - die Polizei sucht Zeugen | Presseportal",
    "meta": {
@@ -12778,7 +12778,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6412954",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6412954",
-   "abgerufen": "2026-12-21T12:56:53.211Z",
+   "abgerufen": "2026-12-21T22:35:25.623Z",
    "status": 200,
    "titel": "POL-DN: Sicherheitskonferenz 2026 der Kreispolizeibehörde Düren | Presseportal",
    "meta": {
@@ -13028,7 +13028,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6412445",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6412445",
-   "abgerufen": "2026-12-21T12:56:54.723Z",
+   "abgerufen": "2026-12-21T22:35:27.566Z",
    "status": 200,
    "titel": "POL-DN: Unfall beim Linksabbiegen | Presseportal",
    "meta": {
@@ -13270,7 +13270,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6412444",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6412444",
-   "abgerufen": "2026-12-21T12:56:56.277Z",
+   "abgerufen": "2026-12-21T22:35:29.074Z",
    "status": 200,
    "titel": "POL-DN: Alleinunfall - Mofafahrer leichtverletzt | Presseportal",
    "meta": {
@@ -13504,7 +13504,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6412440",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6412440",
-   "abgerufen": "2026-12-21T12:56:57.807Z",
+   "abgerufen": "2026-12-21T22:35:30.552Z",
    "status": 200,
    "titel": "POL-DN: Brand in Mehrfamilienhaus | Presseportal",
    "meta": {
@@ -13726,7 +13726,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6412437",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6412437",
-   "abgerufen": "2026-12-21T12:56:59.354Z",
+   "abgerufen": "2026-12-21T22:35:32.070Z",
    "status": 200,
    "titel": "POL-DN: Verdächtiges Ansprechen von Kindern: Polizei bittet um besonnenen Umgang mit ... | Presseportal",
    "meta": {
@@ -13964,7 +13964,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6412431",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6412431",
-   "abgerufen": "2026-12-21T12:57:00.863Z",
+   "abgerufen": "2026-12-21T22:35:33.527Z",
    "status": 200,
    "titel": "POL-DN: Einbrüche in Lager und Container | Presseportal",
    "meta": {
@@ -14190,7 +14190,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6412428",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6412428",
-   "abgerufen": "2026-12-21T12:57:02.386Z",
+   "abgerufen": "2026-12-21T22:35:35.010Z",
    "status": 200,
    "titel": "POL-DN: Geschubst und Handtasche geraubt - Polizei sucht Zeugen | Presseportal",
    "meta": {
@@ -14408,7 +14408,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6411909",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6411909",
-   "abgerufen": "2026-12-21T12:57:03.908Z",
+   "abgerufen": "2026-12-21T22:35:36.495Z",
    "status": 200,
    "titel": "POL-DN: Polizeieinsatz im Umfeld der LVR-Klinik beendet | Presseportal",
    "meta": {
@@ -14662,7 +14662,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6411903",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6411903",
-   "abgerufen": "2026-12-21T12:57:05.398Z",
+   "abgerufen": "2026-12-21T22:35:37.970Z",
    "status": 200,
    "titel": "POL-DN: Polizeieinsatz im Umfeld der LVR-Klinik | Presseportal",
    "meta": {
@@ -14912,7 +14912,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6411433",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6411433",
-   "abgerufen": "2026-12-21T12:57:06.906Z",
+   "abgerufen": "2026-12-21T22:35:39.484Z",
    "status": 200,
    "titel": "POL-DN: Tageswohnungseinbruch in der Paradiesstraße - Polizei sucht Zeugen | Presseportal",
    "meta": {
@@ -15134,7 +15134,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6411432",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6411432",
-   "abgerufen": "2026-12-21T12:57:08.377Z",
+   "abgerufen": "2026-12-21T22:35:40.940Z",
    "status": 200,
    "titel": "POL-DN: Zimmerbrand in Mehrfamilienhaus | Presseportal",
    "meta": {
@@ -15360,7 +15360,7 @@
   {
    "url": "https://www.presseportal.de/blaulicht/pm/8/6411431",
    "endUrl": "https://www.presseportal.de/blaulicht/pm/8/6411431",
-   "abgerufen": "2026-12-21T12:57:09.877Z",
+   "abgerufen": "2026-12-21T22:35:42.404Z",
    "status": 200,
    "titel": "POL-DN: Unfall verursacht und nach Hause gefahren | Presseportal",
    "meta": {
