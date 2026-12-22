@@ -1,6 +1,6 @@
 {
  "hinweis": "Erzeugt von deploy/umkreis.mjs aus inhalte/umkreis/. Nicht von Hand ändern.",
- "stand": "2026-12-21",
+ "stand": "2026-12-22",
  "tage": 30,
  "orte": [
   "Düren",
@@ -11,6 +11,38 @@
   "Kreis Düren"
  ],
  "eintraege": [
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Aldenhoven: Garagenbrand in Schleiden",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6415264",
+   "datum": "2026-12-22",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Aldenhoven: Wohnungseinbruch - Zeugen gesucht",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6415266",
+   "datum": "2026-12-22",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Einbruchsversuch an Kiosk",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6415265",
+   "datum": "2026-12-22",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Jülich: Unfall beim Abbiegen - eine Person leichtverletzt",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6415263",
+   "datum": "2026-12-22",
+   "quelle": "Polizei Düren"
+  },
   {
    "ort": "Kreis Düren",
    "rubrik": "Blaulicht",
@@ -617,38 +649,6 @@
    "titel": "Jülich: Zwei Leichtverletzte und hoher Sachschaden nach Zusammenstoß im Einmündungsbereich",
    "url": "https://www.presseportal.de/blaulicht/pm/8/6396750",
    "datum": "2026-11-24",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Kreis Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Kreuzau: 16 Verletzte und hoher Sachschaden bei Brand in Papierfabrik",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6396751",
-   "datum": "2026-11-24",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Raub in der Dürener Innenstadt - Die Polizei bittet um Hinweise",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6396749",
-   "datum": "2026-11-24",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Betrunken am Steuer: Polizei stellt 1,18 Promille fest",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6395723",
-   "datum": "2026-11-23",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Nach privater Feier mit Verdacht auf \"K.O.-Tropfen\" ins Krankenhaus",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6395718",
-   "datum": "2026-11-23",
    "quelle": "Polizei Düren"
   }
  ]

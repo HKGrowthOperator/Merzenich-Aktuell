@@ -1,0 +1,37 @@
+{
+  "hinweis": "Automatisch aus der Liste der Polizei Düren im Presseportal angelegt (deploy/automatik-umkreis.mjs): amtliche Schlagzeile, Ort, Datum und Link zur Einzelmeldung, kein eigener Text. Meldungen aus Merzenich und den Ortsteilen werden hier nie angelegt.",
+  "eintraege": [
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Aldenhoven: Wohnungseinbruch - Zeugen gesucht",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6415266",
+      "datum": "2026-12-22",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Einbruchsversuch an Kiosk",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6415265",
+      "datum": "2026-12-22",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Aldenhoven: Garagenbrand in Schleiden",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6415264",
+      "datum": "2026-12-22",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Jülich: Unfall beim Abbiegen - eine Person leichtverletzt",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6415263",
+      "datum": "2026-12-22",
+      "quelle": "Polizei Düren"
+    }
+  ]
+}
