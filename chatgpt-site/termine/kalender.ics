@@ -7,41 +7,6 @@ X-WR-CALNAME:Merzenich Aktuell Termine
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:wunschbaum-weihnachtsaktion-seniorenheime-fussballhalle-merzenich-2026-
- 11-21@merzenich-aktuell.de
-DTSTAMP:20261121T060000Z
-DTSTART:20261121T100000Z
-SUMMARY:Wunschbaum-Weihnachtsaktion für Seniorenheime: Eröffnung in der F
- ußballhalle Merzenich
-DESCRIPTION:Am Samstag\, 21. November\, ab 11 Uhr wird in der Fußballhalle
-  Merzenich ein Wunschbaum mit Weihnachtswünschen von Bewohnerinnen und Be
- wohnern aus Seniorenheimen der Region eröffnet. Wer möchte\, sucht sich 
- einen Wunsch aus und erfüllt ihn.\nVeranstalter: Wunschbaum-Aktion „Gem
- einsam gegen Einsam“\nhttps://merzenichaktuell.hk-growthoperator.de/term
- ine/wunschbaum-weihnachtsaktion-seniorenheime-fussballhalle-merzenich-2026
- -11-21/
-LOCATION:Fußballhalle Merzenich
-URL:https://merzenichaktuell.hk-growthoperator.de/termine/wunschbaum-weihna
- chtsaktion-seniorenheime-fussballhalle-merzenich-2026-11-21/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:tag-der-modelleisenbahn-wasserturm-2026-11-21@merzenich-aktuell.de
-DTSTAMP:20261121T060000Z
-DTSTART:20261121T120000Z
-DTEND:20261121T160000Z
-SUMMARY:Tag der Modelleisenbahn im Wasserturm
-DESCRIPTION:Modellzüge aus Deutschland\, Frankreich und anderen Ländern i
- m Betrieb\, Motto „Europäischer Bahnverkehr“.\nVeranstalter: Geschich
- ts- und Heimatverein Merzenich und DPSG Merzenich\nhttps://merzenichaktuel
- l.hk-growthoperator.de/termine/tag-der-modelleisenbahn-wasserturm-2026-11-
- 21/
-LOCATION:Wasserturm Merzenich
-URL:https://merzenichaktuell.hk-growthoperator.de/termine/tag-der-modelleis
- enbahn-wasserturm-2026-11-21/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:gottesdienst-mit-abendmahl-gedenken-an-verstorbene-2026-11-22@merzenich
  -aktuell.de
 DTSTAMP:20261122T060000Z
