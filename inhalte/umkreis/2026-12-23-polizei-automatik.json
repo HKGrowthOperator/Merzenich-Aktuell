@@ -1,0 +1,29 @@
+{
+  "hinweis": "Automatisch aus der Liste der Polizei Düren im Presseportal angelegt (deploy/automatik-umkreis.mjs): amtliche Schlagzeile, Ort, Datum und Link zur Einzelmeldung, kein eigener Text. Meldungen aus Merzenich und den Ortsteilen werden hier nie angelegt.",
+  "eintraege": [
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Alkoholisiert auf dem E-Scooter unterwegs",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6415633",
+      "datum": "2026-12-23",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Titz: Verkehrsinsel auf der L 241 übersehen",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6415632",
+      "datum": "2026-12-23",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Einbruch in Kindergarten - Täter entwenden Bargeld und Bankkarte",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6415631",
+      "datum": "2026-12-23",
+      "quelle": "Polizei Düren"
+    }
+  ]
+}

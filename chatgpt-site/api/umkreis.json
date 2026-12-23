@@ -1,6 +1,6 @@
 {
  "hinweis": "Erzeugt von deploy/umkreis.mjs aus inhalte/umkreis/. Nicht von Hand ändern.",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "tage": 30,
  "orte": [
   "Düren",
@@ -11,6 +11,30 @@
   "Kreis Düren"
  ],
  "eintraege": [
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Alkoholisiert auf dem E-Scooter unterwegs",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6415633",
+   "datum": "2026-12-23",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Einbruch in Kindergarten - Täter entwenden Bargeld und Bankkarte",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6415631",
+   "datum": "2026-12-23",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Titz: Verkehrsinsel auf der L 241 übersehen",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6415632",
+   "datum": "2026-12-23",
+   "quelle": "Polizei Düren"
+  },
   {
    "ort": "Kreis Düren",
    "rubrik": "Blaulicht",
@@ -625,30 +649,6 @@
    "titel": "Linnich: Verkehrsunfall beim Abbiegen - Autofahrer leicht verletzt",
    "url": "https://www.presseportal.de/blaulicht/pm/8/6397540",
    "datum": "2026-11-25",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Schockanrufe im Kreisgebiet zum Teil mit neuer Masche",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6397542",
-   "datum": "2026-11-25",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Nörvenich",
-   "rubrik": "Blaulicht",
-   "titel": "Einbruch in Altenpflegeheim - Bargeld und Schlüssel entwendet",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6396748",
-   "datum": "2026-11-24",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Kreis Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Jülich: Zwei Leichtverletzte und hoher Sachschaden nach Zusammenstoß im Einmündungsbereich",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6396750",
-   "datum": "2026-11-24",
    "quelle": "Polizei Düren"
   }
  ]
