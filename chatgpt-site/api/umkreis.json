@@ -1,6 +1,6 @@
 {
  "hinweis": "Erzeugt von deploy/umkreis.mjs aus inhalte/umkreis/. Nicht von Hand ändern.",
- "stand": "2026-12-23",
+ "stand": "2026-12-26",
  "tage": 30,
  "orte": [
   "Düren",
@@ -11,6 +11,14 @@
   "Kreis Düren"
  ],
  "eintraege": [
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Nach Explosion in Jülich - Maßnahmen dauern an",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6416401",
+   "datum": "2026-12-26",
+   "quelle": "Polizei Düren"
+  },
   {
    "ort": "Düren",
    "rubrik": "Blaulicht",
