@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15",
+ "stand": "2026-12-26",
  "quelle": "Wikimedia Commons",
  "mindest": 20,
  "pools": {
@@ -28,13 +28,13 @@
   "vereine": 20,
   "leben": 21,
   "wirtschaft": 20,
-  "technik": 20,
+  "technik": 24,
   "rettung": 2,
   "unfall": 3,
   "flaeche": 2,
   "verkehr": 20,
   "tipp": 21,
-  "themen": 30,
+  "themen": 32,
   "menschen": 20
  },
  "bilder": [
@@ -6633,6 +6633,34 @@
    "ort": "Deutschland / überregional"
   },
   {
+   "id": "web-technik-19-6f02a581",
+   "pool": "technik",
+   "datei": "/assets/editorial-pools/technik/technik-19-6f02a5813f-1200.webp",
+   "alt": "Smoke detector",
+   "credit": "Symbolbild · Tumi-1983 / Wikimedia Commons · CC BY-SA 3.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File%3ASmoke_detector.JPG",
+   "titel": "File:Smoke detector.JPG",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "geprueft": false,
+   "geprueftAm": "2026-12-26",
+   "ort": "Deutschland / überregional"
+  },
+  {
+   "id": "web-technik-20-6965cfb3",
+   "pool": "technik",
+   "datei": "/assets/editorial-pools/technik/technik-20-6965cfb32b-800.webp",
+   "alt": "Residential smoke detector",
+   "credit": "Symbolbild · Oleg Alexandrov / Wikimedia Commons · Public domain",
+   "quelle": "https://commons.wikimedia.org/wiki/File%3AResidential_smoke_detector.jpg",
+   "titel": "File:Residential smoke detector.jpg",
+   "lizenz": "Public domain",
+   "lizenzUrl": "",
+   "geprueft": false,
+   "geprueftAm": "2026-12-26",
+   "ort": "Deutschland / überregional"
+  },
+  {
    "id": "web-technik-21-34af1e97",
    "pool": "technik",
    "datei": "/assets/editorial-pools/technik/technik-21-34af1e9720-1200.webp",
@@ -6658,6 +6686,34 @@
    "lizenzUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "geprueft": true,
    "geprueftAm": "2026-09-24",
+   "ort": "Deutschland / überregional"
+  },
+  {
+   "id": "web-technik-23-6e6ce30d",
+   "pool": "technik",
+   "datei": "/assets/editorial-pools/technik/technik-23-6e6ce30dd5-800.webp",
+   "alt": "Rauchmelder (mit Blitz fotografieert)",
+   "credit": "Symbolbild · Oceancetaceen at de.wikipedia / Wikimedia Commons · CC BY-SA 3.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File%3ARauchmelder1.jpg",
+   "titel": "File:Rauchmelder1.jpg",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenzUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "geprueft": false,
+   "geprueftAm": "2026-12-26",
+   "ort": "Deutschland / überregional"
+  },
+  {
+   "id": "web-technik-24-14c0bee7",
+   "pool": "technik",
+   "datei": "/assets/editorial-pools/technik/technik-24-14c0bee79d-1200.webp",
+   "alt": "Pearsall's affordable home smoke alarm",
+   "credit": "Symbolbild · WPI Archives and Special Collections / Wikimedia Commons · CC BY-SA 4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File%3A%22Smokegard%22_Home_Smoke_Detector.jpg",
+   "titel": "File:\"Smokegard\" Home Smoke Detector.jpg",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "geprueft": false,
+   "geprueftAm": "2026-12-26",
    "ort": "Deutschland / überregional"
   },
   {
