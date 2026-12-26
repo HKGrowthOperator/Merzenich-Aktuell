@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Taizé-Gottesdienst in der Lambertuskapelle
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:taize-gottesdienst-morschenich-2027-02-14@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270214T160000Z
+SUMMARY:Taizé-Gottesdienst in der Lambertuskapelle
+DESCRIPTION:Am Sonntag\, 14. Februar\, um 17 Uhr lädt die Pfarrgemeinde zu
+ m Taizé-Gottesdienst mit Gesängen und Stille in die Lambertuskapelle Mor
+ schenich ein.\nVeranstalter: Katholische Pfarrgemeinden Merzenich und Nied
+ erzier\nhttps://merzenichaktuell.hk-growthoperator.de/termine/taize-gottes
+ dienst-morschenich-2027-02-14/
+LOCATION:Lambertuskapelle Morschenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/taize-gottesdiens
+ t-morschenich-2027-02-14/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

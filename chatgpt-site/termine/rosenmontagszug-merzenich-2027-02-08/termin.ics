@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rosenmontagszug Merzenich mit Ausklang im Festzelt
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:rosenmontagszug-merzenich-2027-02-08@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270208T123000Z
+DTEND:20270208T210000Z
+SUMMARY:Rosenmontagszug Merzenich mit Ausklang im Festzelt
+DESCRIPTION:Am Rosenmontag\, 8. Februar\, startet um 13.30 Uhr der Zug in M
+ erzenich\; danach feiern die Jecken bis 22 Uhr im Festzelt am Schützenpla
+ tz.\nVeranstalter: KG Jonge vom Berg Merzenich\nhttps://merzenichaktuell.h
+ k-growthoperator.de/termine/rosenmontagszug-merzenich-2027-02-08/
+LOCATION:Merzenich\, anschließend Festzelt am Schützenplatz
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/rosenmontagszug-m
+ erzenich-2027-02-08/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

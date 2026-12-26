@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sitzung des Jugendgremiums
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:jugendgremium-sitzung-2027-01-13@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270113T170000Z
+DTEND:20270113T183000Z
+SUMMARY:Sitzung des Jugendgremiums
+DESCRIPTION:Das Jugendgremium tagt am Mittwoch\, 13. Januar\, von 18 bis 19
+ .30 Uhr. Zum Ort nennt das Ratsinformationssystem zwei Angaben.\nVeranstal
+ ter: Gemeinde Merzenich\nhttps://merzenichaktuell.hk-growthoperator.de/ter
+ mine/jugendgremium-sitzung-2027-01-13/
+LOCATION:Bürgerhaus Merzenich oder online\, siehe Ratsinformationssystem
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/jugendgremium-sit
+ zung-2027-01-13/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

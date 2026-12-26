@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aussendung der Sternsinger mit Empfang im Rathaus
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sternsinger-aussendung-st-laurentius-merzenich-2027-01-06@merzenich-akt
+ uell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270106T090000Z
+SUMMARY:Aussendung der Sternsinger mit Empfang im Rathaus
+DESCRIPTION:Am Mittwoch\, 6. Januar\, werden die Sternsinger um 10 Uhr in S
+ t. Laurentius ausgesandt\; danach empfängt sie der Bürgermeister im Rath
+ aus.\nVeranstalter: Katholische Pfarrgemeinden Merzenich und Niederzier\nh
+ ttps://merzenichaktuell.hk-growthoperator.de/termine/sternsinger-aussendun
+ g-st-laurentius-merzenich-2027-01-06/
+LOCATION:Pfarrkirche St. Laurentius Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/sternsinger-ausse
+ ndung-st-laurentius-merzenich-2027-01-06/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

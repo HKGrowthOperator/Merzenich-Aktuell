@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Karnevalsparty im Festzelt
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:karnevalsparty-festzelt-merzenich-2027-02-06@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270206T190000Z
+SUMMARY:Karnevalsparty im Festzelt
+DESCRIPTION:Am Karnevalssamstag\, 6. Februar\, feiert die KG Jonge vom Berg
+  im Festzelt am Schützenplatz\; Beginn laut Veranstalter um 20 Uhr\, Eint
+ ritt 5 Euro.\nVeranstalter: KG Jonge vom Berg Merzenich\nhttps://merzenich
+ aktuell.hk-growthoperator.de/termine/karnevalsparty-festzelt-merzenich-202
+ 7-02-06/
+LOCATION:Festzelt am Schützenplatz Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/karnevalsparty-fe
+ stzelt-merzenich-2027-02-06/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

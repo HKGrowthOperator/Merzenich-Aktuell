@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Weiberfastnacht im Festzelt
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:weiberfastnacht-festzelt-merzenich-2027-02-04@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270204T101100Z
+SUMMARY:Weiberfastnacht im Festzelt
+DESCRIPTION:An Weiberfastnacht\, Donnerstag\, 4. Februar\, feiert die KG Jo
+ nge vom Berg ab 11.11 Uhr im Festzelt am Schützenplatz.\nVeranstalter: KG
+  Jonge vom Berg Merzenich\nhttps://merzenichaktuell.hk-growthoperator.de/t
+ ermine/weiberfastnacht-festzelt-merzenich-2027-02-04/
+LOCATION:Festzelt am Schützenplatz Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/weiberfastnacht-f
+ estzelt-merzenich-2027-02-04/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -525,6 +525,85 @@ URL:https://merzenichaktuell.hk-growthoperator.de/termine/maennergruppe-ska
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:messe-kindersegnung-st-laurentius-merzenich-2026-12-27@merzenich-aktuel
+ l.de
+DTSTAMP:20261226T060000Z
+DTSTART:20261227T083000Z
+SUMMARY:Heilige Messe mit Kindersegnung am Fest der Heiligen Familie
+DESCRIPTION:Am Fest der Heiligen Familie feiert die Pfarrgemeinde am Sonnta
+ g\, 27. Dezember\, um 9.30 Uhr in St. Laurentius eine Messe\, in der die K
+ inder gesegnet werden.\nVeranstalter: Katholische Pfarrgemeinden Merzenich
+  und Niederzier\nhttps://merzenichaktuell.hk-growthoperator.de/termine/mes
+ se-kindersegnung-st-laurentius-merzenich-2026-12-27/
+LOCATION:Pfarrkirche St. Laurentius Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/messe-kindersegnu
+ ng-st-laurentius-merzenich-2026-12-27/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:messe-kindersegnung-golzheim-2026-12-27@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20261227T083000Z
+SUMMARY:Heilige Messe mit Kindersegnung in Golzheim
+DESCRIPTION:Auch in Golzheim segnet die Pfarrgemeinde am Fest der Heiligen 
+ Familie die Kinder: Messe am Sonntag\, 27. Dezember\, um 9.30 Uhr.\nVerans
+ talter: Katholische Pfarrgemeinden Merzenich und Niederzier\nhttps://merze
+ nichaktuell.hk-growthoperator.de/termine/messe-kindersegnung-golzheim-2026
+ -12-27/
+LOCATION:Pfarrkirche Golzheim
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/messe-kindersegnu
+ ng-golzheim-2026-12-27/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:rathaus-notdienst-sozialamt-standesamt-merzenich-2026-12-28@merzenich-a
+ ktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20261228T090000Z
+DTEND:20261228T110000Z
+SUMMARY:Rathaus zwischen den Jahren: Notdienst von Sozialamt und Standesamt
+DESCRIPTION:Das Rathaus ist vom 24. Dezember bis 3. Januar geschlossen. Soz
+ ialamt und Standesamt sind am Montag\, 28. Dezember\, von 10 bis 12 Uhr f
+ ür dringende Fälle erreichbar.\nVeranstalter: Gemeinde Merzenich\nhttps:
+ //merzenichaktuell.hk-growthoperator.de/termine/rathaus-notdienst-sozialam
+ t-standesamt-merzenich-2026-12-28/
+LOCATION:Rathaus Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/rathaus-notdienst
+ -sozialamt-standesamt-merzenich-2026-12-28/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresabschlussmesse-st-laurentius-merzenich-2026-12-31@merzenich-aktue
+ ll.de
+DTSTAMP:20261226T060000Z
+DTSTART:20261231T153000Z
+SUMMARY:Jahresabschlussmesse in St. Laurentius
+DESCRIPTION:An Silvester\, Donnerstag\, 31. Dezember\, feiert die Pfarrgeme
+ inde um 16.30 Uhr in St. Laurentius die Messe zum Jahresabschluss.\nVerans
+ talter: Katholische Pfarrgemeinden Merzenich und Niederzier\nhttps://merze
+ nichaktuell.hk-growthoperator.de/termine/jahresabschlussmesse-st-laurentiu
+ s-merzenich-2026-12-31/
+LOCATION:Pfarrkirche St. Laurentius Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/jahresabschlussme
+ sse-st-laurentius-merzenich-2026-12-31/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:neujahrsmesse-golzheim-2027-01-01@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270101T100000Z
+SUMMARY:Neujahrsmesse zum Hochfest der Gottesmutter Maria in Golzheim
+DESCRIPTION:Am Neujahrstag\, Freitag\, 1. Januar\, feiert die Pfarrgemeinde
+  um 11 Uhr in Golzheim die Messe zum Hochfest der Gottesmutter Maria.\nVer
+ anstalter: Katholische Pfarrgemeinden Merzenich und Niederzier\nhttps://me
+ rzenichaktuell.hk-growthoperator.de/termine/neujahrsmesse-golzheim-2027-01
+ -01/
+LOCATION:Pfarrkirche Golzheim
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/neujahrsmesse-gol
+ zheim-2027-01-01/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:taize-gottesdienst-morschenich-2027-01-03@merzenich-aktuell.de
 DTSTAMP:20261116T060000Z
 DTSTART:20270103T160000Z
@@ -556,6 +635,38 @@ URL:https://merzenichaktuell.hk-growthoperator.de/termine/fruehstuecks-und-
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sternsinger-aussendung-st-laurentius-merzenich-2027-01-06@merzenich-akt
+ uell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270106T090000Z
+SUMMARY:Aussendung der Sternsinger mit Empfang im Rathaus
+DESCRIPTION:Am Mittwoch\, 6. Januar\, werden die Sternsinger um 10 Uhr in S
+ t. Laurentius ausgesandt\; danach empfängt sie der Bürgermeister im Rath
+ aus.\nVeranstalter: Katholische Pfarrgemeinden Merzenich und Niederzier\nh
+ ttps://merzenichaktuell.hk-growthoperator.de/termine/sternsinger-aussendun
+ g-st-laurentius-merzenich-2027-01-06/
+LOCATION:Pfarrkirche St. Laurentius Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/sternsinger-ausse
+ ndung-st-laurentius-merzenich-2027-01-06/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:schadstoffmobil-merzenich-2027-01-08@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270108T150000Z
+DTEND:20270108T170000Z
+SUMMARY:Schadstoffmobil am Schützenplatz
+DESCRIPTION:Am Freitag\, 8. Januar\, steht das Schadstoffmobil von 16 bis 1
+ 8 Uhr an der Bahnstraße am Schützenplatz. Angenommen werden auch Dispers
+ ionsfarbe und Elektroschrott.\nVeranstalter: Gemeinde Merzenich\nhttps://m
+ erzenichaktuell.hk-growthoperator.de/termine/schadstoffmobil-merzenich-202
+ 7-01-08/
+LOCATION:Schützenplatz Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/schadstoffmobil-m
+ erzenich-2027-01-08/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:tanzturnier-kg-jonge-vom-berg-weinberghalle-2027-01-09@merzenich-aktuel
  l.de
 DTSTAMP:20261103T060000Z
@@ -570,6 +681,22 @@ DESCRIPTION:Die KG Jonge vom Berg richtet am Samstag\, 9. Januar 2027\, ihr
 LOCATION:Weinberghalle Merzenich
 URL:https://merzenichaktuell.hk-growthoperator.de/termine/tanzturnier-kg-jo
  nge-vom-berg-weinberghalle-2027-01-09/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:dankmesse-sternsinger-st-laurentius-merzenich-2027-01-10@merzenich-aktu
+ ell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270110T083000Z
+SUMMARY:Dankmesse der Sternsinger
+DESCRIPTION:Nach ihren Hausbesuchen feiern die Sternsinger am Sonntag\, 10.
+  Januar\, um 9.30 Uhr in St. Laurentius die Dankmesse.\nVeranstalter: Kath
+ olische Pfarrgemeinden Merzenich und Niederzier\nhttps://merzenichaktuell.
+ hk-growthoperator.de/termine/dankmesse-sternsinger-st-laurentius-merzenich
+ -2027-01-10/
+LOCATION:Pfarrkirche St. Laurentius Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/dankmesse-sternsi
+ nger-st-laurentius-merzenich-2027-01-10/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -589,6 +716,24 @@ URL:https://merzenichaktuell.hk-growthoperator.de/termine/kg-golzheim-karne
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:firmvorbereitung-startnachmittag-morschenich-2027-01-10@merzenich-aktue
+ ll.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270110T130000Z
+DTEND:20270110T143000Z
+SUMMARY:Info- und Startnachmittag zur Firmvorbereitung 2027
+DESCRIPTION:Jugendliche\, die sich 2027 firmen lassen möchten\, erfahren a
+ m Sonntag\, 10. Januar\, von 14 bis 15.30 Uhr in der Lambertuskapelle Mors
+ chenich alles zur Vorbereitung.\nVeranstalter: Firmteam des Pastoralen Rau
+ ms Merzenich\, Niederzier\, Nörvenich und Vettweiß\nhttps://merzenichakt
+ uell.hk-growthoperator.de/termine/firmvorbereitung-startnachmittag-morsche
+ nich-2027-01-10/
+LOCATION:Lambertuskapelle Morschenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/firmvorbereitung-
+ startnachmittag-morschenich-2027-01-10/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:vhs-bildvortrag-wien-marienhof-2027-01-12@merzenich-aktuell.de
 DTSTAMP:20261104T060000Z
 DTSTART:20270112T143000Z
@@ -602,6 +747,158 @@ DESCRIPTION:Nach Paris im November führt die Reihe der VHS Rur-Eifel im Se
 LOCATION:Seniorenhaus Marienhof
 URL:https://merzenichaktuell.hk-growthoperator.de/termine/vhs-bildvortrag-w
  ien-marienhof-2027-01-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:gemeinderat-sitzung-2027-01-13@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270113T170000Z
+SUMMARY:9. Sitzung des Gemeinderates: Einbringung des Haushalts 2027
+DESCRIPTION:Der Gemeinderat kommt am Mittwoch\, 13. Januar\, um 18 Uhr im R
+ atssaal zu einer Sondersitzung zusammen. Eingebracht wird der Haushaltsent
+ wurf 2027\; außerdem geht es um die Altschuldenhilfe.\nVeranstalter: Geme
+ inde Merzenich\nhttps://merzenichaktuell.hk-growthoperator.de/termine/geme
+ inderat-sitzung-2027-01-13/
+LOCATION:Rathaus Merzenich\, Ratssaal
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/gemeinderat-sitzu
+ ng-2027-01-13/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jugendgremium-sitzung-2027-01-13@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270113T170000Z
+DTEND:20270113T183000Z
+SUMMARY:Sitzung des Jugendgremiums
+DESCRIPTION:Das Jugendgremium tagt am Mittwoch\, 13. Januar\, von 18 bis 19
+ .30 Uhr. Zum Ort nennt das Ratsinformationssystem zwei Angaben.\nVeranstal
+ ter: Gemeinde Merzenich\nhttps://merzenichaktuell.hk-growthoperator.de/ter
+ mine/jugendgremium-sitzung-2027-01-13/
+LOCATION:Bürgerhaus Merzenich oder online\, siehe Ratsinformationssystem
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/jugendgremium-sit
+ zung-2027-01-13/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:weihnachtsbaumabfuhr-merzenich-2027-01-14@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270114T050000Z
+SUMMARY:Abfuhr der Weihnachtsbäume
+DESCRIPTION:Am Donnerstag\, 14. Januar\, werden die Weihnachtsbäume abgeho
+ lt. Sie müssen bis 6 Uhr abgeschmückt und gut sichtbar an der Straße li
+ egen.\nVeranstalter: Gemeinde Merzenich\nhttps://merzenichaktuell.hk-growt
+ hoperator.de/termine/weihnachtsbaumabfuhr-merzenich-2027-01-14/
+LOCATION:Gesamtes Gemeindegebiet
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/weihnachtsbaumabf
+ uhr-merzenich-2027-01-14/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:haupt-und-finanzausschuss-sitzung-2027-01-14@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270114T170000Z
+SUMMARY:Haupt- und Finanzausschuss: Haushalt 2027 in erster Lesung
+DESCRIPTION:Am Donnerstag\, 14. Januar\, berät der Haupt- und Finanzaussch
+ uss um 18 Uhr im Ratssaal den Haushaltsentwurf 2027 in erster Lesung.\nVer
+ anstalter: Gemeinde Merzenich\nhttps://merzenichaktuell.hk-growthoperator.
+ de/termine/haupt-und-finanzausschuss-sitzung-2027-01-14/
+LOCATION:Rathaus Merzenich\, Ratssaal
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/haupt-und-finanza
+ usschuss-sitzung-2027-01-14/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:patronatsfest-lambertus-schuetzen-wortgottesdienst-morschenich-2027-01-
+ 16@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270116T163000Z
+SUMMARY:Wortgottesdienst zum Patronatsfest der St.-Lambertus-Schützen
+DESCRIPTION:Zum Patronatsfest\, dem kleinen Schützenfest\, feiert die St.-
+ Lambertus-Schützenbruderschaft am Samstag\, 16. Januar\, um 17.30 Uhr ein
+ en Wortgottesdienst in der Lambertuskapelle.\nVeranstalter: St.-Lambertus-
+ Schützenbruderschaft Morschenich und Pfarrgemeinde\nhttps://merzenichaktu
+ ell.hk-growthoperator.de/termine/patronatsfest-lambertus-schuetzen-wortgot
+ tesdienst-morschenich-2027-01-16/
+LOCATION:Lambertuskapelle Morschenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/patronatsfest-lam
+ bertus-schuetzen-wortgottesdienst-morschenich-2027-01-16/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:kinder-kirche-morschenich-2027-01-17@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270117T090000Z
+SUMMARY:Kinder-Kirche für die ganze Familie
+DESCRIPTION:Am Sonntag\, 17. Januar\, um 10 Uhr lädt die Pfarrgemeinde Fam
+ ilien zur Kinder-Kirche in die Lambertuskapelle Morschenich ein.\nVeransta
+ lter: Katholische Pfarrgemeinden Merzenich und Niederzier\nhttps://merzeni
+ chaktuell.hk-growthoperator.de/termine/kinder-kirche-morschenich-2027-01-1
+ 7/
+LOCATION:Lambertuskapelle Morschenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/kinder-kirche-mor
+ schenich-2027-01-17/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-kindergottesdienst-merzenich-2027-01-17@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270117T100000Z
+SUMMARY:Evangelischer Kindergottesdienst mit Frühstück
+DESCRIPTION:Am Sonntag\, 17. Januar\, beginnt um 11 Uhr im evangelischen Ge
+ meindehaus der Kindergottesdienst\; ab 10.30 Uhr gibt es Frühstück\, Anm
+ eldung erbeten.\nVeranstalter: Evangelische Gemeinde zu Düren\, Bezirk Me
+ rzenich\nhttps://merzenichaktuell.hk-growthoperator.de/termine/ev-kindergo
+ ttesdienst-merzenich-2027-01-17/
+LOCATION:Evangelisches Gemeindehaus Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/ev-kindergottesdi
+ enst-merzenich-2027-01-17/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:seniorennachmittag-kg-jonge-vom-berg-jugendheim-2027-01-20@merzenich-ak
+ tuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270120T140000Z
+DTEND:20270120T170000Z
+SUMMARY:Karnevalistischer Seniorennachmittag der KG Jonge vom Berg
+DESCRIPTION:Die KG Jonge vom Berg lädt am Mittwoch\, 20. Januar\, von 15 b
+ is 18 Uhr zum karnevalistischen Seniorennachmittag ins Jugendheim ein.\nVe
+ ranstalter: KG Jonge vom Berg Merzenich\nhttps://merzenichaktuell.hk-growt
+ hoperator.de/termine/seniorennachmittag-kg-jonge-vom-berg-jugendheim-2027-
+ 01-20/
+LOCATION:Jugendheim
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/seniorennachmitta
+ g-kg-jonge-vom-berg-jugendheim-2027-01-20/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-senioren-nachmittag-merzenich-2027-01-20@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270120T140000Z
+DTEND:20270120T160000Z
+SUMMARY:Senioren-Nachmittag im evangelischen Gemeindehaus
+DESCRIPTION:Der Senioren-Nachmittag der evangelischen Gemeinde ist am Mittw
+ och\, 20. Januar\, von 15 bis 17 Uhr im Gemeindehaus.\nVeranstalter: Evang
+ elische Gemeinde zu Düren\, Bezirk Merzenich\nhttps://merzenichaktuell.hk
+ -growthoperator.de/termine/ev-senioren-nachmittag-merzenich-2027-01-20/
+LOCATION:Evangelisches Gemeindehaus Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/ev-senioren-nachm
+ ittag-merzenich-2027-01-20/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sebastianusmesse-schuetzen-merzenich-2027-01-22@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270122T170000Z
+SUMMARY:Messe zum Sebastianustag der Schützenbruderschaft
+DESCRIPTION:Zum Fest ihres Schutzpatrons feiert die St.-Sebastianus-Schütz
+ enbruderschaft am Freitag\, 22. Januar\, um 18 Uhr eine Messe in St. Laure
+ ntius.\nVeranstalter: St.-Sebastianus-Schützenbruderschaft Merzenich und 
+ Pfarrgemeinde\nhttps://merzenichaktuell.hk-growthoperator.de/termine/sebas
+ tianusmesse-schuetzen-merzenich-2027-01-22/
+LOCATION:Pfarrkirche St. Laurentius Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/sebastianusmesse-
+ schuetzen-merzenich-2027-01-22/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -621,6 +918,52 @@ URL:https://merzenichaktuell.hk-growthoperator.de/termine/kraetzchensitzung
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:schluesseluebergabe-weinberghalle-merzenich-2027-01-24@merzenich-aktuel
+ l.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270124T101100Z
+SUMMARY:Schlüsselübergabe: Zosamme sin mir jeck in Merzenich
+DESCRIPTION:Am Sonntag\, 24. Januar\, übernehmen die Jecken um 11.11 Uhr i
+ n der Weinberghalle den Rathausschlüssel. Der Eintritt ist frei\, es spie
+ lt die Band Krawall.\nVeranstalter: Gemeinde Merzenich mit KG Jonge vom Be
+ rg\, KG Mir hahle Poohl und den Karnevals- und Bühnenfreunden Girbelsrath
+ \nhttps://merzenichaktuell.hk-growthoperator.de/termine/schluesseluebergab
+ e-weinberghalle-merzenich-2027-01-24/
+LOCATION:Weinberghalle Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/schluesselueberga
+ be-weinberghalle-merzenich-2027-01-24/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:gemeinderat-sitzung-2027-01-28@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270128T170000Z
+SUMMARY:Sitzung des Gemeinderates
+DESCRIPTION:Der Gemeinderat tagt am Donnerstag\, 28. Januar\, um 18 Uhr im 
+ Ratssaal des Rathauses.\nVeranstalter: Gemeinde Merzenich\nhttps://merzeni
+ chaktuell.hk-growthoperator.de/termine/gemeinderat-sitzung-2027-01-28/
+LOCATION:Rathaus Merzenich\, Ratssaal
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/gemeinderat-sitzu
+ ng-2027-01-28/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:kirchengemeinschaft-st-laurentius-treffen-merzenich-2027-01-28@merzenic
+ h-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270128T180000Z
+SUMMARY:Offenes Treffen der Ortsgruppe Kirchengemeinschaft St. Laurentius
+DESCRIPTION:Die Ortsgruppe der Kirchengemeinschaft St. Laurentius trifft si
+ ch am Donnerstag\, 28. Januar\, um 19 Uhr im Pfarrheim\; eingeladen sind a
+ lle Interessierten.\nVeranstalter: Kirchengemeinschaft St. Laurentius Merz
+ enich\nhttps://merzenichaktuell.hk-growthoperator.de/termine/kirchengemein
+ schaft-st-laurentius-treffen-merzenich-2027-01-28/
+LOCATION:Pfarrheim St. Laurentius Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/kirchengemeinscha
+ ft-st-laurentius-treffen-merzenich-2027-01-28/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:kg-golzheim-kindersitzung-2027-01-30@merzenich-aktuell.de
 DTSTAMP:20261103T060000Z
 DTSTART:20270130T133000Z
@@ -633,6 +976,98 @@ DESCRIPTION:Kindersitzung der KG Mir hahle Poohl am Samstag\, 30. Januar 20
 LOCATION:Schützenhalle Golzheim
 URL:https://merzenichaktuell.hk-growthoperator.de/termine/kg-golzheim-kinde
  rsitzung-2027-01-30/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:kostuemsitzung-girbelsrath-maarhalle-2027-01-30@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270130T180000Z
+SUMMARY:Karnevalssitzung der Karnevals- und Bühnenfreunde Girbelsrath
+DESCRIPTION:Die Karnevals- und Bühnenfreunde Girbelsrath laden am Samstag\
+ , 30. Januar\, um 19 Uhr zur Kostümsitzung in die Maarhalle ein.\nVeranst
+ alter: Karnevals- und Bühnenfreunde Girbelsrath 1925\nhttps://merzenichak
+ tuell.hk-growthoperator.de/termine/kostuemsitzung-girbelsrath-maarhalle-20
+ 27-01-30/
+LOCATION:Maarhalle Girbelsrath
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/kostuemsitzung-gi
+ rbelsrath-maarhalle-2027-01-30/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:familienmesse-kerzensegnung-st-laurentius-merzenich-2027-01-31@merzenic
+ h-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270131T083000Z
+SUMMARY:Familienmesse mit Kerzensegnung
+DESCRIPTION:Am Sonntag\, 31. Januar\, feiert die Pfarrgemeinde um 9.30 Uhr 
+ in St. Laurentius eine Familienmesse\, in der die Kerzen gesegnet werden.\
+ nVeranstalter: Katholische Pfarrgemeinden Merzenich und Niederzier\nhttps:
+ //merzenichaktuell.hk-growthoperator.de/termine/familienmesse-kerzensegnun
+ g-st-laurentius-merzenich-2027-01-31/
+LOCATION:Pfarrkirche St. Laurentius Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/familienmesse-ker
+ zensegnung-st-laurentius-merzenich-2027-01-31/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:kindersitzung-girbelsrath-maarhalle-2027-01-31@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270131T130000Z
+SUMMARY:Kindersitzung in der Maarhalle Girbelsrath
+DESCRIPTION:Am Sonntag\, 31. Januar\, feiern die Karnevals- und Bühnenfreu
+ nde Girbelsrath um 14 Uhr ihre Kindersitzung in der Maarhalle.\nVeranstalt
+ er: Karnevals- und Bühnenfreunde Girbelsrath 1925\nhttps://merzenichaktue
+ ll.hk-growthoperator.de/termine/kindersitzung-girbelsrath-maarhalle-2027-0
+ 1-31/
+LOCATION:Maarhalle Girbelsrath
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/kindersitzung-gir
+ belsrath-maarhalle-2027-01-31/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:kindersitzung-kg-jonge-vom-berg-weinberghalle-2027-01-31@merzenich-aktu
+ ell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270131T134500Z
+DTEND:20270131T160000Z
+SUMMARY:Kindersitzung der KG Jonge vom Berg
+DESCRIPTION:Die KG Jonge vom Berg lädt am Sonntag\, 31. Januar\, zur Kinde
+ rsitzung in die Weinberghalle ein\; Beginn laut Veranstalter um 14.45 Uhr.
+ \nVeranstalter: KG Jonge vom Berg Merzenich\nhttps://merzenichaktuell.hk-g
+ rowthoperator.de/termine/kindersitzung-kg-jonge-vom-berg-weinberghalle-202
+ 7-01-31/
+LOCATION:Weinberghalle Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/kindersitzung-kg-
+ jonge-vom-berg-weinberghalle-2027-01-31/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ausschuss-revitalisierung-buergewald-sitzung-2027-02-02@merzenich-aktue
+ ll.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270202T170000Z
+SUMMARY:Ausschuss für Revitalisierung Bürgewald
+DESCRIPTION:Der Ausschuss für Revitalisierung Bürgewald tagt am Dienstag\
+ , 2. Februar\, um 18 Uhr im Ratssaal.\nVeranstalter: Gemeinde Merzenich\nh
+ ttps://merzenichaktuell.hk-growthoperator.de/termine/ausschuss-revitalisie
+ rung-buergewald-sitzung-2027-02-02/
+LOCATION:Rathaus Merzenich\, Ratssaal
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/ausschuss-revital
+ isierung-buergewald-sitzung-2027-02-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:weiberfastnacht-festzelt-merzenich-2027-02-04@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270204T101100Z
+SUMMARY:Weiberfastnacht im Festzelt
+DESCRIPTION:An Weiberfastnacht\, Donnerstag\, 4. Februar\, feiert die KG Jo
+ nge vom Berg ab 11.11 Uhr im Festzelt am Schützenplatz.\nVeranstalter: KG
+  Jonge vom Berg Merzenich\nhttps://merzenichaktuell.hk-growthoperator.de/t
+ ermine/weiberfastnacht-festzelt-merzenich-2027-02-04/
+LOCATION:Festzelt am Schützenplatz Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/weiberfastnacht-f
+ estzelt-merzenich-2027-02-04/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -666,6 +1101,36 @@ URL:https://merzenichaktuell.hk-growthoperator.de/termine/kg-golzheim-jeck-
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:karnevalsparty-festzelt-merzenich-2027-02-06@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270206T190000Z
+SUMMARY:Karnevalsparty im Festzelt
+DESCRIPTION:Am Karnevalssamstag\, 6. Februar\, feiert die KG Jonge vom Berg
+  im Festzelt am Schützenplatz\; Beginn laut Veranstalter um 20 Uhr\, Eint
+ ritt 5 Euro.\nVeranstalter: KG Jonge vom Berg Merzenich\nhttps://merzenich
+ aktuell.hk-growthoperator.de/termine/karnevalsparty-festzelt-merzenich-202
+ 7-02-06/
+LOCATION:Festzelt am Schützenplatz Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/karnevalsparty-fe
+ stzelt-merzenich-2027-02-06/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:karnevalszug-girbelsrath-2027-02-07@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270207T091500Z
+SUMMARY:Karnevalszug in Girbelsrath mit After-Zoch-Party
+DESCRIPTION:Am Karnevalssonntag\, 7. Februar\, zieht um 10.15 Uhr der Karne
+ valszug durch Girbelsrath\; danach wird in der Maarhalle weitergefeiert.\n
+ Veranstalter: Karnevals- und Bühnenfreunde Girbelsrath 1925\nhttps://merz
+ enichaktuell.hk-growthoperator.de/termine/karnevalszug-girbelsrath-2027-02
+ -07/
+LOCATION:Girbelsrath\, anschließend Maarhalle
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/karnevalszug-girb
+ elsrath-2027-02-07/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:rosenmontagszug-golzheim-2027-02-08@merzenich-aktuell.de
 DTSTAMP:20261103T060000Z
 DTSTART:20270208T100000Z
@@ -681,6 +1146,38 @@ URL:https://merzenichaktuell.hk-growthoperator.de/termine/rosenmontagszug-g
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:rosenmontagszug-merzenich-2027-02-08@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270208T123000Z
+DTEND:20270208T210000Z
+SUMMARY:Rosenmontagszug Merzenich mit Ausklang im Festzelt
+DESCRIPTION:Am Rosenmontag\, 8. Februar\, startet um 13.30 Uhr der Zug in M
+ erzenich\; danach feiern die Jecken bis 22 Uhr im Festzelt am Schützenpla
+ tz.\nVeranstalter: KG Jonge vom Berg Merzenich\nhttps://merzenichaktuell.h
+ k-growthoperator.de/termine/rosenmontagszug-merzenich-2027-02-08/
+LOCATION:Merzenich\, anschließend Festzelt am Schützenplatz
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/rosenmontagszug-m
+ erzenich-2027-02-08/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:aschermittwoch-fischessen-brauhaus-merzenich-2027-02-10@merzenich-aktue
+ ll.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270210T190000Z
+DTEND:20270210T223000Z
+SUMMARY:Aschermittwoch-Fischessen des Elferrats
+DESCRIPTION:Zum Ende der Session lädt der Elferrat der KG Jonge vom Berg a
+ m Aschermittwoch\, 10. Februar\, von 20 bis 23.30 Uhr zum Fischessen ins M
+ erzenicher Brauhaus ein.\nVeranstalter: Elferrat der KG Jonge vom Berg Mer
+ zenich\nhttps://merzenichaktuell.hk-growthoperator.de/termine/aschermittwo
+ ch-fischessen-brauhaus-merzenich-2027-02-10/
+LOCATION:Merzenicher Brauhaus
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/aschermittwoch-fi
+ schessen-brauhaus-merzenich-2027-02-10/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:gluehweinschoppeln-merzenich-2027-02-13@merzenich-aktuell.de
 DTSTAMP:20261210T060000Z
 DTSTART:20270213T150000Z
@@ -693,6 +1190,80 @@ DESCRIPTION:„Glühweinschoppeln“ am Samstag\, 13. Februar\, 16:00 Uhr.
 LOCATION:Tennisheim: Bahnstraße 11a\, 52399 Merzenich
 URL:https://merzenichaktuell.hk-growthoperator.de/termine/gluehweinschoppel
  n-merzenich-2027-02-13/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sonntagscafe-pfarrheim-merzenich-2027-02-14@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20270214
+SUMMARY:Sonntagscafé im Pfarrheim
+DESCRIPTION:Nach der Messe um 9.30 Uhr öffnet am Sonntag\, 14. Februar\, d
+ as Sonntagscafé im Pfarrheim. Im Januar entfällt es.\nVeranstalter: Kath
+ olische Kirchengemeinde St. Laurentius Merzenich\nhttps://merzenichaktuell
+ .hk-growthoperator.de/termine/sonntagscafe-pfarrheim-merzenich-2027-02-14/
+LOCATION:Pfarrheim St. Laurentius Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/sonntagscafe-pfar
+ rheim-merzenich-2027-02-14/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:taize-gottesdienst-morschenich-2027-02-14@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270214T160000Z
+SUMMARY:Taizé-Gottesdienst in der Lambertuskapelle
+DESCRIPTION:Am Sonntag\, 14. Februar\, um 17 Uhr lädt die Pfarrgemeinde zu
+ m Taizé-Gottesdienst mit Gesängen und Stille in die Lambertuskapelle Mor
+ schenich ein.\nVeranstalter: Katholische Pfarrgemeinden Merzenich und Nied
+ erzier\nhttps://merzenichaktuell.hk-growthoperator.de/termine/taize-gottes
+ dienst-morschenich-2027-02-14/
+LOCATION:Lambertuskapelle Morschenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/taize-gottesdiens
+ t-morschenich-2027-02-14/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ausschuss-revitalisierung-buergewald-sitzung-2027-02-17@merzenich-aktue
+ ll.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270217T170000Z
+SUMMARY:Ausschuss für Revitalisierung Bürgewald
+DESCRIPTION:Der Ausschuss für Revitalisierung Bürgewald tagt am Mittwoch\
+ , 17. Februar\, um 18 Uhr im Ratssaal.\nVeranstalter: Gemeinde Merzenich\n
+ https://merzenichaktuell.hk-growthoperator.de/termine/ausschuss-revitalisi
+ erung-buergewald-sitzung-2027-02-17/
+LOCATION:Rathaus Merzenich\, Ratssaal
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/ausschuss-revital
+ isierung-buergewald-sitzung-2027-02-17/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:haupt-und-finanzausschuss-sitzung-2027-02-18@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270218T170000Z
+SUMMARY:Haupt- und Finanzausschuss: Haushalt 2027 in zweiter Lesung
+DESCRIPTION:Am Donnerstag\, 18. Februar\, berät der Haupt- und Finanzaussc
+ huss um 18 Uhr im Ratssaal den Haushalt 2027 in zweiter Lesung.\nVeranstal
+ ter: Gemeinde Merzenich\nhttps://merzenichaktuell.hk-growthoperator.de/ter
+ mine/haupt-und-finanzausschuss-sitzung-2027-02-18/
+LOCATION:Rathaus Merzenich\, Ratssaal
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/haupt-und-finanza
+ usschuss-sitzung-2027-02-18/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:brass-meets-swing-weinberghalle-merzenich-2027-02-28@merzenich-aktuell.
+ de
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:Brass meets Swing: Brass Band Düren und Uni Big Band Siegen
+DESCRIPTION:Die Brass Band Düren und die Uni Big Band Siegen spielen am So
+ nntag\, 28. Februar\, in der Weinberghalle. Uhrzeit und Karten laut Verans
+ talter noch offen.\nVeranstalter: Gemeinde Merzenich\nhttps://merzenichakt
+ uell.hk-growthoperator.de/termine/brass-meets-swing-weinberghalle-merzenic
+ h-2027-02-28/
+LOCATION:Weinberghalle Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/brass-meets-swing
+ -weinberghalle-merzenich-2027-02-28/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

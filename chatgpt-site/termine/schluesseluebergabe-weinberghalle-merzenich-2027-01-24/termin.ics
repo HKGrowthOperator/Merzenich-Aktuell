@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Schlüsselübergabe: Zosamme sin mir jeck in Merzenich
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:schluesseluebergabe-weinberghalle-merzenich-2027-01-24@merzenich-aktuel
+ l.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270124T101100Z
+SUMMARY:Schlüsselübergabe: Zosamme sin mir jeck in Merzenich
+DESCRIPTION:Am Sonntag\, 24. Januar\, übernehmen die Jecken um 11.11 Uhr i
+ n der Weinberghalle den Rathausschlüssel. Der Eintritt ist frei\, es spie
+ lt die Band Krawall.\nVeranstalter: Gemeinde Merzenich mit KG Jonge vom Be
+ rg\, KG Mir hahle Poohl und den Karnevals- und Bühnenfreunden Girbelsrath
+ \nhttps://merzenichaktuell.hk-growthoperator.de/termine/schluesseluebergab
+ e-weinberghalle-merzenich-2027-01-24/
+LOCATION:Weinberghalle Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/schluesselueberga
+ be-weinberghalle-merzenich-2027-01-24/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

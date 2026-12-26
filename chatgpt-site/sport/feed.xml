@@ -7,10 +7,21 @@
 <language>de-DE</language>
 <copyright>© 2026 Merzenich Aktuell</copyright>
 <managingEditor>redaktion@merzenich-aktuell.de (Redaktion Merzenich Aktuell)</managingEditor>
-<lastBuildDate>Tue, 15 Dec 2026 17:55:00 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 20:30:00 GMT</lastBuildDate>
 <image><url>https://merzenichaktuell.hk-growthoperator.de/assets/img/avatar-1024.png</url><title>Merzenich Aktuell – Sport</title><link>https://merzenichaktuell.hk-growthoperator.de/sport/</link></image>
 <atom:link href="https://merzenichaktuell.hk-growthoperator.de/sport/feed.xml" rel="self" type="application/rss+xml"/>
 <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+<item>
+<title>Fußball in Merzenich: Bilanz zur Winterpause, SC Zweiter und Morschenich Tabellenführer</title>
+<link>https://merzenichaktuell.hk-growthoperator.de/sport/fussball-merzenich-winterpause-bilanz-sc-zweiter-golzheim-sechster-morschenich-tabellenfuehrer-2026-12-13/</link>
+<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/sport/fussball-merzenich-winterpause-bilanz-sc-zweiter-golzheim-sechster-morschenich-tabellenfuehrer-2026-12-13/</guid>
+<pubDate>Sat, 26 Dec 2026 20:24:00 GMT</pubDate>
+<category>Sport</category>
+<category>Merzenich</category>
+<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
+<description>Der SC Merzenich gewinnt alle drei Spiele bis zur Winterpause und überwintert auf Rang zwei der Kreisliga A, Golzheim steht auf Platz sechs. Morschenich führt die Kreisliga B2 an, Girbelsrath ist Vorletzter.</description>
+<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/sport/sport-02-11b84171a8.jpg" medium="image"><media:credit>WaldiWuff / Wikimedia Commons · CC0</media:credit><media:description>Fußballplatz</media:description></media:content>
+</item>
 <item>
 <title>Von Merzenich zum Titel: SCM-Spieler Narciso Lubaça gewinnt mit Two Stripes United die Icon League</title>
 <link>https://merzenichaktuell.hk-growthoperator.de/sport/narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06/</link>
@@ -329,17 +340,6 @@
 <dc:creator>Redaktion Merzenich Aktuell</dc:creator>
 <description>Der SV Morschenich setzt sich in einem torreichen Heimspiel mit 5:3 gegen Sportfreunde Düren II durch und führt weiter die Kreisliga B Staffel 2 an.</description>
 <media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/sport/sport-13-fee5d2ea04.jpg" medium="image"><media:credit>BikeMike / Wikimedia Commons · CC0</media:credit><media:description>Fußballplatz</media:description></media:content>
-</item>
-<item>
-<title>SC Merzenich gewinnt 3:2 gegen BC Oberzier</title>
-<link>https://merzenichaktuell.hk-growthoperator.de/sport/sc-merzenich-oberzier-3-2/</link>
-<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/sport/sc-merzenich-oberzier-3-2/</guid>
-<pubDate>Mon, 14 Sep 2026 07:15:00 GMT</pubDate>
-<category>Sport</category>
-<category>Merzenich</category>
-<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
-<description>Der SC 1919 Merzenich gewinnt sein Heimspiel gegen BC Oberzier mit 3:2 und steht nach vier Spielen mit neun Punkten auf Platz fünf der Kreisliga A.</description>
-<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/sport/sport-11-b83e938f96.jpg" medium="image"><media:credit>Håkan Dahlström / Wikimedia Commons · CC BY 2.0</media:credit><media:description>Fußballplatz</media:description></media:content>
 </item>
 </channel>
 </rss>

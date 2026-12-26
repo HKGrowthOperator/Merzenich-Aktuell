@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Info- und Startnachmittag zur Firmvorbereitung 2027
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:firmvorbereitung-startnachmittag-morschenich-2027-01-10@merzenich-aktue
+ ll.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270110T130000Z
+DTEND:20270110T143000Z
+SUMMARY:Info- und Startnachmittag zur Firmvorbereitung 2027
+DESCRIPTION:Jugendliche\, die sich 2027 firmen lassen möchten\, erfahren a
+ m Sonntag\, 10. Januar\, von 14 bis 15.30 Uhr in der Lambertuskapelle Mors
+ chenich alles zur Vorbereitung.\nVeranstalter: Firmteam des Pastoralen Rau
+ ms Merzenich\, Niederzier\, Nörvenich und Vettweiß\nhttps://merzenichakt
+ uell.hk-growthoperator.de/termine/firmvorbereitung-startnachmittag-morsche
+ nich-2027-01-10/
+LOCATION:Lambertuskapelle Morschenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/firmvorbereitung-
+ startnachmittag-morschenich-2027-01-10/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

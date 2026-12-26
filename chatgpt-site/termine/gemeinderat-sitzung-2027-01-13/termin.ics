@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:9. Sitzung des Gemeinderates: Einbringung des Haushalts 2027
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:gemeinderat-sitzung-2027-01-13@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270113T170000Z
+SUMMARY:9. Sitzung des Gemeinderates: Einbringung des Haushalts 2027
+DESCRIPTION:Der Gemeinderat kommt am Mittwoch\, 13. Januar\, um 18 Uhr im R
+ atssaal zu einer Sondersitzung zusammen. Eingebracht wird der Haushaltsent
+ wurf 2027\; außerdem geht es um die Altschuldenhilfe.\nVeranstalter: Geme
+ inde Merzenich\nhttps://merzenichaktuell.hk-growthoperator.de/termine/geme
+ inderat-sitzung-2027-01-13/
+LOCATION:Rathaus Merzenich\, Ratssaal
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/gemeinderat-sitzu
+ ng-2027-01-13/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

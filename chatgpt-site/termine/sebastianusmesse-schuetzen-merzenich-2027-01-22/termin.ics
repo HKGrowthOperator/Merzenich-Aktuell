@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Messe zum Sebastianustag der Schützenbruderschaft
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sebastianusmesse-schuetzen-merzenich-2027-01-22@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270122T170000Z
+SUMMARY:Messe zum Sebastianustag der Schützenbruderschaft
+DESCRIPTION:Zum Fest ihres Schutzpatrons feiert die St.-Sebastianus-Schütz
+ enbruderschaft am Freitag\, 22. Januar\, um 18 Uhr eine Messe in St. Laure
+ ntius.\nVeranstalter: St.-Sebastianus-Schützenbruderschaft Merzenich und 
+ Pfarrgemeinde\nhttps://merzenichaktuell.hk-growthoperator.de/termine/sebas
+ tianusmesse-schuetzen-merzenich-2027-01-22/
+LOCATION:Pfarrkirche St. Laurentius Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/sebastianusmesse-
+ schuetzen-merzenich-2027-01-22/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

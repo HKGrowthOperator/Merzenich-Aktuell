@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Senioren-Nachmittag im evangelischen Gemeindehaus
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ev-senioren-nachmittag-merzenich-2027-01-20@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270120T140000Z
+DTEND:20270120T160000Z
+SUMMARY:Senioren-Nachmittag im evangelischen Gemeindehaus
+DESCRIPTION:Der Senioren-Nachmittag der evangelischen Gemeinde ist am Mittw
+ och\, 20. Januar\, von 15 bis 17 Uhr im Gemeindehaus.\nVeranstalter: Evang
+ elische Gemeinde zu Düren\, Bezirk Merzenich\nhttps://merzenichaktuell.hk
+ -growthoperator.de/termine/ev-senioren-nachmittag-merzenich-2027-01-20/
+LOCATION:Evangelisches Gemeindehaus Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/ev-senioren-nachm
+ ittag-merzenich-2027-01-20/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dankmesse der Sternsinger
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:dankmesse-sternsinger-st-laurentius-merzenich-2027-01-10@merzenich-aktu
+ ell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270110T083000Z
+SUMMARY:Dankmesse der Sternsinger
+DESCRIPTION:Nach ihren Hausbesuchen feiern die Sternsinger am Sonntag\, 10.
+  Januar\, um 9.30 Uhr in St. Laurentius die Dankmesse.\nVeranstalter: Kath
+ olische Pfarrgemeinden Merzenich und Niederzier\nhttps://merzenichaktuell.
+ hk-growthoperator.de/termine/dankmesse-sternsinger-st-laurentius-merzenich
+ -2027-01-10/
+LOCATION:Pfarrkirche St. Laurentius Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/dankmesse-sternsi
+ nger-st-laurentius-merzenich-2027-01-10/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sitzung des Gemeinderates
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:gemeinderat-sitzung-2027-01-28@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270128T170000Z
+SUMMARY:Sitzung des Gemeinderates
+DESCRIPTION:Der Gemeinderat tagt am Donnerstag\, 28. Januar\, um 18 Uhr im 
+ Ratssaal des Rathauses.\nVeranstalter: Gemeinde Merzenich\nhttps://merzeni
+ chaktuell.hk-growthoperator.de/termine/gemeinderat-sitzung-2027-01-28/
+LOCATION:Rathaus Merzenich\, Ratssaal
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/gemeinderat-sitzu
+ ng-2027-01-28/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

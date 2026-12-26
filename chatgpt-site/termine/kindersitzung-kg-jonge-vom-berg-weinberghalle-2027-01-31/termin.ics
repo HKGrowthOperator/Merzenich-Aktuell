@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kindersitzung der KG Jonge vom Berg
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:kindersitzung-kg-jonge-vom-berg-weinberghalle-2027-01-31@merzenich-aktu
+ ell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270131T134500Z
+DTEND:20270131T160000Z
+SUMMARY:Kindersitzung der KG Jonge vom Berg
+DESCRIPTION:Die KG Jonge vom Berg lädt am Sonntag\, 31. Januar\, zur Kinde
+ rsitzung in die Weinberghalle ein\; Beginn laut Veranstalter um 14.45 Uhr.
+ \nVeranstalter: KG Jonge vom Berg Merzenich\nhttps://merzenichaktuell.hk-g
+ rowthoperator.de/termine/kindersitzung-kg-jonge-vom-berg-weinberghalle-202
+ 7-01-31/
+LOCATION:Weinberghalle Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/kindersitzung-kg-
+ jonge-vom-berg-weinberghalle-2027-01-31/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

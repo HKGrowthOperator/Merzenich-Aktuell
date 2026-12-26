@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jahresabschlussmesse in St. Laurentius
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:jahresabschlussmesse-st-laurentius-merzenich-2026-12-31@merzenich-aktue
+ ll.de
+DTSTAMP:20261226T060000Z
+DTSTART:20261231T153000Z
+SUMMARY:Jahresabschlussmesse in St. Laurentius
+DESCRIPTION:An Silvester\, Donnerstag\, 31. Dezember\, feiert die Pfarrgeme
+ inde um 16.30 Uhr in St. Laurentius die Messe zum Jahresabschluss.\nVerans
+ talter: Katholische Pfarrgemeinden Merzenich und Niederzier\nhttps://merze
+ nichaktuell.hk-growthoperator.de/termine/jahresabschlussmesse-st-laurentiu
+ s-merzenich-2026-12-31/
+LOCATION:Pfarrkirche St. Laurentius Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/jahresabschlussme
+ sse-st-laurentius-merzenich-2026-12-31/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

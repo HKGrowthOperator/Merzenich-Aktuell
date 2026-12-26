@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Abfuhr der Weihnachtsbäume
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:weihnachtsbaumabfuhr-merzenich-2027-01-14@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270114T050000Z
+SUMMARY:Abfuhr der Weihnachtsbäume
+DESCRIPTION:Am Donnerstag\, 14. Januar\, werden die Weihnachtsbäume abgeho
+ lt. Sie müssen bis 6 Uhr abgeschmückt und gut sichtbar an der Straße li
+ egen.\nVeranstalter: Gemeinde Merzenich\nhttps://merzenichaktuell.hk-growt
+ hoperator.de/termine/weihnachtsbaumabfuhr-merzenich-2027-01-14/
+LOCATION:Gesamtes Gemeindegebiet
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/weihnachtsbaumabf
+ uhr-merzenich-2027-01-14/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

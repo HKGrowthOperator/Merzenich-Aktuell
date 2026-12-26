@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Heilige Messe mit Kindersegnung in Golzheim
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:messe-kindersegnung-golzheim-2026-12-27@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20261227T083000Z
+SUMMARY:Heilige Messe mit Kindersegnung in Golzheim
+DESCRIPTION:Auch in Golzheim segnet die Pfarrgemeinde am Fest der Heiligen 
+ Familie die Kinder: Messe am Sonntag\, 27. Dezember\, um 9.30 Uhr.\nVerans
+ talter: Katholische Pfarrgemeinden Merzenich und Niederzier\nhttps://merze
+ nichaktuell.hk-growthoperator.de/termine/messe-kindersegnung-golzheim-2026
+ -12-27/
+LOCATION:Pfarrkirche Golzheim
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/messe-kindersegnu
+ ng-golzheim-2026-12-27/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Heilige Messe mit Kindersegnung am Fest der Heiligen Familie
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:messe-kindersegnung-st-laurentius-merzenich-2026-12-27@merzenich-aktuel
+ l.de
+DTSTAMP:20261226T060000Z
+DTSTART:20261227T083000Z
+SUMMARY:Heilige Messe mit Kindersegnung am Fest der Heiligen Familie
+DESCRIPTION:Am Fest der Heiligen Familie feiert die Pfarrgemeinde am Sonnta
+ g\, 27. Dezember\, um 9.30 Uhr in St. Laurentius eine Messe\, in der die K
+ inder gesegnet werden.\nVeranstalter: Katholische Pfarrgemeinden Merzenich
+  und Niederzier\nhttps://merzenichaktuell.hk-growthoperator.de/termine/mes
+ se-kindersegnung-st-laurentius-merzenich-2026-12-27/
+LOCATION:Pfarrkirche St. Laurentius Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/messe-kindersegnu
+ ng-st-laurentius-merzenich-2026-12-27/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

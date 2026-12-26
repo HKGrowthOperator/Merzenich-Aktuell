@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kindersitzung in der Maarhalle Girbelsrath
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:kindersitzung-girbelsrath-maarhalle-2027-01-31@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270131T130000Z
+SUMMARY:Kindersitzung in der Maarhalle Girbelsrath
+DESCRIPTION:Am Sonntag\, 31. Januar\, feiern die Karnevals- und Bühnenfreu
+ nde Girbelsrath um 14 Uhr ihre Kindersitzung in der Maarhalle.\nVeranstalt
+ er: Karnevals- und Bühnenfreunde Girbelsrath 1925\nhttps://merzenichaktue
+ ll.hk-growthoperator.de/termine/kindersitzung-girbelsrath-maarhalle-2027-0
+ 1-31/
+LOCATION:Maarhalle Girbelsrath
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/kindersitzung-gir
+ belsrath-maarhalle-2027-01-31/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

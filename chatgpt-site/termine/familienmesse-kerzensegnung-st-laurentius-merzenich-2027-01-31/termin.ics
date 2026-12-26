@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Familienmesse mit Kerzensegnung
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:familienmesse-kerzensegnung-st-laurentius-merzenich-2027-01-31@merzenic
+ h-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270131T083000Z
+SUMMARY:Familienmesse mit Kerzensegnung
+DESCRIPTION:Am Sonntag\, 31. Januar\, feiert die Pfarrgemeinde um 9.30 Uhr 
+ in St. Laurentius eine Familienmesse\, in der die Kerzen gesegnet werden.\
+ nVeranstalter: Katholische Pfarrgemeinden Merzenich und Niederzier\nhttps:
+ //merzenichaktuell.hk-growthoperator.de/termine/familienmesse-kerzensegnun
+ g-st-laurentius-merzenich-2027-01-31/
+LOCATION:Pfarrkirche St. Laurentius Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/familienmesse-ker
+ zensegnung-st-laurentius-merzenich-2027-01-31/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wortgottesdienst zum Patronatsfest der St.-Lambertus-Schützen
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:patronatsfest-lambertus-schuetzen-wortgottesdienst-morschenich-2027-01-
+ 16@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270116T163000Z
+SUMMARY:Wortgottesdienst zum Patronatsfest der St.-Lambertus-Schützen
+DESCRIPTION:Zum Patronatsfest\, dem kleinen Schützenfest\, feiert die St.-
+ Lambertus-Schützenbruderschaft am Samstag\, 16. Januar\, um 17.30 Uhr ein
+ en Wortgottesdienst in der Lambertuskapelle.\nVeranstalter: St.-Lambertus-
+ Schützenbruderschaft Morschenich und Pfarrgemeinde\nhttps://merzenichaktu
+ ell.hk-growthoperator.de/termine/patronatsfest-lambertus-schuetzen-wortgot
+ tesdienst-morschenich-2027-01-16/
+LOCATION:Lambertuskapelle Morschenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/patronatsfest-lam
+ bertus-schuetzen-wortgottesdienst-morschenich-2027-01-16/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

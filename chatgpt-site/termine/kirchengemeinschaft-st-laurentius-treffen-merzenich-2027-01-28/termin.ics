@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Offenes Treffen der Ortsgruppe Kirchengemeinschaft St. Laurent
+ ius
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:kirchengemeinschaft-st-laurentius-treffen-merzenich-2027-01-28@merzenic
+ h-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270128T180000Z
+SUMMARY:Offenes Treffen der Ortsgruppe Kirchengemeinschaft St. Laurentius
+DESCRIPTION:Die Ortsgruppe der Kirchengemeinschaft St. Laurentius trifft si
+ ch am Donnerstag\, 28. Januar\, um 19 Uhr im Pfarrheim\; eingeladen sind a
+ lle Interessierten.\nVeranstalter: Kirchengemeinschaft St. Laurentius Merz
+ enich\nhttps://merzenichaktuell.hk-growthoperator.de/termine/kirchengemein
+ schaft-st-laurentius-treffen-merzenich-2027-01-28/
+LOCATION:Pfarrheim St. Laurentius Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/kirchengemeinscha
+ ft-st-laurentius-treffen-merzenich-2027-01-28/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

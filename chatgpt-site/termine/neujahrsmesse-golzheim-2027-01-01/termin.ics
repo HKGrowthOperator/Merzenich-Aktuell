@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neujahrsmesse zum Hochfest der Gottesmutter Maria in Golzheim
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:neujahrsmesse-golzheim-2027-01-01@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270101T100000Z
+SUMMARY:Neujahrsmesse zum Hochfest der Gottesmutter Maria in Golzheim
+DESCRIPTION:Am Neujahrstag\, Freitag\, 1. Januar\, feiert die Pfarrgemeinde
+  um 11 Uhr in Golzheim die Messe zum Hochfest der Gottesmutter Maria.\nVer
+ anstalter: Katholische Pfarrgemeinden Merzenich und Niederzier\nhttps://me
+ rzenichaktuell.hk-growthoperator.de/termine/neujahrsmesse-golzheim-2027-01
+ -01/
+LOCATION:Pfarrkirche Golzheim
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/neujahrsmesse-gol
+ zheim-2027-01-01/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

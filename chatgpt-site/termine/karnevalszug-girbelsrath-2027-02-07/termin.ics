@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Karnevalszug in Girbelsrath mit After-Zoch-Party
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:karnevalszug-girbelsrath-2027-02-07@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270207T091500Z
+SUMMARY:Karnevalszug in Girbelsrath mit After-Zoch-Party
+DESCRIPTION:Am Karnevalssonntag\, 7. Februar\, zieht um 10.15 Uhr der Karne
+ valszug durch Girbelsrath\; danach wird in der Maarhalle weitergefeiert.\n
+ Veranstalter: Karnevals- und Bühnenfreunde Girbelsrath 1925\nhttps://merz
+ enichaktuell.hk-growthoperator.de/termine/karnevalszug-girbelsrath-2027-02
+ -07/
+LOCATION:Girbelsrath\, anschließend Maarhalle
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/karnevalszug-girb
+ elsrath-2027-02-07/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sonntagscafé im Pfarrheim
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sonntagscafe-pfarrheim-merzenich-2027-02-14@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20270214
+SUMMARY:Sonntagscafé im Pfarrheim
+DESCRIPTION:Nach der Messe um 9.30 Uhr öffnet am Sonntag\, 14. Februar\, d
+ as Sonntagscafé im Pfarrheim. Im Januar entfällt es.\nVeranstalter: Kath
+ olische Kirchengemeinde St. Laurentius Merzenich\nhttps://merzenichaktuell
+ .hk-growthoperator.de/termine/sonntagscafe-pfarrheim-merzenich-2027-02-14/
+LOCATION:Pfarrheim St. Laurentius Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/sonntagscafe-pfar
+ rheim-merzenich-2027-02-14/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

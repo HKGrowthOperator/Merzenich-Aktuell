@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-15T18:55:00+01:00",
- "anzahl": 250,
+ "generated": "2026-12-26T21:30:00+01:00",
+ "anzahl": 259,
  "bestand": {
-  "gesamt": 250,
+  "gesamt": 259,
   "ressorts": {
    "nachrichten": 0,
    "blaulicht": 76,
-   "sport": 34,
-   "rathaus": 49,
-   "leben": 55,
+   "sport": 35,
+   "rathaus": 55,
+   "leben": 57,
    "wirtschaft": 9,
    "tipp": 0,
    "menschen": 7,
@@ -16,16 +16,16 @@
    "kultur": 0
   },
   "ortsteile": {
-   "merzenich": 177,
+   "merzenich": 185,
    "golzheim": 28,
    "girbelsrath": 23,
    "morschenich": 13,
-   "buergewald": 9,
+   "buergewald": 10,
    "region": 0
   },
   "listen": {
    "/nachrichten/": {
-    "anzahl": 250,
+    "anzahl": 259,
     "liste": "gepflegt"
    },
    "/blaulicht/": {
@@ -33,15 +33,15 @@
     "liste": "gepflegt"
    },
    "/sport/": {
-    "anzahl": 34,
+    "anzahl": 35,
     "liste": "gepflegt"
    },
    "/rathaus/": {
-    "anzahl": 49,
+    "anzahl": 55,
     "liste": "gepflegt"
    },
    "/leben/": {
-    "anzahl": 55,
+    "anzahl": 57,
     "liste": "gepflegt"
    },
    "/wirtschaft/": {
@@ -65,7 +65,7 @@
     "liste": "keine Seite"
    },
    "/merzenich/": {
-    "anzahl": 177,
+    "anzahl": 185,
     "liste": "gepflegt"
    },
    "/golzheim/": {
@@ -81,7 +81,7 @@
     "liste": "gepflegt"
    },
    "/buergewald/": {
-    "anzahl": 9,
+    "anzahl": 10,
     "liste": "gepflegt"
    }
   },
@@ -101,6 +101,420 @@
  },
  "hinweis": "Kanonischer Inhaltsindex, erzeugt von deploy/inhaltsindex.mjs aus den Artikelseiten. Alle Listen, Feeds und die Startseite werden daraus gebaut.",
  "artikel": [
+  {
+   "id": "2026-12-26-buergewald-merzenich-kirche-stuetzkonstruktion-workshops-gemeinschaftlicher-ort-februar-maerz-2027",
+   "url": "/rathaus/buergewald-merzenich-kirche-stuetzkonstruktion-workshops-gemeinschaftlicher-ort-februar-maerz-2027/",
+   "titel": "Bürgewald (Merzenich): Kirche gestützt, Workshops zum Gemeinschaftsort am 2. Februar und 4. März",
+   "teaser": "Die Verwaltung hat dem Bürgewald-Ausschuss am 26. November den Stand beim Projekt „Neuer gemeinschaftlicher Ort Bürgewald“ vorgelegt. Die Kirche ist gesichert, mehrere Fachplanungen sind vergeben, im neuen Jahr folgen zwei Workshops.",
+   "kicker": "Rathaus · Bürgewald",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "buergewald",
+   "datum": "2026-12-26T21:30:00+01:00",
+   "aktualisiert": "2026-12-26T21:30:00+01:00",
+   "lesezeit": "2 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "buergewald",
+     "label": "Bürgewald"
+    },
+    {
+     "slug": "strukturwandel",
+     "label": "Strukturwandel"
+    },
+    {
+     "slug": "nrw-urban",
+     "label": "NRW.URBAN"
+    },
+    {
+     "slug": "ausschuesse",
+     "label": "Ausschüsse"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/themen/themen-25-7e1a7afdf3.jpg",
+    "srcset": "/assets/editorial-pools/themen/themen-25-7e1a7afdf3-480.webp 480w, /assets/editorial-pools/themen/themen-25-7e1a7afdf3-800.webp 800w, /assets/editorial-pools/themen/themen-25-7e1a7afdf3-1200.webp 1200w, /assets/editorial-pools/themen/themen-25-7e1a7afdf3.jpg 1920w",
+    "alt": "Eine der Hauptstraßen des Geisterortes Morschenich bei Merzenich. Leerstand bedingt durch den Tagebau Hambach der RWE",
+    "width": 1920,
+    "height": 1440,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Stefan Oberreuter / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-26-feuerwehr-merzenich-wehrleitung-bestaetigt-zweiter-stellvertretender-wehrleiter-2026",
+   "url": "/rathaus/feuerwehr-merzenich-wehrleitung-bestaetigt-zweiter-stellvertretender-wehrleiter-2026/",
+   "titel": "Feuerwehr Merzenich: Wehrleitung bestätigt, erstmals zweiter stellvertretender Wehrleiter",
+   "teaser": "Die Freiwillige Feuerwehr Merzenich hat ihre Wehrleitung um einen zweiten Stellvertreter erweitert. Wehrleiter Patrick Harzheim und Stellvertreter Lars Knust wurden laut Amtsblatt einstimmig bestätigt.",
+   "kicker": "Rathaus · Feuerwehr",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-26T21:30:00+01:00",
+   "aktualisiert": "2026-12-26T21:30:00+01:00",
+   "lesezeit": "2 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "feuerwehr",
+     "label": "Feuerwehr"
+    },
+    {
+     "slug": "ehrenamt",
+     "label": "Ehrenamt"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/feuerwehr/feuerwehr-05-64a62b437a.jpg",
+    "srcset": "/assets/editorial-pools/feuerwehr/feuerwehr-05-64a62b437a-480.webp 480w, /assets/editorial-pools/feuerwehr/feuerwehr-05-64a62b437a-800.webp 800w, /assets/editorial-pools/feuerwehr/feuerwehr-05-64a62b437a-1200.webp 1200w, /assets/editorial-pools/feuerwehr/feuerwehr-05-64a62b437a.jpg 1920w",
+    "alt": "Feuerwehrhaus mit Einsatzfahrzeugen",
+    "width": 1920,
+    "height": 1440,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "TUBS / Wikimedia Commons · gemeinfrei",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-26-merzenich-hambach-loop-foerderung-10-6-millionen-euro-erste-23-kilometer",
+   "url": "/rathaus/merzenich-hambach-loop-foerderung-10-6-millionen-euro-erste-23-kilometer/",
+   "titel": "Merzenich am Hambach Loop: Bund und Land geben 10,6 Millionen Euro für 23 Kilometer Rundweg",
+   "teaser": "Bund und Land fördern den Rad- und Wanderweg um den künftigen Hambachsee. Merzenich ist eine der sechs Anrainerkommunen und soll nach Angaben der Gemeinde einen direkten Anschluss bekommen; wo er verlaufen wird, ist noch offen.",
+   "kicker": "Rathaus · Strukturwandel",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-26T21:30:00+01:00",
+   "aktualisiert": "2026-12-26T21:30:00+01:00",
+   "lesezeit": "2 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "strukturwandel",
+     "label": "Strukturwandel"
+    },
+    {
+     "slug": "fahrrad",
+     "label": "Fahrrad"
+    },
+    {
+     "slug": "tagebausee-hambach",
+     "label": "Tagebausee Hambach"
+    },
+    {
+     "slug": "rheinisches-revier",
+     "label": "Rheinisches Revier"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/wirtschaft/wirtschaft-05-94380a1858.jpg",
+    "srcset": "/assets/editorial-pools/wirtschaft/wirtschaft-05-94380a1858-480.webp 480w, /assets/editorial-pools/wirtschaft/wirtschaft-05-94380a1858-800.webp 800w, /assets/editorial-pools/wirtschaft/wirtschaft-05-94380a1858-1200.webp 1200w, /assets/editorial-pools/wirtschaft/wirtschaft-05-94380a1858.jpg 1920w",
+    "alt": "Schaufelradbagger 286 im Tagebau Hambach",
+    "width": 1920,
+    "height": 1280,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Anıl Öztaş / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-26-a4-merzenich-langerwehe-deckensanierung-engstellen-richtung-aachen-bis-15-maerz-2027",
+   "url": "/leben/a4-merzenich-langerwehe-deckensanierung-engstellen-richtung-aachen-bis-15-maerz-2027/",
+   "titel": "A4 bei Merzenich: Engstellen Richtung Aachen bis 15. März wegen Deckensanierung",
+   "teaser": "Seit dem 17. Dezember gilt auf der A4 zwischen den Anschlussstellen Merzenich und Langerwehe eine neue Bauphase. In Fahrtrichtung Aachen bleiben auf fast fünf Kilometern höchstens 3,5 Meter Durchfahrtsbreite.",
+   "kicker": "Verkehr · A4",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-26T21:30:00+01:00",
+   "aktualisiert": "2026-12-26T21:30:00+01:00",
+   "lesezeit": "2 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "verkehr",
+     "label": "Verkehr"
+    },
+    {
+     "slug": "a4",
+     "label": "A4"
+    },
+    {
+     "slug": "baustelle",
+     "label": "Baustelle"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/themen/themen-07-fe61f0f669.jpg",
+    "srcset": "/assets/editorial-pools/themen/themen-07-fe61f0f669-480.webp 480w, /assets/editorial-pools/themen/themen-07-fe61f0f669-800.webp 800w, /assets/editorial-pools/themen/themen-07-fe61f0f669-1200.webp 1200w, /assets/editorial-pools/themen/themen-07-fe61f0f669.jpg 1920w",
+    "alt": "Here you see an environmental protection area in lower saxony, northern Germany. It is named \"Moor aside Buxtehude\". The sand wall is the preparation for a highway passing the area",
+    "width": 1920,
+    "height": 1280,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "CrocodileRobert / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-26-festschrift-800-jahre-merzenich-erschienen-preis-35-euro-verkauf-rathaus",
+   "url": "/leben/festschrift-800-jahre-merzenich-erschienen-preis-35-euro-verkauf-rathaus/",
+   "titel": "Festschrift „800 Jahre Merzenich“ erschienen: 35 Euro im Rathaus, ab Februar 40 Euro",
+   "teaser": "Die Gemeinde hat zum Ortsjubiläum einen 200 Seiten starken Sammelband zur Geschichte Merzenichs herausgebracht. Die Auflage ist auf 800 Stück begrenzt, verkauft wird im Rathaus, das bis 3. Januar geschlossen ist.",
+   "kicker": "Leben · Ortsgeschichte",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-26T21:30:00+01:00",
+   "aktualisiert": "2026-12-26T21:30:00+01:00",
+   "lesezeit": "2 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "jubilaeum",
+     "label": "Jubiläum"
+    },
+    {
+     "slug": "merzenich",
+     "label": "Merzenich"
+    },
+    {
+     "slug": "rathaus",
+     "label": "Rathaus"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-33-8624bfd55e.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-33-8624bfd55e-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-33-8624bfd55e-800.webp 800w, /assets/editorial-pools/aktuell/aktuell-33-8624bfd55e.jpg 800w",
+    "alt": "Rathaus Merzenich, abends rot angestrahlt",
+    "width": 800,
+    "height": 640,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Gemeinde Merzenich",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-26-gemeinderat-merzenich-3-dezember-2026-beschluesse-hebesaetze-hundesteuer-abwasser-2027",
+   "url": "/rathaus/gemeinderat-merzenich-3-dezember-2026-beschluesse-hebesaetze-hundesteuer-abwasser-2027/",
+   "titel": "Gemeinderat Merzenich beschließt höhere Grundsteuer, Hundesteuer und Abwassergebühren für 2027",
+   "teaser": "In seiner Sitzung am 3. Dezember hat der Rat die Abgaben für das kommende Jahr festgelegt, die Grundsteuer B gegen die Stimmen der Opposition. Inzwischen sind die Satzungen bekannt gemacht, sie gelten ab dem 1. Januar 2027.",
+   "kicker": "Rathaus · Gemeinderat",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-26T21:26:00+01:00",
+   "aktualisiert": "2026-12-26T21:26:00+01:00",
+   "lesezeit": "7 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    },
+    {
+     "slug": "steuern",
+     "label": "Steuern und Gebühren"
+    },
+    {
+     "slug": "haushalt",
+     "label": "Haushalt"
+    },
+    {
+     "slug": "gemeindefinanzen",
+     "label": "Gemeindefinanzen"
+    },
+    {
+     "slug": "brandschutz",
+     "label": "Brandschutz"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-33-8624bfd55e.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-33-8624bfd55e-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-33-8624bfd55e-800.webp 800w, /assets/editorial-pools/aktuell/aktuell-33-8624bfd55e.jpg 800w",
+    "alt": "Rathaus Merzenich, abends rot angestrahlt",
+    "width": 800,
+    "height": 640,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Gemeinde Merzenich",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-26-merzenich-haushalt-2027-einbringung-verschoben-sondersitzung-13-januar-2027",
+   "url": "/rathaus/merzenich-haushalt-2027-einbringung-verschoben-sondersitzung-13-januar-2027/",
+   "titel": "Haushalt 2027 in Merzenich: Einbringung verschoben, Sondersitzung des Rates am 13. Januar",
+   "teaser": "Wegen eines Formfehlers konnte der Haushaltsentwurf 2027 am 3. Dezember nicht in den Gemeinderat eingebracht werden. Das geschieht nun in einer Sondersitzung am 13. Januar 2027, einen Tag später folgt die erste Lesung im Haupt- und Finanzausschuss.",
+   "kicker": "Rathaus · Haushalt",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-26T21:26:00+01:00",
+   "aktualisiert": "2026-12-26T21:26:00+01:00",
+   "lesezeit": "2 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "haushalt",
+     "label": "Haushalt"
+    },
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    },
+    {
+     "slug": "gemeindefinanzen",
+     "label": "Gemeindefinanzen"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-34-12d812f7a9.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-34-12d812f7a9-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-34-12d812f7a9.jpg 600w",
+    "alt": "Rathaus Merzenich mit Rosenbeet",
+    "width": 600,
+    "height": 800,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Gemeinde Merzenich",
+    "symbol": true,
+    "stufe": "C"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-26-fussball-merzenich-winterpause-bilanz-sc-zweiter-golzheim-sechster-morschenich-tabellenfuehrer-2026-12-13",
+   "url": "/sport/fussball-merzenich-winterpause-bilanz-sc-zweiter-golzheim-sechster-morschenich-tabellenfuehrer-2026-12-13/",
+   "titel": "Fußball in Merzenich: Bilanz zur Winterpause, SC Zweiter und Morschenich Tabellenführer",
+   "teaser": "Der SC Merzenich gewinnt alle drei Spiele bis zur Winterpause und überwintert auf Rang zwei der Kreisliga A, Golzheim steht auf Platz sechs. Morschenich führt die Kreisliga B2 an, Girbelsrath ist Vorletzter.",
+   "kicker": "Sport · Fußball",
+   "ressort": "sport",
+   "ressortLabel": "Sport",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-26T21:24:00+01:00",
+   "aktualisiert": "2026-12-26T21:24:00+01:00",
+   "lesezeit": "5 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "fussball",
+     "label": "Fußball"
+    },
+    {
+     "slug": "sport",
+     "label": "Sport"
+    },
+    {
+     "slug": "kreisliga-a",
+     "label": "Kreisliga A"
+    },
+    {
+     "slug": "kreisliga-b",
+     "label": "Kreisliga B"
+    },
+    {
+     "slug": "sc-1919-merzenich",
+     "label": "SC 1919 Merzenich"
+    },
+    {
+     "slug": "fc-golzheim",
+     "label": "FC Golzheim"
+    },
+    {
+     "slug": "sv-morschenich",
+     "label": "SV Morschenich"
+    },
+    {
+     "slug": "rhenania-girbelsrath",
+     "label": "Rhenania Girbelsrath"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/sport/sport-02-11b84171a8.jpg",
+    "srcset": "/assets/editorial-pools/sport/sport-02-11b84171a8-480.webp 480w, /assets/editorial-pools/sport/sport-02-11b84171a8-800.webp 800w, /assets/editorial-pools/sport/sport-02-11b84171a8-1200.webp 1200w, /assets/editorial-pools/sport/sport-02-11b84171a8.jpg 1920w",
+    "alt": "Fußballplatz",
+    "width": 1920,
+    "height": 1440,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "WaldiWuff / Wikimedia Commons · CC0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-26-merzenich-zwischen-den-jahren-rathaus-notdienst-abfuhr-weihnachtsbaeume-2027",
+   "url": "/rathaus/merzenich-zwischen-den-jahren-rathaus-notdienst-abfuhr-weihnachtsbaeume-2027/",
+   "titel": "Merzenich zwischen den Jahren: Rathaus zu, Notdienst am 28. Dezember, Weihnachtsbäume am 14. Januar",
+   "teaser": "Das Rathaus bleibt bis zum 3. Januar geschlossen, Gelbe Säcke werden am 28. Dezember abgeholt, und für Gartenwasserzähler läuft bis 15. Januar eine Ausschlussfrist. Zwei Angaben im Amtsblatt 13/2026 sind falsch.",
+   "kicker": "Rathaus · Service",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-26T21:22:00+01:00",
+   "aktualisiert": "2026-12-26T21:22:00+01:00",
+   "lesezeit": "5 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "abfall",
+     "label": "Abfall"
+    },
+    {
+     "slug": "rathaus",
+     "label": "Rathaus"
+    },
+    {
+     "slug": "amtsblatt",
+     "label": "Amtsblatt"
+    },
+    {
+     "slug": "kleidertreff",
+     "label": "Kleidertreff"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/themen/themen-20-72a84de410.jpg",
+    "srcset": "/assets/editorial-pools/themen/themen-20-72a84de410-480.webp 480w, /assets/editorial-pools/themen/themen-20-72a84de410-800.webp 800w, /assets/editorial-pools/themen/themen-20-72a84de410-1200.webp 1200w, /assets/editorial-pools/themen/themen-20-72a84de410.jpg 1920w",
+    "alt": "Richen, ein Ortsteil von Groß-Umstadt (Hessen, Deutschland)",
+    "width": 1920,
+    "height": 2357,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "4028mdk09 / Wikimedia Commons · CC BY-SA 3.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
   {
    "id": "2026-12-15-adventsfenster-rathaus-merzenich-2026-12-15-lebendiger-adventskalender",
    "url": "/leben/adventsfenster-rathaus-merzenich-2026-12-15-lebendiger-adventskalender/",
@@ -10319,30 +10733,30 @@
   }
  ],
  "aufmacher": {
-  "id": "2026-12-15-adventsfenster-rathaus-merzenich-2026-12-15-lebendiger-adventskalender",
-  "url": "/leben/adventsfenster-rathaus-merzenich-2026-12-15-lebendiger-adventskalender/",
-  "titel": "Adventsfenster am Rathaus Merzenich: Bläser, Glühwein und eine leuchtende 15 am Giebel"
+  "id": "2026-12-26-buergewald-merzenich-kirche-stuetzkonstruktion-workshops-gemeinschaftlicher-ort-februar-maerz-2027",
+  "url": "/rathaus/buergewald-merzenich-kirche-stuetzkonstruktion-workshops-gemeinschaftlicher-ort-februar-maerz-2027/",
+  "titel": "Bürgewald (Merzenich): Kirche gestützt, Workshops zum Gemeinschaftsort am 2. Februar und 4. März"
  },
  "nebenmeldungen": [
   {
-   "id": "2026-12-11-merzenich-ellebachwinkel-baustart-erste-vier-einfamilienhaeuser-alter-sportplatz-c8",
-   "url": "/rathaus/merzenich-ellebachwinkel-baustart-erste-vier-einfamilienhaeuser-alter-sportplatz-c8/",
-   "titel": "Baustart am Ellebachwinkel in Merzenich: Erste vier Häuser auf dem alten Sportplatz"
+   "id": "2026-12-26-feuerwehr-merzenich-wehrleitung-bestaetigt-zweiter-stellvertretender-wehrleiter-2026",
+   "url": "/rathaus/feuerwehr-merzenich-wehrleitung-bestaetigt-zweiter-stellvertretender-wehrleiter-2026/",
+   "titel": "Feuerwehr Merzenich: Wehrleitung bestätigt, erstmals zweiter stellvertretender Wehrleiter"
   },
   {
-   "id": "2026-12-11-merzenich-kreisumlage-2027-2028-buergermeister-verweigern-benehmen-kreis-dueren",
-   "url": "/rathaus/merzenich-kreisumlage-2027-2028-buergermeister-verweigern-benehmen-kreis-dueren/",
-   "titel": "Kreisumlage: Merzenichs Bürgermeister und Amtskollegen verweigern dem Kreis Düren das Benehmen"
+   "id": "2026-12-26-merzenich-hambach-loop-foerderung-10-6-millionen-euro-erste-23-kilometer",
+   "url": "/rathaus/merzenich-hambach-loop-foerderung-10-6-millionen-euro-erste-23-kilometer/",
+   "titel": "Merzenich am Hambach Loop: Bund und Land geben 10,6 Millionen Euro für 23 Kilometer Rundweg"
   },
   {
-   "id": "2026-12-11-s-bahnhof-merzenich-p-r-anlage-parkgebuehren-zweckbindung-go-rheinland-m157-2026",
-   "url": "/rathaus/s-bahnhof-merzenich-p-r-anlage-parkgebuehren-zweckbindung-go-rheinland-m157-2026/",
-   "titel": "S-Bahnhof Merzenich: Parkgebühren am P+R-Platz wären laut Verwaltung jetzt erlaubt"
+   "id": "2026-12-26-a4-merzenich-langerwehe-deckensanierung-engstellen-richtung-aachen-bis-15-maerz-2027",
+   "url": "/leben/a4-merzenich-langerwehe-deckensanierung-engstellen-richtung-aachen-bis-15-maerz-2027/",
+   "titel": "A4 bei Merzenich: Engstellen Richtung Aachen bis 15. März wegen Deckensanierung"
   },
   {
-   "id": "2026-12-11-merzenich-14-bis-20-dezember-2026-weihnachtsfenster-rathaus-funky-monkeys-weinberghalle",
-   "url": "/leben/merzenich-14-bis-20-dezember-2026-weihnachtsfenster-rathaus-funky-monkeys-weinberghalle/",
-   "titel": "Merzenich vom 14. bis 20. Dezember: Weihnachtsfenster am Rathaus, Funky Monkeys in der Weinberghalle"
+   "id": "2026-12-26-festschrift-800-jahre-merzenich-erschienen-preis-35-euro-verkauf-rathaus",
+   "url": "/leben/festschrift-800-jahre-merzenich-erschienen-preis-35-euro-verkauf-rathaus/",
+   "titel": "Festschrift „800 Jahre Merzenich“ erschienen: 35 Euro im Rathaus, ab Februar 40 Euro"
   }
  ],
  "startseitenMotive": {
@@ -10362,22 +10776,21 @@
   "editorial-pools/aktuell/aktuell-13-33d9d347f2": 1,
   "editorial-pools/aktuell/aktuell-31-57ea8000a6": 2,
   "editorial-pools/aktuell/aktuell-32-24be9a0c1c": 2,
-  "editorial-pools/blaulicht/blaulicht-05-ec25c697b3": 1,
+  "editorial-pools/aktuell/aktuell-33-8624bfd55e": 2,
+  "editorial-pools/aktuell/aktuell-34-12d812f7a9": 1,
   "editorial-pools/blaulicht/blaulicht-10-85fcb93e91": 1,
   "editorial-pools/blaulicht/blaulicht-13-f2236bb05e": 1,
   "editorial-pools/digitaldetail/digitaldetail-01-8758d856d5": 1,
   "editorial-pools/feuerwehr/feuerwehr-01-cacd404127": 1,
+  "editorial-pools/feuerwehr/feuerwehr-05-64a62b437a": 1,
   "editorial-pools/feuerwehr/feuerwehr-17-06a888ad36": 1,
   "editorial-pools/feuerwehr/feuerwehr-19-1b61ac5382": 1,
-  "editorial-pools/kultur/kultur-01-8826d38c5d": 1,
   "editorial-pools/polizei/polizei-10-b2dae76ca0": 1,
-  "editorial-pools/schule/schule-03-dbb36132c8": 1,
   "editorial-pools/technik/technik-04-149fab0f23": 1,
-  "editorial-pools/themen/themen-06-bc6b8eed4f": 1,
+  "editorial-pools/themen/themen-07-fe61f0f669": 1,
   "editorial-pools/themen/themen-12-1e67d8491e": 1,
   "editorial-pools/themen/themen-15-30a6b323da": 2,
-  "editorial-pools/themen/themen-20-72a84de410": 1,
-  "editorial-pools/themen/themen-23-f5560260b4": 2,
+  "editorial-pools/themen/themen-20-72a84de410": 2,
   "editorial-pools/themen/themen-24-960e0101ba": 1,
   "editorial-pools/themen/themen-25-7e1a7afdf3": 2,
   "editorial-pools/themen/themen-26-299418b5e9": 1,
@@ -10385,8 +10798,8 @@
   "editorial-pools/themen/themen-28-0db85162b4": 1,
   "editorial-pools/themen/themen-32-afa00764e4": 1,
   "editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43": 2,
-  "editorial-pools/veranstaltungen/veranstaltungen-15-ab46720923": 1,
   "editorial-pools/veranstaltungen/veranstaltungen-18-246e60a7fc": 2,
+  "editorial-pools/wirtschaft/wirtschaft-05-94380a1858": 1,
   "places/buergewald": 1,
   "places/girbelsrath": 1,
   "places/golzheim": 1,
@@ -10398,11 +10811,11 @@
   "responsive/5191bb10b6a3de": 1
  },
  "buehnenMotive": [
-  "editorial-pools/aktuell/aktuell-31-57ea8000a6",
-  "editorial-pools/aktuell/aktuell-32-24be9a0c1c",
-  "editorial-pools/themen/themen-24-960e0101ba",
-  "editorial-pools/themen/themen-32-afa00764e4",
-  "editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43"
+  "editorial-pools/aktuell/aktuell-33-8624bfd55e",
+  "editorial-pools/feuerwehr/feuerwehr-05-64a62b437a",
+  "editorial-pools/themen/themen-07-fe61f0f669",
+  "editorial-pools/themen/themen-25-7e1a7afdf3",
+  "editorial-pools/wirtschaft/wirtschaft-05-94380a1858"
  ],
  "motivMax": 2
 }

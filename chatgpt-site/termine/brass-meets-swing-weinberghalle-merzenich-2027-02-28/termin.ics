@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brass meets Swing: Brass Band Düren und Uni Big Band Siegen
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:brass-meets-swing-weinberghalle-merzenich-2027-02-28@merzenich-aktuell.
+ de
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:Brass meets Swing: Brass Band Düren und Uni Big Band Siegen
+DESCRIPTION:Die Brass Band Düren und die Uni Big Band Siegen spielen am So
+ nntag\, 28. Februar\, in der Weinberghalle. Uhrzeit und Karten laut Verans
+ talter noch offen.\nVeranstalter: Gemeinde Merzenich\nhttps://merzenichakt
+ uell.hk-growthoperator.de/termine/brass-meets-swing-weinberghalle-merzenic
+ h-2027-02-28/
+LOCATION:Weinberghalle Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/brass-meets-swing
+ -weinberghalle-merzenich-2027-02-28/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,860 @@
+{
+ "hinweis": "Kalenderpflege als Nachhol-Lauf am 26.12.2026 (Claude): neue Termine vom 27.12.2026 bis 28.02.2027 aus Pfarrbrief 10/26, Amtsblatt 13/2026, 16. Kulturkalender, Ratsinformationssystem (termine.ics, Stand 26.12.2026), Pressemitteilungen der Gemeinde, Heimat-Info und Website der KG Jonge vom Berg. Bei abweichenden Uhrzeiten gilt die Angabe des Veranstalters. Ohne belegten Ort weggelassen: Damensitzung der KG Jonge vom Berg am 28.01.2027.",
+ "termine": [
+  {
+   "slug": "messe-kindersegnung-st-laurentius-merzenich-2026-12-27",
+   "titel": "Heilige Messe mit Kindersegnung am Fest der Heiligen Familie",
+   "start": "2026-12-27T09:30:00+01:00",
+   "ort": "Pfarrkirche St. Laurentius Merzenich",
+   "adresse": "Schulstraße, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Kirche",
+   "veranstalter": "Katholische Pfarrgemeinden Merzenich und Niederzier",
+   "beschreibung": "Am Fest der Heiligen Familie feiert die Pfarrgemeinde am Sonntag, 27. Dezember, um 9.30 Uhr in St. Laurentius eine Messe, in der die Kinder gesegnet werden.",
+   "absaetze": [
+    "Am Sonntag, 27. Dezember 2026, dem Fest der Heiligen Familie, beginnt um 9.30 Uhr in der Pfarrkirche St. Laurentius eine Messe mit Kindersegnung. Familien mit Kindern sind ausdrücklich eingeladen.",
+    "Die Messe steht im Gottesdienstplan des aktuellen Pfarrbriefs der Pfarrgemeinden Merzenich und Niederzier."
+   ],
+   "quelle": {
+    "name": "Pfarrbrief Ausgabe 10/26 der Pfarrgemeinden Merzenich und Niederzier (28.11.2026 bis 31.01.2027)",
+    "url": "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "messe-kindersegnung-golzheim-2026-12-27",
+   "titel": "Heilige Messe mit Kindersegnung in Golzheim",
+   "start": "2026-12-27T09:30:00+01:00",
+   "ort": "Pfarrkirche Golzheim",
+   "adresse": "Buirer Straße, 52399 Merzenich-Golzheim",
+   "ortsteil": "Golzheim",
+   "kategorie": "Kirche",
+   "veranstalter": "Katholische Pfarrgemeinden Merzenich und Niederzier",
+   "beschreibung": "Auch in Golzheim segnet die Pfarrgemeinde am Fest der Heiligen Familie die Kinder: Messe am Sonntag, 27. Dezember, um 9.30 Uhr.",
+   "absaetze": [
+    "Zeitgleich mit Merzenich feiert die Pfarrgemeinde am Sonntag, 27. Dezember 2026, um 9.30 Uhr in Golzheim eine Messe mit Kindersegnung zum Fest der Heiligen Familie.",
+    "Die Messe steht im Gottesdienstplan des aktuellen Pfarrbriefs der Pfarrgemeinden Merzenich und Niederzier."
+   ],
+   "quelle": {
+    "name": "Pfarrbrief Ausgabe 10/26 der Pfarrgemeinden Merzenich und Niederzier (28.11.2026 bis 31.01.2027)",
+    "url": "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "rathaus-notdienst-sozialamt-standesamt-merzenich-2026-12-28",
+   "titel": "Rathaus zwischen den Jahren: Notdienst von Sozialamt und Standesamt",
+   "start": "2026-12-28T10:00:00+01:00",
+   "ende": "2026-12-28T12:00:00+01:00",
+   "ort": "Rathaus Merzenich",
+   "adresse": "Valdersweg 1, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Info",
+   "veranstalter": "Gemeinde Merzenich",
+   "beschreibung": "Das Rathaus ist vom 24. Dezember bis 3. Januar geschlossen. Sozialamt und Standesamt sind am Montag, 28. Dezember, von 10 bis 12 Uhr für dringende Fälle erreichbar.",
+   "absaetze": [
+    "Die Gemeindeverwaltung bleibt vom 24. Dezember 2026 bis einschließlich 3. Januar 2027 geschlossen. Für dringende Angelegenheiten bieten Sozialamt und Standesamt am Montag, 28. Dezember, von 10 bis 12 Uhr einen Notdienst im Rathaus an.",
+    "Das hat die Gemeinde in Heimat-Info mitgeteilt; der Hinweis steht auch im Amtsblatt 13/2026."
+   ],
+   "links": [
+    [
+     "Amtsblatt 13/2026 (PDF)",
+     "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+    ]
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich in Heimat-Info, Beitrag zu den Öffnungszeiten vom 18.12.2026",
+    "url": "https://www.heimat-info.de/beitraege/fa9d9daf-e1cd-483a-9976-e9b614b55a20",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "jahresabschlussmesse-st-laurentius-merzenich-2026-12-31",
+   "titel": "Jahresabschlussmesse in St. Laurentius",
+   "start": "2026-12-31T16:30:00+01:00",
+   "ort": "Pfarrkirche St. Laurentius Merzenich",
+   "adresse": "Schulstraße, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Kirche",
+   "veranstalter": "Katholische Pfarrgemeinden Merzenich und Niederzier",
+   "beschreibung": "An Silvester, Donnerstag, 31. Dezember, feiert die Pfarrgemeinde um 16.30 Uhr in St. Laurentius die Messe zum Jahresabschluss.",
+   "absaetze": [
+    "Zum Ende des Jahres lädt die Pfarrgemeinde am Donnerstag, 31. Dezember 2026, um 16.30 Uhr zur Jahresabschlussmesse in die Pfarrkirche St. Laurentius ein.",
+    "Die Messe steht im Gottesdienstplan des aktuellen Pfarrbriefs."
+   ],
+   "quelle": {
+    "name": "Pfarrbrief Ausgabe 10/26 der Pfarrgemeinden Merzenich und Niederzier (28.11.2026 bis 31.01.2027)",
+    "url": "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "neujahrsmesse-golzheim-2027-01-01",
+   "titel": "Neujahrsmesse zum Hochfest der Gottesmutter Maria in Golzheim",
+   "start": "2027-01-01T11:00:00+01:00",
+   "ort": "Pfarrkirche Golzheim",
+   "adresse": "Buirer Straße, 52399 Merzenich-Golzheim",
+   "ortsteil": "Golzheim",
+   "kategorie": "Kirche",
+   "veranstalter": "Katholische Pfarrgemeinden Merzenich und Niederzier",
+   "beschreibung": "Am Neujahrstag, Freitag, 1. Januar, feiert die Pfarrgemeinde um 11 Uhr in Golzheim die Messe zum Hochfest der Gottesmutter Maria.",
+   "absaetze": [
+    "Am Freitag, 1. Januar 2027, dem Hochfest der Gottesmutter Maria, beginnt um 11 Uhr in Golzheim die Neujahrsmesse.",
+    "Die Messe steht im Gottesdienstplan des aktuellen Pfarrbriefs."
+   ],
+   "quelle": {
+    "name": "Pfarrbrief Ausgabe 10/26 der Pfarrgemeinden Merzenich und Niederzier (28.11.2026 bis 31.01.2027)",
+    "url": "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "sternsinger-aussendung-st-laurentius-merzenich-2027-01-06",
+   "titel": "Aussendung der Sternsinger mit Empfang im Rathaus",
+   "start": "2027-01-06T10:00:00+01:00",
+   "ort": "Pfarrkirche St. Laurentius Merzenich",
+   "adresse": "Schulstraße, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Kirche",
+   "veranstalter": "Katholische Pfarrgemeinden Merzenich und Niederzier",
+   "beschreibung": "Am Mittwoch, 6. Januar, werden die Sternsinger um 10 Uhr in St. Laurentius ausgesandt; danach empfängt sie der Bürgermeister im Rathaus.",
+   "absaetze": [
+    "Der Aussendungsgottesdienst der Sternsinger beginnt am Mittwoch, 6. Januar 2027, um 10 Uhr in der Pfarrkirche St. Laurentius. Im Anschluss ziehen die Kinder zum Rathaus am Valdersweg, wo sie der Bürgermeister empfängt.",
+    "So steht es im aktuellen Pfarrbrief der Pfarrgemeinden Merzenich und Niederzier. Wann die Sternsinger in Merzenich von Haus zu Haus gehen, nennt der Pfarrbrief nicht."
+   ],
+   "quelle": {
+    "name": "Pfarrbrief Ausgabe 10/26 der Pfarrgemeinden Merzenich und Niederzier (28.11.2026 bis 31.01.2027)",
+    "url": "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "schadstoffmobil-merzenich-2027-01-08",
+   "titel": "Schadstoffmobil am Schützenplatz",
+   "start": "2027-01-08T16:00:00+01:00",
+   "ende": "2027-01-08T18:00:00+01:00",
+   "ort": "Schützenplatz Merzenich",
+   "adresse": "Bahnstraße, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Umwelt",
+   "veranstalter": "Gemeinde Merzenich",
+   "beschreibung": "Am Freitag, 8. Januar, steht das Schadstoffmobil von 16 bis 18 Uhr an der Bahnstraße am Schützenplatz. Angenommen werden auch Dispersionsfarbe und Elektroschrott.",
+   "absaetze": [
+    "Haushalte können am Freitag, 8. Januar 2027, von 16 bis 18 Uhr Schadstoffe am Schadstoffmobil an der Bahnstraße beim Schützenplatz abgeben. Laut Amtsblatt nimmt das Mobil auch Dispersionsfarbe und Elektroschrott an.",
+    "Der Termin steht im Abfallteil des Amtsblatts 13/2026 der Gemeinde Merzenich."
+   ],
+   "quelle": {
+    "name": "Amtsblatt der Gemeinde Merzenich 13/2026 vom 11.12.2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "dankmesse-sternsinger-st-laurentius-merzenich-2027-01-10",
+   "titel": "Dankmesse der Sternsinger",
+   "start": "2027-01-10T09:30:00+01:00",
+   "ort": "Pfarrkirche St. Laurentius Merzenich",
+   "adresse": "Schulstraße, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Kirche",
+   "veranstalter": "Katholische Pfarrgemeinden Merzenich und Niederzier",
+   "beschreibung": "Nach ihren Hausbesuchen feiern die Sternsinger am Sonntag, 10. Januar, um 9.30 Uhr in St. Laurentius die Dankmesse.",
+   "absaetze": [
+    "Zum Abschluss der Sternsingeraktion lädt die Pfarrgemeinde am Sonntag, 10. Januar 2027, um 9.30 Uhr zur Dankmesse der Sternsinger in die Pfarrkirche St. Laurentius ein.",
+    "Die Messe steht im Gottesdienstplan des aktuellen Pfarrbriefs."
+   ],
+   "quelle": {
+    "name": "Pfarrbrief Ausgabe 10/26 der Pfarrgemeinden Merzenich und Niederzier (28.11.2026 bis 31.01.2027)",
+    "url": "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "firmvorbereitung-startnachmittag-morschenich-2027-01-10",
+   "titel": "Info- und Startnachmittag zur Firmvorbereitung 2027",
+   "start": "2027-01-10T14:00:00+01:00",
+   "ende": "2027-01-10T15:30:00+01:00",
+   "ort": "Lambertuskapelle Morschenich",
+   "adresse": "Obere Straße, 52399 Merzenich-Morschenich",
+   "ortsteil": "Morschenich",
+   "kategorie": "Jugend",
+   "veranstalter": "Firmteam des Pastoralen Raums Merzenich, Niederzier, Nörvenich und Vettweiß",
+   "beschreibung": "Jugendliche, die sich 2027 firmen lassen möchten, erfahren am Sonntag, 10. Januar, von 14 bis 15.30 Uhr in der Lambertuskapelle Morschenich alles zur Vorbereitung.",
+   "absaetze": [
+    "Das Firmteam lädt am Sonntag, 10. Januar 2027, von 14 bis 15.30 Uhr zum Info- und Startnachmittag der Firmvorbereitung in die Lambertuskapelle Morschenich ein.",
+    "Der Termin steht im Amtsblatt 13/2026 und im aktuellen Pfarrbrief."
+   ],
+   "links": [
+    [
+     "Pfarrbrief 10/26 (PDF)",
+     "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf"
+    ]
+   ],
+   "quelle": {
+    "name": "Amtsblatt der Gemeinde Merzenich 13/2026 vom 11.12.2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "gemeinderat-sitzung-2027-01-13",
+   "titel": "9. Sitzung des Gemeinderates: Einbringung des Haushalts 2027",
+   "start": "2027-01-13T18:00:00+01:00",
+   "ort": "Rathaus Merzenich, Ratssaal",
+   "adresse": "Valdersweg 1, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Politik",
+   "veranstalter": "Gemeinde Merzenich",
+   "beschreibung": "Der Gemeinderat kommt am Mittwoch, 13. Januar, um 18 Uhr im Ratssaal zu einer Sondersitzung zusammen. Eingebracht wird der Haushaltsentwurf 2027; außerdem geht es um die Altschuldenhilfe.",
+   "absaetze": [
+    "Laut Ratsinformationssystem tagt der Gemeinderat am Mittwoch, 13. Januar 2027, um 18 Uhr im Ratssaal des Rathauses. Es ist seine 9. Sitzung. Auf der Tagesordnung stehen die Einbringung des Haushaltsentwurfs 2027 und die Altschuldenhilfe.",
+    "Die Sitzung ist laut Ratsinformationssystem öffentlich; ein nicht öffentlicher Teil kann folgen. Tagesordnung und Vorlagen stehen auf der Sitzungsseite."
+   ],
+   "links": [
+    [
+     "Sitzungskalender (ICS)",
+     "https://ratsinfo.gemeinde-merzenich.de/termine.ics"
+    ]
+   ],
+   "quelle": {
+    "name": "Sitzungskalender im Ratsinformationssystem der Gemeinde Merzenich (Gemeinderat 13.01.2027)",
+    "url": "https://ratsinfo.gemeinde-merzenich.de/tops/?__=UGhVM0hpd2NXNFdFcExjZXK5Sf13_cKuX_5L51RvE7I",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "jugendgremium-sitzung-2027-01-13",
+   "titel": "Sitzung des Jugendgremiums",
+   "start": "2027-01-13T18:00:00+01:00",
+   "ende": "2027-01-13T19:30:00+01:00",
+   "ort": "Bürgerhaus Merzenich oder online, siehe Ratsinformationssystem",
+   "ortsteil": "Merzenich",
+   "kategorie": "Jugend",
+   "veranstalter": "Gemeinde Merzenich",
+   "beschreibung": "Das Jugendgremium tagt am Mittwoch, 13. Januar, von 18 bis 19.30 Uhr. Zum Ort nennt das Ratsinformationssystem zwei Angaben.",
+   "absaetze": [
+    "Laut Sitzungskalender des Ratsinformationssystems kommt das Jugendgremium am Mittwoch, 13. Januar 2027, von 18 bis 19.30 Uhr zusammen.",
+    "Als Ort ist dort ein externer Termin online eingetragen, in der Bemerkung steht dagegen das Bürgerhaus Merzenich. Wer teilnehmen möchte, sollte den Ort kurz vorher auf der Sitzungsseite nachsehen."
+   ],
+   "links": [
+    [
+     "Sitzungskalender (ICS)",
+     "https://ratsinfo.gemeinde-merzenich.de/termine.ics"
+    ]
+   ],
+   "quelle": {
+    "name": "Sitzungskalender im Ratsinformationssystem der Gemeinde Merzenich (Jugendgremium 13.01.2027)",
+    "url": "https://ratsinfo.gemeinde-merzenich.de/tops/?__=UGhVM0hpd2NXNFdFcExjZS-AmKDt5CNA5BDTQEvfyuQ",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "haupt-und-finanzausschuss-sitzung-2027-01-14",
+   "titel": "Haupt- und Finanzausschuss: Haushalt 2027 in erster Lesung",
+   "start": "2027-01-14T18:00:00+01:00",
+   "ort": "Rathaus Merzenich, Ratssaal",
+   "adresse": "Valdersweg 1, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Politik",
+   "veranstalter": "Gemeinde Merzenich",
+   "beschreibung": "Am Donnerstag, 14. Januar, berät der Haupt- und Finanzausschuss um 18 Uhr im Ratssaal den Haushaltsentwurf 2027 in erster Lesung.",
+   "absaetze": [
+    "Einen Tag nach der Einbringung im Rat befasst sich der Haupt- und Finanzausschuss am Donnerstag, 14. Januar 2027, um 18 Uhr im Ratssaal mit dem Haushaltsentwurf 2027 (erste Lesung).",
+    "Die Sitzung ist laut Ratsinformationssystem öffentlich; ein nicht öffentlicher Teil kann folgen. Tagesordnung und Vorlagen stehen auf der Sitzungsseite."
+   ],
+   "links": [
+    [
+     "Sitzungskalender (ICS)",
+     "https://ratsinfo.gemeinde-merzenich.de/termine.ics"
+    ]
+   ],
+   "quelle": {
+    "name": "Sitzungskalender im Ratsinformationssystem der Gemeinde Merzenich (Haupt- und Finanzausschuss 14.01.2027)",
+    "url": "https://ratsinfo.gemeinde-merzenich.de/tops/?__=UGhVM0hpd2NXNFdFcExjZcIguc1YntB8PlyraL1hoa0",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "weihnachtsbaumabfuhr-merzenich-2027-01-14",
+   "titel": "Abfuhr der Weihnachtsbäume",
+   "start": "2027-01-14T06:00:00+01:00",
+   "ort": "Gesamtes Gemeindegebiet",
+   "ortsteil": "Gemeinde",
+   "kategorie": "Umwelt",
+   "veranstalter": "Gemeinde Merzenich",
+   "beschreibung": "Am Donnerstag, 14. Januar, werden die Weihnachtsbäume abgeholt. Sie müssen bis 6 Uhr abgeschmückt und gut sichtbar an der Straße liegen.",
+   "absaetze": [
+    "Die Weihnachtsbaumabfuhr ist in allen Ortsteilen am Donnerstag, 14. Januar 2027. Die Bäume sollen ab 6 Uhr morgens vollständig abgeschmückt und gut sichtbar auf öffentlicher Fläche bereitliegen.",
+    "Der Termin steht im Abfallteil des Amtsblatts 13/2026."
+   ],
+   "quelle": {
+    "name": "Amtsblatt der Gemeinde Merzenich 13/2026 vom 11.12.2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "patronatsfest-lambertus-schuetzen-wortgottesdienst-morschenich-2027-01-16",
+   "titel": "Wortgottesdienst zum Patronatsfest der St.-Lambertus-Schützen",
+   "start": "2027-01-16T17:30:00+01:00",
+   "ort": "Lambertuskapelle Morschenich",
+   "adresse": "Obere Straße, 52399 Merzenich-Morschenich",
+   "ortsteil": "Morschenich",
+   "kategorie": "Brauchtum",
+   "veranstalter": "St.-Lambertus-Schützenbruderschaft Morschenich und Pfarrgemeinde",
+   "beschreibung": "Zum Patronatsfest, dem kleinen Schützenfest, feiert die St.-Lambertus-Schützenbruderschaft am Samstag, 16. Januar, um 17.30 Uhr einen Wortgottesdienst in der Lambertuskapelle.",
+   "absaetze": [
+    "Die St.-Lambertus-Schützenbruderschaft Morschenich begeht am Samstag, 16. Januar 2027, ihr Patronatsfest. Laut Pfarrbrief beginnt um 17.30 Uhr ein Wortgottesdienst in der Lambertuskapelle.",
+    "Auch die Schützen führen das Patronatsfest am 16. Januar in ihrem Terminkalender, dort ohne Uhrzeit."
+   ],
+   "links": [
+    [
+     "Termine der Schützenbruderschaft",
+     "https://schuetzen-morschenich.de/termine-.html"
+    ]
+   ],
+   "quelle": {
+    "name": "Pfarrbrief Ausgabe 10/26 der Pfarrgemeinden Merzenich und Niederzier (28.11.2026 bis 31.01.2027)",
+    "url": "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "kinder-kirche-morschenich-2027-01-17",
+   "titel": "Kinder-Kirche für die ganze Familie",
+   "start": "2027-01-17T10:00:00+01:00",
+   "ort": "Lambertuskapelle Morschenich",
+   "adresse": "Obere Straße, 52399 Merzenich-Morschenich",
+   "ortsteil": "Morschenich",
+   "kategorie": "Kirche",
+   "veranstalter": "Katholische Pfarrgemeinden Merzenich und Niederzier",
+   "beschreibung": "Am Sonntag, 17. Januar, um 10 Uhr lädt die Pfarrgemeinde Familien zur Kinder-Kirche in die Lambertuskapelle Morschenich ein.",
+   "absaetze": [
+    "Die Kinder-Kirche für die ganze Familie beginnt am Sonntag, 17. Januar 2027, um 10 Uhr in der Lambertuskapelle Morschenich.",
+    "Der Termin steht im aktuellen Pfarrbrief."
+   ],
+   "quelle": {
+    "name": "Pfarrbrief Ausgabe 10/26 der Pfarrgemeinden Merzenich und Niederzier (28.11.2026 bis 31.01.2027)",
+    "url": "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "ev-kindergottesdienst-merzenich-2027-01-17",
+   "titel": "Evangelischer Kindergottesdienst mit Frühstück",
+   "start": "2027-01-17T11:00:00+01:00",
+   "ort": "Evangelisches Gemeindehaus Merzenich",
+   "adresse": "Severin-Böhr-Straße 15, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Kirche",
+   "veranstalter": "Evangelische Gemeinde zu Düren, Bezirk Merzenich",
+   "beschreibung": "Am Sonntag, 17. Januar, beginnt um 11 Uhr im evangelischen Gemeindehaus der Kindergottesdienst; ab 10.30 Uhr gibt es Frühstück, Anmeldung erbeten.",
+   "absaetze": [
+    "Die evangelische Gemeinde lädt Kinder am Sonntag, 17. Januar 2027, zum Kindergottesdienst ins Gemeindehaus an der Severin-Böhr-Straße ein. Ab 10.30 Uhr wird gemeinsam gefrühstückt, um 11 Uhr beginnt der Gottesdienst.",
+    "Laut Amtsblatt 13/2026 ist eine Anmeldung erbeten."
+   ],
+   "quelle": {
+    "name": "Amtsblatt der Gemeinde Merzenich 13/2026 vom 11.12.2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "ev-senioren-nachmittag-merzenich-2027-01-20",
+   "titel": "Senioren-Nachmittag im evangelischen Gemeindehaus",
+   "start": "2027-01-20T15:00:00+01:00",
+   "ende": "2027-01-20T17:00:00+01:00",
+   "ort": "Evangelisches Gemeindehaus Merzenich",
+   "adresse": "Severin-Böhr-Straße 15, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Senioren",
+   "veranstalter": "Evangelische Gemeinde zu Düren, Bezirk Merzenich",
+   "beschreibung": "Der Senioren-Nachmittag der evangelischen Gemeinde ist am Mittwoch, 20. Januar, von 15 bis 17 Uhr im Gemeindehaus.",
+   "absaetze": [
+    "Am Mittwoch, 20. Januar 2027, treffen sich Seniorinnen und Senioren von 15 bis 17 Uhr im evangelischen Gemeindehaus an der Severin-Böhr-Straße.",
+    "Der Termin steht im Gemeindeteil des Amtsblatts 13/2026."
+   ],
+   "quelle": {
+    "name": "Amtsblatt der Gemeinde Merzenich 13/2026 vom 11.12.2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "seniorennachmittag-kg-jonge-vom-berg-jugendheim-2027-01-20",
+   "titel": "Karnevalistischer Seniorennachmittag der KG Jonge vom Berg",
+   "start": "2027-01-20T15:00:00+01:00",
+   "ende": "2027-01-20T18:00:00+01:00",
+   "ort": "Jugendheim",
+   "ortsteil": "Merzenich",
+   "kategorie": "Brauchtum",
+   "veranstalter": "KG Jonge vom Berg Merzenich",
+   "beschreibung": "Die KG Jonge vom Berg lädt am Mittwoch, 20. Januar, von 15 bis 18 Uhr zum karnevalistischen Seniorennachmittag ins Jugendheim ein.",
+   "absaetze": [
+    "Für die älteren Jecken veranstaltet die KG Jonge vom Berg am Mittwoch, 20. Januar 2027, von 15 bis 18 Uhr einen Seniorennachmittag im Jugendheim.",
+    "Eine genaue Adresse nennt die Veranstaltungsseite der Gesellschaft nicht."
+   ],
+   "quelle": {
+    "name": "KG Jonge vom Berg Merzenich, Veranstaltungsseite",
+    "url": "https://jonge-vom-berg.de/event/seniorennachmittag-im-jugendheim/",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "sebastianusmesse-schuetzen-merzenich-2027-01-22",
+   "titel": "Messe zum Sebastianustag der Schützenbruderschaft",
+   "start": "2027-01-22T18:00:00+01:00",
+   "ort": "Pfarrkirche St. Laurentius Merzenich",
+   "adresse": "Schulstraße, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Brauchtum",
+   "veranstalter": "St.-Sebastianus-Schützenbruderschaft Merzenich und Pfarrgemeinde",
+   "beschreibung": "Zum Fest ihres Schutzpatrons feiert die St.-Sebastianus-Schützenbruderschaft am Freitag, 22. Januar, um 18 Uhr eine Messe in St. Laurentius.",
+   "absaetze": [
+    "Am Freitag, 22. Januar 2027, beginnt um 18 Uhr in der Pfarrkirche St. Laurentius die Messe zum Sebastianustag der St.-Sebastianus-Schützenbruderschaft Merzenich.",
+    "Der Termin steht im Gottesdienstplan des aktuellen Pfarrbriefs."
+   ],
+   "quelle": {
+    "name": "Pfarrbrief Ausgabe 10/26 der Pfarrgemeinden Merzenich und Niederzier (28.11.2026 bis 31.01.2027)",
+    "url": "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "schluesseluebergabe-weinberghalle-merzenich-2027-01-24",
+   "titel": "Schlüsselübergabe: Zosamme sin mir jeck in Merzenich",
+   "start": "2027-01-24T11:11:00+01:00",
+   "ort": "Weinberghalle Merzenich",
+   "adresse": "Schulstraße, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Brauchtum",
+   "veranstalter": "Gemeinde Merzenich mit KG Jonge vom Berg, KG Mir hahle Poohl und den Karnevals- und Bühnenfreunden Girbelsrath",
+   "beschreibung": "Am Sonntag, 24. Januar, übernehmen die Jecken um 11.11 Uhr in der Weinberghalle den Rathausschlüssel. Der Eintritt ist frei, es spielt die Band Krawall.",
+   "absaetze": [
+    "Die Gemeinde und die drei Karnevalsgesellschaften aus Merzenich, Golzheim und Girbelsrath feiern am Sonntag, 24. Januar 2027, ab 11.11 Uhr gemeinsam die Schlüsselübergabe in der Weinberghalle. Der Eintritt ist frei, für Musik sorgt die Band Krawall.",
+    "Die Gemeinde hat die Feier per Pressemitteilung angekündigt, sie steht auch im Amtsblatt 13/2026 und im Kulturkalender. Die KG Jonge vom Berg nennt auf ihrer Website 17 Uhr als Ende."
+   ],
+   "links": [
+    [
+     "Kulturkalender 16 (PDF)",
+     "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Gemeinde-Merzenich-Kulturkalender-16-A4-2026.pdf"
+    ],
+    [
+     "Veranstaltungsseite der KG Jonge vom Berg",
+     "https://jonge-vom-berg.de/event/schluesseluebergabe-2024/"
+    ]
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Pressemitteilung zur Schlüsselübergabe 2027",
+    "url": "https://www.gemeinde-merzenich.de/aktuelles/pressemitteilungen/schluesseluebergabe-2027.php",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "gemeinderat-sitzung-2027-01-28",
+   "titel": "Sitzung des Gemeinderates",
+   "start": "2027-01-28T18:00:00+01:00",
+   "ort": "Rathaus Merzenich, Ratssaal",
+   "adresse": "Valdersweg 1, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Politik",
+   "veranstalter": "Gemeinde Merzenich",
+   "beschreibung": "Der Gemeinderat tagt am Donnerstag, 28. Januar, um 18 Uhr im Ratssaal des Rathauses.",
+   "absaetze": [
+    "Laut Sitzungskalender des Ratsinformationssystems kommt der Gemeinderat am Donnerstag, 28. Januar 2027, um 18 Uhr im Ratssaal zusammen.",
+    "Die Sitzung ist laut Ratsinformationssystem öffentlich; ein nicht öffentlicher Teil kann folgen. Tagesordnung und Vorlagen stehen auf der Sitzungsseite."
+   ],
+   "links": [
+    [
+     "Sitzungskalender (ICS)",
+     "https://ratsinfo.gemeinde-merzenich.de/termine.ics"
+    ]
+   ],
+   "quelle": {
+    "name": "Sitzungskalender im Ratsinformationssystem der Gemeinde Merzenich (Gemeinderat 28.01.2027)",
+    "url": "https://ratsinfo.gemeinde-merzenich.de/tops/?__=UGhVM0hpd2NXNFdFcExjZXGsXm2w66TvAMjn3oPccwc",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "kirchengemeinschaft-st-laurentius-treffen-merzenich-2027-01-28",
+   "titel": "Offenes Treffen der Ortsgruppe Kirchengemeinschaft St. Laurentius",
+   "start": "2027-01-28T19:00:00+01:00",
+   "ort": "Pfarrheim St. Laurentius Merzenich",
+   "adresse": "Schulstraße 4a, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Kirche",
+   "veranstalter": "Kirchengemeinschaft St. Laurentius Merzenich",
+   "beschreibung": "Die Ortsgruppe der Kirchengemeinschaft St. Laurentius trifft sich am Donnerstag, 28. Januar, um 19 Uhr im Pfarrheim; eingeladen sind alle Interessierten.",
+   "absaetze": [
+    "Am Donnerstag, 28. Januar 2027, um 19 Uhr lädt die Ortsgruppe der Kirchengemeinschaft St. Laurentius ins Pfarrheim an der Schulstraße ein. Laut Pfarrbrief sind alle Interessierten willkommen."
+   ],
+   "quelle": {
+    "name": "Pfarrbrief Ausgabe 10/26 der Pfarrgemeinden Merzenich und Niederzier (28.11.2026 bis 31.01.2027)",
+    "url": "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "kostuemsitzung-girbelsrath-maarhalle-2027-01-30",
+   "titel": "Karnevalssitzung der Karnevals- und Bühnenfreunde Girbelsrath",
+   "start": "2027-01-30T19:00:00+01:00",
+   "ort": "Maarhalle Girbelsrath",
+   "adresse": "Maarweg, 52399 Merzenich",
+   "ortsteil": "Girbelsrath",
+   "kategorie": "Brauchtum",
+   "veranstalter": "Karnevals- und Bühnenfreunde Girbelsrath 1925",
+   "beschreibung": "Die Karnevals- und Bühnenfreunde Girbelsrath laden am Samstag, 30. Januar, um 19 Uhr zur Kostümsitzung in die Maarhalle ein.",
+   "absaetze": [
+    "Die große Sitzung der Karnevals- und Bühnenfreunde Girbelsrath beginnt am Samstag, 30. Januar 2027, um 19 Uhr in der Maarhalle.",
+    "Der Termin steht im Kulturkalender der Gemeinde; die KG Jonge vom Berg führt die Sitzung als Besuchstermin von 19 bis 23.30 Uhr."
+   ],
+   "links": [
+    [
+     "Veranstaltungsseite der KG Jonge vom Berg",
+     "https://jonge-vom-berg.de/event/kostuemsitzung-girbelsrath/"
+    ]
+   ],
+   "quelle": {
+    "name": "16. Kulturkalender der Gemeinde Merzenich (November 2026 bis März 2027)",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Gemeinde-Merzenich-Kulturkalender-16-A4-2026.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "familienmesse-kerzensegnung-st-laurentius-merzenich-2027-01-31",
+   "titel": "Familienmesse mit Kerzensegnung",
+   "start": "2027-01-31T09:30:00+01:00",
+   "ort": "Pfarrkirche St. Laurentius Merzenich",
+   "adresse": "Schulstraße, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Kirche",
+   "veranstalter": "Katholische Pfarrgemeinden Merzenich und Niederzier",
+   "beschreibung": "Am Sonntag, 31. Januar, feiert die Pfarrgemeinde um 9.30 Uhr in St. Laurentius eine Familienmesse, in der die Kerzen gesegnet werden.",
+   "absaetze": [
+    "Vor dem Fest Darstellung des Herrn lädt die Pfarrgemeinde am Sonntag, 31. Januar 2027, um 9.30 Uhr zur Familienmesse mit Kerzensegnung in die Pfarrkirche St. Laurentius ein.",
+    "Der Termin steht im Gottesdienstplan des aktuellen Pfarrbriefs."
+   ],
+   "quelle": {
+    "name": "Pfarrbrief Ausgabe 10/26 der Pfarrgemeinden Merzenich und Niederzier (28.11.2026 bis 31.01.2027)",
+    "url": "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "kindersitzung-girbelsrath-maarhalle-2027-01-31",
+   "titel": "Kindersitzung in der Maarhalle Girbelsrath",
+   "start": "2027-01-31T14:00:00+01:00",
+   "ort": "Maarhalle Girbelsrath",
+   "adresse": "Maarweg, 52399 Merzenich",
+   "ortsteil": "Girbelsrath",
+   "kategorie": "Brauchtum",
+   "veranstalter": "Karnevals- und Bühnenfreunde Girbelsrath 1925",
+   "beschreibung": "Am Sonntag, 31. Januar, feiern die Karnevals- und Bühnenfreunde Girbelsrath um 14 Uhr ihre Kindersitzung in der Maarhalle.",
+   "absaetze": [
+    "Für die jüngsten Jecken veranstalten die Karnevals- und Bühnenfreunde Girbelsrath am Sonntag, 31. Januar 2027, um 14 Uhr eine Kindersitzung in der Maarhalle.",
+    "Der Termin steht im Kulturkalender der Gemeinde."
+   ],
+   "quelle": {
+    "name": "16. Kulturkalender der Gemeinde Merzenich (November 2026 bis März 2027)",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Gemeinde-Merzenich-Kulturkalender-16-A4-2026.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "kindersitzung-kg-jonge-vom-berg-weinberghalle-2027-01-31",
+   "titel": "Kindersitzung der KG Jonge vom Berg",
+   "start": "2027-01-31T14:45:00+01:00",
+   "ende": "2027-01-31T17:00:00+01:00",
+   "ort": "Weinberghalle Merzenich",
+   "adresse": "Schulstraße, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Brauchtum",
+   "veranstalter": "KG Jonge vom Berg Merzenich",
+   "beschreibung": "Die KG Jonge vom Berg lädt am Sonntag, 31. Januar, zur Kindersitzung in die Weinberghalle ein; Beginn laut Veranstalter um 14.45 Uhr.",
+   "absaetze": [
+    "Die Kindersitzung der KG Jonge vom Berg findet am Sonntag, 31. Januar 2027, in der Weinberghalle statt. Laut Veranstalter dauert sie von 14.45 bis 17 Uhr.",
+    "Der Kulturkalender der Gemeinde nennt für dieselbe Sitzung 14 Uhr; maßgeblich ist die Angabe der Gesellschaft."
+   ],
+   "links": [
+    [
+     "Kulturkalender 16 (PDF)",
+     "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Gemeinde-Merzenich-Kulturkalender-16-A4-2026.pdf"
+    ]
+   ],
+   "quelle": {
+    "name": "KG Jonge vom Berg Merzenich, Veranstaltungsseite",
+    "url": "https://jonge-vom-berg.de/event/kindersitzung-2026/",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "ausschuss-revitalisierung-buergewald-sitzung-2027-02-02",
+   "titel": "Ausschuss für Revitalisierung Bürgewald",
+   "start": "2027-02-02T18:00:00+01:00",
+   "ort": "Rathaus Merzenich, Ratssaal",
+   "adresse": "Valdersweg 1, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Politik",
+   "veranstalter": "Gemeinde Merzenich",
+   "beschreibung": "Der Ausschuss für Revitalisierung Bürgewald tagt am Dienstag, 2. Februar, um 18 Uhr im Ratssaal.",
+   "absaetze": [
+    "Laut Sitzungskalender des Ratsinformationssystems kommt der Ausschuss für Revitalisierung Bürgewald am Dienstag, 2. Februar 2027, um 18 Uhr im Ratssaal des Rathauses zusammen.",
+    "Die Sitzung ist laut Ratsinformationssystem öffentlich; ein nicht öffentlicher Teil kann folgen. Tagesordnung und Vorlagen stehen auf der Sitzungsseite."
+   ],
+   "links": [
+    [
+     "Sitzungskalender (ICS)",
+     "https://ratsinfo.gemeinde-merzenich.de/termine.ics"
+    ]
+   ],
+   "quelle": {
+    "name": "Sitzungskalender im Ratsinformationssystem der Gemeinde Merzenich (Ausschuss für Revitalisierung Bürgewald 02.02.2027)",
+    "url": "https://ratsinfo.gemeinde-merzenich.de/tops/?__=UGhVM0hpd2NXNFdFcExjZSbWF9xYXkzEyVGuzE0WFCs",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "weiberfastnacht-festzelt-merzenich-2027-02-04",
+   "titel": "Weiberfastnacht im Festzelt",
+   "start": "2027-02-04T11:11:00+01:00",
+   "ort": "Festzelt am Schützenplatz Merzenich",
+   "adresse": "Bahnstraße, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Brauchtum",
+   "veranstalter": "KG Jonge vom Berg Merzenich",
+   "beschreibung": "An Weiberfastnacht, Donnerstag, 4. Februar, feiert die KG Jonge vom Berg ab 11.11 Uhr im Festzelt am Schützenplatz.",
+   "absaetze": [
+    "Der Straßenkarneval in Merzenich beginnt am Donnerstag, 4. Februar 2027: Ab 11.11 Uhr lädt die KG Jonge vom Berg zur Weiberfastnacht ins Festzelt am Schützenplatz an der Bahnstraße ein.",
+    "Der Termin steht im Kulturkalender der Gemeinde und auf der Website der Gesellschaft."
+   ],
+   "links": [
+    [
+     "Veranstaltungsseite der KG Jonge vom Berg",
+     "https://jonge-vom-berg.de/event/weiberfastnacht-2025/"
+    ]
+   ],
+   "quelle": {
+    "name": "16. Kulturkalender der Gemeinde Merzenich (November 2026 bis März 2027)",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Gemeinde-Merzenich-Kulturkalender-16-A4-2026.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "karnevalsparty-festzelt-merzenich-2027-02-06",
+   "titel": "Karnevalsparty im Festzelt",
+   "start": "2027-02-06T20:00:00+01:00",
+   "ort": "Festzelt am Schützenplatz Merzenich",
+   "adresse": "Bahnstraße, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Brauchtum",
+   "veranstalter": "KG Jonge vom Berg Merzenich",
+   "beschreibung": "Am Karnevalssamstag, 6. Februar, feiert die KG Jonge vom Berg im Festzelt am Schützenplatz; Beginn laut Veranstalter um 20 Uhr, Eintritt 5 Euro.",
+   "absaetze": [
+    "Die KG Jonge vom Berg lädt am Samstag, 6. Februar 2027, zur Karnevalsparty ins Festzelt am Schützenplatz ein. Laut Veranstalter beginnt sie um 20 Uhr, der Eintritt kostet 5 Euro.",
+    "Der Kulturkalender der Gemeinde nennt 19.11 Uhr; maßgeblich ist die Angabe der Gesellschaft."
+   ],
+   "links": [
+    [
+     "Kulturkalender 16 (PDF)",
+     "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Gemeinde-Merzenich-Kulturkalender-16-A4-2026.pdf"
+    ]
+   ],
+   "quelle": {
+    "name": "KG Jonge vom Berg Merzenich, Veranstaltungsseite",
+    "url": "https://jonge-vom-berg.de/event/karnevals-party-im-zelt-2026/",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "karnevalszug-girbelsrath-2027-02-07",
+   "titel": "Karnevalszug in Girbelsrath mit After-Zoch-Party",
+   "start": "2027-02-07T10:15:00+01:00",
+   "ort": "Girbelsrath, anschließend Maarhalle",
+   "adresse": "Maarweg, 52399 Merzenich",
+   "ortsteil": "Girbelsrath",
+   "kategorie": "Brauchtum",
+   "veranstalter": "Karnevals- und Bühnenfreunde Girbelsrath 1925",
+   "beschreibung": "Am Karnevalssonntag, 7. Februar, zieht um 10.15 Uhr der Karnevalszug durch Girbelsrath; danach wird in der Maarhalle weitergefeiert.",
+   "absaetze": [
+    "Der Girbelsrather Karnevalszug startet am Sonntag, 7. Februar 2027, um 10.15 Uhr. Im Anschluss laden die Karnevals- und Bühnenfreunde zur After-Zoch-Party in die Maarhalle ein.",
+    "Der Termin steht im Kulturkalender der Gemeinde. Den Zugweg nennt der Kalender nicht."
+   ],
+   "quelle": {
+    "name": "16. Kulturkalender der Gemeinde Merzenich (November 2026 bis März 2027)",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Gemeinde-Merzenich-Kulturkalender-16-A4-2026.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "rosenmontagszug-merzenich-2027-02-08",
+   "titel": "Rosenmontagszug Merzenich mit Ausklang im Festzelt",
+   "start": "2027-02-08T13:30:00+01:00",
+   "ende": "2027-02-08T22:00:00+01:00",
+   "ort": "Merzenich, anschließend Festzelt am Schützenplatz",
+   "adresse": "Bahnstraße, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Brauchtum",
+   "veranstalter": "KG Jonge vom Berg Merzenich",
+   "beschreibung": "Am Rosenmontag, 8. Februar, startet um 13.30 Uhr der Zug in Merzenich; danach feiern die Jecken bis 22 Uhr im Festzelt am Schützenplatz.",
+   "absaetze": [
+    "Der Merzenicher Rosenmontagszug beginnt am Montag, 8. Februar 2027, um 13.30 Uhr. Anschließend lädt die KG Jonge vom Berg ins Festzelt am Schützenplatz ein; laut Gesellschaft geht der Ausklang bis 22 Uhr, der Eintritt ins Zelt kostet 5 Euro.",
+    "Der Zug steht im Kulturkalender der Gemeinde; laut Amtsblatt 13/2026 geht auch der TV Merzenich mit einer Fußgruppe mit."
+   ],
+   "links": [
+    [
+     "Veranstaltungsseite der KG Jonge vom Berg",
+     "https://jonge-vom-berg.de/event/rosenmontagszug/"
+    ]
+   ],
+   "quelle": {
+    "name": "16. Kulturkalender der Gemeinde Merzenich (November 2026 bis März 2027)",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Gemeinde-Merzenich-Kulturkalender-16-A4-2026.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "aschermittwoch-fischessen-brauhaus-merzenich-2027-02-10",
+   "titel": "Aschermittwoch-Fischessen des Elferrats",
+   "start": "2027-02-10T20:00:00+01:00",
+   "ende": "2027-02-10T23:30:00+01:00",
+   "ort": "Merzenicher Brauhaus",
+   "ortsteil": "Merzenich",
+   "kategorie": "Brauchtum",
+   "veranstalter": "Elferrat der KG Jonge vom Berg Merzenich",
+   "beschreibung": "Zum Ende der Session lädt der Elferrat der KG Jonge vom Berg am Aschermittwoch, 10. Februar, von 20 bis 23.30 Uhr zum Fischessen ins Merzenicher Brauhaus ein.",
+   "absaetze": [
+    "Am Mittwoch, 10. Februar 2027, beschließt der Elferrat der KG Jonge vom Berg die Session mit dem traditionellen Fischessen im Merzenicher Brauhaus, von 20 bis 23.30 Uhr."
+   ],
+   "quelle": {
+    "name": "KG Jonge vom Berg Merzenich, Veranstaltungsseite",
+    "url": "https://jonge-vom-berg.de/event/aschermittwoch-fischessen/",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "sonntagscafe-pfarrheim-merzenich-2027-02-14",
+   "titel": "Sonntagscafé im Pfarrheim",
+   "start": "2027-02-14T00:00:00+01:00",
+   "ort": "Pfarrheim St. Laurentius Merzenich",
+   "adresse": "Schulstraße 4a, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Kirche",
+   "veranstalter": "Katholische Kirchengemeinde St. Laurentius Merzenich",
+   "beschreibung": "Nach der Messe um 9.30 Uhr öffnet am Sonntag, 14. Februar, das Sonntagscafé im Pfarrheim. Im Januar entfällt es.",
+   "absaetze": [
+    "Das Sonntagscafé im Pfarrheim an der Schulstraße öffnet am Sonntag, 14. Februar 2027, im Anschluss an die Messe um 9.30 Uhr in St. Laurentius. Eine feste Uhrzeit nennt die Pfarrgemeinde nicht.",
+    "Im Januar findet laut Pfarrgemeinde kein Sonntagscafé statt."
+   ],
+   "links": [
+    [
+     "Pfarrbrief 10/26 (PDF)",
+     "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf"
+    ]
+   ],
+   "quelle": {
+    "name": "Amtsblatt der Gemeinde Merzenich 13/2026 vom 11.12.2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "taize-gottesdienst-morschenich-2027-02-14",
+   "titel": "Taizé-Gottesdienst in der Lambertuskapelle",
+   "start": "2027-02-14T17:00:00+01:00",
+   "ort": "Lambertuskapelle Morschenich",
+   "adresse": "Obere Straße, 52399 Merzenich-Morschenich",
+   "ortsteil": "Morschenich",
+   "kategorie": "Kirche",
+   "veranstalter": "Katholische Pfarrgemeinden Merzenich und Niederzier",
+   "beschreibung": "Am Sonntag, 14. Februar, um 17 Uhr lädt die Pfarrgemeinde zum Taizé-Gottesdienst mit Gesängen und Stille in die Lambertuskapelle Morschenich ein.",
+   "absaetze": [
+    "Der nächste Taizé-Gottesdienst in der Lambertuskapelle Morschenich beginnt am Sonntag, 14. Februar 2027, um 17 Uhr.",
+    "Der Termin steht im aktuellen Pfarrbrief und im Amtsblatt 13/2026."
+   ],
+   "links": [
+    [
+     "Amtsblatt 13/2026 (PDF)",
+     "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+    ]
+   ],
+   "quelle": {
+    "name": "Pfarrbrief Ausgabe 10/26 der Pfarrgemeinden Merzenich und Niederzier (28.11.2026 bis 31.01.2027)",
+    "url": "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "ausschuss-revitalisierung-buergewald-sitzung-2027-02-17",
+   "titel": "Ausschuss für Revitalisierung Bürgewald",
+   "start": "2027-02-17T18:00:00+01:00",
+   "ort": "Rathaus Merzenich, Ratssaal",
+   "adresse": "Valdersweg 1, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Politik",
+   "veranstalter": "Gemeinde Merzenich",
+   "beschreibung": "Der Ausschuss für Revitalisierung Bürgewald tagt am Mittwoch, 17. Februar, um 18 Uhr im Ratssaal.",
+   "absaetze": [
+    "Laut Sitzungskalender des Ratsinformationssystems kommt der Ausschuss für Revitalisierung Bürgewald am Mittwoch, 17. Februar 2027, um 18 Uhr im Ratssaal des Rathauses zusammen.",
+    "Die Sitzung ist laut Ratsinformationssystem öffentlich; ein nicht öffentlicher Teil kann folgen. Tagesordnung und Vorlagen stehen auf der Sitzungsseite."
+   ],
+   "links": [
+    [
+     "Sitzungskalender (ICS)",
+     "https://ratsinfo.gemeinde-merzenich.de/termine.ics"
+    ]
+   ],
+   "quelle": {
+    "name": "Sitzungskalender im Ratsinformationssystem der Gemeinde Merzenich (Ausschuss für Revitalisierung Bürgewald 17.02.2027)",
+    "url": "https://ratsinfo.gemeinde-merzenich.de/tops/?__=UGhVM0hpd2NXNFdFcExjZdY21hzTVyB4NmAlolKEp8Q",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "haupt-und-finanzausschuss-sitzung-2027-02-18",
+   "titel": "Haupt- und Finanzausschuss: Haushalt 2027 in zweiter Lesung",
+   "start": "2027-02-18T18:00:00+01:00",
+   "ort": "Rathaus Merzenich, Ratssaal",
+   "adresse": "Valdersweg 1, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Politik",
+   "veranstalter": "Gemeinde Merzenich",
+   "beschreibung": "Am Donnerstag, 18. Februar, berät der Haupt- und Finanzausschuss um 18 Uhr im Ratssaal den Haushalt 2027 in zweiter Lesung.",
+   "absaetze": [
+    "Der Haupt- und Finanzausschuss befasst sich am Donnerstag, 18. Februar 2027, um 18 Uhr im Ratssaal in zweiter Lesung mit dem Haushalt 2027.",
+    "Die Sitzung ist laut Ratsinformationssystem öffentlich; ein nicht öffentlicher Teil kann folgen. Tagesordnung und Vorlagen stehen auf der Sitzungsseite."
+   ],
+   "links": [
+    [
+     "Sitzungskalender (ICS)",
+     "https://ratsinfo.gemeinde-merzenich.de/termine.ics"
+    ]
+   ],
+   "quelle": {
+    "name": "Sitzungskalender im Ratsinformationssystem der Gemeinde Merzenich (Haupt- und Finanzausschuss 18.02.2027)",
+    "url": "https://ratsinfo.gemeinde-merzenich.de/tops/?__=UGhVM0hpd2NXNFdFcExjZd4j9PxLWZMRUoKbXdflX9Q",
+    "stand": "2026-12-26"
+   }
+  },
+  {
+   "slug": "brass-meets-swing-weinberghalle-merzenich-2027-02-28",
+   "titel": "Brass meets Swing: Brass Band Düren und Uni Big Band Siegen",
+   "start": "2027-02-28T00:00:00+01:00",
+   "ort": "Weinberghalle Merzenich",
+   "adresse": "Schulstraße, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Kultur",
+   "veranstalter": "Gemeinde Merzenich",
+   "beschreibung": "Die Brass Band Düren und die Uni Big Band Siegen spielen am Sonntag, 28. Februar, in der Weinberghalle. Uhrzeit und Karten laut Veranstalter noch offen.",
+   "absaetze": [
+    "Unter dem Titel Brass meets Swing treten die Brass Band Düren und die Uni Big Band Siegen am Sonntag, 28. Februar 2027, gemeinsam in der Weinberghalle Merzenich auf.",
+    "Das Konzert steht im Kulturkalender der Gemeinde. Uhrzeit und Kartenverkauf nennt die Gemeinde dort noch nicht; die Ticketinformation soll folgen."
+   ],
+   "quelle": {
+    "name": "16. Kulturkalender der Gemeinde Merzenich (November 2026 bis März 2027)",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Gemeinde-Merzenich-Kulturkalender-16-A4-2026.pdf",
+    "stand": "2026-12-26"
+   }
+  }
+ ]
+}

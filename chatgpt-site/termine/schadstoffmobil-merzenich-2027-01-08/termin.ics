@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Schadstoffmobil am Schützenplatz
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:schadstoffmobil-merzenich-2027-01-08@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270108T150000Z
+DTEND:20270108T170000Z
+SUMMARY:Schadstoffmobil am Schützenplatz
+DESCRIPTION:Am Freitag\, 8. Januar\, steht das Schadstoffmobil von 16 bis 1
+ 8 Uhr an der Bahnstraße am Schützenplatz. Angenommen werden auch Dispers
+ ionsfarbe und Elektroschrott.\nVeranstalter: Gemeinde Merzenich\nhttps://m
+ erzenichaktuell.hk-growthoperator.de/termine/schadstoffmobil-merzenich-202
+ 7-01-08/
+LOCATION:Schützenplatz Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/schadstoffmobil-m
+ erzenich-2027-01-08/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

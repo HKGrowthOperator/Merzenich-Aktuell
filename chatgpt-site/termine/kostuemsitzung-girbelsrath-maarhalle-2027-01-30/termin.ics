@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Karnevalssitzung der Karnevals- und Bühnenfreunde Girbelsrath
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:kostuemsitzung-girbelsrath-maarhalle-2027-01-30@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270130T180000Z
+SUMMARY:Karnevalssitzung der Karnevals- und Bühnenfreunde Girbelsrath
+DESCRIPTION:Die Karnevals- und Bühnenfreunde Girbelsrath laden am Samstag\
+ , 30. Januar\, um 19 Uhr zur Kostümsitzung in die Maarhalle ein.\nVeranst
+ alter: Karnevals- und Bühnenfreunde Girbelsrath 1925\nhttps://merzenichak
+ tuell.hk-growthoperator.de/termine/kostuemsitzung-girbelsrath-maarhalle-20
+ 27-01-30/
+LOCATION:Maarhalle Girbelsrath
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/kostuemsitzung-gi
+ rbelsrath-maarhalle-2027-01-30/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Haupt- und Finanzausschuss: Haushalt 2027 in zweiter Lesung
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:haupt-und-finanzausschuss-sitzung-2027-02-18@merzenich-aktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270218T170000Z
+SUMMARY:Haupt- und Finanzausschuss: Haushalt 2027 in zweiter Lesung
+DESCRIPTION:Am Donnerstag\, 18. Februar\, berät der Haupt- und Finanzaussc
+ huss um 18 Uhr im Ratssaal den Haushalt 2027 in zweiter Lesung.\nVeranstal
+ ter: Gemeinde Merzenich\nhttps://merzenichaktuell.hk-growthoperator.de/ter
+ mine/haupt-und-finanzausschuss-sitzung-2027-02-18/
+LOCATION:Rathaus Merzenich\, Ratssaal
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/haupt-und-finanza
+ usschuss-sitzung-2027-02-18/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

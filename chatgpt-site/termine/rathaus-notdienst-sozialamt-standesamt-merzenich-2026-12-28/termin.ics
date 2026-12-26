@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rathaus zwischen den Jahren: Notdienst von Sozialamt und Stand
+ esamt
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:rathaus-notdienst-sozialamt-standesamt-merzenich-2026-12-28@merzenich-a
+ ktuell.de
+DTSTAMP:20261226T060000Z
+DTSTART:20261228T090000Z
+DTEND:20261228T110000Z
+SUMMARY:Rathaus zwischen den Jahren: Notdienst von Sozialamt und Standesamt
+DESCRIPTION:Das Rathaus ist vom 24. Dezember bis 3. Januar geschlossen. Soz
+ ialamt und Standesamt sind am Montag\, 28. Dezember\, von 10 bis 12 Uhr f
+ ür dringende Fälle erreichbar.\nVeranstalter: Gemeinde Merzenich\nhttps:
+ //merzenichaktuell.hk-growthoperator.de/termine/rathaus-notdienst-sozialam
+ t-standesamt-merzenich-2026-12-28/
+LOCATION:Rathaus Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/rathaus-notdienst
+ -sozialamt-standesamt-merzenich-2026-12-28/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ausschuss für Revitalisierung Bürgewald
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ausschuss-revitalisierung-buergewald-sitzung-2027-02-02@merzenich-aktue
+ ll.de
+DTSTAMP:20261226T060000Z
+DTSTART:20270202T170000Z
+SUMMARY:Ausschuss für Revitalisierung Bürgewald
+DESCRIPTION:Der Ausschuss für Revitalisierung Bürgewald tagt am Dienstag\
+ , 2. Februar\, um 18 Uhr im Ratssaal.\nVeranstalter: Gemeinde Merzenich\nh
+ ttps://merzenichaktuell.hk-growthoperator.de/termine/ausschuss-revitalisie
+ rung-buergewald-sitzung-2027-02-02/
+LOCATION:Rathaus Merzenich\, Ratssaal
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/ausschuss-revital
+ isierung-buergewald-sitzung-2027-02-02/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
