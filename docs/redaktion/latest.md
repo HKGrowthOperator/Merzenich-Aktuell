@@ -1,6 +1,8 @@
 # Aktueller Recherche-Einstieg
 
-Jüngstes Dossier: [11.12.2026, Claude-Nachmittagslauf](dossiers/2026-12-11-claude-nachmittags.md), Vergleichsbasis [ChatGPT 11.12. mittags](dossiers/2026-12-11-mittags.md) und [Claude 25.11. morgens](dossiers/2026-11-25-claude-morgens.md). Sechs neue Meldungen: Ellebachwinkel, Bürgerbus, Kreisumlage, P+R am S-Bahnhof, Ehrenamtsfest, Woche 14. bis 20. Dezember; Korrektur im Glühwein-Nachbericht.
+Jüngstes Dossier: [26.12.2026, Claude-Nachhol-Lauf](dossiers/2026-12-26-claude-nachhol.md) für die ausgefallenen Läufe 25.11. bis 26.12.
+
+**Umgesetzt am 26.12. (Nachhol-Lauf):** 9 neue Meldungen (Gemeinderat 03.12. mit Hebesätzen, Hundesteuer und Abwasser 2027; Haushalt 2027 verschoben; Merzenich zwischen den Jahren; Fußball zur Winterpause; Hambach Loop; A4-Baustelle; Festschrift 800 Jahre; Bürgewald; Wehrleitung), 37 neue Termine bis 28.02.2027, Sportstand neu. Ab 27.12. wieder feste Läufe. Commit `e0057f75`.
 
 **Umgesetzt am 11.12. nachmittags:** 6 neue Meldungen (5 Kurzmeldungen, 1 Wochenvorschau als Standard) und 1 Korrektur. Zwischen 25.11. und 11.12. liefen keine Claude-Läufe; offene Korrekturen Schlich-Ausfall und Malwettbewerb-Bildbeschreibung im nächsten Lauf. Commit `4689b95`.
 
