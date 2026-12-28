@@ -1,0 +1,45 @@
+{
+  "hinweis": "Automatisch aus der Liste der Polizei Düren im Presseportal angelegt (deploy/automatik-umkreis.mjs): amtliche Schlagzeile, Ort, Datum und Link zur Einzelmeldung, kein eigener Text. Meldungen aus Merzenich und den Ortsteilen werden hier nie angelegt.",
+  "eintraege": [
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Zwei Leichtverletzte Verkehrsunfall in Kreuzungsbereich",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6417258",
+      "datum": "2026-12-28",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Titz: Zeugensuche: Holzbrett mit Nägeln versehen und auf Fahrbahn platziert",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6417256",
+      "datum": "2026-12-28",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Linnich: Jugendliche werfen Eier auf fahrenden Pkw - Die Polizei sucht Zeugen",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6417255",
+      "datum": "2026-12-28",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Jülich: Wohnungsbrand an Weihnachten",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6417253",
+      "datum": "2026-12-28",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Aldenhoven: Einbruch in Einfamilienhaus - Die Polizei sucht Zeugen",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6417247",
+      "datum": "2026-12-28",
+      "quelle": "Polizei Düren"
+    }
+  ]
+}
