@@ -1,11 +1,11 @@
 {
  "quelle": "jobs",
- "abgerufen": "2026-12-29T13:36:46.062Z",
+ "abgerufen": "2026-12-29T21:58:07.170Z",
  "listen": [
   {
    "url": "https://www.gemeinde-merzenich.de/politik/stellenanngebote.php",
    "endUrl": "https://www.gemeinde-merzenich.de/politik/stellenanngebote.php",
-   "abgerufen": "2026-12-29T13:36:18.965Z",
+   "abgerufen": "2026-12-29T21:57:39.874Z",
    "status": 200,
    "titel": "Stellenangebote | Gemeinde Merzenich",
    "meta": {
@@ -25,7 +25,7 @@
     },
     {
      "text": "",
-     "href": "https://www.gemeinde-merzenich.de/politik/stellenanngebote.php#NTQzMjQzNzg0"
+     "href": "https://www.gemeinde-merzenich.de/politik/stellenanngebote.php#NDY3NzM2Mzgx"
     },
     {
      "text": "Hier können Sie die Stellenanzeige einsehen und herunterladen PDF -Datei 15,06 MB",
@@ -45,13 +45,13 @@
   {
    "url": "https://www.kreis-dueren.de/karriere",
    "endUrl": "https://www.kreis-dueren.de/karriere",
-   "abgerufen": "2026-12-29T13:36:43.148Z",
+   "abgerufen": "2026-12-29T21:58:04.057Z",
    "status": "fehler: UND_ERR_CONNECT_TIMEOUT"
   },
   {
    "url": "https://www.jobsdn.de/jobportal",
    "endUrl": "https://www.jobsdn.de/jobportal",
-   "abgerufen": "2026-12-29T13:36:44.861Z",
+   "abgerufen": "2026-12-29T21:58:05.969Z",
    "status": 200,
    "titel": "Jobs im Kreis Düren – Stellenangebote & Ausbildung | jobsDN.de",
    "meta": {
