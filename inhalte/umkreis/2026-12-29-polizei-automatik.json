@@ -1,0 +1,21 @@
+{
+  "hinweis": "Automatisch aus der Liste der Polizei Düren im Presseportal angelegt (deploy/automatik-umkreis.mjs): amtliche Schlagzeile, Ort, Datum und Link zur Einzelmeldung, kein eigener Text. Meldungen aus Merzenich und den Ortsteilen werden hier nie angelegt.",
+  "eintraege": [
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Inden: Polizei sucht Zeugen nach Gefährdung des Straßenverkehrs",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6417631",
+      "datum": "2026-12-29",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Einbruch in Büro - Die Polizei sucht Zeugen",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6417629",
+      "datum": "2026-12-29",
+      "quelle": "Polizei Düren"
+    }
+  ]
+}
