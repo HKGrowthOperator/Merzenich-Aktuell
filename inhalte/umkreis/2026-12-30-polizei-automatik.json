@@ -1,0 +1,37 @@
+{
+  "hinweis": "Automatisch aus der Liste der Polizei Düren im Presseportal angelegt (deploy/automatik-umkreis.mjs): amtliche Schlagzeile, Ort, Datum und Link zur Einzelmeldung, kein eigener Text. Meldungen aus Merzenich und den Ortsteilen werden hier nie angelegt.",
+  "eintraege": [
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Nideggen: Zwei Leichtverletzte und hoher Sachschaden bei Kollision im Kreuzungsbereich",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6418198",
+      "datum": "2026-12-30",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Kreis Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Feuerwerk an Silvester - die Polizei rät zur Vorsicht",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6418155",
+      "datum": "2026-12-30",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Beim Abbiegen Fußgängerin übersehen",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6418153",
+      "datum": "2026-12-30",
+      "quelle": "Polizei Düren"
+    },
+    {
+      "ort": "Düren",
+      "rubrik": "Blaulicht",
+      "titel": "Matratze gerät in Brand - Eine Person leicht verletzt",
+      "url": "https://www.presseportal.de/blaulicht/pm/8/6418152",
+      "datum": "2026-12-30",
+      "quelle": "Polizei Düren"
+    }
+  ]
+}

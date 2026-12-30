@@ -1,6 +1,6 @@
 {
  "hinweis": "Erzeugt von deploy/umkreis.mjs aus inhalte/umkreis/. Nicht von Hand ändern.",
- "stand": "2026-12-29",
+ "stand": "2026-12-30",
  "tage": 30,
  "orte": [
   "Düren",
@@ -11,6 +11,38 @@
   "Kreis Düren"
  ],
  "eintraege": [
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Beim Abbiegen Fußgängerin übersehen",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6418153",
+   "datum": "2026-12-30",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Feuerwerk an Silvester - die Polizei rät zur Vorsicht",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6418155",
+   "datum": "2026-12-30",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Matratze gerät in Brand - Eine Person leicht verletzt",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6418152",
+   "datum": "2026-12-30",
+   "quelle": "Polizei Düren"
+  },
+  {
+   "ort": "Kreis Düren",
+   "rubrik": "Blaulicht",
+   "titel": "Nideggen: Zwei Leichtverletzte und hoher Sachschaden bei Kollision im Kreuzungsbereich",
+   "url": "https://www.presseportal.de/blaulicht/pm/8/6418198",
+   "datum": "2026-12-30",
+   "quelle": "Polizei Düren"
+  },
   {
    "ort": "Düren",
    "rubrik": "Blaulicht",
@@ -617,38 +649,6 @@
    "titel": "Wohnhausbrand in Birkesdorf",
    "url": "https://www.presseportal.de/blaulicht/pm/8/6402193",
    "datum": "2026-12-02",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Dachgeschossbrand am Miesheimer Weg",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6401245",
-   "datum": "2026-12-01",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Kreis Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Langerwehe: Verkehrsunfall beim Ausfahren aus Supermarktparkplatz",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6401247",
-   "datum": "2026-12-01",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Betrunken mit dem Pkw unterwegs",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6400434",
-   "datum": "2026-11-30",
-   "quelle": "Polizei Düren"
-  },
-  {
-   "ort": "Düren",
-   "rubrik": "Blaulicht",
-   "titel": "Lkw-Unfall auf Parkplatz von Schnellrestaurant - Fahrer alkoholisiert",
-   "url": "https://www.presseportal.de/blaulicht/pm/8/6400433",
-   "datum": "2026-11-30",
    "quelle": "Polizei Düren"
   }
  ]
