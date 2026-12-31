@@ -1,0 +1,1544 @@
+{
+ "hinweis": "Nachtrag 1 vom 31.12.2026 (Claude): Themen vom 10. bis 31. Dezember, die während des Upload-Ausfalls liegen geblieben sind. Feld nachgetragen = Tag der Veröffentlichung, datum = Tag des Ereignisses oder der Quelle.",
+ "redaktionsstandard": 2,
+ "meldungen": [
+  {
+   "slug": "merzenich-4-bis-10-januar-2027-rathaus-sternsinger-tanzturnier-schadstoffmobil",
+   "ressort": "leben",
+   "ortsteil": "merzenich",
+   "kicker": "Termine · Wochenvorschau",
+   "titel": "Merzenich vom 4. bis 10. Januar: Rathaus öffnet, Sternsinger ziehen los, Tanzturnier am Samstag",
+   "dek": "In der ersten vollen Woche des Jahres kehrt der Alltag zurück. Dazu kommen drei Abfuhrtermine, ein Turnier und ein Frühschoppen.",
+   "datum": "2026-12-31T15:28:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Termine in allen Ortsteilen der Gemeinde Merzenich in der Woche vom 4. bis 10. Januar 2027.",
+   "themen": [
+    [
+     "termine",
+     "Termine"
+    ],
+    [
+     "weinberghalle",
+     "Weinberghalle"
+    ],
+    [
+     "karneval",
+     "Karneval"
+    ]
+   ],
+   "bildklasse": "rathaus.rat",
+   "absaetze": [
+    "Nach der Weihnachtspause läuft das Leben in der Gemeinde wieder an. Am Montag, 4. Januar, sperrt das Rathaus am Valdersweg um 8 Uhr auf, nachmittags ist es von 14 bis 16.30 Uhr besetzt. Dienstags bleibt die Verwaltung wie immer für Besucher zu, am Mittwoch geht es weiter. Ebenfalls am Montag werden die Restmülltonnen geleert.",
+    "Am Mittwoch, 6. Januar, ist Dreikönigstag. Um 10 Uhr sendet die Pfarrgemeinde in St. Laurentius ihre Sternsinger aus, danach empfängt sie der Bürgermeister. Schon ab 9 Uhr sitzen im evangelischen Gemeindehaus an der Severin-Böhr-Straße Seniorinnen und Senioren beim Frühstücks- und Spieletreff zusammen, wer mitessen will, meldet sich vorher an. Am Donnerstag, 7. Januar, holt der Entsorger die Biotonnen ab. Am selben Tag öffnet der Kleidertreff in der Lindenstraße nach seiner Pause wieder, von 10 bis 16 Uhr.",
+    "Der Freitag, 8. Januar, bringt gleich drei Dinge: Die Gelben Säcke und Tonnen werden eingesammelt, das erste Amtsblatt des Jahres erscheint, und von 16 bis 18 Uhr steht das Schadstoffmobil am Schützenplatz an der Bahnstraße. Dort nimmt das Personal Farben, Chemikalien und kleine Elektrogeräte an.",
+    "Am Wochenende wird es jeck. Die KG Jonge vom Berg richtet am Samstag, 9. Januar, in der Weinberghalle ein Tanzturnier aus, los geht es um 9 Uhr. Am Sonntag, 10. Januar, lädt die KG Mir hahle Poohl um 11 Uhr zum karnevalistischen Frühschoppen in die Golzheimer Schützenhalle. Für Jugendliche, die sich firmen lassen möchten, beginnt am selben Tag um 14 Uhr in der Lambertuskapelle Morschenich der Startnachmittag.",
+    "Zur Einordnung: In der Woche darauf wird es politisch. Am Mittwoch, 13. Januar, kommt der Gemeinderat zur Sondersitzung zusammen, bei der es um den Haushalt 2027 geht. Alle weiteren Termine stehen im Veranstaltungskalender von Merzenich Aktuell."
+   ],
+   "fakten": [
+    "Rathaus: ab Montag, 4. Januar, 8 Uhr wieder geöffnet",
+    "Schadstoffmobil: Freitag, 8. Januar, 16 bis 18 Uhr, Schützenplatz",
+    "Tanzturnier: Samstag, 9. Januar, ab 9 Uhr, Weinberghalle",
+    "Frühschoppen: Sonntag, 10. Januar, 11 Uhr, Schützenhalle Golzheim"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Rathaus montags 8:00 bis 12:30 und 14:00 bis 16:30 Uhr (14 bis 16.30 Uhr) geöffnet, dienstags geschlossen; Verwaltung bis 03.01.2027 geschlossen, also ab 4. Januar offen.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 3 und 12"
+    },
+    {
+     "aussage": "Restmüll 04.01., Bio 07.01. (7. Januar), Leichtstoffe 08.01. (8. Januar), Schadstoffmobil 08.01. von 16:00 bis 18:00 Uhr (16 bis 18 Uhr) Bahnstraße/Schützenplatz.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 20"
+    },
+    {
+     "aussage": "Amtsblatt Nr. 01 erscheint am 8. Januar 2027; RVD-Qualifikationstanzturnier der KG Jonge vom Berg am 9. Januar ab 9 Uhr in der Weinberghalle; Frühschoppen der KG Mir hahle Poohl am 10. Januar um 11 Uhr in der Schützenhalle.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 6 und 28"
+    },
+    {
+     "aussage": "Aussendungsgottesdienst der Sternsinger in Merzenich am 6. Januar um 10:00 Uhr (10 Uhr), danach Empfang beim Bürgermeister; Startnachmittag Firmvorbereitung 10. Januar 14:00 Uhr (14 Uhr) Lambertuskapelle Morschenich.",
+     "belege": [
+      "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf",
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "Pfarrbrief S. 20 und 41, Amtsblatt S. 27"
+    },
+    {
+     "aussage": "Kleidertreff Lindenstraße geschlossen bis einschließlich 6. Januar, wieder geöffnet am Donnerstag, 7. Januar 2027, von 10 bis 16 Uhr; Mitteilung der Gemeinde, die ihn selbst betreut und ankündigt.",
+     "belege": [
+      "https://www.heimat-info.de/beitraege/45dce6c9-f942-4b3f-b372-d70d656de51f",
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "Heimat-Info; Amtsblatt nur für die Adresse der Verwaltung"
+    },
+    {
+     "aussage": "Frühstücks- und Spieletreff mittwochs 9 bis 11 Uhr im evangelischen Gemeindehaus, Anmeldung zum Frühstück gewünscht; Sondersitzung des Rates am 13. Januar 2027.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+      "https://ratsinfo.gemeinde-merzenich.de/termine.ics"
+     ],
+     "stelle": "Amtsblatt S. 28; Sitzungskalender"
+    }
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": [
+    {
+     "name": "Pfarrgemeinden Merzenich und Niederzier, Pfarrbrief Dezember 2026/Januar 2027",
+     "url": "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf",
+     "stand": "2026-12-31"
+    },
+    {
+     "name": "Heimat-Info, Gemeinde Merzenich: Kleidertreff macht Pause (14.12.2026)",
+     "url": "https://www.heimat-info.de/beitraege/45dce6c9-f942-4b3f-b372-d70d656de51f",
+     "stand": "2026-12-31"
+    },
+    {
+     "name": "Gemeinde Merzenich, Sitzungskalender",
+     "url": "https://ratsinfo.gemeinde-merzenich.de/termine.ics",
+     "stand": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "slug": "sternsinger-merzenich-6-januar-2027-aussendung-st-laurentius-spenden-bolivien",
+   "ressort": "leben",
+   "ortsteil": "merzenich",
+   "kicker": "Kirche · Dreikönigssingen",
+   "titel": "Sternsinger in Merzenich: Aussendung am 6. Januar, Dankmesse vier Tage später",
+   "dek": "Die Kinder sammeln für ein Hilfsprojekt in Bolivien. Wann sie in den Merzenicher Ortsteilen klingeln, hat die Pfarrgemeinde noch nicht veröffentlicht.",
+   "datum": "2026-12-31T15:24:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Aussendung und Dankmesse finden in der Merzenicher Pfarrkirche St. Laurentius statt, der Bürgermeister empfängt die Kinder im Rathaus.",
+   "themen": [
+    [
+     "kirche",
+     "Kirche"
+    ],
+    [
+     "kinder",
+     "Kinder"
+    ],
+    [
+     "spenden",
+     "Spenden"
+    ]
+   ],
+   "bildklasse": "kirche.merzenich",
+   "quellenausnahme": "Einzige Quelle ist der Pfarrbrief des Veranstalters; er kündigt nur eigene Gottesdienste und die eigene Sammlung an.",
+   "absaetze": [
+    "Mit Krone, Stern und Kreide machen sich Anfang Januar wieder Kinder auf den Weg. In Merzenich beginnt die Aktion am Dreikönigstag: Am Mittwoch, 6. Januar 2027, um 10 Uhr feiert die Pfarrgemeinde in St. Laurentius den Aussendungsgottesdienst. Danach geht es zum Bürgermeister ins Rathaus. Den Abschluss bildet am Sonntag, 10. Januar, um 9.30 Uhr eine Dankmesse in derselben Kirche.",
+    "Bundesweit steht das Dreikönigssingen diesmal unter dem Leitwort „Gutes Essen, starke Kinder“, Beispielland ist Guatemala. Die Pfarreien rund um Merzenich und Niederzier haben ein eigenes Ziel: Ihr Geld geht nach Santa Cruz in Bolivien, wo die Ordensfrau Schwester Christa Hilfen für Kinder aufgebaut hat. Unterstützt werden dort laut Pfarrbrief eine Kindertagesstätte und eine Schule, die Mädchen und Jungen bekommen außerdem ein Mittagessen. Das Vorhaben ist beim Kindermissionswerk registriert.",
+    "Eine Lücke bleibt: Als Tag für die Hausbesuche nennt der Pfarrbrief den 9. Januar, die Liste mit Uhrzeiten führt aber nur die Orte der Gemeinde Niederzier auf. Merzenich, Golzheim, Girbelsrath und Morschenich fehlen darin. Wer den Segen an der Tür haben möchte, kann sich nach Angaben der Pfarrgemeinde im Pfarrbüro melden oder in eine Liste eintragen, die in jeder Kirche bis zum Sonntag vor der Aktion ausliegt.",
+    "Zur Einordnung: Das Dreikönigssingen wird vom Kindermissionswerk und vom Bund der Deutschen Katholischen Jugend getragen. Mitlaufen dürfen alle Kinder, eine Anmeldung nimmt das Vorbereitungsteam entgegen, die Adresse steht im Pfarrbrief.",
+    "Wie es weitergeht: Ab Montag, 11. Januar, liegt der Segensspruch auch im Pfarrbüro bereit, für alle, die nicht zu Hause waren. Spenden nimmt das Büro während der Öffnungszeiten an, Tüten dafür gibt es in den Kirchen. Eine Quittung stellt die Gemeinde ab 20 Euro aus."
+   ],
+   "fakten": [
+    "Aussendung: Mittwoch, 6. Januar 2027, 10 Uhr, St. Laurentius",
+    "Dankmesse: Sonntag, 10. Januar 2027, 9.30 Uhr, St. Laurentius",
+    "Spendenzweck: Projekt von Schwester Christa in Santa Cruz, Bolivien"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Gottesdienstplan: „Heilige drei Könige“ (6. Januar) Merzenich 10:00 Uhr (10 Uhr) Aussendungsgottesdienst der Sternsinger, anschließend Empfang beim Bürgermeister im Rathaus; Dankmesse in Merzenich am 10. Januar um 09:30 Uhr (9.30 Uhr).",
+     "belege": [
+      "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf"
+     ],
+     "stelle": "Pfarrbrief S. 41 und 43",
+     "selbstauskunft": "Die Pfarrgemeinde kündigt ihre eigenen Gottesdienste an"
+    },
+    {
+     "aussage": "Projekt von Sr. Christa in Santa Cruz/Bolivien: Kindertagesstätte Guadalupe, Schule Santa Rosa de Lima, Mittagessen; offizielles Projekt des Kindermissionswerks; Motto „Gutes Essen, starke Kinder“, Beispielland Guatemala.",
+     "belege": [
+      "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf"
+     ],
+     "stelle": "Pfarrbrief S. 16 und 25",
+     "selbstauskunft": "Die Pfarrgemeinde beschreibt ihren eigenen Spendenzweck"
+    },
+    {
+     "aussage": "Hausbesuche am 9. Januar mit Zeiten nur für Hambach, Niederzier, Huchem-Stammeln, Selhausen, Oberzier und Ellen; Listen in jeder Kirche bis zum Sonntag vor der Aktion; Segensspruch im Pfarrbüro ab dem 11. Januar; Spendenquittungen ab 20 Euro.",
+     "belege": [
+      "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf"
+     ],
+     "stelle": "Pfarrbrief S. 16 bis 18",
+     "selbstauskunft": "Die Pfarrgemeinde beschreibt ihre eigene Aktion"
+    }
+   ],
+   "quelle": {
+    "name": "Pfarrgemeinden Merzenich und Niederzier, Pfarrbrief Dezember 2026/Januar 2027",
+    "url": "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": []
+  },
+  {
+   "slug": "firmvorbereitung-2027-merzenich-niederzier-startnachmittag-morschenich-10-januar",
+   "ressort": "leben",
+   "ortsteil": "morschenich",
+   "kicker": "Kirche · Firmung",
+   "titel": "Firmung 2027 in Merzenich und Niederzier: Start am 10. Januar in Morschenich",
+   "dek": "Jugendliche können sich bis Ende Januar anmelden. Ob sie sich am Ende firmen lassen, entscheiden sie erst nach der Vorbereitung.",
+   "datum": "2026-12-31T15:16:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Der Startnachmittag findet in der Lambertuskapelle Morschenich statt, eingeladen sind Jugendliche aus der Gemeinde Merzenich.",
+   "themen": [
+    [
+     "kirche",
+     "Kirche"
+    ],
+    [
+     "jugend",
+     "Jugend"
+    ],
+    [
+     "morschenich",
+     "Morschenich"
+    ]
+   ],
+   "bildklasse": "kirche.infoabend",
+   "absaetze": [
+    "Für Jugendliche aus den katholischen Gemeinden in Merzenich und Niederzier beginnt im Januar die Vorbereitung auf die Firmung. Das Firmteam lädt für Sonntag, 10. Januar 2027, zu einem Info- und Startnachmittag ein. Er dauert von 14 bis 15.30 Uhr und findet in der Lambertuskapelle in Morschenich statt, Obere Straße.",
+    "An diesem Nachmittag erklärt das Team, wie die Vorbereitung abläuft und wie die Feier geplant ist. Fragen sind erwünscht, und die Teilnehmenden lernen sich untereinander kennen. Wer schon jetzt weiß, dass er oder sie mitmachen möchte, muss nicht warten: Die Anmeldung ist offen und läuft bis Freitag, 29. Januar.",
+    "Um Auswendiglernen soll es nicht gehen. Das Team schreibt in seiner Einladung, im Mittelpunkt stehe der Austausch darüber, was Gott für das eigene Leben bedeutet, und nicht die Weitergabe fertiger Glaubenssätze. Auch die Entscheidung selbst fällt spät: Erst am Ende der Vorbereitung legen die Jugendlichen fest, ob sie das Sakrament empfangen wollen.",
+    "Der Termin für die Feier steht bereits. Gefirmt wird am Freitag, 11. Juni 2027, in der Kirche St. Martin in Oberzier. Beauftragt ist Pfarrer Hannokarl Weishaupt. Ein Bischof kommt nach der Einladung also nicht eigens dafür in die Gemeinde.",
+    "Zur Einordnung: Merzenich und Niederzier gehören mit Nörvenich und Vettweiß zu einem Pastoralen Raum, deshalb läuft die Vorbereitung über Gemeindegrenzen hinweg. Firmlinge aus Merzenich, Golzheim, Girbelsrath und Morschenich feiern das Sakrament dieses Mal im Nachbarort. In der katholischen Kirche gilt die Firmung nach Taufe und Erstkommunion als dritter Schritt der Eingliederung.",
+    "Wie es weitergeht: Zeiten und Orte der Treffen ab Januar nennt die Einladung noch nicht, sie sollen beim Startnachmittag bekannt gegeben werden. Dasselbe gilt für ein mögliches Mindestalter, das im Text nicht erwähnt ist."
+   ],
+   "fakten": [
+    "Startnachmittag: Sonntag, 10. Januar 2027, 14 bis 15.30 Uhr, Lambertuskapelle Morschenich",
+    "Anmeldung bis 29. Januar 2027",
+    "Firmung: Freitag, 11. Juni 2027, St. Martin Oberzier"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Info- und Startnachmittag am Sonntag, 10. Januar 2027, 14:00 - 15:30 Uhr (14 bis 15.30 Uhr), Lambertuskapelle Morschenich, Obere Straße; Anmeldung bis zum 29. Januar 2027.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+      "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf"
+     ],
+     "stelle": "Amtsblatt S. 27, Pfarrbrief S. 20"
+    },
+    {
+     "aussage": "Feier der Firmung am Freitag, 11. Juni 2027, in St. Martin Oberzier mit dem dazu beauftragten Pfarrer Hannokarl Weishaupt.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+      "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf"
+     ],
+     "stelle": "Amtsblatt S. 27, Pfarrbrief S. 21"
+    },
+    {
+     "aussage": "Keine Vermittlung vorgefertigter Glaubensgrundsätze, Entscheidung über die Firmung am Ende des Vorbereitungsweges; Pastoraler Raum Merzenich-Niederzier-Nörvenich-Vettweiß.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+      "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf"
+     ],
+     "stelle": "Amtsblatt S. 27, Pfarrbrief S. 20 und 21"
+    }
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": [
+    {
+     "name": "Pfarrgemeinden Merzenich und Niederzier, Pfarrbrief Dezember 2026/Januar 2027",
+     "url": "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf",
+     "stand": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "slug": "merzenich-schluesseluebergabe-24-januar-2027-kraetzchensitzung-23-januar-weinberghalle-karneval",
+   "ressort": "vereine",
+   "ortsteil": "merzenich",
+   "kicker": "Karneval · Weinberghalle",
+   "titel": "Karneval in Merzenich: Zwei jecke Tage in der Weinberghalle am 23. und 24. Januar",
+   "dek": "Erst Lieder und Reden bei der Krätzchensitzung, am Tag danach der Sturm auf den Rathausschlüssel. Der Sonntag kostet keinen Eintritt.",
+   "datum": "2026-12-31T15:12:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Beide Veranstaltungen organisieren die Gemeinde und ihre drei Karnevalsgesellschaften in der Merzenicher Weinberghalle.",
+   "themen": [
+    [
+     "karneval",
+     "Karneval"
+    ],
+    [
+     "weinberghalle",
+     "Weinberghalle"
+    ],
+    [
+     "vereine",
+     "Vereine"
+    ]
+   ],
+   "bildklasse": "vereine.karneval",
+   "absaetze": [
+    "Ende Januar gehört die Weinberghalle an der Schulstraße ein ganzes Wochenende den Karnevalisten. Am Samstag, 23. Januar 2027, laden die Gemeinde und die drei Gesellschaften zur Krätzchensitzung. Einen Tag später, am Sonntag, 24. Januar, geben die Tollitäten sich nicht mehr mit Liedern zufrieden und verlangen vom Bürgermeister den Schlüssel zum Rathaus.",
+    "Die Krätzchensitzung läuft von 14 bis 18.30 Uhr unter dem Leitgedanken „Karneval der leisen Töne“. Karten kosten 15 Euro. Zu haben sind sie bei Ansprechpartnern der Vereine in jedem Ortsteil, in Girbelsrath zum Beispiel im Dorfkiosk an der Hauptstraße. Die Kontakte für Merzenich, Golzheim und Morschenich stehen im Amtsblatt vom 11. Dezember.",
+    "Am Sonntag beginnt das Programm um 11.11 Uhr, der Eintritt ist frei. Regiert wird die Gemeinde dann von Prinzessin Alina I. aus Golzheim sowie von Prinz Reinhard I. und einer Kinderprinzessin aus Girbelsrath. Die KG Jonge vom Berg stellt in dieser Session keine eigene Tollität. Musik macht die fünfköpfige Band Krawall, die es seit 2022 gibt, außerdem treten Kräfte aller drei Gesellschaften auf. Das Motto lautet „Zosamme sin mir jeck in Merzenich!“, Kostüme sind ausdrücklich gewünscht.",
+    "Zur Einordnung: Die Schlüsselübergabe ist der gemeinsame Termin aller Ortsteile, bevor jeder Verein wieder seine eigenen Sitzungen feiert. Die Krätzchensitzung hat die Gemeinde in diesem Winter in die größere Weinberghalle verlegt, damit mehr Gäste Platz finden.",
+    "Wie es weitergeht: Am 30. Januar folgt in Girbelsrath die Kostümsitzung in der Maarhalle, in Golzheim lädt die KG am selben Tag zur Kindersitzung. Auf die Straße geht es am Karnevalssonntag, 7. Februar, in Girbelsrath und am Rosenmontag, 8. Februar, in Golzheim und Merzenich."
+   ],
+   "fakten": [
+    "Krätzchensitzung: Samstag, 23. Januar 2027, 14 bis 18.30 Uhr, 15 Euro",
+    "Schlüsselübergabe: Sonntag, 24. Januar 2027, ab 11.11 Uhr, Eintritt frei",
+    "Ort: Weinberghalle Merzenich, Schulstraße"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Krätzchensitzung am 23.01.2027 (23. Januar), Beginn 14:00 Uhr (14 Uhr), Ende 18:30 Uhr (18.30 Uhr), Weinberghalle, Schulstraße, Karten 15 € (15 Euro), vier Vorverkaufsstellen, „Karneval der leisen Töne“; Amtsblatt vom 11. Dezember.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 11"
+    },
+    {
+     "aussage": "Schlüsselübergabe am Sonntag, 24. Januar 2027, ab 11.11 Uhr, Eintritt frei, Prinzessin Alina I. (Golzheim), Kinderprinzessin und Prinz Reinhard I. (Girbelsrath), Band Krawall seit 2022 mit fünf Mitgliedern.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 8"
+    },
+    {
+     "aussage": "KG Jonge vom Berg ohne Proklamation einer Tollität in dieser Session.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 34"
+    },
+    {
+     "aussage": "Kostümsitzung Girbelsrath und Kindersitzung Golzheim am 30. Januar, Zug Girbelsrath am 7. Februar, Rosenmontagszüge am 8. Februar 2027.",
+     "belege": [
+      "https://merzenich-aktuell.de/vereine/karneval-merzenich-2026-2027-termine-sessionseroeffnung-sitzungen-rosenmontag/"
+     ],
+     "stelle": "Übersicht der Karnevalstermine, eigene Meldung mit Quellen der Vereine",
+     "selbstauskunft": "Die Vereine kündigen ihre eigenen Veranstaltungen an"
+    }
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": [
+    {
+     "name": "Merzenich Aktuell, Karnevalstermine der Session 2026/27",
+     "url": "https://merzenich-aktuell.de/vereine/karneval-merzenich-2026-2027-termine-sessionseroeffnung-sitzungen-rosenmontag/",
+     "stand": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "slug": "padelgame-merzenich-alte-tennishalle-elf-courts-softopening-2026",
+   "ressort": "wirtschaft",
+   "ortsteil": "merzenich",
+   "kicker": "Sport · Neueröffnung",
+   "titel": "Padel in Merzenich: In der alten Tennishalle wird nach Jahren wieder gespielt",
+   "dek": "Sieben Plätze gibt es am neuen Standort von Padel-Game. Offiziell gefeiert wird erst, wenn alle Räume fertig sind.",
+   "datum": "2026-12-11T12:00:00+01:00",
+   "nachgetragen": "2026-12-31T17:00:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Die Halle steht in Merzenich; ein lange ungenutztes Gebäude im Ort wird wieder genutzt.",
+   "themen": [
+    [
+     "sport",
+     "Sport"
+    ],
+    [
+     "wirtschaft",
+     "Wirtschaft"
+    ],
+    [
+     "padel",
+     "Padel"
+    ]
+   ],
+   "bildklasse": "sport.padel",
+   "service": true,
+   "absaetze": [
+    "Lange stand die Merzenicher Tennishalle leer, jetzt fliegen dort wieder Bälle. Die Firma Padel-Game hat ihren Standort in Merzenich zunächst ohne große Feier in Betrieb genommen, die Gemeinde nennt das im Amtsblatt vom 11. Dezember ein „Softopening“. Das genaue Datum steht dort nicht. Bürgermeister Georg Gelhausen gratulierte Geschäftsführer Wjatscheslaw Bergstreiser vor Ort. Den Standort leiten soll Giuseppe Truglio.",
+    "Gespielt wird auf fünf Plätzen für vier Personen und zwei kleineren für das Spiel eins gegen eins, so steht es auf der Internetseite des Betreibers. In Niederzier betreibt das Unternehmen bereits vier Plätze, zusammen sind es also elf. Gebucht wird für beide Hallen über dasselbe System im Internet. Schläger lassen sich nach Angaben des Betreibers an einem Automaten leihen.",
+    "Padel ist mit Tennis verwandt, wird aber auf einem kleineren, von Glaswänden eingefassten Feld gespielt. Der Ball darf von der Wand zurückspringen. In der Regel treten zwei Paare gegeneinander an.",
+    "Zur Einordnung: Der Bürgermeister hofft, dass es nicht bei den Plätzen bleibt. Vielleicht könnten auch die Gastronomie und die Kegelbahnen im Gebäude wieder öffnen, sagte er laut Amtsblatt. Eine Zusage des Betreibers ist das nicht, ein Zeitplan dafür ist nicht bekannt. Bei der Adresse gehen die Angaben auseinander: Die Gemeinde verortet die Halle an der Bahnstraße, der Betreiber gibt Distelrather Weg 1 an. Wer mit dem Navi kommt, sollte die Adresse des Betreibers nehmen.",
+    "Wie es weitergeht: Eine offizielle Eröffnung soll folgen, sobald alle Räume fertig sind. Einen Termin dafür haben weder Gemeinde noch Betreiber bisher genannt. Plätze lassen sich aber schon jetzt reservieren."
+   ],
+   "fakten": [
+    "Standort: ehemalige Tennishalle in Merzenich, laut Betreiber Distelrather Weg 1",
+    "Fünf Doppelplätze und zwei Einzelplätze",
+    "Geschäftsführer: Wjatscheslaw Bergstreiser, Standortleitung: Giuseppe Truglio"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Softopening von PadelGame Merzenich in der alten Tennishalle an der Bahnstraße; Geschäftsführer Wjatscheslaw Bergstreiser, Standortleitung Giuseppe Truglio; offizielle Eröffnung nach Fertigstellung aller Räume; Amtsblatt vom 11. Dezember.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 11"
+    },
+    {
+     "aussage": "Bürgermeister Gelhausen hofft auf Wiederöffnung von Gastronomie und Kegelbahnen.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 11, wörtliches Zitat"
+    },
+    {
+     "aussage": "Merzenich 5 Doppel-Courts und 2 Einzel-Courts, Niederzier 4 Doppel-Courts, zusammen 11; Adresse Distelrather Weg 1 in Merzenich; ein Buchungssystem, Schlägerautomat.",
+     "belege": [
+      "https://padel-game.de/",
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "Startseite des Betreibers, Abschnitte Standorte und Buchung; Amtsblatt nur für den Standort Merzenich",
+     "selbstauskunft": "Der Betreiber beschreibt sein eigenes Angebot"
+    }
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": [
+    {
+     "name": "Padel-Game GmbH, Internetseite mit Standort und Buchung",
+     "url": "https://padel-game.de/",
+     "stand": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "slug": "altkleider-container-merzenich-muell-kostenlos-abgeben-rurbenden-ordnungsamt",
+   "ressort": "rathaus",
+   "ortsteil": "merzenich",
+   "kicker": "Rathaus · Ordnungsamt",
+   "titel": "Altkleider in Merzenich: Gemeinde ärgert sich über Müll an den Containern",
+   "dek": "Säcke neben vollen Behältern muss die Allgemeinheit bezahlen. Eine kostenlose Alternative liegt wenige Kilometer entfernt in Niederzier.",
+   "datum": "2026-12-11T11:30:00+01:00",
+   "nachgetragen": "2026-12-31T17:00:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Es geht um Altkleidercontainer und wilden Müll im Gebiet der Gemeinde Merzenich.",
+   "themen": [
+    [
+     "abfall",
+     "Abfall"
+    ],
+    [
+     "ordnungsamt",
+     "Ordnungsamt"
+    ],
+    [
+     "service",
+     "Service"
+    ]
+   ],
+   "bildklasse": "gemeinde.altkleider",
+   "absaetze": [
+    "Volle Altkleidercontainer, davor aufgeplatzte Säcke: Dieses Bild kennt man auch in Merzenich. Im Amtsblatt vom 11. Dezember bittet die Gemeinde darum, das zu lassen. Die Ablagerungen verschandelten den Ort, heißt es dort, und sie wegzuräumen koste Steuergeld. Wie hoch die Kosten sind und an welchen Standorten es besonders schlimm ist, schreibt die Verwaltung nicht.",
+    "Ihr Rat für den Fall, dass nichts mehr hineinpasst: Kleidung und Schuhe wieder mitnehmen und beim Entsorgungszentrum Rurbenden der AWA in Niederzier abgeben. Das kostet nichts. Die Anlage liegt im Gewerbegebiet, Neue Straße 26. Geöffnet ist mittwochs und freitags von 10 bis 18 Uhr und samstags von 8 bis 16 Uhr. Fragen beantwortet die AWA unter 02403/8766353.",
+    "Mario Zeyen vom Ordnungsamt lobt in dem Beitrag ausdrücklich, dass so viele Menschen spenden. Eine Jacke weiterzugeben sei immer besser, als sie wegzuwerfen. Auf dem Bürgersteig oder in der Natur nütze sie aber niemandem.",
+    "Für die Container selbst gilt nach den Abfallhinweisen der Gemeinde: Schuhe nur paarweise zusammengebunden oder verpackt einwerfen. Was nass oder schmutzig neben dem Behälter liegt, ist für die Weiterverwendung in der Regel verloren.",
+    "Zur Einordnung: Das Thema beschäftigt auch die Politik. Laut Gemeinde wird derzeit geprüft, wie sich das Abstellen an den Containern verhindern oder wenigstens verringern lässt. Welche Möglichkeiten auf dem Tisch liegen, geht aus dem Beitrag nicht hervor.",
+    "Wie es weitergeht: Eine Entscheidung ist noch nicht gefallen, einen Zeitplan nennt die Verwaltung nicht. Wer Kleidung lieber im Ort weitergeben möchte, kann ab Donnerstag, 7. Januar, wieder zum Kleidertreff in der Lindenstraße gehen, der gerade Winterpause macht. Dort wird von 10 bis 16 Uhr geöffnet."
+   ],
+   "fakten": [
+    "Kostenlose Abgabe: AWA-Entsorgungszentrum Rurbenden, Neue Straße 26, Niederzier",
+    "Geöffnet mittwochs und freitags 10 bis 18 Uhr, samstags 8 bis 16 Uhr",
+    "Schuhe nur paarweise gebündelt in den Container"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Wilde Ablagerungen an Altkleidercontainern auf Kosten des Steuerzahlers, Politik lotet Lösungen aus; Aussagen von Mario Zeyen, Ordnungsamt; Amtsblatt vom 11. Dezember.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 12"
+    },
+    {
+     "aussage": "Kostenlose Abgabe im Entsorgungszentrum Rurbenden der AWA, Neue Straße 26 in Niederzier, mittwochs und freitags 10 bis 18 Uhr, samstags 8 bis 16 Uhr, Telefon 02403/8766353.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 12"
+    },
+    {
+     "aussage": "Alte Schuhe paarweise gebündelt oder verpackt in die Altkleidercontainer.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "Anlage zum Abfallkalender, S. 23"
+    },
+    {
+     "aussage": "Kleidertreff Lindenstraße wieder geöffnet am Donnerstag, 7. Januar 2027, von 10 bis 16 Uhr; Ankündigung der Gemeinde.",
+     "belege": [
+      "https://www.heimat-info.de/beitraege/45dce6c9-f942-4b3f-b372-d70d656de51f",
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "Heimat-Info; das Amtsblatt belegt nur die Hinweise der Gemeinde"
+    }
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": [
+    {
+     "name": "Heimat-Info, Gemeinde Merzenich: Kleidertreff macht Pause (14.12.2026)",
+     "url": "https://www.heimat-info.de/beitraege/45dce6c9-f942-4b3f-b372-d70d656de51f",
+     "stand": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "slug": "buergermeister-gelhausen-jahresrueckblick-2026-merzenich-ausblick-grundschule-golzheim-bau-turbo",
+   "ressort": "rathaus",
+   "ortsteil": "merzenich",
+   "kicker": "Rathaus · Jahreswechsel",
+   "titel": "Bürgermeister von Merzenich zieht Bilanz: Lob für Post und Kiosk, Warnung vor höheren Steuern",
+   "dek": "Georg Gelhausen blickt im Amtsblatt auf 2026 zurück. Für das neue Jahr kündigt er den Umbau der Golzheimer Grundschule an.",
+   "datum": "2026-12-11T11:00:00+01:00",
+   "nachgetragen": "2026-12-31T17:00:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Rückblick und Ausblick des Merzenicher Bürgermeisters auf die eigene Gemeinde.",
+   "themen": [
+    [
+     "buergermeister",
+     "Bürgermeister"
+    ],
+    [
+     "dorfentwicklung",
+     "Dorfentwicklung"
+    ],
+    [
+     "rathaus",
+     "Rathaus"
+    ]
+   ],
+   "bildklasse": "rathaus.rat",
+   "absaetze": [
+    "Zufrieden mit dem Ort, besorgt über das Geld: So lässt sich zusammenfassen, was Bürgermeister Georg Gelhausen den Merzenichern zum Jahreswechsel schreibt. Sein Beitrag steht auf der zweiten Seite des Amtsblatts vom 11. Dezember.",
+    "Beim Haushalt redet er nicht drumherum. Energiepreise, Zinsen und Zölle bestimme keine Gemeinde selbst, argumentiert Gelhausen. Solange von Bund und Land keine spürbare Entlastung komme, bleibe nur ein Drahtseilakt aus Kürzungen bei freiwilligen Leistungen und höheren Steuern.",
+    "Als gute Nachrichten aus 2026 zählt er mehrere Beispiele auf. Das neue Jugendgremium habe Anfang des Jahres seine Arbeit begonnen. Die Postfiliale an der Dürener Straße mit dem Team um Martina Triebel sei von der Deutschen Post erneut ausgezeichnet worden. In Girbelsrath haben Sylvia Funk und Stefan Kruth den Kiosk an der Hauptstraße nach längerem Leerstand wieder aufgemacht. In Golzheim führt Nathalie Dworaczek die Baumschule Veith fort. Und die NRW-Stiftung hilft bei der Sanierung des Wasserturmdachs, um den sich Heimatverein und Pfadfinder kümmern.",
+    "Gelhausen verweist außerdem auf das Institut der deutschen Wirtschaft. Es bewerte das Leben in Merzenich mit „sehr gut“, die Gemeinde liege in der Städteregion Aachen auf Platz fünf von 35 Kommunen. Welche Untersuchung er meint, schreibt er nicht dazu, die Redaktion konnte die Platzierung daher nicht nachprüfen.",
+    "Zur Einordnung: Wie ernst die Lage ist, zeigt der Haushaltsentwurf für 2027, über den wir an Silvester berichtet haben. Er sieht ein Minus von 5,7 Millionen Euro vor.",
+    "Wie es weitergeht: 2027 soll nach den Worten des Bürgermeisters „endlich“ der Umbau der Grundschule in Golzheim beginnen. Die überarbeiteten Pläne liegen bei der Bezirksregierung Köln. Dazu kommen der Solarpark an der A4 mit Batteriespeicher und die neuen Regeln für schnelleren Wohnungsbau. Der Rat tagt als Nächstes am 13. Januar."
+   ],
+   "fakten": [
+    "Beitrag im Amtsblatt 13/2026, zweite Seite",
+    "Umbau der Grundschule Golzheim soll 2027 beginnen",
+    "Nächste Ratssitzung: 13. Januar 2027"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Beitrag „Zum Jahreswechsel“ des Bürgermeisters im Amtsblatt vom 11. Dezember: Drahtseilakt aus Einschnitten bei freiwilligen Leistungen und Steuererhöhungen.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "Seite 2"
+    },
+    {
+     "aussage": "Beispiele 2026: Jugendgremium, Award für die Postfiliale (Team Martina Triebel), Kiosk Girbelsrath (Sylvia Funk, Stefan Kruth), Baumschule Veith (Nathalie Dworaczek), NRW-Stiftung fördert Dach des Wasserturms.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "Seite 2"
+    },
+    {
+     "aussage": "Der Bürgermeister nennt Platz fünf von 35 Kommunen in der Städteregion Aachen laut Institut der deutschen Wirtschaft, Urteil „sehr gut“.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "Seite 2, Studie dort nicht näher bezeichnet"
+    },
+    {
+     "aussage": "Ausblick: 2027 Beginn des Umbaus der Grundschule Golzheim, Genehmigung liegt in Köln; Freiflächen-PV an der A4 mit Batteriespeicher; Bau-Turbo.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "Seite 2"
+    },
+    {
+     "aussage": "Haushaltsentwurf 2027 mit einem Defizit von 5,7 Millionen Euro.",
+     "belege": [
+      "https://merzenich-aktuell.de/rathaus/merzenich-haushaltsentwurf-2027-minus-5-7-millionen-ueberschuldung-2028-grundsteuer-b-hebesaetze-bis-2036/"
+     ],
+     "stelle": "eigene Meldung vom 31.12.2026 mit Haushaltsentwurf als Quelle",
+     "selbstauskunft": "Rückgriff auf das eigene Archiv, dort amtlich belegt"
+    },
+    {
+     "aussage": "Sondersitzung des Gemeinderates am 13. Januar 2027.",
+     "belege": [
+      "https://ratsinfo.gemeinde-merzenich.de/termine.ics"
+     ],
+     "stelle": "Sitzungskalender"
+    }
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": [
+    {
+     "name": "Gemeinde Merzenich, Sitzungskalender",
+     "url": "https://ratsinfo.gemeinde-merzenich.de/termine.ics",
+     "stand": "2026-12-31"
+    },
+    {
+     "name": "Merzenich Aktuell, Haushaltsentwurf 2027 (31.12.2026)",
+     "url": "https://merzenich-aktuell.de/rathaus/merzenich-haushaltsentwurf-2027-minus-5-7-millionen-ueberschuldung-2028-grundsteuer-b-hebesaetze-bis-2036/",
+     "stand": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "slug": "tv-merzenich-petra-ruebben-gibt-kurse-ab-uebungsleitung-rueckengymnastik-gesucht-2027",
+   "ressort": "vereine",
+   "ortsteil": "merzenich",
+   "kicker": "Vereine · TV Merzenich",
+   "titel": "TV Merzenich: Petra Rübben hört nach 30 Jahren auf, für Mittwoch fehlt noch jemand",
+   "dek": "Die Übungsleiterin gibt ihre Gymnastikkurse zum Jahresende ab. Der neue Vorstand sucht Nachfolger und plant das Eltern-Kind-Turnen neu.",
+   "datum": "2026-12-11T10:30:00+01:00",
+   "nachgetragen": "2026-12-31T17:00:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Der TV Merzenich 1882 ist der Turnverein des Kernorts und bietet seine Kurse in Merzenich an.",
+   "themen": [
+    [
+     "vereine",
+     "Vereine"
+    ],
+    [
+     "sport",
+     "Sport"
+    ],
+    [
+     "ehrenamt",
+     "Ehrenamt"
+    ]
+   ],
+   "bildklasse": "vereine.hallensport",
+   "absaetze": [
+    "Beim TV Merzenich 1882 endet mit dem Jahr 2026 eine Ära. Petra Rübben, die 1995 in den Verein eintrat, gibt die Leitung ihrer Gymnastikkurse ab. Das schreibt Lars Goebel für den Turnverein im Amtsblatt vom 11. Dezember.",
+    "Angefangen hat sie mit den Jüngsten, beim Eltern-Kind-Turnen und beim Kinderturnen. Später kamen die Erwachsenen dazu, denen sie funktionelle Gymnastik und Übungen für die Wirbelsäule beibrachte. Seit 2004 tragen ihre Gruppen das Gütesiegel „SportPROGesundheit“, sodass Krankenkassen sie als gesundheitsfördernd anerkennen. Auch im Vorstand arbeitete sie mit, zuletzt als stellvertretende Vorsitzende. Künftig möchte sie mehr Zeit für ihre Familie haben.",
+    "Für den Verein kommt der Wechsel in einer Phase, in der vieles neu ist. Mehr als ein Jahr lang war der Vorstand nicht besetzt. Seit einem halben Jahr gibt es wieder einen, und mehr als die Hälfte der Mitglieder ist zum ersten Mal dabei. Nach eigener Darstellung mussten sie sich erst einarbeiten und Lücken schließen.",
+    "Bei den Kursen zeichnet sich ein Teil der Lösung ab. Für die funktionelle Gymnastik am Montag ist eine Nachfolge in Aussicht, das Eltern-Kind-Turnen soll 2027 wieder starten. Offen ist die Rückengymnastik am Mittwoch: Dafür sucht der Vorstand noch eine Leitung und freut sich über Tipps ebenso wie über Leute, die sich selbst melden.",
+    "Zur Einordnung: Das Problem trifft nicht nur diesen Verein. Fast alle Sportangebote im Ort leben davon, dass jemand Woche für Woche ehrenamtlich in der Halle steht.",
+    "Wie es weitergeht: Am Dienstag, 26. Januar 2027, lädt der TV seine Mitglieder um 17.30 Uhr zum Neujahrsempfang ein, wo genau, soll im nächsten Amtsblatt am 8. Januar stehen. Am Rosenmontag, 8. Februar, geht der Verein mit einer Fußgruppe im Merzenicher Zug mit."
+   ],
+   "fakten": [
+    "Petra Rübben: seit 1995 im Verein, Kursleitung bis Ende 2026",
+    "Gesucht: Leitung für die Rückengymnastik am Mittwoch",
+    "Neujahrsempfang: 26. Januar 2027, 17.30 Uhr"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Petra Rübben trat 1995 ein, leitete Eltern-Kind-Gruppen, Kinderturnen und Gymnastik, Gütesiegel „SportPROGesundheit“ seit 2004, zuletzt stellvertretende Vorsitzende, gibt zum Jahresende die Kurse ab; über 30 Jahre; TV 1882; Amtsblatt vom 11. Dezember.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 33",
+     "selbstauskunft": "Der Verein berichtet über seine eigene Übungsleiterin"
+    },
+    {
+     "aussage": "Neuer Vorstand seit einem halben Jahr nach über einem Jahr Vakanz, mehr als zur Hälfte neu; Restart Eltern-Kind-Turnen, Nachfolge Montag in Aussicht, Leitung Rückengymnastik Mittwoch gesucht.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 34",
+     "selbstauskunft": "Der Verein berichtet über sich selbst"
+    },
+    {
+     "aussage": "Neujahrsempfang am 26. Januar um 17.30 Uhr, Fußgruppe beim Rosenmontagszug am 8. Februar; nächstes Amtsblatt am 8. Januar 2027.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 6 und 34",
+     "selbstauskunft": "Der Verein kündigt eigene Termine an"
+    }
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": []
+  },
+  {
+   "slug": "fc-golzheim-jahreshauptversammlung-2026-merzenich-sportheim-sportwoche-juli-2027",
+   "ressort": "sport",
+   "ortsteil": "golzheim",
+   "kicker": "Fußball · FC Golzheim",
+   "titel": "FC Golzheim in Merzenich: 55 Mitglieder blicken auf Aufstieg und Sportheim-Ausbau",
+   "dek": "Die Finanzen des Vereins sind laut Kassierer solide, der Vorstand wurde entlastet. Der Termin für die Sportwoche 2027 steht fest.",
+   "datum": "2026-12-11T10:00:00+01:00",
+   "nachgetragen": "2026-12-31T17:00:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Der FC Golzheim 1928 ist im Merzenicher Ortsteil Golzheim zu Hause, die Versammlung fand in der Golzheimer Schützenhalle statt.",
+   "themen": [
+    [
+     "fc-golzheim",
+     "FC Golzheim"
+    ],
+    [
+     "fussball",
+     "Fußball"
+    ],
+    [
+     "vereine",
+     "Vereine"
+    ]
+   ],
+   "bildklasse": "sport.spielbericht",
+   "absaetze": [
+    "Der FC Golzheim hat auf sein Jahr zurückgeschaut. Zur Jahreshauptversammlung am 13. November 2026 kamen 55 Mitglieder in die Schützenhalle, berichtet der Verein im Amtsblatt der Gemeinde. Der Vorsitzende Achim Ferring ging in seinem Bericht auf die Arbeiten am Sportheim und auf dem Platz ein, außerdem auf die Sportwoche und die übrigen Veranstaltungen.",
+    "Beim Geld gab es keine schlechten Nachrichten. Kassierer Michael Koschnitzki beschrieb die Lage als solide. Nach dem Bericht der Kassenprüfer entlastete die Versammlung den Vorstand. Zahlen nennt der Verein in seinem Bericht nicht, auch nicht zu den Kosten der Sportheimerweiterung oder dazu, wann sie fertig sein soll.",
+    "Sportlich ragt ein Ergebnis heraus: Die zweite Mannschaft ist in die Kreisliga B aufgestiegen. Sprecher der Senioren, der Jugend, der Schiedsrichter und der Tennisabteilung stellten ihre Arbeit vor. In seinem Weihnachtsgruß räumt der Vorstand allerdings ein, dass es im Jugendbereich 2026 auch Rückschläge gegeben habe. Worum es dabei ging, bleibt offen.",
+    "Fünf Mitglieder wurden für ihre Treue geehrt, vier davon für 25 Jahre. Eines gehört dem Verein schon seit 60 Jahren an. Fünf Golzheimer pfeifen in dieser Saison als Schiedsrichter.",
+    "Zur Einordnung: Die erste Mannschaft spielt eine Klasse höher, in der Kreisliga A. Sie hat die Hinrunde mit 30 Punkten auf Platz sechs beendet, wie unsere Winterbilanz vom 26. Dezember zeigt. Für den Aufstieg der Zweiten gab es beim Ehrenamtsfest der Gemeinde im November eine Auszeichnung.",
+    "Wie es weitergeht: Für den Sommer kann man sich schon etwas in den Kalender schreiben. Die Sportwoche 2027 ist vom 10. bis 18. Juli geplant. Das Programm steht noch nicht fest."
+   ],
+   "fakten": [
+    "Jahreshauptversammlung: 13. November 2026, Schützenhalle Golzheim, 55 Mitglieder",
+    "Zweite Mannschaft in die Kreisliga B aufgestiegen",
+    "Sportwoche 2027: 10. bis 18. Juli"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Jahreshauptversammlung am 13. November 2026 in der Schützenhalle mit 55 Mitgliedern; Vorsitzender Achim Ferring, Kassierer Michael Koschnitzki, solide Finanzlage, Vorstand entlastet.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 29 und 30",
+     "selbstauskunft": "Der Verein berichtet über seine eigene Versammlung"
+    },
+    {
+     "aussage": "Aufstieg der 2. Mannschaft in die Kreisliga B; fünf Schiedsrichter; Ehrungen vier mal 25 Jahre und einmal 60 Jahre; Sportwoche 10. Juli bis 18. Juli 2027; Rückschläge im Jugendbereich.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 30",
+     "selbstauskunft": "Der Verein berichtet über sich selbst"
+    },
+    {
+     "aussage": "FC Golzheim überwintert in der Kreisliga A mit 30 Punkten auf Platz sechs; eigene Meldung vom 26. Dezember.",
+     "belege": [
+      "https://merzenich-aktuell.de/sport/fussball-merzenich-winterpause-bilanz-sc-zweiter-golzheim-sechster-morschenich-tabellenfuehrer-2026-12-13/"
+     ],
+     "stelle": "eigene Meldung nach FUSSBALL.DE und FuPa",
+     "selbstauskunft": "Rückgriff auf das eigene Archiv"
+    }
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": [
+    {
+     "name": "Merzenich Aktuell, Winterbilanz der Fußballvereine (26.12.2026)",
+     "url": "https://merzenich-aktuell.de/sport/fussball-merzenich-winterpause-bilanz-sc-zweiter-golzheim-sechster-morschenich-tabellenfuehrer-2026-12-13/",
+     "stand": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "slug": "fruehstueck-ue60-morschenich-merzenich-jahresrueckblick-2026-ausflug-zons-weiberfastnacht-2027",
+   "ressort": "leben",
+   "ortsteil": "morschenich",
+   "kicker": "Leben · Senioren",
+   "titel": "Frühstück in Merzenich und Morschenich: Zwei Seniorenrunden ziehen Bilanz",
+   "dek": "In Morschenich ging es mit dem Schiff nach Zons, im Kernort wurden Weckmänner geteilt. Weiter geht es an Weiberfastnacht.",
+   "datum": "2026-12-11T09:30:00+01:00",
+   "nachgetragen": "2026-12-31T17:00:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Beide Frühstücksrunden finden in der Gemeinde Merzenich statt, eine in Morschenich, eine im Kernort.",
+   "themen": [
+    [
+     "senioren",
+     "Senioren"
+    ],
+    [
+     "ehrenamt",
+     "Ehrenamt"
+    ],
+    [
+     "morschenich",
+     "Morschenich"
+    ]
+   ],
+   "bildklasse": "leben.senioren",
+   "absaetze": [
+    "Kaffee, Brötchen und jemand, mit dem man reden kann: Mehr braucht es oft nicht. In der Gemeinde Merzenich gibt es dafür mehrere Runden, zwei von ihnen berichten im Amtsblatt vom 11. Dezember über ihre letzten Monate.",
+    "In Morschenich trafen sich die über Sechzigjährigen 2026 viermal zum gemeinsamen Frühstück. Bezahlt werden die Treffen mit Hilfe der Ludwig-Rixen-Stiftung, organisiert hat sie ein Team um Luise Hoven und Inga Dohmes. Höhepunkt war ein Ausflug nach Zons. Die Gruppe fuhr früh nach Köln, stieg dort auf ein Rheinschiff der Köln-Düsseldorfer und aß an Bord zu Mittag. In Zons erkundeten die Teilnehmenden in kleinen Gruppen die historischen Gassen, natürlich mit einem Eis in der Hand. Zurück kamen sie mit Schiff, Fahrradrikscha und Bahn. An welchem Tag der Ausflug war, steht nicht in dem Bericht.",
+    "Im Kernort lädt der Verein Miteinander und Füreinander in Merzenich zum Frühstückstreff. Das Treffen im November fiel genau auf den Martinstag, den 11. November. Auf den Tischen standen selbst gebastelte Laternen, dazu gab es drei große Weckmänner, selbst gebacken von zwei Frauen des Teams. Passend zum Heiligen bekam jeder ein Stück davon ab. Zum Schluss sang die Runde vier Strophen des Martinslieds ohne Textblatt.",
+    "Zur Einordnung: Ein drittes Angebot macht die evangelische Gemeinde. Ihr Frühstücks- und Spieletreff ist mittwochs von 9 bis 11 Uhr im Gemeindehaus an der Severin-Böhr-Straße, das nächste Mal am 6. Januar.",
+    "Wie es weitergeht: Die Morschenicher haben ihre Termine für 2027 schon festgelegt. Den Anfang macht ein karnevalistisches Frühstück an Weiberfastnacht, also am 4. Februar. Uhrzeit und Ort stehen noch nicht im Amtsblatt. Wann sich der Verein Miteinander und Füreinander wieder trifft, geht aus seinem Bericht nicht hervor."
+   ],
+   "fakten": [
+    "Morschenich: vier Frühstückstreffen und ein Ausflug nach Zons im Jahr 2026",
+    "Nächstes Frühstück Ü60: Weiberfastnacht, 4. Februar 2027",
+    "Unterstützt von der Ludwig-Rixen-Stiftung"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Frühstück Ü60 Morschenich: vier Treffen 2026, Ludwig-Rixen-Stiftung, Ausflug nach Zons mit KD-Schiff ab Köln, Rückfahrt mit Schiff, Fahrradrikscha und Bahn; Team um Luise Hoven und Inga Dohmes; Start 2027 an Weiberfastnacht; Amtsblatt vom 11. Dezember.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 15",
+     "selbstauskunft": "Das Team berichtet über sein eigenes Angebot"
+    },
+    {
+     "aussage": "Frühstückstreff des Vereins Miteinander und Füreinander am 11.11. (11. November) mit Laternen, drei Weckmännern und vier Strophen Martinslied.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 30",
+     "selbstauskunft": "Der Verein berichtet über sein eigenes Treffen"
+    },
+    {
+     "aussage": "Evangelischer Frühstücks- und Spieletreff mittwochs von 9 bis 11 Uhr, Severin-Böhr-Straße; nächster Termin 6. Januar 2027.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+      "https://www.heimat-info.de/veranstaltungen/3c744348-3ca1-43a1-a0ea-91ce019d98ca"
+     ],
+     "stelle": "Amtsblatt S. 28, Kalender",
+     "selbstauskunft": "Die Kirchengemeinde kündigt ihr eigenes Angebot an"
+    },
+    {
+     "aussage": "Weiberfastnacht ist 2027 am 4. Februar.",
+     "belege": [
+      "https://merzenich-aktuell.de/vereine/karneval-merzenich-2026-2027-termine-sessionseroeffnung-sitzungen-rosenmontag/"
+     ],
+     "stelle": "Übersicht der Karnevalstermine",
+     "selbstauskunft": "Kalenderangabe aus dem eigenen Archiv"
+    }
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": [
+    {
+     "name": "Heimat-Info, Evangelisches Gemeindezentrum: Frühstücks- und Spieletreff",
+     "url": "https://www.heimat-info.de/veranstaltungen/3c744348-3ca1-43a1-a0ea-91ce019d98ca",
+     "stand": "2026-12-31"
+    },
+    {
+     "name": "Merzenich Aktuell, Karnevalstermine der Session 2026/27",
+     "url": "https://merzenich-aktuell.de/vereine/karneval-merzenich-2026-2027-termine-sessionseroeffnung-sitzungen-rosenmontag/",
+     "stand": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "slug": "kgs-merzenich-weihnachten-im-schuhkarton-98-pakete-2026",
+   "ressort": "leben",
+   "ortsteil": "merzenich",
+   "kicker": "Schule · Hilfsaktion",
+   "titel": "98 Schuhkartons aus Merzenich: Grundschulkinder packen Weihnachtspakete",
+   "dek": "Spielzeug, Kleidung, Hefte und Seife: Die Aktion an der KGS hat die Schulsozialarbeiterin organisiert, Eltern halfen beim Verpacken.",
+   "datum": "2026-12-11T09:00:00+01:00",
+   "nachgetragen": "2026-12-31T17:00:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Gesammelt und gepackt wurde an der Katholischen Grundschule in Merzenich.",
+   "themen": [
+    [
+     "schule",
+     "Schule"
+    ],
+    [
+     "kinder",
+     "Kinder"
+    ],
+    [
+     "spenden",
+     "Spenden"
+    ]
+   ],
+   "bildklasse": "leben.schule.anmeldung",
+   "absaetze": [
+    "An der Katholischen Grundschule in Merzenich haben sich vor Weihnachten die Kartons gestapelt. 98 Schuhkartons voller Geschenke sind bei der Aktion „Weihnachten im Schuhkarton“ zusammengekommen, berichtet die Schule im Amtsblatt vom 11. Dezember. Bestimmt sind sie für Kinder zwischen 2 und 14 Jahren.",
+    "Viele Schülerinnen und Schüler brachten etwas von zu Hause mit. In die Pakete kamen Spielsachen und Bücher, aber auch Kleidung, Schulmaterial und Hygieneartikel. Die Leitung hatte Schulsozialarbeiterin Salzmann. Gemeinsam mit einigen Eltern sortierte sie die Spenden und packte sie in bunt gestaltete Kartons. Danach ging alles zu einer Abgabestelle, von dort aus reisen die Pakete weiter. In welche Länder die Merzenicher Kartons kommen, schreibt die Schule nicht.",
+    "Der Schule geht es dabei nicht nur um die Menge. Die Kinder sollen erleben, dass schon eine kleine Geste jemandem Freude machen kann, und auch an andere denken, für die vieles davon nicht selbstverständlich ist.",
+    "Zur Einordnung: Die Merzenicher Grundschule beteiligt sich nicht zum ersten Mal. Auch in diesem Jahr habe es die Aktion wieder gegeben, heißt es im Bericht. Wie viele Pakete es im Vorjahr waren, steht nicht dabei, ein Vergleich ist deshalb nicht möglich. „Weihnachten im Schuhkarton“ ist eine bundesweit bekannte Geschenkaktion, bei der Privatleute, Schulen und Vereine Pakete packen und bei Sammelstellen abgeben.",
+    "Wie es weitergeht: Für 2026 ist die Sammlung beendet. Wer die Idee gut findet, kann sich das Mitmachen für den kommenden Herbst vormerken, denn die Pakete müssen lange vor Heiligabend fertig sein. In der Schule wartet schon das nächste Projekt: Im April wollen die Kinder der Garten-AG weiter an ihrem Komposter arbeiten, den sie aus Weidenzweigen gebaut haben."
+   ],
+   "fakten": [
+    "98 gepackte Schuhkartons",
+    "Empfänger: Kinder zwischen 2 und 14 Jahren",
+    "Organisation: Schulsozialarbeit der KGS Merzenich"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Weihnachten im Schuhkarton an der KGS Merzenich: 98 Kartons, Kinder von 2 bis 14 Jahren, Organisation Schulsozialarbeiterin Salzmann, Hilfe von Eltern, Abgabestelle; Amtsblatt vom 11. Dezember.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 16",
+     "selbstauskunft": "Die Schule berichtet über ihre eigene Aktion"
+    },
+    {
+     "aussage": "Inhalt der Pakete: Spielsachen, Bücher, Kleidung, Schulmaterialien, Hygieneartikel; Aktion fand auch in diesem Jahr wieder statt.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 16",
+     "selbstauskunft": "Die Schule berichtet über ihre eigene Aktion"
+    },
+    {
+     "aussage": "Garten-AG der Grundschule setzt das Komposterprojekt im April 2027 fort, Komposter aus Weidenzweigen.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 6",
+     "selbstauskunft": "Die Schule berichtet über ihr eigenes Projekt"
+    }
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": []
+  },
+  {
+   "slug": "jennifer-teege-lesung-gesamtschule-niederzier-merzenich-300-besucher-amon-goeth-2026",
+   "ressort": "leben",
+   "ortsteil": "merzenich",
+   "kicker": "Schule · Lesung",
+   "titel": "Gesamtschule Niederzier/Merzenich: 300 Menschen hören Jennifer Teege zu",
+   "dek": "Die Enkelin eines KZ-Kommandanten las in der Aula aus ihrem Buch. Danach fragten Jugendliche und Erwachsene mehr als 90 Minuten lang.",
+   "datum": "2026-12-11T08:30:00+01:00",
+   "nachgetragen": "2026-12-31T17:00:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Die Gesamtschule ist die gemeinsame weiterführende Schule von Merzenich und Niederzier; viele Merzenicher Kinder besuchen sie.",
+   "themen": [
+    [
+     "schule",
+     "Schule"
+    ],
+    [
+     "geschichte",
+     "Geschichte"
+    ],
+    [
+     "kultur",
+     "Kultur"
+    ]
+   ],
+   "bildklasse": "leben.schule.anmeldung",
+   "absaetze": [
+    "Rund 300 Menschen saßen in der Aula der Gesamtschule Niederzier/Merzenich, und sie blieben bis zum Schluss aufmerksam. Zu Gast war Jennifer Teege. Sie erfuhr erst mit 38 Jahren, dass Amon Göth ihr Großvater war, der Kommandant des Konzentrationslagers Plaszow. Viele kennen ihn aus dem Film „Schindlers Liste“.",
+    "Teege, die als Kind zur Adoption freigegeben wurde, stieß durch Zufall auf die Wahrheit, als ihr ein Buch über ihre leibliche Mutter in die Hände fiel. Darüber hat sie selbst ein Buch geschrieben: „Amon. Mein Großvater hätte mich erschossen“. Eine halbe Stunde lang las sie daraus vor. Es ging um schlaflose Nächte, um das Schweigen in der Familie und um die Frage, ob ein Toter Macht über die Lebenden haben kann. Heute, sagte sie, sei die Traurigkeit weitgehend verschwunden.",
+    "Danach war das Publikum an der Reihe. Mehr als anderthalb Stunden dauerte die Fragerunde. Jugendliche wollten wissen, wie die Treffen mit der Mutter verliefen und was die Autorin beim Vorlesen fühlt. Diese Frage habe ihr noch nie jemand gestellt, antwortete Teege.",
+    "Eingeladen hatte sie Geschichtslehrerin Rebecca Embgenbroich, die im Sommer bei einer Lesung gewesen war. Zu Beginn sprach der stellvertretende Schulleiter Dietmar Reschke. Auch Gäste aus den Nachbarorten kamen. Der WDR war ebenfalls dabei und sendete am Tag darauf einen Beitrag.",
+    "Zur Einordnung: Die Gesamtschule ist die gemeinsame weiterführende Schule der Gemeinden Niederzier und Merzenich. Erinnerungsarbeit hat dort Platz: Seit drei Jahren fährt am 11. November eine Gruppe mit dem Merzenicher Bürgermeister zum Gedenken nach Frankreich.",
+    "Wie es weitergeht: An welchem Tag die Lesung war, nennt die Schule in ihrem Bericht im Amtsblatt vom 11. Dezember nicht. Weitere Lesungen dieser Art hat sie bisher nicht angekündigt. Das Buch gibt es im Handel."
+   ],
+   "fakten": [
+    "Rund 300 Gäste in der Aula der Gesamtschule",
+    "Lesung eine halbe Stunde, Fragerunde mehr als anderthalb Stunden",
+    "Buch: „Amon. Mein Großvater hätte mich erschossen“"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Lesung von Jennifer Teege an der Gesamtschule Niederzier/Merzenich mit 300 Besuchern, darunter der WDR; Einladung durch Rebecca Embgenbroich, Einführung durch Dietmar Reschke; Amtsblatt vom 11. Dezember.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 17",
+     "selbstauskunft": "Die Schule berichtet über ihre eigene Veranstaltung"
+    },
+    {
+     "aussage": "Teege ist Enkelin von Amon Göth, Kommandant des KZ Plaszow, erfuhr davon mit 38 Jahren durch ein Buch; als Kind zur Adoption freigegeben.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 17",
+     "selbstauskunft": "Angaben der Autorin, wiedergegeben im Bericht der Schule"
+    },
+    {
+     "aussage": "Halbe Stunde Lesung, mehr als anderthalb Stunden (über 90 Minuten) Fragen; Zitat, die Traurigkeit sei weitgehend verschwunden.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 17 und 18",
+     "selbstauskunft": "Die Schule berichtet über ihre eigene Veranstaltung"
+    },
+    {
+     "aussage": "Delegation der Gesamtschule seit drei Jahren am 11. November mit dem Bürgermeister in Quiévrechain.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 17",
+     "selbstauskunft": "Die Schule berichtet über ihre eigene Fahrt"
+    }
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": []
+  },
+  {
+   "slug": "merzenich-quievrechain-gedenken-11-november-2026-frasnoy-gelhausen-trompete-gesamtschule",
+   "ressort": "leben",
+   "ortsteil": "merzenich",
+   "kicker": "Leben · Partnergemeinde",
+   "titel": "Merzenich gedenkt in Frankreich: Trompete am Soldatenfriedhof und ein Friedensgedicht",
+   "dek": "Eine Delegation war am 11. November in der Partnerstadt Quiévrechain. Bürgermeister Gelhausen trug dabei erstmals seine alte Musikeruniform.",
+   "datum": "2026-12-11T08:00:00+01:00",
+   "nachgetragen": "2026-12-31T17:00:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Quiévrechain ist die Partnerstadt von Merzenich; die Reisegruppe kam aus der Gemeinde.",
+   "themen": [
+    [
+     "partnerschaft",
+     "Städtepartnerschaft"
+    ],
+    [
+     "geschichte",
+     "Geschichte"
+    ],
+    [
+     "schule",
+     "Schule"
+    ]
+   ],
+   "bildklasse": "leben.partnerschaft",
+   "absaetze": [
+    "Während im Rheinland die Karnevalssession begann, stand für eine kleine Gruppe aus Merzenich etwas anderes auf dem Programm. Sie fuhr am 11. November 2026 in die französische Partnerstadt Quiévrechain. Dort ist der Tag ein Gedenktag, denn er erinnert an den Waffenstillstand von 1918.",
+    "Nach dem Empfang durch den Bürgermeister zog ein Festzug durch den Ort. Am Denkmal für die Gefallenen wurden Kränze niedergelegt, Georg Gelhausen sprach dort, ebenso ein Schüler als Vorsitzender des Kreisjugendparlaments. Später ging es zum deutschen Soldatenfriedhof in Frasnoy. Gelhausen spielte Trompete, Schülerinnen und ihre Lehrerin Christine Pruszeit trugen ein Gedicht über den Frieden auf Deutsch und Französisch vor. Zu hören waren die französische, die deutsche und die europäische Hymne.",
+    "Zum ersten Mal trug der Merzenicher Bürgermeister dabei die Uniform aus seiner Zeit als Militärmusiker der Bundeswehr. Er wolle damit nicht an alte Feindschaft erinnern, erklärte er, sondern zeigen, dass die Bundeswehr heute für ein demokratisches Land steht, das mit seinen Partnern für Sicherheit sorgt.",
+    "Mit dabei waren auch Sebastian Pampel, der die Reservistenkameradschaft Düren leitet, ihr Kassenwart Danny König und ein Mitglied des Merzenicher Jugendgremiums. Karsten Lambert, der die Partnerschaft betreut, erklärte den Jugendlichen im Rathaus von Frasnoy eine Ausstellung zum Ersten Weltkrieg.",
+    "Zur Einordnung: Merzenich und Quiévrechain sind seit 11 Jahren Partner. Die Gesamtschule Niederzier/Merzenich schickt zum dritten Mal eine eigene Gruppe mit, diesmal waren es fünf Jugendliche.",
+    "Wie es weitergeht: Die Fahrt zum Gedenktag ist für die Gemeinde inzwischen ein fester Termin im Herbst. Ob und wann 2027 eine Gruppe aus Frankreich nach Merzenich kommt, steht in den Berichten im Amtsblatt vom 11. Dezember nicht."
+   ],
+   "fakten": [
+    "Gedenktag 11. November 2026 in Quiévrechain und Frasnoy",
+    "Städtepartnerschaft seit 11 Jahren",
+    "Fünf Jugendliche der Gesamtschule fuhren mit"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Delegation am 11.11. (11. November 2026) in Quiévrechain mit Bürgermeister Gelhausen, Sebastian Pampel, Danny König, Schülergruppe und Mitglied des Jugendparlaments; erstmals in alter Uniform als Militärmusiker; Partnerschaft seit 11 Jahren.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 9"
+    },
+    {
+     "aussage": "Festzug, Reden, Kranzniederlegung, Soldatenfriedhof Frasnoy mit Trompete und Friedensgedicht, drei Hymnen; Karsten Lambert erläutert Ausstellung; fünf Schüler, seit drei Jahren dabei; Christine Pruszeit koordiniert.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 17",
+     "selbstauskunft": "Die Schule berichtet über ihre eigene Fahrt"
+    },
+    {
+     "aussage": "Waffenstillstand am 11.11.1918; Berichte im Amtsblatt vom 11. Dezember 2026.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 9 und 17"
+    }
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": []
+  },
+  {
+   "slug": "vhs-rur-eifel-programm-fruehjahr-2027-merzenich-billard-kurs-400-angebote",
+   "ressort": "leben",
+   "ortsteil": "merzenich",
+   "kicker": "Bildung · Volkshochschule",
+   "titel": "VHS-Kurse auch in Merzenich: Neues Programm bringt Billard für Anfänger",
+   "dek": "Mehr als 400 Angebote umfasst das Heft für das erste Halbjahr 2027. Eine Diashow zu Wien gibt es im Januar im Marienhof.",
+   "datum": "2026-12-11T13:00:00+01:00",
+   "nachgetragen": "2026-12-31T17:00:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Die VHS Rur-Eifel bietet mehrere Kurse und Vorträge direkt in Merzenich an.",
+   "themen": [
+    [
+     "bildung",
+     "Bildung"
+    ],
+    [
+     "vhs",
+     "VHS"
+    ],
+    [
+     "freizeit",
+     "Freizeit"
+    ]
+   ],
+   "bildklasse": "sport.billard",
+   "quellenausnahme": "Programmheft kündigt die VHS selbst an; weitere unabhängige Berichte gibt es nicht.",
+   "absaetze": [
+    "Wer sich für das neue Jahr vorgenommen hat, etwas zu lernen, muss dafür nicht unbedingt nach Düren fahren. Die Volkshochschule Rur-Eifel hat am 11. Dezember ihr Programmheft für das Frühjahrs- und Sommersemester 2027 vorgestellt, und auch Merzenich kommt darin vor.",
+    "Am auffälligsten ist ein Kurs mit dem Titel „Billard für Anfängerinnen und Anfänger“. Das passt zum Ort: Der Billardsportclub Merzenich gehört zu den erfolgreichen Vereinen der Region und wurde erst im November beim Ehrenamtsfest der Gemeinde ausgezeichnet. Ob der Club an dem Kurs beteiligt ist, geht aus der Mitteilung der VHS nicht hervor. Tag, Preis und Raum stehen im Programmheft.",
+    "Insgesamt umfasst das Heft mehr als 400 Angebote. Dazu zählen Sprachkurse, Kreatives, Gesundheit und Bewegung, der Umgang mit Computer und Smartphone sowie Vorträge zu gesellschaftlichen Themen. Neben bekannten Kursen gebe es viele neue, schreibt die Volkshochschule.",
+    "Ein Termin in Merzenich steht schon im Kalender: Am Dienstag, 12. Januar, ist um 15.30 Uhr im Seniorenhaus Marienhof ein Bildvortrag über Wien zu sehen.",
+    "Zur Einordnung: Die VHS Rur-Eifel hat ihren Sitz in Düren. In Merzenich arbeitet sie unter anderem mit dem Familienzentrum der Kindertagesstätten zusammen, wie die Gemeinde im Amtsblatt schreibt. Im vergangenen Herbst haben Ältere im Rathaus einen Kurs rund um digitale Technik abgeschlossen, auch darüber hat Merzenich Aktuell berichtet.",
+    "Wie es weitergeht: Anmeldungen nimmt die Volkshochschule entgegen, die Kontaktdaten stehen im Heft. Es lässt sich über die Mitteilung in Heimat-Info direkt aufrufen, der Link dazu steht unter diesem Beitrag."
+   ],
+   "fakten": [
+    "Programm Frühjahr/Sommer 2027 mit mehr als 400 Angeboten",
+    "In Merzenich: „Billard für Anfängerinnen und Anfänger“",
+    "Bildvortrag Wien: 12. Januar 2027, 15.30 Uhr, Seniorenhaus Marienhof"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Programmheft Frühjahrs-/Sommersemester 2027 der VHS Rur-Eifel mit über 400 Angeboten, in Merzenich unter anderem „Billard für Anfängerinnen und Anfänger“; veröffentlicht am 11. Dezember.",
+     "belege": [
+      "https://www.heimat-info.de/beitraege/d2c9de65-6a3b-4c6e-90be-857c22074975"
+     ],
+     "stelle": "Mitteilung in Heimat-Info",
+     "selbstauskunft": "Die Volkshochschule stellt ihr eigenes Programm vor"
+    },
+    {
+     "aussage": "Familienzentrum Merzenich arbeitet mit der VHS Rur Eifel zusammen; Marienhof liegt in Merzenich.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 14 und 19"
+    },
+    {
+     "aussage": "Bildvortrag Wien im Marienhof am 12. Januar 2027 um 15.30 Uhr; Kursabschluss im Rathaus im Herbst 2026.",
+     "belege": [
+      "https://merzenich-aktuell.de/termine/vhs-bildvortrag-wien-marienhof-2027-01-12/"
+     ],
+     "stelle": "Terminseite im eigenen Kalender",
+     "selbstauskunft": "Rückgriff auf das eigene Archiv"
+    }
+   ],
+   "quelle": {
+    "name": "Heimat-Info, VHS Rur-Eifel: Programmheft Frühjahr/Sommer 2027 (11.12.2026)",
+    "url": "https://www.heimat-info.de/beitraege/d2c9de65-6a3b-4c6e-90be-857c22074975",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": [
+    {
+     "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+     "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+     "stand": "2026-12-31"
+    },
+    {
+     "name": "Merzenich Aktuell, Veranstaltungskalender: Bildvortrag Wien im Marienhof",
+     "url": "https://merzenich-aktuell.de/termine/vhs-bildvortrag-wien-marienhof-2027-01-12/",
+     "stand": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "slug": "graffiti-container-heimatverein-merzenich-klosterstrasse-jugendliche-spray-aktion",
+   "ressort": "leben",
+   "ortsteil": "merzenich",
+   "kicker": "Jugend · Mitmachen",
+   "titel": "Graffiti in Merzenich: Jugendliche sollen den Container des Heimatvereins besprühen",
+   "dek": "Ein Künstler aus Aachen begleitet die Aktion an der Klosterstraße. Der Termin zum Sprühen selbst ist noch nicht veröffentlicht.",
+   "datum": "2026-12-16T19:30:00+01:00",
+   "nachgetragen": "2026-12-31T17:00:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Der Container steht an der Klosterstraße in Merzenich, eingeladen sind Jugendliche aus der Gemeinde.",
+   "themen": [
+    [
+     "jugend",
+     "Jugend"
+    ],
+    [
+     "heimatverein",
+     "Heimatverein"
+    ],
+    [
+     "kultur",
+     "Kultur"
+    ]
+   ],
+   "bildklasse": "leben.jugend",
+   "quellenausnahme": "Mitteilung stammt von der Gemeindeverwaltung selbst, veröffentlicht auf ihrem Profil in Heimat-Info; die Internetseite der Gemeinde ist für uns nicht lesbar.",
+   "absaetze": [
+    "Ein Lagercontainer soll in Merzenich zum Hingucker werden. Der Geschichts- und Heimatverein hat an der Klosterstraße einen neuen Container aufgestellt. Gemeinsam mit der Gemeinde lädt er Jugendliche ab 12 Jahren ein, ihn mit Sprühfarbe zu gestalten. Mitmachen kostet nichts, Vorkenntnisse sind nicht nötig.",
+    "Angekündigt hat die Verwaltung die Aktion am 9. Dezember in Heimat-Info, und zwar in zwei Teilen. Zuerst stand für Mittwoch, 16. Dezember, von 17 bis 19 Uhr eine Ideenwerkstatt in der Zukunftswerkstatt an der Dürener Straße 4 auf dem Plan. Dort sollten die Jugendlichen mit einem Graffitikünstler aus Aachen und zwei Mitgliedern des Heimatvereins überlegen, was auf dem Container zu sehen sein soll. Wie viele gekommen sind und welche Motive in der engeren Wahl stehen, hat die Gemeinde bisher nicht berichtet.",
+    "Im zweiten Teil geht es an die Dosen. Der Künstler, dessen Namen die Gemeinde nicht nennt, zeigt Techniken und Kniffe, gesprüht wird nach den eigenen Entwürfen. Der Tag dafür sollte beim ersten Treffen gemeinsam festgelegt werden.",
+    "Zur Einordnung: Bezahlt wird das Projekt mit einem Heimat-Scheck des Landes Nordrhein-Westfalen. Mit diesem Programm fördert das Land kleinere Vorhaben, mit denen Vereine und Ehrenamtliche ihren Ort gestalten. Der Heimatverein betreut in Merzenich unter anderem das Heimatmuseum und kümmert sich zusammen mit den Pfadfindern um den Wasserturm.",
+    "Wie es weitergeht: Wer noch dazustoßen möchte, fragt am besten direkt bei Dorfmanagerin Teresa Beverungen im Rathaus nach. Ihre Mailadresse lautet tbeverungen@gemeinde-merzenich.de. Sobald der Termin zum Sprühen feststeht, nehmen wir ihn in den Veranstaltungskalender auf."
+   ],
+   "fakten": [
+    "Mitmachen können Jugendliche ab 12 Jahren, kostenlos",
+    "Ort des Containers: Klosterstraße in Merzenich",
+    "Gefördert mit einem Heimat-Scheck des Landes NRW"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Spray-Aktion von Gemeinde und Geschichts- und Heimatverein am Lagercontainer an der Klosterstraße, ab 12 Jahren, kostenlos, Künstler aus Aachen, Heimat-Scheck NRW; angekündigt am 9. Dezember.",
+     "belege": [
+      "https://www.heimat-info.de/beitraege/3ac026e4-4b77-4151-bb49-ab6bd06f7c82"
+     ],
+     "stelle": "Mitteilung der Gemeinde in Heimat-Info",
+     "selbstauskunft": "Die Gemeinde kündigt ihre eigene Aktion an"
+    },
+    {
+     "aussage": "Ideenwerkstatt am 16. Dezember 2026 von 17:00 bis voraussichtlich 19:00 Uhr (17 bis 19 Uhr), Zukunftswerkstatt, Dürener Straße 4; zweiter Termin wird dort abgestimmt.",
+     "belege": [
+      "https://www.heimat-info.de/beitraege/3ac026e4-4b77-4151-bb49-ab6bd06f7c82"
+     ],
+     "stelle": "Mitteilung der Gemeinde in Heimat-Info",
+     "selbstauskunft": "Die Gemeinde kündigt ihre eigene Aktion an"
+    },
+    {
+     "aussage": "Heimatverein und Pfadfinder sind Pächter des Wasserturms und kümmern sich um die Instandhaltung; Teresa Beverungen ist Dorfmanagerin.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "Seite 2 und S. 4"
+    }
+   ],
+   "quelle": {
+    "name": "Heimat-Info, Gemeinde Merzenich: Spray-Aktion „Macht unseren Container bunt“ (9.12.2026)",
+    "url": "https://www.heimat-info.de/beitraege/3ac026e4-4b77-4151-bb49-ab6bd06f7c82",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": [
+    {
+     "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+     "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+     "stand": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "slug": "golzheim-pfarrer-otto-curtius-300-todestag-merzenich-kirchenbuch-1677-schuetzenkoenig",
+   "ressort": "leben",
+   "ortsteil": "golzheim",
+   "kicker": "Geschichte · Golzheim",
+   "titel": "Golzheim in Merzenich: Vor 300 Jahren starb Pfarrer Curtius, der die Kirchenbücher begann",
+   "dek": "Er legte 1677 das erste Kirchenbuch an, blieb 50 Jahre im Amt und wurde mit 66 noch Schützenkönig.",
+   "datum": "2026-12-17T09:00:00+01:00",
+   "nachgetragen": "2026-12-31T17:00:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Otto Curtius war Pfarrer im heutigen Merzenicher Ortsteil Golzheim, seine Spuren sind dort noch zu sehen.",
+   "themen": [
+    [
+     "geschichte",
+     "Geschichte"
+    ],
+    [
+     "golzheim",
+     "Golzheim"
+    ],
+    [
+     "kirche",
+     "Kirche"
+    ]
+   ],
+   "bildklasse": "kirche.gottesdienst",
+   "quellenausnahme": "Historischer Beitrag; einzige zugängliche Quelle ist der Pfarrbrief, der das gedruckte Jahrbuch zur Tausendjahrfeier auswertet.",
+   "absaetze": [
+    "Wer in Golzheim nach seinen Vorfahren sucht, landet früher oder später bei der Handschrift eines Mannes: Otto Curtius. Am 17. Dezember 2026 jährte sich der Todestag des Pfarrers zum 300. Mal. Der Pfarrbrief der Gemeinden Merzenich und Niederzier erinnert an ihn und stützt sich dabei auf ein Jahrbuch zum tausendjährigen Golzheim.",
+    "Geboren wurde Curtius am 20. Juli 1653 auf dem Wenauer Hof in Golzheim, als ältestes von zwölf Kindern. In der Nacht zu Allerheiligen 1676 bekam er die Pfarrstelle in seinem Heimatdorf, obwohl er sein Studium noch gar nicht beendet hatte. Bis zum Frühjahr sprangen deshalb Mönche aus Nideggen ein.",
+    "Kaum im Amt, begann er im April 1677 mit dem ersten Golzheimer Register für Taufen, Hochzeiten und Todesfälle. Seine Einträge gelten bis heute als besonders ausführlich. Er schrieb alte Rechtstexte ab, sammelte Auszüge aus Gerichtsbüchern des Dorfes und stellte Listen seiner Vorgänger zusammen. Überlieferungen für spätere Generationen zu bewahren, war ihm laut Pfarrbrief ein besonderes Anliegen.",
+    "Dass er auch feiern konnte, zeigt die Königskette der Marianischen Schützenbruderschaft. Eine Plakette darauf belegt, dass Curtius am 21. Mai 1720 die Königswürde errang.",
+    "Zur Einordnung: Zwei Spuren sind noch sichtbar. Über der hinteren Tür des Pfarrheims liegt ein Balken mit seinem Namen und der Jahreszahl 1681. Und im Turm der alten Kirche, heute ein Ehrenmal für die Kriegstoten, hängt eine Gedenktafel, die er 1720 für seine verstorbenen Verwandten anbringen ließ.",
+    "Wie es weiterging: Ende 1724 wurde Curtius zu alt und krank zum Schreiben. Sein Neffe, Vikar im Ort und ebenfalls Otto Curtius mit Namen, führte die Bücher weiter. Zwei Jahre später, am 17. Dezember 1726, starb der Pfarrer nach 50 Jahren im Amt."
+   ],
+   "fakten": [
+    "Geboren am 20. Juli 1653 in Golzheim, gestorben am 17. Dezember 1726",
+    "Erstes Golzheimer Kirchenbuch ab April 1677",
+    "Schützenkönig am 21. Mai 1720"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Otto Curtius, geboren am 20. Juli 1653 als ältestes von zwölf Kindern auf dem Wenauer Hof in Golzheim, Pfarrstelle in der Allerheiligennacht 1676, erstes Register ab April 1677, gestorben am 17. Dezember 1726 nach 50 Jahren im Amt; 300. Todestag 2026.",
+     "belege": [
+      "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf"
+     ],
+     "stelle": "Pfarrbrief S. 22 und 23, nach „1000 Jahrbuch Golzheim“",
+     "selbstauskunft": "Die Pfarrgemeinde berichtet über ihre eigene Geschichte"
+    },
+    {
+     "aussage": "Balken mit Inschrift und Jahreszahl 1681 am Pfarrheim, Gedenktafel von 1720 im Turm der alten Kirche, Schützenkönig am 21. Mai 1720 laut Plakette der Königskette (mit 66 Jahren, gerechnet ab dem Geburtsdatum).",
+     "belege": [
+      "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf"
+     ],
+     "stelle": "Pfarrbrief S. 23",
+     "selbstauskunft": "Die Pfarrgemeinde berichtet über ihre eigene Geschichte"
+    },
+    {
+     "aussage": "Ab Ende 1724 führte der Neffe gleichen Namens als Vikar die Pfarrbücher.",
+     "belege": [
+      "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf"
+     ],
+     "stelle": "Pfarrbrief S. 23",
+     "selbstauskunft": "Die Pfarrgemeinde berichtet über ihre eigene Geschichte"
+    }
+   ],
+   "quelle": {
+    "name": "Pfarrgemeinden Merzenich und Niederzier, Pfarrbrief Dezember 2026/Januar 2027",
+    "url": "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": []
+  },
+  {
+   "slug": "golzheim-volksmission-1891-merzenich-kirchengeschichte-brand-1895-neue-kirche-kreuz-1954",
+   "ressort": "leben",
+   "ortsteil": "golzheim",
+   "kicker": "Geschichte · Golzheim",
+   "titel": "Golzheim in Merzenich vor 135 Jahren: Eine Woche lang gab die Kirche den Takt vor",
+   "dek": "Vom 26. Dezember 1891 bis Neujahr hielt das Dorf eine Volksmission ab. Vier Jahre später verbrannte die Erinnerung daran.",
+   "datum": "2026-12-26T09:00:00+01:00",
+   "nachgetragen": "2026-12-31T17:00:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Der Beitrag behandelt die Kirchengeschichte des Merzenicher Ortsteils Golzheim.",
+   "themen": [
+    [
+     "geschichte",
+     "Geschichte"
+    ],
+    [
+     "golzheim",
+     "Golzheim"
+    ],
+    [
+     "kirche",
+     "Kirche"
+    ]
+   ],
+   "bildklasse": "kirche.gottesdienst",
+   "absaetze": [
+    "Zwischen Weihnachten und Neujahr 1891 war in Golzheim nichts wie sonst. Am 26. Dezember begann in der Pfarrkirche St. Gregorius eine sogenannte Volksmission, die bis zum 1. Januar 1892 dauerte. Daran erinnern Heinz-Ullrich Könsgen und Johannes Müller im Amtsblatt der Gemeinde vom 11. Dezember.",
+    "Man muss sich das als eine Woche Ausnahmezustand vorstellen. Morgens gab es Frühmessen, abends Predigten, für Frauen und Männer getrennt. Dazwischen gingen außergewöhnlich viele zur Beichte. Die Arbeit auf den Höfen richtete sich nach den Zeiten in der Kirche. Im Erzbistum Köln leiteten solche Wochen meist Franziskaner. Am letzten Tag wurde eine Tafel mit Kreuz gesegnet, darauf stand der Leitgedanke: „Rette deine Seele“.",
+    "Lange blieb sie nicht. Am 7. Oktober 1895 brannte die alte Kirche an der heutigen Johann-Kaspar-Kratz-Straße, und die Tafel ging mit verloren. Ein Bild davon hat sich im Privatarchiv von Johannes Müller erhalten.",
+    "Schon 1896 begann der Neubau an der Buirer Straße, geplant vom Bonner Baumeister Johann Adam Rüppel im neugotischen Stil. 1898 war die Kirche fertig, die bis heute das Ortsbild prägt.",
+    "Zur Einordnung: Die Idee wirkte nach. In der Karwoche 1954 gab es in Golzheim erneut eine Volksmission, wieder mit Frühmessen und getrennten Predigten. Pastor Peter Hauser ließ zu diesem Anlass ein neues Holzkreuz mit demselben Leitspruch aufstellen. Er wirkte von 1939 bis 1989 in Golzheim, und so lange war die Pfarrei auch selbstständig.",
+    "Wie es weiterging: Heute gehört Golzheim zum Pastoralen Raum mit Merzenich, Niederzier, Nörvenich und Vettweiß. Wer selbst alte Fotos oder Unterlagen aus dem Ort besitzt und zeigen möchte, kann sie an redaktion@merzenich-aktuell.de schicken."
+   ],
+   "fakten": [
+    "Volksmission in Golzheim: 26. Dezember 1891 bis 1. Januar 1892",
+    "Brand der alten Kirche: 7. Oktober 1895",
+    "Neubau an der Buirer Straße: 1896 bis 1898"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Heilige Mission in St. Gregorius Golzheim vom 26.12.1891 bis 01.01.1892 (26. Dezember 1891 bis 1. Januar 1892), vor 135 Jahren; Frühmessen, getrennte Predigten, Tafel mit Kreuz, Leitgedanke „Rette deine Seele“; Beitrag von Heinz-Ullrich Könsgen und Johannes Müller im Amtsblatt vom 11. Dezember.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 39"
+    },
+    {
+     "aussage": "Brand der alten Kirche in der Johann-Kaspar-Kratz-Straße am 7. Okt. 1895 (7. Oktober); neue Kirche 1896 bis 1898 nach Plänen von Johan Adam Rüppel, Buirer Straße.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 39"
+    },
+    {
+     "aussage": "Volksmission in der Karwoche 1954, neues Holzkreuz durch Pastor Peter Hauser (1939 bis 1989).",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 39"
+    },
+    {
+     "aussage": "Golzheim gehört zum Pastoralen Raum Merzenich-Niederzier-Nörvenich-Vettweiß.",
+     "belege": [
+      "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf",
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "Pfarrbrief S. 20, Amtsblatt S. 27"
+    }
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": [
+    {
+     "name": "Pfarrgemeinden Merzenich und Niederzier, Pfarrbrief Dezember 2026/Januar 2027",
+     "url": "https://www.pfarrgemeinden-niederzier.de/wp-content/uploads/2026/12/Pfarrbrief-Dezember26-Januar27-Pfarrgemeinden-Merzenich-Niederzier.pdf",
+     "stand": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "slug": "karneval-merzenich-kg-jonge-vom-berg-1400-jecke-festzelt-kg-golzheim-prinzessin-alina",
+   "ressort": "vereine",
+   "ortsteil": "merzenich",
+   "kicker": "Karneval · Rückblick",
+   "titel": "Karneval in Merzenich: 1.400 Jecke im Festzelt, Golzheim feiert seine Prinzessin",
+   "dek": "Die beiden großen Novembersitzungen liefen gut, berichten die Vereine. In Merzenich ging es zum Start der Session ohne Tollität.",
+   "datum": "2026-12-11T14:00:00+01:00",
+   "nachgetragen": "2026-12-31T17:00:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Rückblick auf die Sitzungen der Merzenicher und der Golzheimer Karnevalsgesellschaft.",
+   "themen": [
+    [
+     "karneval",
+     "Karneval"
+    ],
+    [
+     "vereine",
+     "Vereine"
+    ],
+    [
+     "golzheim",
+     "Golzheim"
+    ]
+   ],
+   "bildklasse": "vereine.karneval",
+   "absaetze": [
+    "Fast ausverkauft war das Festzelt am Merzenicher Schützenplatz, als die KG Jonge vom Berg am Freitag, 13. November, ihre Session eröffnete. Rund 1.400 Jecke zählte der Verein, wie er im Amtsblatt vom 11. Dezember schreibt. Eine Woche vorher, am 7. November, hatte Golzheim vorgelegt.",
+    "In Merzenich fehlte diesmal ein fester Programmpunkt: Eine Tollität wurde nicht vorgestellt, weil es in dieser Session keine gibt. Der Verein nahm es gelassen. Zuerst tanzte der Nachwuchs, von den Bambinos bis zur U15-Garde. Um 19 Uhr marschierte die Gesellschaft mit dem Tambourcorps ein, Präsident Rüdiger Naas begrüßte das Publikum. Dann folgten bekannte Namen aus Köln, darunter Kasalla, die Funky Marys, die Paveier, die Höhner und zum Schluss die Räuber. Dazwischen zeigte die eigene Gruppe Crew of Dance ihren neuen Tanz. Gegen 1 Uhr war Schluss.",
+    "In der Golzheimer Schützenhalle stand Prinzessin Alina I. im Mittelpunkt. Bürgermeister Georg Gelhausen führte sie ins Amt ein, danach sang sie ihr eigenes Lied. Durch den Abend der KG Mir hahle Poohl leiteten Präsidentin Birgit Blatzheim und Vizepräsident Marc Hermann. Neben den eigenen Garden traten die Gruppe Blue Royal, die Band Brass on Spass und die Kölner Newcomer Scharmöör auf.",
+    "Zur Einordnung: Eine Künstlerin war gleich zweimal da. Liselotte Lotterlappen brachte erst die Golzheimer und sechs Tage später die Merzenicher zum Lachen. Beide Berichte stammen von den Vereinen selbst, unabhängige Zahlen zu den Gästen gibt es nicht.",
+    "Wie es weitergeht: Am 9. Januar richtet die KG Jonge vom Berg in der Weinberghalle ein Tanzturnier aus, einen Tag später lädt Golzheim zum Frühschoppen. Am 24. Januar feiern dann alle zusammen die Schlüsselübergabe."
+   ],
+   "fakten": [
+    "KG Jonge vom Berg: 13. November 2026, rund 1.400 Gäste nach Angaben des Vereins",
+    "KG Mir hahle Poohl: 7. November 2026, Schützenhalle Golzheim",
+    "Nächster gemeinsamer Termin: Schlüsselübergabe am 24. Januar 2027"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Sessionsauftakt der KG Jonge vom Berg am 13.11.2026 (13. November) mit rund 1.400 Gästen im Festzelt am Schützenplatz, keine Proklamation, Einmarsch um 19:00 Uhr (19 Uhr), Ende gegen 01:00 Uhr (1 Uhr), U15-Garde (15), Präsident Rüdiger Naas; Amtsblatt vom 11. Dezember.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 34 und 35",
+     "selbstauskunft": "Der Verein berichtet über seine eigene Sitzung"
+    },
+    {
+     "aussage": "Kostümsitzung der KG Mir hahle Poohl am 07.11.2026 (7. November) mit Prinzessin Alina I., Präsidentin Birgit Blatzheim, Vizepräsident Marc Hermann, Blue Royal, Brass on Spass, Scharmöör, Lieselotte Lotterlappen.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 29",
+     "selbstauskunft": "Der Verein berichtet über seine eigene Sitzung"
+    },
+    {
+     "aussage": "Tanzturnier 9. Januar, Frühschoppen 10. Januar, Schlüsselübergabe 24. Januar 2027.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 8 und 28",
+     "selbstauskunft": "Die Vereine kündigen ihre eigenen Termine an"
+    }
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": []
+  },
+  {
+   "slug": "waldtag-gesamtschule-niederzier-merzenich-jahrgang-6-erbwald-huetten-2026",
+   "ressort": "leben",
+   "ortsteil": "merzenich",
+   "kicker": "Schule · Draußen",
+   "titel": "Gesamtschule Niederzier/Merzenich: Sechstklässler tauschen Tafel gegen Erbwald",
+   "dek": "Rund 140 Kinder wanderten zum Waldtag und bauten Hütten um die Wette. Bücher und Stifte blieben im Klassenraum.",
+   "datum": "2026-12-11T07:30:00+01:00",
+   "nachgetragen": "2026-12-31T17:00:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Die Gesamtschule ist die gemeinsame weiterführende Schule von Merzenich und Niederzier.",
+   "themen": [
+    [
+     "schule",
+     "Schule"
+    ],
+    [
+     "natur",
+     "Natur"
+    ],
+    [
+     "kinder",
+     "Kinder"
+    ]
+   ],
+   "bildklasse": "umwelt.wald",
+   "absaetze": [
+    "Gute Schuhe statt Schulbuch: Einmal im Jahr zieht der sechste Jahrgang der Gesamtschule Niederzier/Merzenich geschlossen in den Wald. Rund 140 Kinder machten sich mit ihren Tutorinnen und Tutoren auf den Weg in den Erbwald. Davon berichtet die Schule im Amtsblatt der Gemeinde Merzenich vom 11. Dezember.",
+    "Der Ausflug ist kein freiwilliges Extra, er gehört in diesem Jahrgang fest zum Programm. Biologie wird dabei nicht aus dem Buch gelernt, sondern mit Aufgaben unter freiem Himmel. Jede Klasse bekam ein eigenes Stück Wald zugeteilt. Nach dem gemeinsamen Frühstück ging es los.",
+    "Der beliebteste Teil kommt am Schluss, wenn die Klassen aus herumliegendem Holz um das schönste Bauwerk wetteifern. Tutorin Laura Bachmaier hatte den Eindruck, dass viele danach gar nicht zurück in die Schule wollten. Sie und Sonderpädagogin Ute Nowy versorgten die Kinder unterwegs mit Keksen. Auch gefunden wurde einiges, zum Beispiel eine Wurzel, die aussah wie ein Hähnchenschenkel. Welche Klasse den Wettbewerb gewonnen hat, verrät der Bericht nicht.",
+    "Zur Einordnung: Die Gesamtschule trägt die Namen beider Gemeinden. Für viele Merzenicher Kinder ist sie nach der Grundschule die nächste Station. Dass Unterricht dort auch einmal anders aussieht, zeigt ein zweites Beispiel aus demselben Amtsblatt: Eine fünfte Klasse verlegte ihre Stunden an einem der letzten heißen Schultage im Sommer in den kühlen Keller und spielte dort ein Carrom-Turnier. Bei dem Brettspiel werden Steine mit den Fingern in die Ecken geschnipst.",
+    "Wie es weitergeht: Weil der Waldtag für den sechsten Jahrgang Pflicht ist, sind im kommenden Jahr die Nächsten an der Reihe. An welchem Tag er diesmal stattfand, schreibt die Schule nicht, ein Termin für 2027 ist noch nicht bekannt."
+   ],
+   "fakten": [
+    "Rund 140 Kinder des Jahrgangs 6",
+    "Ziel: Erbwald",
+    "Höhepunkt: Hüttenbau als Wettbewerb der Klassen"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Waldtag des Jahrgangs 6 der Gesamtschule Niederzier/Merzenich mit ca. 140 Schülern im Erbwald, verpflichtende Jahrgangsaktivität; Tutorin Laura Bachmaier, Sonderpädagogin Ute Nowy; Amtsblatt vom 11. Dezember.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 16",
+     "selbstauskunft": "Die Schule berichtet über ihren eigenen Ausflug"
+    },
+    {
+     "aussage": "Jede Klasse bekam eine eigene Waldparzelle, Wettkampf um das schönste Baumhaus, Fund einer Wurzel.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 16",
+     "selbstauskunft": "Die Schule berichtet über ihren eigenen Ausflug"
+    },
+    {
+     "aussage": "Carrom-Turnier der 5a an einem der letzten Hitzetage im Keller der Schule.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 18",
+     "selbstauskunft": "Die Schule berichtet über ihr eigenes Turnier"
+    }
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": []
+  }
+ ]
+}

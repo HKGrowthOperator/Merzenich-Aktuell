@@ -1,12 +1,12 @@
 # Offene Themen aus dem Register
 
-Automatisch aus [register.json](register.json) erzeugt (deploy/register-pflege.mjs). Stand des Registers: dossiers/2026-12-31-claude-nachmittags.md. Nicht von Hand bearbeiten; Status im Register pflegen, dann neu erzeugen.
+Automatisch aus [register.json](register.json) erzeugt (deploy/register-pflege.mjs). Stand des Registers: dossiers/2026-12-31-claude-nachtrag-1.md. Nicht von Hand bearbeiten; Status im Register pflegen, dann neu erzeugen.
 
 ## Zahlen
 
 | Status | Themen |
 |---|---:|
-| uebernommen | 104 |
+| uebernommen | 123 |
 | archiv_refresh_noetig | 96 |
 | gesperrt | 40 |
 | recherche_gesperrt | 18 |
@@ -137,7 +137,7 @@ Textstatus: T1 belegter Entwurf (Endabnahme nötig), T1-B Bestandsentwurf ohne e
 
 ## Jüngste Läufe
 
+- 2026-12-31 nachtrag-1 (Claude): 19 Meldungen nachgetragen. – Commit folgt
 - 2026-12-31 nachmittags (Claude): 2 nachgeholte Meldungen, 2 Termine, 2 Korrekturen. – Commit a80fa0d6b3
 - 2026-12-31 nachhol (Claude): Nachholpaket aus den Läufen vom 30. und 31.12.: 4 neue Meldungen (Lindenplatz, Haushaltsentwurf 2027, Gleisarbeiten und S19, tu! Hambach 2027), 3 neue Termine, 17 Termine bestätigt. – Commit db4a7d0e
 - 2026-12-26 nachhol (Claude): Nachhol-Lauf für die ausgefallenen Läufe 25.11. bis 26.12. auf Auftrag des Betreibers: 9 neue Meldungen (Gemeinderat 03.12., Haushalt 2027, Jahreswechsel-Service, Fußball Winterpause, Hambach Loop, A4, Festschrift, Bürgewald, Wehrleitung), 37 neue Termine bis 28.02.2027, Sportstand neu. – Commit e0057f75
-- 2026-12-11 nachmittags (Claude): Sonderlauf auf Auftrag des Betreibers: 6 neue Meldungen (Ellebachwinkel, Bürgerbus, Kreisumlage, P+R Bahnhof, Ehrenamtsfest, Woche 14.–20.12.) und 1 Korrektur (Glühwein-Nachbericht). – Commit 4689b95

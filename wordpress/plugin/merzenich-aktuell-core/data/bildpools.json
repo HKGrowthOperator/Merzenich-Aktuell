@@ -34,7 +34,7 @@
   "flaeche": 2,
   "verkehr": 20,
   "tipp": 21,
-  "themen": 33,
+  "themen": 34,
   "menschen": 20
  },
  "bilder": [
@@ -7844,6 +7844,20 @@
    "credit": "Symbolbild · SMcCandlish / Wikimedia Commons · CC BY-SA 4.0",
    "quelle": "https://commons.wikimedia.org/wiki/File%3ACarom_billiards_balls.jpg",
    "titel": "File:Carom billiards balls.jpg",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "geprueft": true,
+   "geprueftAm": "2026-12-31",
+   "ort": "Deutschland / überregional"
+  },
+  {
+   "id": "web-themen-34-a460ee43",
+   "pool": "themen",
+   "datei": "/assets/editorial-pools/themen/themen-34-a460ee4378-1200.webp",
+   "alt": "textiles gathering box in Naumburg (Saale), Germany",
+   "credit": "Symbolbild · Reise Reise / Wikimedia Commons · CC BY-SA 4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File%3ANaumburg_Altkleidercontainer_DRK.jpg",
+   "titel": "File:Naumburg Altkleidercontainer DRK.jpg",
    "lizenz": "CC BY-SA 4.0",
    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "geprueft": true,

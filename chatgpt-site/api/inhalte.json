@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-31T15:24:00+01:00",
- "anzahl": 265,
+ "generated": "2026-12-31T15:28:00+01:00",
+ "anzahl": 284,
  "bestand": {
-  "gesamt": 265,
+  "gesamt": 284,
   "ressorts": {
    "nachrichten": 0,
    "blaulicht": 76,
-   "sport": 36,
-   "rathaus": 58,
-   "leben": 59,
-   "wirtschaft": 9,
+   "sport": 37,
+   "rathaus": 60,
+   "leben": 71,
+   "wirtschaft": 10,
    "tipp": 0,
    "menschen": 7,
-   "vereine": 20,
+   "vereine": 23,
    "kultur": 0
   },
   "ortsteile": {
-   "merzenich": 190,
-   "golzheim": 28,
+   "merzenich": 204,
+   "golzheim": 31,
    "girbelsrath": 23,
-   "morschenich": 13,
+   "morschenich": 15,
    "buergewald": 11,
    "region": 0
   },
   "listen": {
    "/nachrichten/": {
-    "anzahl": 265,
+    "anzahl": 284,
     "liste": "gepflegt"
    },
    "/blaulicht/": {
@@ -33,19 +33,19 @@
     "liste": "gepflegt"
    },
    "/sport/": {
-    "anzahl": 36,
+    "anzahl": 37,
     "liste": "gepflegt"
    },
    "/rathaus/": {
-    "anzahl": 58,
+    "anzahl": 60,
     "liste": "gepflegt"
    },
    "/leben/": {
-    "anzahl": 59,
+    "anzahl": 71,
     "liste": "gepflegt"
    },
    "/wirtschaft/": {
-    "anzahl": 9,
+    "anzahl": 10,
     "liste": "gepflegt"
    },
    "/tipp/": {
@@ -57,7 +57,7 @@
     "liste": "gepflegt"
    },
    "/vereine/": {
-    "anzahl": 20,
+    "anzahl": 23,
     "liste": "kein Feed"
    },
    "/kultur/": {
@@ -65,11 +65,11 @@
     "liste": "keine Seite"
    },
    "/merzenich/": {
-    "anzahl": 190,
+    "anzahl": 204,
     "liste": "gepflegt"
    },
    "/golzheim/": {
-    "anzahl": 28,
+    "anzahl": 31,
     "liste": "gepflegt"
    },
    "/girbelsrath/": {
@@ -77,7 +77,7 @@
     "liste": "gepflegt"
    },
    "/morschenich/": {
-    "anzahl": 13,
+    "anzahl": 15,
     "liste": "gepflegt"
    },
    "/buergewald/": {
@@ -101,6 +101,48 @@
  },
  "hinweis": "Kanonischer Inhaltsindex, erzeugt von deploy/inhaltsindex.mjs aus den Artikelseiten. Alle Listen, Feeds und die Startseite werden daraus gebaut.",
  "artikel": [
+  {
+   "id": "2026-12-31-merzenich-4-bis-10-januar-2027-rathaus-sternsinger-tanzturnier-schadstoffmobil",
+   "url": "/leben/merzenich-4-bis-10-januar-2027-rathaus-sternsinger-tanzturnier-schadstoffmobil/",
+   "titel": "Merzenich vom 4. bis 10. Januar: Rathaus öffnet, Sternsinger ziehen los, Tanzturnier am Samstag",
+   "teaser": "In der ersten vollen Woche des Jahres kehrt der Alltag zurück. Dazu kommen drei Abfuhrtermine, ein Turnier und ein Frühschoppen.",
+   "kicker": "Termine · Wochenvorschau",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-31T15:28:00+01:00",
+   "aktualisiert": "2026-12-31T15:28:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "termine",
+     "label": "Termine"
+    },
+    {
+     "slug": "weinberghalle",
+     "label": "Weinberghalle"
+    },
+    {
+     "slug": "karneval",
+     "label": "Karneval"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-34-12d812f7a9.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-34-12d812f7a9-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-34-12d812f7a9.jpg 600w",
+    "alt": "Rathaus Merzenich mit Rosenbeet",
+    "width": 600,
+    "height": 800,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Gemeinde Merzenich",
+    "symbol": true,
+    "stufe": "C"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
   {
    "id": "2026-12-31-merzenich-winterdienst-gebuehr-strassenreinigung-trennung-anlieger-schulwege-2027",
    "url": "/rathaus/merzenich-winterdienst-gebuehr-strassenreinigung-trennung-anlieger-schulwege-2027/",
@@ -144,6 +186,48 @@
    "abgerufen": ""
   },
   {
+   "id": "2026-12-31-sternsinger-merzenich-6-januar-2027-aussendung-st-laurentius-spenden-bolivien",
+   "url": "/leben/sternsinger-merzenich-6-januar-2027-aussendung-st-laurentius-spenden-bolivien/",
+   "titel": "Sternsinger in Merzenich: Aussendung am 6. Januar, Dankmesse vier Tage später",
+   "teaser": "Die Kinder sammeln für ein Hilfsprojekt in Bolivien. Wann sie in den Merzenicher Ortsteilen klingeln, hat die Pfarrgemeinde noch nicht veröffentlicht.",
+   "kicker": "Kirche · Dreikönigssingen",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-31T15:24:00+01:00",
+   "aktualisiert": "2026-12-31T15:24:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "kirche",
+     "label": "Kirche"
+    },
+    {
+     "slug": "kinder",
+     "label": "Kinder"
+    },
+    {
+     "slug": "spenden",
+     "label": "Spenden"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-21-532c4ea91c.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-21-532c4ea91c-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-21-532c4ea91c-800.webp 800w, /assets/editorial-pools/aktuell/aktuell-21-532c4ea91c-1200.webp 1200w, /assets/editorial-pools/aktuell/aktuell-21-532c4ea91c.jpg 1920w",
+    "alt": "Kath. Pfarrkirche St. Laurentius in Merzenich - Südost-Ansicht",
+    "width": 1920,
+    "height": 1280,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Kilind / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
    "id": "2026-12-31-bsc-merzenich-billard-kreismeisterschaften-2026-15-titel-26-podestplaetze",
    "url": "/sport/bsc-merzenich-billard-kreismeisterschaften-2026-15-titel-26-podestplaetze/",
    "titel": "BSC Merzenich holt 15 Kreismeistertitel im Billard, jetzt kommen die Landesmeisterschaften",
@@ -175,6 +259,90 @@
     "fit": "",
     "badge": "Symbolbild",
     "credit": "SMcCandlish / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-31-firmvorbereitung-2027-merzenich-niederzier-startnachmittag-morschenich-10-januar",
+   "url": "/leben/firmvorbereitung-2027-merzenich-niederzier-startnachmittag-morschenich-10-januar/",
+   "titel": "Firmung 2027 in Merzenich und Niederzier: Start am 10. Januar in Morschenich",
+   "teaser": "Jugendliche können sich bis Ende Januar anmelden. Ob sie sich am Ende firmen lassen, entscheiden sie erst nach der Vorbereitung.",
+   "kicker": "Kirche · Firmung",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "morschenich",
+   "datum": "2026-12-31T15:16:00+01:00",
+   "aktualisiert": "2026-12-31T15:16:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "kirche",
+     "label": "Kirche"
+    },
+    {
+     "slug": "jugend",
+     "label": "Jugend"
+    },
+    {
+     "slug": "morschenich",
+     "label": "Morschenich"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/kirchedetail/kirchedetail-01-995c6c09d8.jpg",
+    "srcset": "/assets/editorial-pools/kirchedetail/kirchedetail-01-995c6c09d8-480.webp 480w, /assets/editorial-pools/kirchedetail/kirchedetail-01-995c6c09d8-800.webp 800w, /assets/editorial-pools/kirchedetail/kirchedetail-01-995c6c09d8-1200.webp 1200w, /assets/editorial-pools/kirchedetail/kirchedetail-01-995c6c09d8.jpg 1920w",
+    "alt": "Kirchenfenster",
+    "width": 1920,
+    "height": 2567,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "ErichanderElbe / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-31-merzenich-schluesseluebergabe-24-januar-2027-kraetzchensitzung-23-januar-weinberghalle-karneval",
+   "url": "/vereine/merzenich-schluesseluebergabe-24-januar-2027-kraetzchensitzung-23-januar-weinberghalle-karneval/",
+   "titel": "Karneval in Merzenich: Zwei jecke Tage in der Weinberghalle am 23. und 24. Januar",
+   "teaser": "Erst Lieder und Reden bei der Krätzchensitzung, am Tag danach der Sturm auf den Rathausschlüssel. Der Sonntag kostet keinen Eintritt.",
+   "kicker": "Karneval · Weinberghalle",
+   "ressort": "vereine",
+   "ressortLabel": "Vereine",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-31T15:12:00+01:00",
+   "aktualisiert": "2026-12-31T15:12:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "karneval",
+     "label": "Karneval"
+    },
+    {
+     "slug": "weinberghalle",
+     "label": "Weinberghalle"
+    },
+    {
+     "slug": "vereine",
+     "label": "Vereine"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/themen/themen-15-30a6b323da.jpg",
+    "srcset": "/assets/editorial-pools/themen/themen-15-30a6b323da-480.webp 480w, /assets/editorial-pools/themen/themen-15-30a6b323da-800.webp 800w, /assets/editorial-pools/themen/themen-15-30a6b323da-1200.webp 1200w, /assets/editorial-pools/themen/themen-15-30a6b323da.jpg 1920w",
+    "alt": "Jester Fool",
+    "width": 1920,
+    "height": 2560,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Goltziusjester / Wikimedia Commons · CC BY-SA 4.0",
     "symbol": true,
     "stufe": "B"
    },
@@ -768,6 +936,132 @@
    "abgerufen": ""
   },
   {
+   "id": "2026-12-26-golzheim-volksmission-1891-merzenich-kirchengeschichte-brand-1895-neue-kirche-kreuz-1954",
+   "url": "/leben/golzheim-volksmission-1891-merzenich-kirchengeschichte-brand-1895-neue-kirche-kreuz-1954/",
+   "titel": "Golzheim in Merzenich vor 135 Jahren: Eine Woche lang gab die Kirche den Takt vor",
+   "teaser": "Vom 26. Dezember 1891 bis Neujahr hielt das Dorf eine Volksmission ab. Vier Jahre später verbrannte die Erinnerung daran.",
+   "kicker": "Geschichte · Golzheim",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "golzheim",
+   "datum": "2026-12-26T09:00:00+01:00",
+   "aktualisiert": "2026-12-26T09:00:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "geschichte",
+     "label": "Geschichte"
+    },
+    {
+     "slug": "golzheim",
+     "label": "Golzheim"
+    },
+    {
+     "slug": "kirche",
+     "label": "Kirche"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/kirchedetail/kirchedetail-01-995c6c09d8.jpg",
+    "srcset": "/assets/editorial-pools/kirchedetail/kirchedetail-01-995c6c09d8-480.webp 480w, /assets/editorial-pools/kirchedetail/kirchedetail-01-995c6c09d8-800.webp 800w, /assets/editorial-pools/kirchedetail/kirchedetail-01-995c6c09d8-1200.webp 1200w, /assets/editorial-pools/kirchedetail/kirchedetail-01-995c6c09d8.jpg 1920w",
+    "alt": "Kirchenfenster",
+    "width": 1920,
+    "height": 2567,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "ErichanderElbe / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-17-golzheim-pfarrer-otto-curtius-300-todestag-merzenich-kirchenbuch-1677-schuetzenkoenig",
+   "url": "/leben/golzheim-pfarrer-otto-curtius-300-todestag-merzenich-kirchenbuch-1677-schuetzenkoenig/",
+   "titel": "Golzheim in Merzenich: Vor 300 Jahren starb Pfarrer Curtius, der die Kirchenbücher begann",
+   "teaser": "Er legte 1677 das erste Kirchenbuch an, blieb 50 Jahre im Amt und wurde mit 66 noch Schützenkönig.",
+   "kicker": "Geschichte · Golzheim",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "golzheim",
+   "datum": "2026-12-17T09:00:00+01:00",
+   "aktualisiert": "2026-12-17T09:00:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "geschichte",
+     "label": "Geschichte"
+    },
+    {
+     "slug": "golzheim",
+     "label": "Golzheim"
+    },
+    {
+     "slug": "kirche",
+     "label": "Kirche"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/kirchedetail/kirchedetail-01-995c6c09d8.jpg",
+    "srcset": "/assets/editorial-pools/kirchedetail/kirchedetail-01-995c6c09d8-480.webp 480w, /assets/editorial-pools/kirchedetail/kirchedetail-01-995c6c09d8-800.webp 800w, /assets/editorial-pools/kirchedetail/kirchedetail-01-995c6c09d8-1200.webp 1200w, /assets/editorial-pools/kirchedetail/kirchedetail-01-995c6c09d8.jpg 1920w",
+    "alt": "Kirchenfenster",
+    "width": 1920,
+    "height": 2567,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "ErichanderElbe / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-16-graffiti-container-heimatverein-merzenich-klosterstrasse-jugendliche-spray-aktion",
+   "url": "/leben/graffiti-container-heimatverein-merzenich-klosterstrasse-jugendliche-spray-aktion/",
+   "titel": "Graffiti in Merzenich: Jugendliche sollen den Container des Heimatvereins besprühen",
+   "teaser": "Ein Künstler aus Aachen begleitet die Aktion an der Klosterstraße. Der Termin zum Sprühen selbst ist noch nicht veröffentlicht.",
+   "kicker": "Jugend · Mitmachen",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-16T19:30:00+01:00",
+   "aktualisiert": "2026-12-16T19:30:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "jugend",
+     "label": "Jugend"
+    },
+    {
+     "slug": "heimatverein",
+     "label": "Heimatverein"
+    },
+    {
+     "slug": "kultur",
+     "label": "Kultur"
+    }
+   ],
+   "bild": {
+    "src": "/assets/places/merzenich-st-laurentius-1440.webp",
+    "srcset": "/assets/places/merzenich-st-laurentius-720.webp 720w, /assets/places/merzenich-st-laurentius-1440.webp 1440w",
+    "alt": "St. Laurentius in Merzenich von Südosten",
+    "width": 1440,
+    "height": 960,
+    "fit": "",
+    "badge": "Ortsansicht",
+    "credit": "Kilind / Wikimedia Commons (bearbeitet) · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "O"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
    "id": "2026-12-15-adventsfenster-rathaus-merzenich-2026-12-15-lebendiger-adventskalender",
    "url": "/leben/adventsfenster-rathaus-merzenich-2026-12-15-lebendiger-adventskalender/",
    "titel": "Adventsfenster am Rathaus Merzenich: Bläser, Glühwein und eine leuchtende 15 am Giebel",
@@ -803,6 +1097,48 @@
     "fit": "",
     "badge": "Foto des Einsenders",
     "credit": "Arun (eingesandt)",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-11-karneval-merzenich-kg-jonge-vom-berg-1400-jecke-festzelt-kg-golzheim-prinzessin-alina",
+   "url": "/vereine/karneval-merzenich-kg-jonge-vom-berg-1400-jecke-festzelt-kg-golzheim-prinzessin-alina/",
+   "titel": "Karneval in Merzenich: 1.400 Jecke im Festzelt, Golzheim feiert seine Prinzessin",
+   "teaser": "Die beiden großen Novembersitzungen liefen gut, berichten die Vereine. In Merzenich ging es zum Start der Session ohne Tollität.",
+   "kicker": "Karneval · Rückblick",
+   "ressort": "vereine",
+   "ressortLabel": "Vereine",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-11T14:00:00+01:00",
+   "aktualisiert": "2026-12-11T14:00:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "karneval",
+     "label": "Karneval"
+    },
+    {
+     "slug": "vereine",
+     "label": "Vereine"
+    },
+    {
+     "slug": "golzheim",
+     "label": "Golzheim"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/themen/themen-15-30a6b323da.jpg",
+    "srcset": "/assets/editorial-pools/themen/themen-15-30a6b323da-480.webp 480w, /assets/editorial-pools/themen/themen-15-30a6b323da-800.webp 800w, /assets/editorial-pools/themen/themen-15-30a6b323da-1200.webp 1200w, /assets/editorial-pools/themen/themen-15-30a6b323da.jpg 1920w",
+    "alt": "Jester Fool",
+    "width": 1920,
+    "height": 2560,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Goltziusjester / Wikimedia Commons · CC BY-SA 4.0",
     "symbol": true,
     "stufe": "B"
    },
@@ -1067,6 +1403,468 @@
     "fit": "",
     "badge": "Symbolbild",
     "credit": "Gemeinde Merzenich",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-11-vhs-rur-eifel-programm-fruehjahr-2027-merzenich-billard-kurs-400-angebote",
+   "url": "/leben/vhs-rur-eifel-programm-fruehjahr-2027-merzenich-billard-kurs-400-angebote/",
+   "titel": "VHS-Kurse auch in Merzenich: Neues Programm bringt Billard für Anfänger",
+   "teaser": "Mehr als 400 Angebote umfasst das Heft für das erste Halbjahr 2027. Eine Diashow zu Wien gibt es im Januar im Marienhof.",
+   "kicker": "Bildung · Volkshochschule",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-11T13:00:00+01:00",
+   "aktualisiert": "2026-12-11T13:00:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "bildung",
+     "label": "Bildung"
+    },
+    {
+     "slug": "vhs",
+     "label": "VHS"
+    },
+    {
+     "slug": "freizeit",
+     "label": "Freizeit"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/themen/themen-33-49c3f51093.jpg",
+    "srcset": "/assets/editorial-pools/themen/themen-33-49c3f51093-480.webp 480w, /assets/editorial-pools/themen/themen-33-49c3f51093-800.webp 800w, /assets/editorial-pools/themen/themen-33-49c3f51093.jpg 1060w",
+    "alt": "Drei Karambol-Bälle auf einem Billardtisch",
+    "width": 1060,
+    "height": 824,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "SMcCandlish / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-11-padelgame-merzenich-alte-tennishalle-elf-courts-softopening-2026",
+   "url": "/wirtschaft/padelgame-merzenich-alte-tennishalle-elf-courts-softopening-2026/",
+   "titel": "Padel in Merzenich: In der alten Tennishalle wird nach Jahren wieder gespielt",
+   "teaser": "Sieben Plätze gibt es am neuen Standort von Padel-Game. Offiziell gefeiert wird erst, wenn alle Räume fertig sind.",
+   "kicker": "Sport · Neueröffnung",
+   "ressort": "wirtschaft",
+   "ressortLabel": "Wirtschaft",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-11T12:00:00+01:00",
+   "aktualisiert": "2026-12-11T12:00:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "sport",
+     "label": "Sport"
+    },
+    {
+     "slug": "wirtschaft",
+     "label": "Wirtschaft"
+    },
+    {
+     "slug": "padel",
+     "label": "Padel"
+    }
+   ],
+   "bild": {
+    "src": "/assets/places/merzenich-1440.webp",
+    "srcset": "/assets/places/merzenich-720.webp 720w, /assets/places/merzenich-1440.webp 1440w",
+    "alt": "Historisches Fachwerkhaus im Ortskern von Merzenich",
+    "width": 1440,
+    "height": 960,
+    "fit": "",
+    "badge": "Ortsansicht",
+    "credit": "Karl-Heinz Meurer / Wikimedia Commons · CC BY-SA 3.0",
+    "symbol": true,
+    "stufe": "O"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-11-altkleider-container-merzenich-muell-kostenlos-abgeben-rurbenden-ordnungsamt",
+   "url": "/rathaus/altkleider-container-merzenich-muell-kostenlos-abgeben-rurbenden-ordnungsamt/",
+   "titel": "Altkleider in Merzenich: Gemeinde ärgert sich über Müll an den Containern",
+   "teaser": "Säcke neben vollen Behältern muss die Allgemeinheit bezahlen. Eine kostenlose Alternative liegt wenige Kilometer entfernt in Niederzier.",
+   "kicker": "Rathaus · Ordnungsamt",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-11T11:30:00+01:00",
+   "aktualisiert": "2026-12-11T11:30:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "abfall",
+     "label": "Abfall"
+    },
+    {
+     "slug": "ordnungsamt",
+     "label": "Ordnungsamt"
+    },
+    {
+     "slug": "service",
+     "label": "Service"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/themen/themen-34-a460ee4378.jpg",
+    "srcset": "/assets/editorial-pools/themen/themen-34-a460ee4378-480.webp 480w, /assets/editorial-pools/themen/themen-34-a460ee4378-800.webp 800w, /assets/editorial-pools/themen/themen-34-a460ee4378-1200.webp 1200w, /assets/editorial-pools/themen/themen-34-a460ee4378.jpg 1920w",
+    "alt": "Weißer Altkleidercontainer mit Hinweis auf gebündelte Schuhspenden",
+    "width": 1920,
+    "height": 2560,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Reise Reise / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-11-buergermeister-gelhausen-jahresrueckblick-2026-merzenich-ausblick-grundschule-golzheim-bau-turbo",
+   "url": "/rathaus/buergermeister-gelhausen-jahresrueckblick-2026-merzenich-ausblick-grundschule-golzheim-bau-turbo/",
+   "titel": "Bürgermeister von Merzenich zieht Bilanz: Lob für Post und Kiosk, Warnung vor höheren Steuern",
+   "teaser": "Georg Gelhausen blickt im Amtsblatt auf 2026 zurück. Für das neue Jahr kündigt er den Umbau der Golzheimer Grundschule an.",
+   "kicker": "Rathaus · Jahreswechsel",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-11T11:00:00+01:00",
+   "aktualisiert": "2026-12-11T11:00:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "buergermeister",
+     "label": "Bürgermeister"
+    },
+    {
+     "slug": "dorfentwicklung",
+     "label": "Dorfentwicklung"
+    },
+    {
+     "slug": "rathaus",
+     "label": "Rathaus"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-33-8624bfd55e.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-33-8624bfd55e-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-33-8624bfd55e-800.webp 800w, /assets/editorial-pools/aktuell/aktuell-33-8624bfd55e.jpg 800w",
+    "alt": "Rathaus Merzenich, abends rot angestrahlt",
+    "width": 800,
+    "height": 640,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Gemeinde Merzenich",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-11-tv-merzenich-petra-ruebben-gibt-kurse-ab-uebungsleitung-rueckengymnastik-gesucht-2027",
+   "url": "/vereine/tv-merzenich-petra-ruebben-gibt-kurse-ab-uebungsleitung-rueckengymnastik-gesucht-2027/",
+   "titel": "TV Merzenich: Petra Rübben hört nach 30 Jahren auf, für Mittwoch fehlt noch jemand",
+   "teaser": "Die Übungsleiterin gibt ihre Gymnastikkurse zum Jahresende ab. Der neue Vorstand sucht Nachfolger und plant das Eltern-Kind-Turnen neu.",
+   "kicker": "Vereine · TV Merzenich",
+   "ressort": "vereine",
+   "ressortLabel": "Vereine",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-11T10:30:00+01:00",
+   "aktualisiert": "2026-12-11T10:30:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "vereine",
+     "label": "Vereine"
+    },
+    {
+     "slug": "sport",
+     "label": "Sport"
+    },
+    {
+     "slug": "ehrenamt",
+     "label": "Ehrenamt"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/sport/sport-20-f1adf37954.jpg",
+    "srcset": "/assets/editorial-pools/sport/sport-20-f1adf37954-480.webp 480w, /assets/editorial-pools/sport/sport-20-f1adf37954-800.webp 800w, /assets/editorial-pools/sport/sport-20-f1adf37954-1200.webp 1200w, /assets/editorial-pools/sport/sport-20-f1adf37954.jpg 1504w",
+    "alt": "Sporthalle",
+    "width": 1504,
+    "height": 800,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "J.-H. Janßen / Wikimedia Commons · CC BY-SA 3.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-11-fc-golzheim-jahreshauptversammlung-2026-merzenich-sportheim-sportwoche-juli-2027",
+   "url": "/sport/fc-golzheim-jahreshauptversammlung-2026-merzenich-sportheim-sportwoche-juli-2027/",
+   "titel": "FC Golzheim in Merzenich: 55 Mitglieder blicken auf Aufstieg und Sportheim-Ausbau",
+   "teaser": "Die Finanzen des Vereins sind laut Kassierer solide, der Vorstand wurde entlastet. Der Termin für die Sportwoche 2027 steht fest.",
+   "kicker": "Fußball · FC Golzheim",
+   "ressort": "sport",
+   "ressortLabel": "Sport",
+   "ort": "MERZENICH",
+   "ortsteil": "golzheim",
+   "datum": "2026-12-11T10:00:00+01:00",
+   "aktualisiert": "2026-12-11T10:00:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "fc-golzheim",
+     "label": "FC Golzheim"
+    },
+    {
+     "slug": "fussball",
+     "label": "Fußball"
+    },
+    {
+     "slug": "vereine",
+     "label": "Vereine"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/sport/sport-09-edd5b8c9c3.jpg",
+    "srcset": "/assets/editorial-pools/sport/sport-09-edd5b8c9c3-480.webp 480w, /assets/editorial-pools/sport/sport-09-edd5b8c9c3-800.webp 800w, /assets/editorial-pools/sport/sport-09-edd5b8c9c3-1200.webp 1200w, /assets/editorial-pools/sport/sport-09-edd5b8c9c3.jpg 1920w",
+    "alt": "Fußballplatz",
+    "width": 1920,
+    "height": 1080,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Bálint Sallói / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-11-fruehstueck-ue60-morschenich-merzenich-jahresrueckblick-2026-ausflug-zons-weiberfastnacht-2027",
+   "url": "/leben/fruehstueck-ue60-morschenich-merzenich-jahresrueckblick-2026-ausflug-zons-weiberfastnacht-2027/",
+   "titel": "Frühstück in Merzenich und Morschenich: Zwei Seniorenrunden ziehen Bilanz",
+   "teaser": "In Morschenich ging es mit dem Schiff nach Zons, im Kernort wurden Weckmänner geteilt. Weiter geht es an Weiberfastnacht.",
+   "kicker": "Leben · Senioren",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "morschenich",
+   "datum": "2026-12-11T09:30:00+01:00",
+   "aktualisiert": "2026-12-11T09:30:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "senioren",
+     "label": "Senioren"
+    },
+    {
+     "slug": "ehrenamt",
+     "label": "Ehrenamt"
+    },
+    {
+     "slug": "morschenich",
+     "label": "Morschenich"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/kultur/kultur-01-8826d38c5d.jpg",
+    "srcset": "/assets/editorial-pools/kultur/kultur-01-8826d38c5d-480.webp 480w, /assets/editorial-pools/kultur/kultur-01-8826d38c5d-800.webp 800w, /assets/editorial-pools/kultur/kultur-01-8826d38c5d-1200.webp 1200w, /assets/editorial-pools/kultur/kultur-01-8826d38c5d.jpg 1600w",
+    "alt": "Impressionen vom und im Theater am Küchengarten (TAK) in Hannover, der Kabarettbühne im denkmalgeschützten Sockelgeschoss der 1927 unter Karl Elkart erbauten Städtischen Bäder in H",
+    "width": 1600,
+    "height": 1060,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Foto: Bernd Schwabe in Hannover / Wikimedia Commons · CC BY-SA 3.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-11-kgs-merzenich-weihnachten-im-schuhkarton-98-pakete-2026",
+   "url": "/leben/kgs-merzenich-weihnachten-im-schuhkarton-98-pakete-2026/",
+   "titel": "98 Schuhkartons aus Merzenich: Grundschulkinder packen Weihnachtspakete",
+   "teaser": "Spielzeug, Kleidung, Hefte und Seife: Die Aktion an der KGS hat die Schulsozialarbeiterin organisiert, Eltern halfen beim Verpacken.",
+   "kicker": "Schule · Hilfsaktion",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-11T09:00:00+01:00",
+   "aktualisiert": "2026-12-11T09:00:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "schule",
+     "label": "Schule"
+    },
+    {
+     "slug": "kinder",
+     "label": "Kinder"
+    },
+    {
+     "slug": "spenden",
+     "label": "Spenden"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/schule/schule-09-c727ea707c.jpg",
+    "srcset": "/assets/editorial-pools/schule/schule-09-c727ea707c-480.webp 480w, /assets/editorial-pools/schule/schule-09-c727ea707c-800.webp 800w, /assets/editorial-pools/schule/schule-09-c727ea707c-1200.webp 1200w, /assets/editorial-pools/schule/schule-09-c727ea707c.jpg 1920w",
+    "alt": "Beispiel: Klassenzimmer",
+    "width": 1920,
+    "height": 1440,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "FrauPfenning / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-11-jennifer-teege-lesung-gesamtschule-niederzier-merzenich-300-besucher-amon-goeth-2026",
+   "url": "/leben/jennifer-teege-lesung-gesamtschule-niederzier-merzenich-300-besucher-amon-goeth-2026/",
+   "titel": "Gesamtschule Niederzier/Merzenich: 300 Menschen hören Jennifer Teege zu",
+   "teaser": "Die Enkelin eines KZ-Kommandanten las in der Aula aus ihrem Buch. Danach fragten Jugendliche und Erwachsene mehr als 90 Minuten lang.",
+   "kicker": "Schule · Lesung",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-11T08:30:00+01:00",
+   "aktualisiert": "2026-12-11T08:30:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "schule",
+     "label": "Schule"
+    },
+    {
+     "slug": "geschichte",
+     "label": "Geschichte"
+    },
+    {
+     "slug": "kultur",
+     "label": "Kultur"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/schule/schule-05-800f5134d9.jpg",
+    "srcset": "/assets/editorial-pools/schule/schule-05-800f5134d9-480.webp 480w, /assets/editorial-pools/schule/schule-05-800f5134d9-800.webp 800w, /assets/editorial-pools/schule/schule-05-800f5134d9-1200.webp 1200w, /assets/editorial-pools/schule/schule-05-800f5134d9.jpg 1920w",
+    "alt": "Klassenzimmer des Louis-Baare-Berufskollegs",
+    "width": 1920,
+    "height": 1440,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Sebastian Martin Dicke / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-11-merzenich-quievrechain-gedenken-11-november-2026-frasnoy-gelhausen-trompete-gesamtschule",
+   "url": "/leben/merzenich-quievrechain-gedenken-11-november-2026-frasnoy-gelhausen-trompete-gesamtschule/",
+   "titel": "Merzenich gedenkt in Frankreich: Trompete am Soldatenfriedhof und ein Friedensgedicht",
+   "teaser": "Eine Delegation war am 11. November in der Partnerstadt Quiévrechain. Bürgermeister Gelhausen trug dabei erstmals seine alte Musikeruniform.",
+   "kicker": "Leben · Partnergemeinde",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-11T08:00:00+01:00",
+   "aktualisiert": "2026-12-11T08:00:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "partnerschaft",
+     "label": "Städtepartnerschaft"
+    },
+    {
+     "slug": "geschichte",
+     "label": "Geschichte"
+    },
+    {
+     "slug": "schule",
+     "label": "Schule"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-31-57ea8000a6.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-31-57ea8000a6-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-31-57ea8000a6-800.webp 800w, /assets/editorial-pools/aktuell/aktuell-31-57ea8000a6-1200.webp 1200w, /assets/editorial-pools/aktuell/aktuell-31-57ea8000a6.jpg 1600w",
+    "alt": "Eingang des Rathauses Merzenich",
+    "width": 1600,
+    "height": 1067,
+    "fit": "",
+    "badge": "Ortsansicht",
+    "credit": "Gemeinde Merzenich · Gemeindebild, zur Veröffentlichung überlassen",
+    "symbol": true,
+    "stufe": "O"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-11-waldtag-gesamtschule-niederzier-merzenich-jahrgang-6-erbwald-huetten-2026",
+   "url": "/leben/waldtag-gesamtschule-niederzier-merzenich-jahrgang-6-erbwald-huetten-2026/",
+   "titel": "Gesamtschule Niederzier/Merzenich: Sechstklässler tauschen Tafel gegen Erbwald",
+   "teaser": "Rund 140 Kinder wanderten zum Waldtag und bauten Hütten um die Wette. Bücher und Stifte blieben im Klassenraum.",
+   "kicker": "Schule · Draußen",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-11T07:30:00+01:00",
+   "aktualisiert": "2026-12-11T07:30:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "schule",
+     "label": "Schule"
+    },
+    {
+     "slug": "natur",
+     "label": "Natur"
+    },
+    {
+     "slug": "kinder",
+     "label": "Kinder"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/themen/themen-08-5f0f3260df.jpg",
+    "srcset": "/assets/editorial-pools/themen/themen-08-5f0f3260df-480.webp 480w, /assets/editorial-pools/themen/themen-08-5f0f3260df-800.webp 800w, /assets/editorial-pools/themen/themen-08-5f0f3260df-1200.webp 1200w, /assets/editorial-pools/themen/themen-08-5f0f3260df.jpg 1920w",
+    "alt": "Eicheln am Baum der Stieleiche, Quercus robur in Celle",
+    "width": 1920,
+    "height": 1280,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "NobbiP / Wikimedia Commons · CC BY-SA 3.0",
     "symbol": true,
     "stufe": "B"
    },
@@ -10985,30 +11783,30 @@
   }
  ],
  "aufmacher": {
-  "id": "2026-12-31-tu-hambach-2027-buergewald-merzenich-23-bis-26-juni-aufruf-mitgestaltung",
-  "url": "/leben/tu-hambach-2027-buergewald-merzenich-23-bis-26-juni-aufruf-mitgestaltung/",
-  "titel": "Bürgewald (Merzenich): „tu! Hambach“ kommt vom 23. bis 26. Juni 2027 zurück"
+  "id": "2026-12-31-sternsinger-merzenich-6-januar-2027-aussendung-st-laurentius-spenden-bolivien",
+  "url": "/leben/sternsinger-merzenich-6-januar-2027-aussendung-st-laurentius-spenden-bolivien/",
+  "titel": "Sternsinger in Merzenich: Aussendung am 6. Januar, Dankmesse vier Tage später"
  },
  "nebenmeldungen": [
+  {
+   "id": "2026-12-31-firmvorbereitung-2027-merzenich-niederzier-startnachmittag-morschenich-10-januar",
+   "url": "/leben/firmvorbereitung-2027-merzenich-niederzier-startnachmittag-morschenich-10-januar/",
+   "titel": "Firmung 2027 in Merzenich und Niederzier: Start am 10. Januar in Morschenich"
+  },
+  {
+   "id": "2026-12-31-merzenich-schluesseluebergabe-24-januar-2027-kraetzchensitzung-23-januar-weinberghalle-karneval",
+   "url": "/vereine/merzenich-schluesseluebergabe-24-januar-2027-kraetzchensitzung-23-januar-weinberghalle-karneval/",
+   "titel": "Karneval in Merzenich: Zwei jecke Tage in der Weinberghalle am 23. und 24. Januar"
+  },
+  {
+   "id": "2026-12-31-tu-hambach-2027-buergewald-merzenich-23-bis-26-juni-aufruf-mitgestaltung",
+   "url": "/leben/tu-hambach-2027-buergewald-merzenich-23-bis-26-juni-aufruf-mitgestaltung/",
+   "titel": "Bürgewald (Merzenich): „tu! Hambach“ kommt vom 23. bis 26. Juni 2027 zurück"
+  },
   {
    "id": "2026-12-31-s19-merzenich-gleisarbeiten-6-januar-2027-nachtlaerm-buir-zugausfall-koeln-stellwerk",
    "url": "/leben/s19-merzenich-gleisarbeiten-6-januar-2027-nachtlaerm-buir-zugausfall-koeln-stellwerk/",
    "titel": "Bahn in Merzenich: Gleisarbeiten in der Nacht zum 7. Januar, danach fällt die S19 in zwei Nächten aus"
-  },
-  {
-   "id": "2026-12-31-merzenich-haushaltsentwurf-2027-minus-5-7-millionen-ueberschuldung-2028-grundsteuer-b-hebesaetze-bis-2036",
-   "url": "/rathaus/merzenich-haushaltsentwurf-2027-minus-5-7-millionen-ueberschuldung-2028-grundsteuer-b-hebesaetze-bis-2036/",
-   "titel": "Haushalt 2027 in Merzenich: 5,7 Millionen Euro Minus, ab 2028 droht die Überschuldung"
-  },
-  {
-   "id": "2026-12-26-feuerwehr-merzenich-wehrleitung-bestaetigt-zweiter-stellvertretender-wehrleiter-2026",
-   "url": "/rathaus/feuerwehr-merzenich-wehrleitung-bestaetigt-zweiter-stellvertretender-wehrleiter-2026/",
-   "titel": "Feuerwehr Merzenich: Wehrleitung bestätigt, erstmals zweiter stellvertretender Wehrleiter"
-  },
-  {
-   "id": "2026-12-26-merzenich-hambach-loop-foerderung-10-6-millionen-euro-erste-23-kilometer",
-   "url": "/rathaus/merzenich-hambach-loop-foerderung-10-6-millionen-euro-erste-23-kilometer/",
-   "titel": "Merzenich am Hambach Loop: Bund und Land geben 10,6 Millionen Euro für 23 Kilometer Rundweg"
   }
  ],
  "startseitenMotive": {
@@ -11023,21 +11821,20 @@
   "anzeigen/hk-growth-webstudio-software": 2,
   "anzeigen/merzlicht-marke": 2,
   "anzeigen/merzlicht-wand": 2,
-  "editorial-pools/aktuell/aktuell-04-01b3540d7f": 1,
   "editorial-pools/aktuell/aktuell-07-d923824479": 2,
   "editorial-pools/aktuell/aktuell-13-33d9d347f2": 1,
   "editorial-pools/aktuell/aktuell-17-3eaf51d153": 1,
+  "editorial-pools/aktuell/aktuell-21-532c4ea91c": 1,
   "editorial-pools/aktuell/aktuell-31-57ea8000a6": 2,
   "editorial-pools/aktuell/aktuell-32-24be9a0c1c": 2,
   "editorial-pools/aktuell/aktuell-33-8624bfd55e": 2,
   "editorial-pools/aktuell/aktuell-34-12d812f7a9": 2,
   "editorial-pools/blaulicht/blaulicht-10-85fcb93e91": 1,
   "editorial-pools/blaulicht/blaulicht-13-f2236bb05e": 1,
-  "editorial-pools/digitaldetail/digitaldetail-01-8758d856d5": 1,
   "editorial-pools/feuerwehr/feuerwehr-01-cacd404127": 1,
   "editorial-pools/feuerwehr/feuerwehr-05-64a62b437a": 1,
   "editorial-pools/feuerwehr/feuerwehr-17-06a888ad36": 1,
-  "editorial-pools/feuerwehr/feuerwehr-19-1b61ac5382": 1,
+  "editorial-pools/kirchedetail/kirchedetail-01-995c6c09d8": 2,
   "editorial-pools/technik/technik-04-149fab0f23": 1,
   "editorial-pools/themen/themen-07-fe61f0f669": 1,
   "editorial-pools/themen/themen-12-1e67d8491e": 1,
@@ -11046,16 +11843,17 @@
   "editorial-pools/themen/themen-24-960e0101ba": 1,
   "editorial-pools/themen/themen-25-7e1a7afdf3": 2,
   "editorial-pools/themen/themen-26-299418b5e9": 1,
-  "editorial-pools/themen/themen-27-a5e20eb2ff": 1,
   "editorial-pools/themen/themen-28-0db85162b4": 1,
   "editorial-pools/themen/themen-32-afa00764e4": 1,
-  "editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43": 2,
-  "editorial-pools/veranstaltungen/veranstaltungen-18-246e60a7fc": 2,
+  "editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43": 1,
+  "editorial-pools/veranstaltungen/veranstaltungen-15-ab46720923": 1,
+  "editorial-pools/veranstaltungen/veranstaltungen-18-246e60a7fc": 1,
   "editorial-pools/wirtschaft/wirtschaft-05-94380a1858": 1,
   "places/buergewald": 1,
   "places/girbelsrath": 1,
   "places/golzheim": 1,
-  "places/merzenich": 1,
+  "places/merzenich": 2,
+  "places/merzenich-st-laurentius": 1,
   "places/morschenich": 1,
   "responsive/37c79d0e603f3a": 1,
   "responsive/49833d3edfa958": 1,
@@ -11063,10 +11861,10 @@
  },
  "buehnenMotive": [
   "editorial-pools/aktuell/aktuell-17-3eaf51d153",
-  "editorial-pools/aktuell/aktuell-33-8624bfd55e",
-  "editorial-pools/feuerwehr/feuerwehr-05-64a62b437a",
-  "editorial-pools/themen/themen-25-7e1a7afdf3",
-  "editorial-pools/wirtschaft/wirtschaft-05-94380a1858"
+  "editorial-pools/aktuell/aktuell-21-532c4ea91c",
+  "editorial-pools/kirchedetail/kirchedetail-01-995c6c09d8",
+  "editorial-pools/themen/themen-15-30a6b323da",
+  "editorial-pools/themen/themen-25-7e1a7afdf3"
  ],
  "motivMax": 2
 }

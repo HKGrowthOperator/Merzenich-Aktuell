@@ -1,6 +1,10 @@
 # Merzenich Aktuell – Lieferung und Prüfstand
 
-27. November 2026 · Theme 21.30.11 · Core-Plugin 1.50.14 · live: siehe `/?ma_api=update-status`, Selbst-Update aktiv (Historie unten)
+31. Dezember 2026 · Theme 21.30.12 · Core-Plugin 1.50.15 · live: siehe `/?ma_api=update-status`, Selbst-Update aktiv (Historie unten)
+
+## Neu am 31.12.2026: Theme 21.30.12, Plugin 1.50.15, nachgetragene Meldungen
+
+- Neues Feld `nachgetragen` an einer Meldung: `datum` ist der Tag des Ereignisses und ordnet den Beitrag in die Listen ein, `nachgetragen` der Tag, an dem er wirklich erschienen ist. Unter der Überschrift steht dann „Vom 28.11.2026 · nachgetragen am 31.12.2026“ statt „Veröffentlicht“, und `datePublished` für Suchmaschinen nennt den echten Erscheinungstag (Meta `ma_nachgetragen`).
 
 ## Neu am 15.12.2026: Plugin 1.50.14, Bildpools nicht mehr abgeschnitten
 

@@ -802,7 +802,7 @@ export const MOTIVREGELN = [
   { id: 'bahn', wenn: /s-bahn|\bs ?1[29]\b|\bre ?9\b|\brb ?\d{2}\b|bahnhof|haltepunkt|bahnstrecke|regionalbahn|schienenersatz|zugausfall|zugverkehr/, motive: ['bahnhof-merzenich', 'zug'] },
   { id: 'schule', wenn: /grundschule|gesamtschule|schulanmeldung|tag der offenen tur|klassenzimmer|einschulung/, motive: ['klassenzimmer'] },
   { id: 'rathaus', wenn: /rathaus|gemeinderat|burgermeister|ratssitzung|gemeindeverwaltung|haushalt/, motive: ['rathaus-merzenich'] },
-  { id: 'kirche-merzenich', wenn: /st\.? laurentius|pfarrkirche st\.? laurentius|alte pfarrkirche merzenich/, motive: ['kirche-merzenich'] },
+  { id: 'kirche-merzenich', wenn: /st\.? laurentius|pfarrkirche st\.? laurentius|alte pfarrkirche merzenich/, motive: ['kirche-merzenich', 'st-laurentius-merzenich'] },
   { id: 'kirche', wenn: /pfarrkirche|gottesdienst|pfarrgemeinde|kirchengemeinde|patrozinium|kapelle|lambertus/, motive: ['kirchenfenster'] },
   { id: 'buecherschrank', wenn: /bucherschrank/, motive: ['buecherschrank'] },
   { id: 'maibaum', wenn: /maibaum/, motive: ['maibaum'] },

@@ -213,6 +213,10 @@ const kiRelevanz = new Map(readdirSync(join(wurzel, 'inhalte', 'meldungen')).fil
 
 // Datumskorrektur (Plugin 1.43.0, Korrekturauftrag 03.11.2026): "datumKorrektur": true an einer Meldung
 // (jedes Paket) lässt den Abgleich das Datum des Pakets einmal in den schon angelegten Beitrag übernehmen.
+// Nachgetragene Meldung (31.12.2026): "nachgetragen": "<ISO>" nennt den Tag, an dem sie wirklich erschienen ist.
+// "datum" ist dann der Tag des Ereignisses und ordnet sie ein; die Seite zeigt beides (Meta ma_nachgetragen).
+const nachgetragen = new Map(readdirSync(join(wurzel, 'inhalte', 'meldungen')).filter((f) => f.endsWith('.json'))
+  .flatMap((f) => (JSON.parse(readFileSync(join(wurzel, 'inhalte', 'meldungen', f), 'utf8')).meldungen || []).filter((x) => x.nachgetragen).map((x) => [x.slug, String(x.nachgetragen).slice(0, 10)])));
 const datumKorrektur = new Set(readdirSync(join(wurzel, 'inhalte', 'meldungen')).filter((f) => f.endsWith('.json'))
   .flatMap((f) => (JSON.parse(readFileSync(join(wurzel, 'inhalte', 'meldungen', f), 'utf8')).meldungen || []).filter((x) => x.datumKorrektur === true).map((x) => x.slug)));
 
@@ -237,6 +241,7 @@ for (const m of meldungen) {
     + meta('ma_kicker', a.kicker || '')
     + (kiMeldungen.has(m.slug) ? meta('ma_herkunft', 'ki-redaktion') : '')
     + (kiRelevanz.has(m.slug) ? meta('ma_relevanz', kiRelevanz.get(m.slug)) : '')
+    + (nachgetragen.has(m.slug) ? meta('ma_nachgetragen', nachgetragen.get(m.slug)) : '')
     + (datumKorrektur.has(m.slug) ? meta('ma_datum_aus_stand', '1') : '')
     // Zwei getrennte Freigaben (Plugin 1.19.0): redaktionelle Meldungen der statischen Seite stehen auf der Startseite.
     + meta('ma_startseite_freigabe', 'ja')

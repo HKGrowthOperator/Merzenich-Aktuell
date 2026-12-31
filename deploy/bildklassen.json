@@ -515,6 +515,30 @@
       "motive": [
         "feuchtemessung-bau"
       ]
+    },
+    "gemeinde.altkleider": {
+      "titel": "Altkleidercontainer",
+      "motive": [
+        "altkleidercontainer"
+      ]
+    },
+    "sport.padel": {
+      "titel": "Padel; noch kein gesichtetes Foto",
+      "motive": []
+    },
+    "leben.partnerschaft": {
+      "titel": "Städtepartnerschaft, Fahrten und Gedenken; noch kein gesichtetes Foto",
+      "motive": []
+    },
+    "leben.jugend": {
+      "titel": "Mitmachaktionen für Jugendliche; noch kein gesichtetes Foto",
+      "motive": []
+    },
+    "kirche.merzenich": {
+      "titel": "Gottesdienst und Aktionen an St. Laurentius Merzenich",
+      "motive": [
+        "st-laurentius-merzenich"
+      ]
     }
   }
 }

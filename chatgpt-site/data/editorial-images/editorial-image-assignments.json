@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T14:30:15.072Z",
+  "updatedAt": "2026-12-31T15:06:55.223Z",
   "assignments": {
     "/vereine/feuerwehr-girbelsrath-10-jahre/": {
       "imageId": "web-feuerwehr-01-cacd4041",
@@ -2087,6 +2087,150 @@
       "assignedAt": "2026-12-31T14:30:15.072Z",
       "articleId": "2026-12-31-bsc-merzenich-billard-kreismeisterschaften-2026-15-titel-26-podestplaetze",
       "articleDate": "2026-12-31T15:22:00+01:00"
+    },
+    "/leben/waldtag-gesamtschule-niederzier-merzenich-jahrgang-6-erbwald-huetten-2026/": {
+      "imageId": "web-themen-08-5f0f3260",
+      "pool": "themen",
+      "motiv": "eicheln",
+      "regel": "umwelt.wald",
+      "assignedAt": "2026-12-31T15:05:49.471Z",
+      "articleId": "2026-12-11-waldtag-gesamtschule-niederzier-merzenich-jahrgang-6-erbwald-huetten-2026",
+      "articleDate": "2026-12-11T07:30:00+01:00"
+    },
+    "/leben/jennifer-teege-lesung-gesamtschule-niederzier-merzenich-300-besucher-amon-goeth-2026/": {
+      "imageId": "web-schule-05-800f5134",
+      "pool": "schule",
+      "motiv": "klassenzimmer",
+      "regel": "leben.schule.anmeldung",
+      "assignedAt": "2026-12-31T15:05:49.471Z",
+      "articleId": "2026-12-11-jennifer-teege-lesung-gesamtschule-niederzier-merzenich-300-besucher-amon-goeth-2026",
+      "articleDate": "2026-12-11T08:30:00+01:00"
+    },
+    "/leben/kgs-merzenich-weihnachten-im-schuhkarton-98-pakete-2026/": {
+      "imageId": "web-schule-09-c727ea70",
+      "pool": "schule",
+      "motiv": "klassenzimmer",
+      "regel": "leben.schule.anmeldung",
+      "assignedAt": "2026-12-31T15:05:49.471Z",
+      "articleId": "2026-12-11-kgs-merzenich-weihnachten-im-schuhkarton-98-pakete-2026",
+      "articleDate": "2026-12-11T09:00:00+01:00"
+    },
+    "/leben/fruehstueck-ue60-morschenich-merzenich-jahresrueckblick-2026-ausflug-zons-weiberfastnacht-2027/": {
+      "imageId": "web-kultur-01-8826d38c",
+      "pool": "kultur",
+      "motiv": "veranstaltungssaal",
+      "regel": "leben.senioren",
+      "assignedAt": "2026-12-31T15:05:49.471Z",
+      "articleId": "2026-12-11-fruehstueck-ue60-morschenich-merzenich-jahresrueckblick-2026-ausflug-zons-weiberfastnacht-2027",
+      "articleDate": "2026-12-11T09:30:00+01:00"
+    },
+    "/vereine/tv-merzenich-petra-ruebben-gibt-kurse-ab-uebungsleitung-rueckengymnastik-gesucht-2027/": {
+      "imageId": "web-sport-20-f1adf379",
+      "pool": "sport",
+      "motiv": "sporthalle",
+      "regel": "vereine.hallensport",
+      "assignedAt": "2026-12-31T15:05:49.471Z",
+      "articleId": "2026-12-11-tv-merzenich-petra-ruebben-gibt-kurse-ab-uebungsleitung-rueckengymnastik-gesucht-2027",
+      "articleDate": "2026-12-11T10:30:00+01:00"
+    },
+    "/rathaus/buergermeister-gelhausen-jahresrueckblick-2026-merzenich-ausblick-grundschule-golzheim-bau-turbo/": {
+      "imageId": "web-aktuell-33-8624bfd5",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-12-31T15:05:49.471Z",
+      "articleId": "2026-12-11-buergermeister-gelhausen-jahresrueckblick-2026-merzenich-ausblick-grundschule-golzheim-bau-turbo",
+      "articleDate": "2026-12-11T11:00:00+01:00"
+    },
+    "/rathaus/altkleider-container-merzenich-muell-kostenlos-abgeben-rurbenden-ordnungsamt/": {
+      "imageId": "web-themen-34-a460ee43",
+      "pool": "themen",
+      "motiv": "altkleidercontainer",
+      "regel": "gemeinde.altkleider",
+      "assignedAt": "2026-12-31T15:05:49.471Z",
+      "articleId": "2026-12-11-altkleider-container-merzenich-muell-kostenlos-abgeben-rurbenden-ordnungsamt",
+      "articleDate": "2026-12-11T11:30:00+01:00"
+    },
+    "/vereine/karneval-merzenich-kg-jonge-vom-berg-1400-jecke-festzelt-kg-golzheim-prinzessin-alina/": {
+      "imageId": "web-themen-15-30a6b323",
+      "pool": "themen",
+      "motiv": "karneval",
+      "regel": "vereine.karneval",
+      "assignedAt": "2026-12-31T15:05:49.472Z",
+      "articleId": "2026-12-11-karneval-merzenich-kg-jonge-vom-berg-1400-jecke-festzelt-kg-golzheim-prinzessin-alina",
+      "articleDate": "2026-12-11T14:00:00+01:00"
+    },
+    "/leben/golzheim-pfarrer-otto-curtius-300-todestag-merzenich-kirchenbuch-1677-schuetzenkoenig/": {
+      "imageId": "web-kirchedetail-01-995c6c09",
+      "pool": "kirchedetail",
+      "motiv": "kirchenfenster",
+      "regel": "kirche.gottesdienst",
+      "assignedAt": "2026-12-31T15:05:49.472Z",
+      "articleId": "2026-12-17-golzheim-pfarrer-otto-curtius-300-todestag-merzenich-kirchenbuch-1677-schuetzenkoenig",
+      "articleDate": "2026-12-17T09:00:00+01:00"
+    },
+    "/leben/golzheim-volksmission-1891-merzenich-kirchengeschichte-brand-1895-neue-kirche-kreuz-1954/": {
+      "imageId": "web-kirchedetail-01-995c6c09",
+      "pool": "kirchedetail",
+      "motiv": "kirchenfenster",
+      "regel": "kirche.gottesdienst",
+      "assignedAt": "2026-12-31T15:05:49.472Z",
+      "articleId": "2026-12-26-golzheim-volksmission-1891-merzenich-kirchengeschichte-brand-1895-neue-kirche-kreuz-1954",
+      "articleDate": "2026-12-26T09:00:00+01:00"
+    },
+    "/vereine/merzenich-schluesseluebergabe-24-januar-2027-kraetzchensitzung-23-januar-weinberghalle-karneval/": {
+      "imageId": "web-themen-15-30a6b323",
+      "pool": "themen",
+      "motiv": "karneval",
+      "regel": "vereine.karneval",
+      "assignedAt": "2026-12-31T15:05:49.472Z",
+      "articleId": "2026-12-31-merzenich-schluesseluebergabe-24-januar-2027-kraetzchensitzung-23-januar-weinberghalle-karneval",
+      "articleDate": "2026-12-31T15:12:00+01:00"
+    },
+    "/leben/firmvorbereitung-2027-merzenich-niederzier-startnachmittag-morschenich-10-januar/": {
+      "imageId": "web-kirchedetail-01-995c6c09",
+      "pool": "kirchedetail",
+      "motiv": "kirchenfenster",
+      "regel": "kirche.infoabend",
+      "assignedAt": "2026-12-31T15:05:49.472Z",
+      "articleId": "2026-12-31-firmvorbereitung-2027-merzenich-niederzier-startnachmittag-morschenich-10-januar",
+      "articleDate": "2026-12-31T15:16:00+01:00"
+    },
+    "/sport/fc-golzheim-jahreshauptversammlung-2026-merzenich-sportheim-sportwoche-juli-2027/": {
+      "imageId": "web-sport-09-edd5b8c9",
+      "pool": "sport",
+      "motiv": "fussball",
+      "regel": "sport.spielbericht",
+      "assignedAt": "2026-12-31T15:06:12.831Z",
+      "articleId": "2026-12-11-fc-golzheim-jahreshauptversammlung-2026-merzenich-sportheim-sportwoche-juli-2027",
+      "articleDate": "2026-12-11T10:00:00+01:00"
+    },
+    "/leben/vhs-rur-eifel-programm-fruehjahr-2027-merzenich-billard-kurs-400-angebote/": {
+      "imageId": "web-themen-33-49c3f510",
+      "pool": "themen",
+      "motiv": "karambol-billard",
+      "regel": "sport.billard",
+      "assignedAt": "2026-12-31T15:06:12.831Z",
+      "articleId": "2026-12-11-vhs-rur-eifel-programm-fruehjahr-2027-merzenich-billard-kurs-400-angebote",
+      "articleDate": "2026-12-11T13:00:00+01:00"
+    },
+    "/leben/merzenich-4-bis-10-januar-2027-rathaus-sternsinger-tanzturnier-schadstoffmobil/": {
+      "imageId": "web-aktuell-34-12d812f7",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-12-31T15:06:12.831Z",
+      "articleId": "2026-12-31-merzenich-4-bis-10-januar-2027-rathaus-sternsinger-tanzturnier-schadstoffmobil",
+      "articleDate": "2026-12-31T15:28:00+01:00"
+    },
+    "/leben/sternsinger-merzenich-6-januar-2027-aussendung-st-laurentius-spenden-bolivien/": {
+      "imageId": "web-aktuell-21-532c4ea9",
+      "pool": "aktuell",
+      "motiv": "st-laurentius-merzenich",
+      "regel": "kirche.merzenich",
+      "assignedAt": "2026-12-31T15:06:55.223Z",
+      "articleId": "2026-12-31-sternsinger-merzenich-6-januar-2027-aussendung-st-laurentius-spenden-bolivien",
+      "articleDate": "2026-12-31T15:24:00+01:00"
     }
   }
 }
