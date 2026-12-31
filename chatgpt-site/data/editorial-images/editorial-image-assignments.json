@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T15:06:55.223Z",
+  "updatedAt": "2026-12-31T15:31:52.037Z",
   "assignments": {
     "/vereine/feuerwehr-girbelsrath-10-jahre/": {
       "imageId": "web-feuerwehr-01-cacd4041",
@@ -2231,6 +2231,195 @@
       "assignedAt": "2026-12-31T15:06:55.223Z",
       "articleId": "2026-12-31-sternsinger-merzenich-6-januar-2027-aussendung-st-laurentius-spenden-bolivien",
       "articleDate": "2026-12-31T15:24:00+01:00"
+    },
+    "/leben/merzenich-cubity-architekturstudierende-kyoto-koeln-workshop-buergewald-november-2026/": {
+      "imageId": "web-wirtschaft-05-94380a18",
+      "pool": "wirtschaft",
+      "motiv": "tagebau",
+      "regel": "rathaus.tagebau",
+      "assignedAt": "2026-12-31T15:20:10.842Z",
+      "articleId": "2026-11-30-merzenich-cubity-architekturstudierende-kyoto-koeln-workshop-buergewald-november-2026",
+      "articleDate": "2026-11-30T10:30:00+01:00"
+    },
+    "/rathaus/buergerrat-rheinisches-revier-zehn-empfehlungen-merzenich-buergewald-dezember-2026/": {
+      "imageId": "web-wirtschaft-01-56135954",
+      "pool": "wirtschaft",
+      "motiv": "tagebau",
+      "regel": "rathaus.tagebau",
+      "assignedAt": "2026-12-31T15:20:10.842Z",
+      "articleId": "2026-12-03-buergerrat-rheinisches-revier-zehn-empfehlungen-merzenich-buergewald-dezember-2026",
+      "articleDate": "2026-12-03T19:14:00+01:00"
+    },
+    "/rathaus/grundschule-golzheim-merzenich-rat-beschluss-umbau-dezember-2026-zweites-foerderprogramm/": {
+      "imageId": "web-schule-12-e8ff2c48",
+      "pool": "schule",
+      "motiv": "klassenzimmer",
+      "regel": "leben.schule.anmeldung",
+      "assignedAt": "2026-12-31T15:20:10.842Z",
+      "articleId": "2026-12-03-grundschule-golzheim-merzenich-rat-beschluss-umbau-dezember-2026-zweites-foerderprogramm",
+      "articleDate": "2026-12-03T19:14:00+01:00"
+    },
+    "/rathaus/merzenich-alte-kirche-heiraten-entgelte-ab-januar-2027-beschlossen/": {
+      "imageId": "web-aktuell-04-01b3540d",
+      "pool": "aktuell",
+      "motiv": "kirche-merzenich",
+      "regel": "kirche.alte",
+      "assignedAt": "2026-12-31T15:20:10.842Z",
+      "articleId": "2026-12-03-merzenich-alte-kirche-heiraten-entgelte-ab-januar-2027-beschlossen",
+      "articleDate": "2026-12-03T19:14:00+01:00"
+    },
+    "/rathaus/merzenich-ausschuesse-rat-sitzungstermine-2027-donnerstag-oeffentlich/": {
+      "imageId": "web-aktuell-33-8624bfd5",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-12-31T15:20:10.842Z",
+      "articleId": "2026-12-03-merzenich-ausschuesse-rat-sitzungstermine-2027-donnerstag-oeffentlich",
+      "articleDate": "2026-12-03T19:14:00+01:00"
+    },
+    "/rathaus/merzenich-baustellen-stand-dezember-2026-lindenplatz-valdersweg-bahnstrasse-spielplatz-golzheim/": {
+      "imageId": "web-themen-06-bc6b8eed",
+      "pool": "themen",
+      "motiv": "baustelle",
+      "regel": "verkehr.baustelle",
+      "assignedAt": "2026-12-31T15:20:10.842Z",
+      "articleId": "2026-12-03-merzenich-baustellen-stand-dezember-2026-lindenplatz-valdersweg-bahnstrasse-spielplatz-golzheim",
+      "articleDate": "2026-12-03T19:14:00+01:00"
+    },
+    "/rathaus/merzenich-brandschutzbedarfsplan-rat-beschlossen-dezember-2026-feuerwehrhaus-golzheim/": {
+      "imageId": "web-feuerwehr-06-4cdb4dc3",
+      "pool": "feuerwehr",
+      "motiv": "feuerwehrhaus",
+      "regel": "rathaus.feuerwehr",
+      "assignedAt": "2026-12-31T15:20:10.842Z",
+      "articleId": "2026-12-03-merzenich-brandschutzbedarfsplan-rat-beschlossen-dezember-2026-feuerwehrhaus-golzheim",
+      "articleDate": "2026-12-03T19:14:00+01:00"
+    },
+    "/rathaus/merzenich-jahresabschluss-2025-minus-2-5-millionen-ruecklage-rat-dezember-2026/": {
+      "imageId": "web-aktuell-34-12d812f7",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-12-31T15:20:10.842Z",
+      "articleId": "2026-12-03-merzenich-jahresabschluss-2025-minus-2-5-millionen-ruecklage-rat-dezember-2026",
+      "articleDate": "2026-12-03T19:14:00+01:00"
+    },
+    "/rathaus/merzenich-shared-service-center-digitalisierungscheck-rat-beschluss-dezember-2026/": {
+      "imageId": "web-aktuell-33-8624bfd5",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-12-31T15:20:10.842Z",
+      "articleId": "2026-12-03-merzenich-shared-service-center-digitalisierungscheck-rat-beschluss-dezember-2026",
+      "articleDate": "2026-12-03T19:14:00+01:00"
+    },
+    "/rathaus/merzenich-solarparks-a4-golzheim-rat-beschluss-dezember-2026-rwe-beteiligung-buergewald/": {
+      "imageId": "web-themen-23-f5560260",
+      "pool": "themen",
+      "motiv": "photovoltaik-freiflaeche",
+      "regel": "leben.energie.solar",
+      "assignedAt": "2026-12-31T15:20:10.842Z",
+      "articleId": "2026-12-03-merzenich-solarparks-a4-golzheim-rat-beschluss-dezember-2026-rwe-beteiligung-buergewald",
+      "articleDate": "2026-12-03T19:14:00+01:00"
+    },
+    "/rathaus/merzenich-uebernachtungssteuer-abgelehnt-rat-dezember-2026-buergewald/": {
+      "imageId": "web-aktuell-34-12d812f7",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-12-31T15:20:10.842Z",
+      "articleId": "2026-12-03-merzenich-uebernachtungssteuer-abgelehnt-rat-dezember-2026-buergewald",
+      "articleDate": "2026-12-03T19:14:00+01:00"
+    },
+    "/leben/merzenich-corhelper-ehrenpreis-soziales-engagement-kreis-dueren-gemeinde-schlug-vor/": {
+      "imageId": "web-blaulicht-10-85fcb93e",
+      "pool": "blaulicht",
+      "motiv": "rettungswagen",
+      "regel": "leben.ersthilfe",
+      "assignedAt": "2026-12-31T15:20:10.842Z",
+      "articleId": "2026-12-04-merzenich-corhelper-ehrenpreis-soziales-engagement-kreis-dueren-gemeinde-schlug-vor",
+      "articleDate": "2026-12-04T10:00:00+01:00"
+    },
+    "/rathaus/merzenich-schiedspersonen-neuhaus-gronimus-schiedsamt-dezember-2026/": {
+      "imageId": "web-aktuell-33-8624bfd5",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-12-31T15:20:10.842Z",
+      "articleId": "2026-12-08-merzenich-schiedspersonen-neuhaus-gronimus-schiedsamt-dezember-2026",
+      "articleDate": "2026-12-08T10:00:00+01:00"
+    },
+    "/vereine/gluehweinfenster-morschenich-merzenich-buergewaldzentrum-sv-schuetzen-2026/": {
+      "imageId": "web-themen-29-9dd9c31b",
+      "pool": "themen",
+      "motiv": "gluehwein",
+      "regel": "leben.brauchtum.gluehwein",
+      "assignedAt": "2026-12-31T15:20:10.842Z",
+      "articleId": "2026-12-09-gluehweinfenster-morschenich-merzenich-buergewaldzentrum-sv-schuetzen-2026",
+      "articleDate": "2026-12-09T18:00:00+01:00"
+    },
+    "/leben/merzenich-rathaus-ausstellung-konsum-im-wandel-verbraucherzentrale-bis-5-januar-2027/": {
+      "imageId": "web-aktuell-34-12d812f7",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-12-31T15:27:24.240Z",
+      "articleId": "2026-12-07-merzenich-rathaus-ausstellung-konsum-im-wandel-verbraucherzentrale-bis-5-januar-2027",
+      "articleDate": "2026-12-07T12:00:00+01:00"
+    },
+    "/leben/wunschbaum-soccerhalle-merzenich-1211-wuensche-senioren-pflegeheime-2026/": {
+      "imageId": "web-veranstaltungen-10-5df0764e",
+      "pool": "veranstaltungen",
+      "motiv": "adventsmarkt",
+      "regel": "leben.brauchtum.advent",
+      "assignedAt": "2026-12-31T15:31:52.036Z",
+      "articleId": "2026-11-23-wunschbaum-soccerhalle-merzenich-1211-wuensche-senioren-pflegeheime-2026",
+      "articleDate": "2026-11-23T15:00:00+01:00"
+    },
+    "/leben/historische-muehle-heimatmuseum-merzenich-restauriert-leader-schaubetrieb-2027/": {
+      "imageId": "web-aktuell-07-d9238244",
+      "pool": "aktuell",
+      "motiv": "windmuehle-merzenich",
+      "regel": "vereine.wasserturm",
+      "assignedAt": "2026-12-31T15:31:52.036Z",
+      "articleId": "2026-11-25-historische-muehle-heimatmuseum-merzenich-restauriert-leader-schaubetrieb-2027",
+      "articleDate": "2026-11-25T10:00:00+01:00"
+    },
+    "/leben/merzenich-stromausfall-vorsorge-drk-infoabend-notfallmeldestellen-checkliste-2026/": {
+      "imageId": "web-themen-17-fe03b6be",
+      "pool": "themen",
+      "motiv": "strommast",
+      "regel": "leben.energie",
+      "assignedAt": "2026-12-31T15:31:52.036Z",
+      "articleId": "2026-11-25-merzenich-stromausfall-vorsorge-drk-infoabend-notfallmeldestellen-checkliste-2026",
+      "articleDate": "2026-11-25T14:45:00+01:00"
+    },
+    "/rathaus/orange-day-2026-merzenich-gemeinde-gegen-gewalt-an-frauen-hilfetelefon/": {
+      "imageId": "web-aktuell-33-8624bfd5",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-12-31T15:31:52.036Z",
+      "articleId": "2026-11-26-orange-day-2026-merzenich-gemeinde-gegen-gewalt-an-frauen-hilfetelefon",
+      "articleDate": "2026-11-26T11:30:00+01:00"
+    },
+    "/vereine/golzheim-weihnachtswiese-2026-merzenich-krippe-bis-6-januar-nikolaus-jungschuetzen/": {
+      "imageId": "web-veranstaltungen-17-1d32f7da",
+      "pool": "veranstaltungen",
+      "motiv": "adventsmarkt",
+      "regel": "leben.brauchtum.advent",
+      "assignedAt": "2026-12-31T15:31:52.036Z",
+      "articleId": "2026-11-28-golzheim-weihnachtswiese-2026-merzenich-krippe-bis-6-januar-nikolaus-jungschuetzen",
+      "articleDate": "2026-11-28T20:00:00+01:00"
+    },
+    "/vereine/fc-koeln-fanclub-merzenich-1967-weihnachtsfeier-fanclubtreffen-60-jahre-2027/": {
+      "imageId": "web-vereine-02-51d0635a",
+      "pool": "vereine",
+      "motiv": "stadion",
+      "regel": "sport.platz",
+      "assignedAt": "2026-12-31T15:31:52.036Z",
+      "articleId": "2026-12-02-fc-koeln-fanclub-merzenich-1967-weihnachtsfeier-fanclubtreffen-60-jahre-2027",
+      "articleDate": "2026-12-02T16:00:00+01:00"
     }
   }
 }

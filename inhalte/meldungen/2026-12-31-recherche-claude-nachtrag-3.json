@@ -1,0 +1,571 @@
+{
+ "hinweis": "Nachtrag 3: Themen vom 23. bis 30. November 2026, nachgeholt am 31.12.2026",
+ "redaktionsstandard": 2,
+ "meldungen": [
+  {
+   "slug": "golzheim-weihnachtswiese-2026-merzenich-krippe-bis-6-januar-nikolaus-jungschuetzen",
+   "ressort": "vereine",
+   "ortsteil": "golzheim",
+   "kicker": "Dorfleben · Advent",
+   "titel": "Merzenich: Die Weihnachtswiese in Golzheim ist noch bis zum Dreikönigstag offen",
+   "dek": "Zur Eröffnung kamen der Nikolaus und viele Familien. Der Erlös hilft den Jungschützen im Ort.",
+   "datum": "2026-11-28T20:00:00+01:00",
+   "nachgetragen": "2026-12-31T16:40:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Die Weihnachtswiese steht im Merzenicher Ortsteil Golzheim und ist für alle Einwohner geöffnet.",
+   "themen": [
+    [
+     "advent",
+     "Advent"
+    ],
+    [
+     "golzheim",
+     "Golzheim"
+    ]
+   ],
+   "bildklasse": "leben.brauchtum.advent",
+   "service": true,
+   "quellenausnahme": "Vereinsbericht über die eigene Veranstaltung im Amtsblatt der Gemeinde; weitere Berichte gibt es nicht.",
+   "absaetze": [
+    "Wer in den ersten Januartagen noch einen kurzen Spaziergang mit Kindern plant, hat in Golzheim ein Ziel. Die Weihnachtswiese mitten im Ort kann bis Mittwoch, 6. Januar 2027, besucht werden. Das teilen die Krippenbauer im Amtsblatt der Gemeinde mit.",
+    "Los ging es am Samstag vor dem ersten Advent, am 28. November. Nach ein paar Worten zur Begrüßung spielte die Blechphonie Golzheim Weihnachtslieder. Dazu gab es Glühwein und Plätzchen aus eigener Herstellung. Um 18 Uhr wurde es für die Jüngsten spannend: Der Nikolaus kam mit einem Jutesack und hatte für die Kinder etwas dabei.",
+    "Hinter der Wiese steht eine kleine Gruppe um Johannes Müller, der die Idee dazu hatte. Unterstützung kam aus dem ganzen Dorf und darüber hinaus, etwa vom FC Golzheim, der IG Golzheim aktiv, der Marianischen Schützenbruderschaft, der Gemeindeverwaltung und der RWE Power.",
+    "Auch finanziell hat sich der Abend gelohnt. Einen Betrag im vierstelligen Bereich haben die Krippenbauer an die Jungschützen der Bruderschaft weitergegeben. Das Geld soll der Jugendarbeit dort zugutekommen. Die genaue Summe nennt der Bericht nicht.",
+    "Zur Einordnung: Gerade für die Jungschützen kommt die Hilfe zur rechten Zeit. Jahrzehntelang haben sie mit dem Sammeln von Altpapier Geld für ihre Kasse verdient. Damit ist zum Jahreswechsel Schluss, ab Januar holt der Entsorger das Papier an Werktagen ab.",
+    "Wie es weitergeht: Feste Besuchszeiten gibt der Verein nicht an. Nach dem 6. Januar endet die Weihnachtszeit auf der Wiese. In Golzheim geht es dann mit dem Karneval weiter: Am 10. Januar lädt die KG Mir hahle Poohl um 11 Uhr zum Frühschoppen in die Schützenhalle."
+   ],
+   "fakten": [
+    "Geöffnet bis Mittwoch, 6. Januar 2027",
+    "Eröffnung: 28. November 2026",
+    "Erlös: vierstelliger Betrag für die Jungschützen",
+    "Frühschoppen der KG: 10. Januar, 11 Uhr, Schützenhalle"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Die Golzheimer Weihnachtswiese wurde am 28. November 2026 eröffnet und ist bis Mittwoch, 6. Januar 2027 (06.01.2027), geöffnet; Blechphonie, Nikolaus um 18 Uhr, vierstelliger Erlös für die Jungschützen, Unterstützer und Krippenbauer um Johannes Müller.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "Bericht der Krippenbauer im Vereinsteil"
+    },
+    {
+     "aussage": "Die Papiersammlungen durch Vereine enden, ab 1. Januar 2027 werden sie an Werktagen durch den Entsorger durchgeführt; Jungschützen sammelten seit den 1980er (80) Jahren.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "Bericht zur Papiersammlung in Golzheim"
+    },
+    {
+     "aussage": "Frühschoppen der KG Mir hahle Poohl am 10. Januar um 11 Uhr in der Schützenhalle.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 28"
+    }
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": []
+  },
+  {
+   "slug": "begegnungscafe-buergewald-merzenich-gefluechtete-weihnachten-november-2026",
+   "ressort": "leben",
+   "ortsteil": "buergewald",
+   "kicker": "Miteinander · Bürgewald",
+   "titel": "Merzenich: Beim Begegnungscafé in Bürgewald kommen Nachbarn und Geflüchtete an einen Tisch",
+   "dek": "Ende November las der Weihnachtsmann den Kindern vor. Das nächste Treffen steht ganz im Zeichen des Karnevals.",
+   "datum": "2026-11-28T18:00:00+01:00",
+   "nachgetragen": "2026-12-31T16:40:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Treffen für Geflüchtete der Gemeinde Merzenich im Ortsteil Bürgewald.",
+   "themen": [
+    [
+     "miteinander",
+     "Miteinander"
+    ],
+    [
+     "buergewald",
+     "Bürgewald"
+    ]
+   ],
+   "bildklasse": "leben.begegnung",
+   "absaetze": [
+    "Eine Tasse Kaffee, ein paar Kekse, und das Gespräch kommt meist von allein in Gang. Nach diesem Prinzip funktioniert seit Jahren das Begegnungscafé für Geflüchtete in der Gemeinde. Am Samstag, 28. November, war es in Bürgewald weihnachtlich geschmückt, wie das Amtsblatt berichtet.",
+    "Kinder und Erwachsene aus verschiedenen Ländern verbrachten dort den Nachmittag. Im Mittelpunkt stand ein Gast im roten Mantel: Der Weihnachtsmann hatte zwei Geschichten im Gepäck und las sie vor. Zugehört haben nicht nur die Kleinen.",
+    "Möglich wurde das Treffen durch Menschen, die spenden oder mit anpacken. Bei ihnen bedanken sich die Verantwortlichen ausdrücklich.",
+    "Zur Einordnung: Rund 230 Geflüchtete bringt die Gemeinde derzeit unter, ein Teil von ihnen wohnt in Bürgewald, in Häusern, die früher von RWE gepachtet waren. Auf längere Sicht sollen sie in andere Ortsteile umziehen. Ein vertrauter Treffpunkt kann helfen, auch dann in Kontakt zu bleiben. Wie viele Gäste diesmal da waren, steht nicht in dem Bericht.",
+    "Wie es weitergeht: Im neuen Jahr wird es jeck. Für den 27. Januar ist das nächste Begegnungscafé angekündigt, dann in karnevalistischer Stimmung. Das Amtsblatt nennt dabei die Jahreszahl 2026. Gemeint ist offenbar 2027, denn das Heft ist im Dezember erschienen. Uhrzeit und Raum sind noch nicht angegeben. Willkommen sind ausdrücklich alle, die Lust auf einen Austausch haben, auch ohne Verbindung zur Flüchtlingshilfe. Wer sichergehen möchte, fragt vorher im Rathaus unter 02421 399-0 nach. Es öffnet am 4. Januar wieder.",
+    "Wer mithelfen oder etwas beisteuern möchte, kann sich dort ebenfalls melden. Der Karneval selbst beginnt im Ort schon ein paar Tage früher: Am 24. Januar übergibt der Bürgermeister in der Weinberghalle den Rathausschlüssel an die Tollitäten."
+   ],
+   "fakten": [
+    "Treffen: 28. November 2026 in Bürgewald",
+    "Nächster Termin: 27. Januar, karnevalistisch",
+    "Eingeladen sind alle Interessierten",
+    "Rückfragen: Rathaus, 02421 399-0"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Weihnachtliches Begegnungscafé für Geflüchtete der Gemeinde am 28. November 2026 in Bürgewald, Weihnachtsmann mit zwei Geschichten, Dank an Spender und Helfer; nächstes Treffen 27. Januar (gedruckt 2026), jeder ist willkommen.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 34"
+    },
+    {
+     "aussage": "Rathaus Merzenich, Telefon 02421 399-0, ab 4. Januar wieder geöffnet.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 3"
+    },
+    {
+     "aussage": "Die Gemeinde stellt Unterkünfte für rund 230 Geflüchtete; die früher von RWE gepachteten Häuser in Bürgewald gehören ihr, die Bewohner sollen mittel- bis langfristig umziehen.",
+     "belege": [
+      "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZVy3AZRlU38F8KwuvOVwPsGBwomodKt6EpfIkbl8iMFW/Beschlussvorlage_145-2026.pdf"
+     ],
+     "stelle": "Sachverhalt"
+    },
+    {
+     "aussage": "Schlüsselübergabe am 24. Januar 2027 in der Weinberghalle.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "S. 8"
+    }
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": [
+    {
+     "name": "Gemeinde Merzenich, Beschlussvorlage 145/2026: Gebühren für Unterkünfte",
+     "url": "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZVy3AZRlU38F8KwuvOVwPsGBwomodKt6EpfIkbl8iMFW/Beschlussvorlage_145-2026.pdf",
+     "stand": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "slug": "fc-koeln-fanclub-merzenich-1967-weihnachtsfeier-fanclubtreffen-60-jahre-2027",
+   "ressort": "vereine",
+   "ortsteil": "merzenich",
+   "kicker": "Vereine · Fanclub",
+   "titel": "Merzenich hat den ältesten Fanclub des 1. FC Köln: 2027 feiert er seinen 60. Geburtstag",
+   "dek": "Zum Jahresende traf der Club den Präsidenten in Köln und feierte in der Soccerhalle. Das Jubiläum hat schon einen Termin.",
+   "datum": "2026-12-02T16:00:00+01:00",
+   "nachgetragen": "2026-12-31T16:40:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Fanclub aus Merzenich mit Veranstaltungen im Ort.",
+   "themen": [
+    [
+     "vereine",
+     "Vereine"
+    ],
+    [
+     "fussball",
+     "Fußball"
+    ]
+   ],
+   "bildklasse": "sport.platz",
+   "absaetze": [
+    "Rot und Weiß waren am letzten Novemberwochenende die Farben der Soccerhalle. Der 1. FC Köln Fanclub Merzenich 1967 hatte dort am Samstag, 28. November, zur Weihnachtsfeier eingeladen. Präsident Josef Tappert begrüßte Mitglieder, Freunde und Förderer, danach stimmte Michael Rogalla kölsche Lieder an. Für Dekoration und Büfett sorgte Nicole Beginn mit ihrem Team von der Soccerhalle.",
+    "Lange ausruhen konnte sich danach niemand. Schon am nächsten Vormittag, pünktlich um 11.11 Uhr, begann in der Kölner Halle Tor 2 das Treffen „FC meets Fanclubs“. FC-Präsident Jörn Stobbe und der Fanbeauftragte Mirko Pintgen nahmen die Gruppe aus Merzenich in Empfang. Es gab Ehrungen, Musik und Begegnungen mit Spielern von heute und früher. Mit am Tisch saßen Bekannte vom Fanclub Ellbachböcke aus Jülich.",
+    "Den Abschluss machte der Club wieder daheim. Beim Adventmarkt des Geschichts- und Heimatvereins im Heimatmuseum klang der erste Advent mit Glühwein aus.",
+    "Zur Einordnung: Nach eigenen Angaben ist die Gruppe der älteste Fanclub, den der 1. FC Köln hat. Gegründet wurde sie, wie der Name verrät, 1967. Im Ort ist sie nicht nur wegen des Fußballs bekannt. So holten sich die Mitglieder im November auch Zettel vom Wunschbaum, um älteren Menschen ein Weihnachtsgeschenk zu machen.",
+    "Wie es weitergeht: Im neuen Jahr werden 60 Jahre gefeiert. Im Veranstaltungskalender auf Heimat-Info steht bereits ein Bierabend am 30. Oktober 2027, in der Weinberghalle, Beginn ist um 19.45 Uhr. Was sonst noch geplant ist, hat der Club bisher nicht veröffentlicht. Bis dahin drücken die Merzenicher erst einmal in der Rückrunde die Daumen."
+   ],
+   "fakten": [
+    "Gegründet: 1967, nach eigenen Angaben ältester Fanclub des 1. FC Köln",
+    "Weihnachtsfeier: 28. November 2026, Soccerhalle",
+    "Fanclubtreffen: 29. November 2026, Köln",
+    "Jubiläumsjahr 2027: Bierabend am 30. Oktober"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Weihnachtsfeier am letzten Samstag im November (28. November 2026) in der Soccerhalle, Begrüßung Josef Tappert, Musik Michael Rogalla, Team Nicole Beginn; 2027 besteht der Fanclub 60 Jahre als ältester Fanclub des 1. FC Köln.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+      "https://www.heimat-info.de/beitraege/d25959c4-8305-4802-9ca6-5ad87bc4a771"
+     ],
+     "stelle": "Bericht des Fanclubs im Amtsblatt 13/2026"
+    },
+    {
+     "aussage": "Treffen FC meets Fanclubs am ersten Advent (29. November) um 11:11 Uhr (11.11) in der Halle Tor 2, Empfang durch Jörn Stobbe und Mirko Pintgen, Ellbachböcke aus Jülich, anschließend Adventmarkt im Heimatmuseum.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+      "https://www.heimat-info.de/beitraege/b8633fee-a408-4390-af7f-015b698f2efb"
+     ],
+     "stelle": "Bericht des Fanclubs, Mitteilung vom 1.12.2026"
+    },
+    {
+     "aussage": "Bierabend am 30. Oktober 2027 um 19:45 Uhr (19.45); Teilnahme an der Wunscherfüller-Aktion.",
+     "belege": [
+      "https://www.heimat-info.de/veranstaltungen/9b095c2d-8de8-47ae-8999-d76e14cce915",
+      "https://www.heimat-info.de/beitraege/0111b666-a185-4451-b57b-40362e6c1459"
+     ],
+     "stelle": "Veranstaltungseintrag und Mitteilung vom 23.11.2026",
+     "selbstauskunft": "Angaben des Vereins über eigene Veranstaltungen"
+    }
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": [
+    {
+     "name": "Heimat-Info, 1. FC Köln Fanclub Merzenich 1967: Weihnachtsfeier (2.12.2026)",
+     "url": "https://www.heimat-info.de/beitraege/d25959c4-8305-4802-9ca6-5ad87bc4a771",
+     "stand": "2026-12-31"
+    },
+    {
+     "name": "Heimat-Info, 1. FC Köln Fanclub Merzenich 1967: FC meets Fanclubs (1.12.2026)",
+     "url": "https://www.heimat-info.de/beitraege/b8633fee-a408-4390-af7f-015b698f2efb",
+     "stand": "2026-12-31"
+    },
+    {
+     "name": "Heimat-Info, 1. FC Köln Fanclub Merzenich 1967: Bierabend 2027",
+     "url": "https://www.heimat-info.de/veranstaltungen/9b095c2d-8de8-47ae-8999-d76e14cce915",
+     "stand": "2026-12-31"
+    },
+    {
+     "name": "Heimat-Info, 1. FC Köln Fanclub Merzenich 1967: Wunscherfüller-Aktion (23.11.2026)",
+     "url": "https://www.heimat-info.de/beitraege/0111b666-a185-4451-b57b-40362e6c1459",
+     "stand": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "slug": "wunschbaum-soccerhalle-merzenich-1211-wuensche-senioren-pflegeheime-2026",
+   "ressort": "leben",
+   "ortsteil": "merzenich",
+   "kicker": "Miteinander · Advent",
+   "titel": "Merzenich hilft: 1.211 Wünsche älterer Menschen hingen am Baum in der Soccerhalle",
+   "dek": "Mehr als die Hälfte war nach drei Stunden vergeben. Die Aktion wächst, im Jahr davor waren es rund 1.000 Zettel.",
+   "datum": "2026-11-23T15:00:00+01:00",
+   "nachgetragen": "2026-12-31T16:40:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Der Wunschbaum stand in der Soccerhalle Merzenich, Helfer aus dem Ort übernahmen viele Geschenke.",
+   "themen": [
+    [
+     "miteinander",
+     "Miteinander"
+    ],
+    [
+     "senioren",
+     "Senioren"
+    ]
+   ],
+   "bildklasse": "leben.brauchtum.advent",
+   "absaetze": [
+    "Oft ist es nur eine Kleinigkeit, die einem Menschen im Pflegeheim zu Weihnachten Freude macht. Doch jemand muss sie besorgen. Dafür gibt es die Aktion Wunscherfüller, die im November wieder in der Soccerhalle Merzenich begonnen hat. An einem geschmückten Baum hingen Zettel mit Wünschen von Seniorinnen und Senioren aus Pflegeeinrichtungen der Region.",
+    "1.211 Wünsche waren es diesmal. Im Jahr zuvor waren rund 1.000 zusammengekommen. Schon bei der Eröffnung nahmen Besucherinnen und Besucher innerhalb von drei Stunden 650 Zettel mit nach Hause. Diese Zahlen nennt der 1. FC Köln Fanclub Merzenich 1967, der die Aktion unterstützt und dessen Mitglieder selbst viele Geschenke übernommen haben.",
+    "Wer mitmachte, kaufte das Gewünschte, packte es ein und legte auf Wunsch eine Karte dazu. Abgeben konnte man die Päckchen bis zum 7. Dezember. Organisiert wird das Ganze von einem Team um Nicole Beginn von der Soccerhalle, das nach den Worten des Fanclubs jedes Jahr größer wird. Zum Auftakt schaute auch der Dürener Bürgermeister Frank-Peter Ullrich vorbei.",
+    "Zur Einordnung: Die wachsende Zahl hat zwei Seiten. Sie zeigt, wie viele Helfer es im Ort und in der Umgebung gibt. Sie zeigt aber auch, wie viele ältere Menschen an den Feiertagen auf Aufmerksamkeit von Fremden angewiesen sind.",
+    "Wie es weitergeht: Ob bis zum Schluss alle Wünsche vergeben waren, haben die Beteiligten bisher nicht öffentlich mitgeteilt. Merzenich Aktuell konnte dazu keinen Bericht finden. Wer im kommenden Jahr dabei sein möchte, sollte sich den November vormerken, dann stand der Baum auch 2026 wieder in der Halle."
+   ],
+   "fakten": [
+    "1.211 Wünsche von Seniorinnen und Senioren",
+    "650 davon in den ersten drei Stunden vergeben",
+    "Vorjahr: rund 1.000 Wünsche",
+    "Abgabe der Geschenke: bis 7. Dezember 2026"
+   ],
+   "pruefung": [
+    {
+     "aussage": "1211 Wünsche (1.211), im Vorjahr rund 1000 (1.000), 650 in drei Stunden vergeben, Abgabe bis 7. Dezember; Bürgermeister Ullrich aus Düren war bei der Eröffnung in der Soccerhalle Merzenich.",
+     "belege": [
+      "https://www.heimat-info.de/beitraege/0111b666-a185-4451-b57b-40362e6c1459"
+     ],
+     "stelle": "Mitteilung vom 23.11.2026",
+     "selbstauskunft": "Bericht des Vereins über eine Aktion, an der er selbst beteiligt war"
+    },
+    {
+     "aussage": "Die Wünsche kommen von Seniorinnen und Senioren aus Pflegeeinrichtungen der Region.",
+     "belege": [
+      "https://www.heimat-info.de/beitraege/0111b666-a185-4451-b57b-40362e6c1459"
+     ],
+     "stelle": "Mitteilung vom 23.11.2026",
+     "selbstauskunft": "Bericht des Vereins über eine Aktion, an der er selbst beteiligt war"
+    },
+    {
+     "aussage": "Nicole Beginn gehört zur Soccerhalle Merzenich und richtete dort auch die Feier des 1. FC Köln Fanclubs aus.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "Bericht des Fanclubs im Amtsblatt 13/2026"
+    }
+   ],
+   "quelle": {
+    "name": "Heimat-Info, 1. FC Köln Fanclub Merzenich 1967: Wunscherfüller-Aktion (23.11.2026)",
+    "url": "https://www.heimat-info.de/beitraege/0111b666-a185-4451-b57b-40362e6c1459",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": [
+    {
+     "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+     "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+     "stand": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "slug": "merzenich-stromausfall-vorsorge-drk-infoabend-notfallmeldestellen-checkliste-2026",
+   "ressort": "leben",
+   "ortsteil": "merzenich",
+   "kicker": "Vorsorge · Stromausfall",
+   "titel": "Merzenich ohne Strom: Wohin im Notfall, wenn auch das Telefon tot ist?",
+   "dek": "Das Rote Kreuz hat im Bürgerhaus erklärt, wie sich jeder vorbereiten kann. Eine Checkliste hilft beim Packen der Notfallkiste.",
+   "datum": "2026-11-25T14:45:00+01:00",
+   "nachgetragen": "2026-12-31T16:40:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 3,
+   "ortsbezug": "Infoabend im Bürgerhaus Merzenich und Notfallmeldestellen in der Gemeinde.",
+   "themen": [
+    [
+     "vorsorge",
+     "Vorsorge"
+    ],
+    [
+     "sicherheit",
+     "Sicherheit"
+    ]
+   ],
+   "bildklasse": "leben.energie",
+   "service": true,
+   "absaetze": [
+    "Das Licht geht aus, der Router schweigt, und nach einer Weile hat auch das Handy kein Netz mehr. Was tun, wenn dann jemand einen Schlaganfall bekommt oder es brennt? Solche Fragen haben Fachleute des Deutschen Roten Kreuzes im November im Bürgerhaus beantwortet.",
+    "Die wichtigste Antwort lautet: Notfallmeldestellen. Fällt der Strom großflächig aus, besetzt die Gemeinde festgelegte Punkte mit Einsatzkräften. Dort kann man Hilfe anfordern, der Notruf wird von dort an die Leitstelle des Kreises Düren weitergegeben. Wo sich die Stellen befinden, steht in einer Broschüre von Gemeinde und Kreis. Man sollte sie jetzt ausdrucken, denn im Ernstfall lässt sie sich nicht mehr aus dem Internet laden.",
+    "Für alles andere gilt: Vorsorge beginnt im Keller oder in der Küche. Die Fachleute vom Roten Kreuz empfehlen einen Vorrat an Trinkwasser, einen Campingkocher, Taschenlampe, Powerbank und ein Radio mit Batterien. Auch wichtige Medikamente, warme Schlafsäcke und Futter für Haustiere gehören auf die Liste.",
+    "Zur Einordnung: Ein langer Stromausfall gilt als unwahrscheinlich, völlig ausschließen will ihn die Gemeinde aber nicht. Bürgermeister Georg Gelhausen sagte bei dem Abend, alle hofften, die Vorbereitungen nie zu brauchen. Gut gerüstet zu sein, sei trotzdem beruhigend.",
+    "Wie es weitergeht: Checkliste und Broschüre stehen auf der Internetseite der Gemeinde unter dem Stichwort Notfallmeldestelle bereit. Ein weiterer Infoabend ist bislang nicht angekündigt. Solange das Telefon funktioniert, bleibt es bei Feuer und medizinischen Notfällen bei der 112 und bei der Polizei bei der 110."
+   ],
+   "fakten": [
+    "Bei großem Stromausfall: Notfallmeldestellen in der Gemeinde",
+    "Standorte: Broschüre auf gemeinde-merzenich.de, am besten ausdrucken",
+    "In die Notfallkiste: Wasser, Campingkocher, Lampe, Radio, Medikamente",
+    "Solange das Telefon geht: 112 und 110"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Infoabend des Deutschen Roten Kreuzes im Bürgerhaus Merzenich mit Tipps zum Stromausfall, Inhalt der Checkliste und Aussage des Bürgermeisters.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+      "https://www.heimat-info.de/beitraege/8f76db78-da0e-462b-bca7-26d2bd5b34d4"
+     ],
+     "stelle": "S. 8, Mitteilung vom 25.11.2026"
+    },
+    {
+     "aussage": "Notfallmeldestellen werden mit Einsatzkräften besetzt und geben Notrufe an die Leitstelle des Kreises weiter; Broschüre mit Standorten, Ausdrucken empfohlen; großflächige Stromausfälle sind unwahrscheinlich, aber nicht undenkbar.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/aktuelles/info-texte/notfallmeldestelle-2025.php",
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf"
+     ],
+     "stelle": "Infotext der Gemeinde"
+    },
+    {
+     "aussage": "Notruf: 112 für Feuerwehr und Rettungsdienst, 110 für die Polizei.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/aktuelles/info-texte/notfallmeldestelle-2025.php"
+     ],
+     "stelle": "allgemein gültige Notrufnummern, Infotext zum Notruf"
+    }
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": [
+    {
+     "name": "Heimat-Info, Gemeinde Merzenich: Infoabend private Krisenvorsorge (25.11.2026)",
+     "url": "https://www.heimat-info.de/beitraege/8f76db78-da0e-462b-bca7-26d2bd5b34d4",
+     "stand": "2026-12-31"
+    },
+    {
+     "name": "Gemeinde Merzenich, Notfallmeldestellen",
+     "url": "https://www.gemeinde-merzenich.de/aktuelles/info-texte/notfallmeldestelle-2025.php",
+     "stand": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "slug": "historische-muehle-heimatmuseum-merzenich-restauriert-leader-schaubetrieb-2027",
+   "ressort": "leben",
+   "ortsteil": "merzenich",
+   "kicker": "Heimat · Museum",
+   "titel": "Merzenich und seine alte Mühle: Die Technik ist restauriert, für Besucher fehlen noch ein paar Schritte",
+   "dek": "Im Heimatmuseum soll sich bald wieder zeigen lassen, wie aus Korn Mehl wird. Dafür werden Menschen ausgebildet.",
+   "datum": "2026-11-25T10:00:00+01:00",
+   "nachgetragen": "2026-12-31T16:40:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Die historische Mühle steht im Heimatmuseum des Merzenicher Geschichts- und Heimatvereins.",
+   "themen": [
+    [
+     "heimat",
+     "Heimat"
+    ],
+    [
+     "museum",
+     "Museum"
+    ]
+   ],
+   "bildklasse": "vereine.wasserturm",
+   "absaetze": [
+    "In der Scheune des Heimatmuseums steht ein Stück Ortsgeschichte aus Holz, Stein und Eisen. Die Technik der alten Mühle ist inzwischen restauriert. Das meldet die LEADER-Region an Inde und Rur, die das Vorhaben mit Fördergeld unterstützt hat.",
+    "Schon Anfang Oktober war das bei einer Feier zu sehen. Mit neuem Motor und neuem Riemenantrieb wurde die Mühle vorgeführt, wie das Rheinische Mühlen-Dokumentationszentrum berichtet. Bürgermeister Georg Gelhausen begrüßte die Gäste im Museum.",
+    "Für den regelmäßigen Betrieb vor Publikum reicht das noch nicht. Zuerst muss die Elektrik angepasst werden, außerdem braucht es Leute, die Gruppen sicher durch die Scheune führen. Ein Konzept für den Brandschutz liegt vor.",
+    "Fertig ist auch der Plan, wie aus der Scheune ein lebendiger Lernort werden kann. Eine Glaswand soll die Maschinen schützen und zugleich Informationen zeigen. Dazu kommen Sitzplätze, die sich verschieben lassen, sowie Reibsteine und Handmühlen, an denen Besucher selbst mahlen dürfen.",
+    "Zur Einordnung: An der Anlage lässt sich ablesen, wie sich die Arbeit der Müller verändert hat, von Wind und Dampf bis zum elektrischen Strom. Ob und wann alle Ideen aus dem Konzept umgesetzt werden, ist noch nicht bekannt. Angaben zu den Kosten machen beide Stellen nicht.",
+    "Wie es weitergeht: Nach Angaben des Dokumentationszentrums ist für 2027 eine ehrenamtliche Mühlenausbildung in Merzenich geplant. Wer sich für alte Technik interessiert und gern erzählt, könnte dort richtig sein. Einen Termin gibt es noch nicht. Ansprechpartner im Ort ist der Geschichts- und Heimatverein, der das Museum an der Bergstraße betreibt."
+   ],
+   "fakten": [
+    "Ort: Heimatmuseum Merzenich, Bergstraße",
+    "Technik restauriert, Vorführung im Oktober 2026",
+    "Vor dem Schaubetrieb: Elektrik und Schulung der Führer",
+    "2027: ehrenamtliche Mühlenausbildung geplant"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Mühlentechnik restauriert, Brandschutz- und Ausstellungskonzept entwickelt; für den Schaubetrieb müssen Elektrik angepasst und Mühlen-Guides geschult werden; LEADER-Förderung.",
+     "belege": [
+      "https://www.heimat-info.de/beitraege/ce7a2300-572d-4bf3-9f46-7c960ab86297"
+     ],
+     "stelle": "Mitteilung vom 25.11.2026",
+     "selbstauskunft": "Angaben des Fördergebers über sein eigenes Projekt"
+    },
+    {
+     "aussage": "Vorführung am 6. Oktober 2026 mit neuem Motor und Riemenantrieb, Begrüßung durch den Bürgermeister, Konzept mit Glaswand, mobilen Sitzen, Reibsteinen und Handmühlen; Ausbildung 2027 geplant.",
+     "belege": [
+      "https://www.rmdz.de/aktuelles/feierliche-inbetriebnahme-der-scheunenmuehle-und-vorstellung-des-konzeptes-muehlevoll-fuer-das-heimatmuseum-merzenich"
+     ],
+     "stelle": "Bericht vom 9.10.2026",
+     "selbstauskunft": "Angaben der Konzeptverfasser über ihr eigenes Projekt"
+    },
+    {
+     "aussage": "Der Geschichts- und Heimatverein richtet den Adventmarkt in seinem Heimatmuseum aus.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+      "https://www.heimat-info.de/beitraege/b8633fee-a408-4390-af7f-015b698f2efb"
+     ],
+     "stelle": "Amtsblatt 13/2026"
+    }
+   ],
+   "quelle": {
+    "name": "Heimat-Info, LAG Rheinisches Revier an Inde und Rur: Historische Mühle in Merzenich (25.11.2026)",
+    "url": "https://www.heimat-info.de/beitraege/ce7a2300-572d-4bf3-9f46-7c960ab86297",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": [
+    {
+     "name": "Rheinisches Mühlen-Dokumentationszentrum, Bericht vom 9.10.2026",
+     "url": "https://www.rmdz.de/aktuelles/feierliche-inbetriebnahme-der-scheunenmuehle-und-vorstellung-des-konzeptes-muehlevoll-fuer-das-heimatmuseum-merzenich",
+     "stand": "2026-12-31"
+    },
+    {
+     "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+     "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+     "stand": "2026-12-31"
+    },
+    {
+     "name": "Heimat-Info, 1. FC Köln Fanclub Merzenich 1967: FC meets Fanclubs (1.12.2026)",
+     "url": "https://www.heimat-info.de/beitraege/b8633fee-a408-4390-af7f-015b698f2efb",
+     "stand": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "slug": "orange-day-2026-merzenich-gemeinde-gegen-gewalt-an-frauen-hilfetelefon",
+   "ressort": "rathaus",
+   "ortsteil": "merzenich",
+   "kicker": "Rathaus · Gleichstellung",
+   "titel": "Merzenich setzt am Orange Day ein Zeichen gegen Gewalt an Frauen, Hilfe gibt es rund um die Uhr",
+   "dek": "Gleichstellungsbeauftragte und Personalrat aus dem Rathaus waren bei einer Veranstaltung in Düren dabei.",
+   "datum": "2026-11-26T11:30:00+01:00",
+   "nachgetragen": "2026-12-31T16:40:00+01:00",
+   "artikeltyp": "kurzmeldung",
+   "relevanz": 2,
+   "ortsbezug": "Beteiligung der Gemeindeverwaltung Merzenich am internationalen Aktionstag.",
+   "themen": [
+    [
+     "rathaus",
+     "Rathaus"
+    ],
+    [
+     "hilfe",
+     "Hilfe und Beratung"
+    ]
+   ],
+   "bildklasse": "rathaus.rat",
+   "absaetze": [
+    "Orange ist die Farbe eines Tages, den es eigentlich nicht geben müsste. Jedes Jahr am 25. November machen Menschen auf der ganzen Welt auf Gewalt gegen Frauen und Mädchen aufmerksam. Auch die Gemeinde Merzenich hat sich beteiligt: Gleichstellungsbeauftragte Carolin Küpper und der Vorsitzende des Personalrats, Andreas Isecke, nahmen an einer Veranstaltung in Düren teil.",
+    "Isecke wandte sich dabei besonders an die Männer. „Natürlich sind nicht alle Männer Täter, aber alle können wichtige Veränderungen anstoßen“, sagte er laut Mitteilung der Gemeinde. Die Gewalt treffe die Betroffenen und habe zugleich Folgen für die gesamte Gesellschaft. Deshalb unterstütze man im Rathaus die Kampagne „Orange The World“ der Vereinten Nationen.",
+    "Gewalt beginnt nicht erst beim Schlag. Auch Drohungen, ständige Kontrolle und das Wegnehmen von Geld oder Handy gehören dazu. Vieles davon geschieht zu Hause, wo es Nachbarn oder Kollegen kaum mitbekommen.",
+    "Zur Einordnung: Ein Aktionstag allein schützt niemanden. Er kann aber dazu beitragen, dass Betroffene wissen, wohin sie sich wenden können, und dass Menschen in ihrer Umgebung genauer hinsehen.",
+    "Wie es weitergeht: Hilfe gibt es das ganze Jahr. Das bundesweite Hilfetelefon „Gewalt gegen Frauen“ ist unter der Nummer 116 016 erreichbar, kostenlos, anonym und zu jeder Tages- und Nachtzeit. Beraten wird in mehreren Sprachen, auch Angehörige und Freunde können anrufen. Wer nicht sprechen kann oder möchte, schreibt per Chat oder E-Mail. Bei akuter Gefahr zählt jede Minute, dann ist die Polizei unter 110 der richtige Kontakt. Das gilt auch für Nachbarn, die einen Streit hören und sich Sorgen machen."
+   ],
+   "fakten": [
+    "Aktionstag: 25. November",
+    "Hilfetelefon Gewalt gegen Frauen: 116 016, kostenlos und rund um die Uhr",
+    "Akute Gefahr: Polizei 110"
+   ],
+   "pruefung": [
+    {
+     "aussage": "Andreas Isecke, Personalratsvorsitzender, und Carolin Küpper, Gleichstellungsbeauftragte, nahmen am Orange Day an einer Veranstaltung in Düren teil; Zitat Isecke; Unterstützung der UN-Kampagne.",
+     "belege": [
+      "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+      "https://www.heimat-info.de/beitraege/2ff9a0b4-8ad3-469e-9d17-be5fa9fa6669"
+     ],
+     "stelle": "S. 11, Mitteilung vom 26.11.2026"
+    },
+    {
+     "aussage": "Hilfetelefon 116 016, kostenlos, anonym, rund um die Uhr, mehrsprachig, auch für Angehörige und mit Onlineberatung.",
+     "belege": [
+      "https://www.hilfetelefon.de/"
+     ],
+     "stelle": "Startseite",
+     "selbstauskunft": "Angabe der Einrichtung des Bundes über ihr eigenes Angebot"
+    },
+    {
+     "aussage": "Die Kampagne Orange the World läuft ab dem 25. November, dem Internationalen Tag gegen Gewalt an Frauen; Notruf der Polizei: 110.",
+     "belege": [
+      "https://unwomen.de/orange-the-world/",
+      "https://www.hilfetelefon.de/"
+     ],
+     "stelle": "Kampagnenseite; allgemein gültige Notrufnummer",
+     "selbstauskunft": "Angabe der Organisation über ihre eigene Kampagne"
+    }
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+    "url": "https://www.gemeinde-merzenich.de/bindata/amtsblatt-2026/Merzenich_13_2026-web.pdf",
+    "stand": "2026-12-31"
+   },
+   "weitereQuellen": [
+    {
+     "name": "Heimat-Info, Gemeinde Merzenich: Orange Day (26.11.2026)",
+     "url": "https://www.heimat-info.de/beitraege/2ff9a0b4-8ad3-469e-9d17-be5fa9fa6669",
+     "stand": "2026-12-31"
+    },
+    {
+     "name": "Hilfetelefon Gewalt gegen Frauen, Bundesamt für Familie und zivilgesellschaftliche Aufgaben",
+     "url": "https://www.hilfetelefon.de/",
+     "stand": "2026-12-31"
+    },
+    {
+     "name": "UN Women Deutschland, Kampagne Orange the World",
+     "url": "https://unwomen.de/orange-the-world/",
+     "stand": "2026-12-31"
+    }
+   ]
+  }
+ ]
+}
