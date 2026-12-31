@@ -7,10 +7,21 @@
 <language>de-DE</language>
 <copyright>© 2026 Merzenich Aktuell</copyright>
 <managingEditor>redaktion@merzenich-aktuell.de (Redaktion Merzenich Aktuell)</managingEditor>
-<lastBuildDate>Thu, 31 Dec 2026 11:02:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 14:24:00 GMT</lastBuildDate>
 <image><url>https://merzenichaktuell.hk-growthoperator.de/assets/img/avatar-1024.png</url><title>Merzenich Aktuell – Rathaus &amp; Politik</title><link>https://merzenichaktuell.hk-growthoperator.de/rathaus/</link></image>
 <atom:link href="https://merzenichaktuell.hk-growthoperator.de/rathaus/feed.xml" rel="self" type="application/rss+xml"/>
 <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+<item>
+<title>Winterdienst in Merzenich: Gemeinde plant eigene Gebühr, Anlieger an 13 Stellen könnten neu zahlen</title>
+<link>https://merzenichaktuell.hk-growthoperator.de/rathaus/merzenich-winterdienst-gebuehr-strassenreinigung-trennung-anlieger-schulwege-2027/</link>
+<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/rathaus/merzenich-winterdienst-gebuehr-strassenreinigung-trennung-anlieger-schulwege-2027/</guid>
+<pubDate>Thu, 31 Dec 2026 14:24:00 GMT</pubDate>
+<category>Rathaus &amp; Politik</category>
+<category>Merzenich</category>
+<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
+<description>Kehren und Schneeräumen sollen in Merzenich künftig getrennt abgerechnet werden. Offen ist, ob Anlieger an Schul- und Kitawegen zahlen müssen, wo die Gemeinde räumt. Der Ausschuss berät am 14. Januar.</description>
+<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/aktuell/aktuell-34-12d812f7a9.jpg" medium="image"><media:credit>Gemeinde Merzenich</media:credit><media:description>Rathaus Merzenich mit Rosenbeet</media:description></media:content>
+</item>
 <item>
 <title>Haushalt 2027 in Merzenich: 5,7 Millionen Euro Minus, ab 2028 droht die Überschuldung</title>
 <link>https://merzenichaktuell.hk-growthoperator.de/rathaus/merzenich-haushaltsentwurf-2027-minus-5-7-millionen-ueberschuldung-2028-grundsteuer-b-hebesaetze-bis-2036/</link>
@@ -329,17 +340,6 @@
 <dc:creator>Redaktion Merzenich Aktuell</dc:creator>
 <description>Die Verwaltung berichtet dem Bauausschuss über fünf Tiefbaustellen: den Valdersweg, zwei durch Glasfaserarbeiten beschädigte Bäume, aufgebrochene Wirtschaftswege in Girbelsrath und die Suche nach Fördergeld für den Ausbau der Bahnstraße.</description>
 <media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/themen/themen-06-bc6b8eed4f.jpg" medium="image"><media:credit>VSchagow / Wikimedia Commons · CC BY-SA 4.0</media:credit><media:description>Baustellenabsperrung Dohnaischer Platz, für Bau eines Abwassersammlers</media:description></media:content>
-</item>
-<item>
-<title>Grundschule Golzheim in Merzenich: Umbau kostet 12 Millionen Euro, Gemeinde soll rund 7,5 Millionen tragen</title>
-<link>https://merzenichaktuell.hk-growthoperator.de/rathaus/grundschule-golzheim-merzenich-umbau-12-millionen-euro-gemeindeanteil-7-5-millionen/</link>
-<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/rathaus/grundschule-golzheim-merzenich-umbau-12-millionen-euro-gemeindeanteil-7-5-millionen/</guid>
-<pubDate>Wed, 04 Nov 2026 08:45:00 GMT</pubDate>
-<category>Rathaus &amp; Politik</category>
-<category>Golzheim</category>
-<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
-<description>Die Bezirksregierung Köln hat erneut nachgefordert: Dach und Aufzug zählen nicht mehr zu den förderfähigen Kosten für die Offene Ganztagsschule. Der Bauausschuss berät die angepasste Planung am 12. November.</description>
-<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/schule/schule-03-dbb36132c8.jpg" medium="image"><media:credit>Martin Kraft / Wikimedia Commons · CC BY-SA 3.0</media:credit><media:description>Empty Classroom of an Elementary school in Rhineland-Palatinate, Germany</media:description></media:content>
 </item>
 </channel>
 </rss>

@@ -23970,6 +23970,35 @@
       "checksum": "afa00764e4ab2094250b414ef6c4a897f2bfbe68bfabf2b90e4e07a60ccc87a8"
     },
     {
+      "id": "web-themen-33-49c3f510",
+      "pool": "themen",
+      "src": "/assets/editorial-pools/themen/themen-33-49c3f51093.jpg",
+      "alt": "A standard set of carom billiards balls (61.5 mm [2 7 ⁄ 16 in] diameter), including a red object ball , a plain white cue ball , a dotted cue ball for the opponent. Some games use ",
+      "credit": "Symbolbild · SMcCandlish / Wikimedia Commons · CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACarom_billiards_balls.jpg",
+      "sourceTitle": "File:Carom billiards balls.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Carom_billiards_balls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "rightsCheckedAt": "2026-12-31",
+      "tags": [
+        "symbolbild",
+        "thema",
+        "carom",
+        "billiards",
+        "balls"
+      ],
+      "width": 1060,
+      "height": 824,
+      "format": "jpg",
+      "symbol": true,
+      "photo": true,
+      "locality": "Deutschland / überregional",
+      "geprueft": true,
+      "checksum": "d5b8dfb4a1023a257f0d62e5900efda966b1fb529404acae9ca37923ed6426f2"
+    },
+    {
       "id": "web-menschen-01-686bb6fb",
       "pool": "menschen",
       "src": "/assets/editorial-pools/menschen/menschen-01-686bb6fb4c.jpg",

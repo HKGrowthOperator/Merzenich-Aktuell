@@ -7,10 +7,21 @@
 <language>de-DE</language>
 <copyright>© 2026 Merzenich Aktuell</copyright>
 <managingEditor>redaktion@merzenich-aktuell.de (Redaktion Merzenich Aktuell)</managingEditor>
-<lastBuildDate>Thu, 31 Dec 2026 11:02:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 14:24:00 GMT</lastBuildDate>
 <image><url>https://merzenichaktuell.hk-growthoperator.de/assets/img/avatar-1024.png</url><title>Merzenich Aktuell – Sport</title><link>https://merzenichaktuell.hk-growthoperator.de/sport/</link></image>
 <atom:link href="https://merzenichaktuell.hk-growthoperator.de/sport/feed.xml" rel="self" type="application/rss+xml"/>
 <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+<item>
+<title>BSC Merzenich holt 15 Kreismeistertitel im Billard, jetzt kommen die Landesmeisterschaften</title>
+<link>https://merzenichaktuell.hk-growthoperator.de/sport/bsc-merzenich-billard-kreismeisterschaften-2026-15-titel-26-podestplaetze/</link>
+<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/sport/bsc-merzenich-billard-kreismeisterschaften-2026-15-titel-26-podestplaetze/</guid>
+<pubDate>Thu, 31 Dec 2026 14:22:00 GMT</pubDate>
+<category>Sport</category>
+<category>Merzenich</category>
+<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
+<description>Der Billardsportclub aus Merzenich hat Bilanz der Kreismeisterschaften gezogen: elf Titel am kleinen Tisch, vier am großen. Gegner waren drei Vereine aus Düren, Gürzenich und Winden.</description>
+<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/themen/themen-33-49c3f51093.jpg" medium="image"><media:credit>SMcCandlish / Wikimedia Commons · CC BY-SA 4.0</media:credit><media:description>Drei Karambol-Bälle auf einem Billardtisch</media:description></media:content>
+</item>
 <item>
 <title>Fußball in Merzenich: Bilanz zur Winterpause, SC Zweiter und Morschenich Tabellenführer</title>
 <link>https://merzenichaktuell.hk-growthoperator.de/sport/fussball-merzenich-winterpause-bilanz-sc-zweiter-golzheim-sechster-morschenich-tabellenfuehrer-2026-12-13/</link>
@@ -329,17 +340,6 @@
 <dc:creator>Redaktion Merzenich Aktuell</dc:creator>
 <description>Der FC Golzheim gewinnt zuhause 3:0 gegen den Hambacher Spielverein und bleibt nach fünf Ligaspielen ungeschlagen.</description>
 <media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/sport/sport-17-a456559897.jpg" medium="image"><media:credit>BikeMike / Wikimedia Commons · CC0</media:credit><media:description>Fußballplatz</media:description></media:content>
-</item>
-<item>
-<title>SV Morschenich gewinnt 5:3 und bleibt Tabellenführer</title>
-<link>https://merzenichaktuell.hk-growthoperator.de/sport/sv-morschenich-sportfreunde-dueren-5-3/</link>
-<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/sport/sv-morschenich-sportfreunde-dueren-5-3/</guid>
-<pubDate>Wed, 23 Sep 2026 08:56:00 GMT</pubDate>
-<category>Sport</category>
-<category>Morschenich</category>
-<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
-<description>Der SV Morschenich setzt sich in einem torreichen Heimspiel mit 5:3 gegen Sportfreunde Düren II durch und führt weiter die Kreisliga B Staffel 2 an.</description>
-<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/sport/sport-13-fee5d2ea04.jpg" medium="image"><media:credit>BikeMike / Wikimedia Commons · CC0</media:credit><media:description>Fußballplatz</media:description></media:content>
 </item>
 </channel>
 </rss>
