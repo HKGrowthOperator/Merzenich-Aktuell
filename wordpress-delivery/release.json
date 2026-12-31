@@ -1,4 +1,4 @@
 {
-  "plugin": {"version": "1.50.14", "zip": "wordpress-delivery/merzenich-aktuell-core.zip", "sha256": "0756d5c43d6f15a3acf881aa61f70c17d0b353f7c35f5f12c42d8ca21a5fda1c"},
-  "theme": {"version": "21.30.11", "zip": "wordpress-delivery/merzenich-aktuell-theme.zip", "sha256": "db2dc780f4ec7663193ad68f4e86598bbe3cc0f56c3cbf1e892619cbddad14b2"}
+  "plugin": {"version": "1.50.14", "zip": "wordpress-delivery/merzenich-aktuell-core.zip", "sha256": "89035a83db4882fdfc07caa7cf7c09f1a01cca513f4362845bee9af3c380278a"},
+  "theme": {"version": "21.30.11", "zip": "wordpress-delivery/merzenich-aktuell-theme.zip", "sha256": "990fc71757b463dafdbbcabcd7bbae37a87e6baa50be0dddd925f2746ad87e92"}
 }
