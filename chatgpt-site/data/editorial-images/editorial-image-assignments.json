@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T15:27:24.240Z",
+  "updatedAt": "2026-12-31T15:31:52.037Z",
   "assignments": {
     "/vereine/feuerwehr-girbelsrath-10-jahre/": {
       "imageId": "web-feuerwehr-01-cacd4041",
@@ -2366,6 +2366,60 @@
       "assignedAt": "2026-12-31T15:27:24.240Z",
       "articleId": "2026-12-07-merzenich-rathaus-ausstellung-konsum-im-wandel-verbraucherzentrale-bis-5-januar-2027",
       "articleDate": "2026-12-07T12:00:00+01:00"
+    },
+    "/leben/wunschbaum-soccerhalle-merzenich-1211-wuensche-senioren-pflegeheime-2026/": {
+      "imageId": "web-veranstaltungen-10-5df0764e",
+      "pool": "veranstaltungen",
+      "motiv": "adventsmarkt",
+      "regel": "leben.brauchtum.advent",
+      "assignedAt": "2026-12-31T15:31:52.036Z",
+      "articleId": "2026-11-23-wunschbaum-soccerhalle-merzenich-1211-wuensche-senioren-pflegeheime-2026",
+      "articleDate": "2026-11-23T15:00:00+01:00"
+    },
+    "/leben/historische-muehle-heimatmuseum-merzenich-restauriert-leader-schaubetrieb-2027/": {
+      "imageId": "web-aktuell-07-d9238244",
+      "pool": "aktuell",
+      "motiv": "windmuehle-merzenich",
+      "regel": "vereine.wasserturm",
+      "assignedAt": "2026-12-31T15:31:52.036Z",
+      "articleId": "2026-11-25-historische-muehle-heimatmuseum-merzenich-restauriert-leader-schaubetrieb-2027",
+      "articleDate": "2026-11-25T10:00:00+01:00"
+    },
+    "/leben/merzenich-stromausfall-vorsorge-drk-infoabend-notfallmeldestellen-checkliste-2026/": {
+      "imageId": "web-themen-17-fe03b6be",
+      "pool": "themen",
+      "motiv": "strommast",
+      "regel": "leben.energie",
+      "assignedAt": "2026-12-31T15:31:52.036Z",
+      "articleId": "2026-11-25-merzenich-stromausfall-vorsorge-drk-infoabend-notfallmeldestellen-checkliste-2026",
+      "articleDate": "2026-11-25T14:45:00+01:00"
+    },
+    "/rathaus/orange-day-2026-merzenich-gemeinde-gegen-gewalt-an-frauen-hilfetelefon/": {
+      "imageId": "web-aktuell-33-8624bfd5",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-12-31T15:31:52.036Z",
+      "articleId": "2026-11-26-orange-day-2026-merzenich-gemeinde-gegen-gewalt-an-frauen-hilfetelefon",
+      "articleDate": "2026-11-26T11:30:00+01:00"
+    },
+    "/vereine/golzheim-weihnachtswiese-2026-merzenich-krippe-bis-6-januar-nikolaus-jungschuetzen/": {
+      "imageId": "web-veranstaltungen-17-1d32f7da",
+      "pool": "veranstaltungen",
+      "motiv": "adventsmarkt",
+      "regel": "leben.brauchtum.advent",
+      "assignedAt": "2026-12-31T15:31:52.036Z",
+      "articleId": "2026-11-28-golzheim-weihnachtswiese-2026-merzenich-krippe-bis-6-januar-nikolaus-jungschuetzen",
+      "articleDate": "2026-11-28T20:00:00+01:00"
+    },
+    "/vereine/fc-koeln-fanclub-merzenich-1967-weihnachtsfeier-fanclubtreffen-60-jahre-2027/": {
+      "imageId": "web-vereine-02-51d0635a",
+      "pool": "vereine",
+      "motiv": "stadion",
+      "regel": "sport.platz",
+      "assignedAt": "2026-12-31T15:31:52.036Z",
+      "articleId": "2026-12-02-fc-koeln-fanclub-merzenich-1967-weihnachtsfeier-fanclubtreffen-60-jahre-2027",
+      "articleDate": "2026-12-02T16:00:00+01:00"
     }
   }
 }

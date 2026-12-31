@@ -1,12 +1,12 @@
 # Offene Themen aus dem Register
 
-Automatisch aus [register.json](register.json) erzeugt (deploy/register-pflege.mjs). Stand des Registers: dossiers/2026-12-31-claude-nachtrag-2.md. Nicht von Hand bearbeiten; Status im Register pflegen, dann neu erzeugen.
+Automatisch aus [register.json](register.json) erzeugt (deploy/register-pflege.mjs). Stand des Registers: dossiers/2026-12-31-claude-nachtrag-3.md. Nicht von Hand bearbeiten; Status im Register pflegen, dann neu erzeugen.
 
 ## Zahlen
 
 | Status | Themen |
 |---|---:|
-| uebernommen | 142 |
+| uebernommen | 149 |
 | archiv_refresh_noetig | 96 |
 | gesperrt | 40 |
 | recherche_gesperrt | 18 |
@@ -95,6 +95,7 @@ Textstatus: T1 belegter Entwurf (Endabnahme nötig), T1-B Bestandsentwurf ohne e
 - Quelle: https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZXGdzugBlDh1kR-iRHD4ZXtVRW-AA_MbaqeIHuim_Mwf/Mitteilungsvorlage_M135-2026.pdf (Gemeinde Merzenich, StabIW)
 - Möglicher Bestand (Stichwort): `leader-inde-rur-sieben-neue-projekte-ideen-bis-januar-2027` – LEADER an Inde und Rur: sieben neue Projekte, Ideen bis 27. Januar 2027 (2026-10-17, inhalte/meldungen/2026-10-17-leader.json)
 - Möglicher Bestand (Stichwort): `merzenich-dorfauto-rat-beschluss-dezember-2026-carsharing-leader-ladesaeule-spd-dagegen` – Merzenich bekommt ein Dorfauto: Rat gibt grünes Licht für das Carsharing, die SPD stimmt dagegen (2026-12-03, inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json)
+- Möglicher Bestand (Stichwort): `historische-muehle-heimatmuseum-merzenich-restauriert-leader-schaubetrieb-2027` – Merzenich und seine alte Mühle: Die Technik ist restauriert, für Besucher fehlen noch ein paar Schritte (2026-11-25, inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-3.json)
 - Notiz: Historisches Thema: ursprünglichen Text-/Bildstatus im referenzierten Dossier lesen. Vor Übernahme aktuellen Artikelbestand, Ereignisablauf und neuere Quellen prüfen. Kein neuer Freigabestatus aus Archivimport abgeleitet. | ChatGPT 27.10. abends: MA-LEADER-270127, T1-B; Amtliche Mitteilung gelesen; 
 
 ### MA-LEADER-LETZTAUFRUF · P2 · T1-B/B0 · zur_abnahme
@@ -105,6 +106,7 @@ Textstatus: T1 belegter Entwurf (Endabnahme nötig), T1-B Bestandsentwurf ohne e
 - Quelle: https://www.heimat-info.de/beitraege/0c128ba6-9a1c-4aba-817e-ce9861142bad (LAG Rheinisches Revier an Inde und Rur)
 - Möglicher Bestand (gleiche Quelle): `leader-inde-rur-sieben-neue-projekte-ideen-bis-januar-2027` – LEADER an Inde und Rur: sieben neue Projekte, Ideen bis 27. Januar 2027 (2026-10-17, inhalte/meldungen/2026-10-17-leader.json)
 - Möglicher Bestand (Stichwort): `merzenich-dorfauto-rat-beschluss-dezember-2026-carsharing-leader-ladesaeule-spd-dagegen` – Merzenich bekommt ein Dorfauto: Rat gibt grünes Licht für das Carsharing, die SPD stimmt dagegen (2026-12-03, inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json)
+- Möglicher Bestand (Stichwort): `historische-muehle-heimatmuseum-merzenich-restauriert-leader-schaubetrieb-2027` – Merzenich und seine alte Mühle: Die Technik ist restauriert, für Besucher fehlen noch ein paar Schritte (2026-11-25, inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-3.json)
 - Notiz: Historisches Thema: ursprünglichen Text-/Bildstatus im referenzierten Dossier lesen. Vor Übernahme aktuellen Artikelbestand, Ereignisablauf und neuere Quellen prüfen. Kein neuer Freigabestatus aus Archivimport abgeleitet.
 
 ### MA-MODELLBAHN-2111 · P2 · T1-B/B0 · neu
@@ -140,7 +142,7 @@ Textstatus: T1 belegter Entwurf (Endabnahme nötig), T1-B Bestandsentwurf ohne e
 
 ## Jüngste Läufe
 
+- 2026-12-31 nachtrag-3 (Claude): 7 Meldungen nachgetragen. – Commit folgt
 - 2026-12-31 nachtrag-2 (Claude): 19 Meldungen nachgetragen. – Commit 5ebfeb4e0e
 - 2026-12-31 nachtrag-1 (Claude): 19 Meldungen nachgetragen. – Commit 489521f532
 - 2026-12-31 nachmittags (Claude): 2 nachgeholte Meldungen, 2 Termine, 2 Korrekturen. – Commit a80fa0d6b3
-- 2026-12-31 nachhol (Claude): Nachholpaket aus den Läufen vom 30. und 31.12.: 4 neue Meldungen (Lindenplatz, Haushaltsentwurf 2027, Gleisarbeiten und S19, tu! Hambach 2027), 3 neue Termine, 17 Termine bestätigt. – Commit db4a7d0e

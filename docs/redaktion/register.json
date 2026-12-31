@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+  "latest_dossier": "dossiers/2026-12-31-claude-nachtrag-3.md",
   "source_check_window": {
     "start": "2026-12-11T12:04:51+01:00",
     "end": "2026-12-11T12:08:00+01:00",
@@ -17442,6 +17442,160 @@
           "heading": "1. Umgesetzt"
         }
       ]
+    },
+    {
+      "id": "MA-NACHTRAG-3-GOLZHEIM-WEIHNACHTSWIESE-2026-MERZENICH",
+      "priority": "P2",
+      "location_section": "Golzheim / Vereine",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-3.md",
+      "last_checked_at": "2026-12-31 nachtrag-3 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-3.json → /vereine/golzheim-weihnachtswiese-2026-merzenich-krippe-bis-6-januar-nikolaus-jungschuetzen/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-3.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-3-BEGEGNUNGSCAFE-BUERGEWALD-MERZENICH-GEFL",
+      "priority": "P2",
+      "location_section": "Buergewald / Leben",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-3.md",
+      "last_checked_at": "2026-12-31 nachtrag-3 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-3.json → /leben/begegnungscafe-buergewald-merzenich-gefluechtete-weihnachten-november-2026/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-3.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-3-FC-KOELN-FANCLUB-MERZENICH-1967-WEIHNACH",
+      "priority": "P2",
+      "location_section": "Merzenich / Vereine",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-3.md",
+      "last_checked_at": "2026-12-31 nachtrag-3 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-3.json → /vereine/fc-koeln-fanclub-merzenich-1967-weihnachtsfeier-fanclubtreffen-60-jahre-2027/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-3.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-3-WUNSCHBAUM-SOCCERHALLE-MERZENICH-1211-WU",
+      "priority": "P2",
+      "location_section": "Merzenich / Leben",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-3.md",
+      "last_checked_at": "2026-12-31 nachtrag-3 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-3.json → /leben/wunschbaum-soccerhalle-merzenich-1211-wuensche-senioren-pflegeheime-2026/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Heimat-Info, 1. FC Köln Fanclub Merzenich 1967: Wunscherfüller-Aktion (23.11.2026)",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-3.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-3-MERZENICH-STROMAUSFALL-VORSORGE-DRK-INFO",
+      "priority": "P2",
+      "location_section": "Merzenich / Leben",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-3.md",
+      "last_checked_at": "2026-12-31 nachtrag-3 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-3.json → /leben/merzenich-stromausfall-vorsorge-drk-infoabend-notfallmeldestellen-checkliste-2026/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-3.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-3-HISTORISCHE-MUEHLE-HEIMATMUSEUM-MERZENIC",
+      "priority": "P2",
+      "location_section": "Merzenich / Leben",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-3.md",
+      "last_checked_at": "2026-12-31 nachtrag-3 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-3.json → /leben/historische-muehle-heimatmuseum-merzenich-restauriert-leader-schaubetrieb-2027/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Heimat-Info, LAG Rheinisches Revier an Inde und Rur: Historische Mühle in Merzenich (25.11.2026)",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-3.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-3-ORANGE-DAY-2026-MERZENICH-GEMEINDE-GEGEN",
+      "priority": "P2",
+      "location_section": "Merzenich / Rathaus",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-3.md",
+      "last_checked_at": "2026-12-31 nachtrag-3 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-3.json → /rathaus/orange-day-2026-merzenich-gemeinde-gegen-gewalt-an-frauen-hilfetelefon/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-3.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
     }
   ],
   "archive": {
@@ -22199,6 +22353,15 @@
       "compared_with": "dossiers/2026-12-31-claude-nachtrag-1.md",
       "implementation_commit": "5ebfeb4e0e",
       "summary": "19 Meldungen nachgetragen."
+    },
+    {
+      "date": "2026-12-31",
+      "edition": "nachtrag-3",
+      "by": "Claude",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-3.md",
+      "compared_with": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "implementation_commit": "folgt",
+      "summary": "7 Meldungen nachgetragen."
     }
   ]
 }

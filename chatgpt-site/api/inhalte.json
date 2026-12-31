@@ -1,31 +1,31 @@
 {
  "generated": "2026-12-31T15:28:00+01:00",
- "anzahl": 303,
+ "anzahl": 310,
  "bestand": {
-  "gesamt": 303,
+  "gesamt": 310,
   "ressorts": {
    "nachrichten": 0,
    "blaulicht": 76,
    "sport": 37,
-   "rathaus": 75,
-   "leben": 74,
+   "rathaus": 76,
+   "leben": 78,
    "wirtschaft": 10,
    "tipp": 0,
    "menschen": 7,
-   "vereine": 24,
+   "vereine": 26,
    "kultur": 0
   },
   "ortsteile": {
-   "merzenich": 221,
-   "golzheim": 32,
+   "merzenich": 226,
+   "golzheim": 33,
    "girbelsrath": 23,
    "morschenich": 16,
-   "buergewald": 11,
+   "buergewald": 12,
    "region": 0
   },
   "listen": {
    "/nachrichten/": {
-    "anzahl": 303,
+    "anzahl": 310,
     "liste": "gepflegt"
    },
    "/blaulicht/": {
@@ -37,11 +37,11 @@
     "liste": "gepflegt"
    },
    "/rathaus/": {
-    "anzahl": 75,
+    "anzahl": 76,
     "liste": "gepflegt"
    },
    "/leben/": {
-    "anzahl": 74,
+    "anzahl": 78,
     "liste": "gepflegt"
    },
    "/wirtschaft/": {
@@ -57,7 +57,7 @@
     "liste": "gepflegt"
    },
    "/vereine/": {
-    "anzahl": 24,
+    "anzahl": 26,
     "liste": "kein Feed"
    },
    "/kultur/": {
@@ -65,11 +65,11 @@
     "liste": "keine Seite"
    },
    "/merzenich/": {
-    "anzahl": 221,
+    "anzahl": 226,
     "liste": "gepflegt"
    },
    "/golzheim/": {
-    "anzahl": 32,
+    "anzahl": 33,
     "liste": "gepflegt"
    },
    "/girbelsrath/": {
@@ -81,7 +81,7 @@
     "liste": "gepflegt"
    },
    "/buergewald/": {
-    "anzahl": 11,
+    "anzahl": 12,
     "liste": "gepflegt"
    }
   },
@@ -2738,6 +2738,44 @@
    "abgerufen": ""
   },
   {
+   "id": "2026-12-02-fc-koeln-fanclub-merzenich-1967-weihnachtsfeier-fanclubtreffen-60-jahre-2027",
+   "url": "/vereine/fc-koeln-fanclub-merzenich-1967-weihnachtsfeier-fanclubtreffen-60-jahre-2027/",
+   "titel": "Merzenich hat den ältesten Fanclub des 1. FC Köln: 2027 feiert er seinen 60. Geburtstag",
+   "teaser": "Zum Jahresende traf der Club den Präsidenten in Köln und feierte in der Soccerhalle. Das Jubiläum hat schon einen Termin.",
+   "kicker": "Vereine · Fanclub",
+   "ressort": "vereine",
+   "ressortLabel": "Vereine",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-02T16:00:00+01:00",
+   "aktualisiert": "2026-12-02T16:00:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "vereine",
+     "label": "Vereine"
+    },
+    {
+     "slug": "fussball",
+     "label": "Fußball"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/vereine/vereine-02-51d0635a6b.jpg",
+    "srcset": "/assets/editorial-pools/vereine/vereine-02-51d0635a6b-480.webp 480w, /assets/editorial-pools/vereine/vereine-02-51d0635a6b-800.webp 800w, /assets/editorial-pools/vereine/vereine-02-51d0635a6b.jpg 1024w",
+    "alt": "Stadion",
+    "width": 1024,
+    "height": 768,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Urheber siehe Quelldatei / Wikimedia Commons · CC BY-SA 3.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
    "id": "2026-11-30-merzenich-cubity-architekturstudierende-kyoto-koeln-workshop-buergewald-november-2026",
    "url": "/leben/merzenich-cubity-architekturstudierende-kyoto-koeln-workshop-buergewald-november-2026/",
    "titel": "Merzenich trifft Kyoto: Studierende entwerfen im CUBITY ein Bauwerk auf Zeit für die Tagebaukante",
@@ -2771,6 +2809,82 @@
     "credit": "Anıl Öztaş / Wikimedia Commons · CC BY-SA 4.0",
     "symbol": true,
     "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-11-28-golzheim-weihnachtswiese-2026-merzenich-krippe-bis-6-januar-nikolaus-jungschuetzen",
+   "url": "/vereine/golzheim-weihnachtswiese-2026-merzenich-krippe-bis-6-januar-nikolaus-jungschuetzen/",
+   "titel": "Merzenich: Die Weihnachtswiese in Golzheim ist noch bis zum Dreikönigstag offen",
+   "teaser": "Zur Eröffnung kamen der Nikolaus und viele Familien. Der Erlös hilft den Jungschützen im Ort.",
+   "kicker": "Dorfleben · Advent",
+   "ressort": "vereine",
+   "ressortLabel": "Vereine",
+   "ort": "MERZENICH",
+   "ortsteil": "golzheim",
+   "datum": "2026-11-28T20:00:00+01:00",
+   "aktualisiert": "2026-11-28T20:00:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "advent",
+     "label": "Advent"
+    },
+    {
+     "slug": "golzheim",
+     "label": "Golzheim"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/veranstaltungen/veranstaltungen-17-1d32f7da5a.jpg",
+    "srcset": "/assets/editorial-pools/veranstaltungen/veranstaltungen-17-1d32f7da5a-480.webp 480w, /assets/editorial-pools/veranstaltungen/veranstaltungen-17-1d32f7da5a-800.webp 800w, /assets/editorial-pools/veranstaltungen/veranstaltungen-17-1d32f7da5a-1200.webp 1200w, /assets/editorial-pools/veranstaltungen/veranstaltungen-17-1d32f7da5a.jpg 1920w",
+    "alt": "„ Printenmann “ at the Aachen Christmas market behind the town hall on the Katschhof in Aachen, North Rhine-Westphalia, Germany",
+    "width": 1920,
+    "height": 3281,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Jebulon / Wikimedia Commons · CC0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-11-28-begegnungscafe-buergewald-merzenich-gefluechtete-weihnachten-november-2026",
+   "url": "/leben/begegnungscafe-buergewald-merzenich-gefluechtete-weihnachten-november-2026/",
+   "titel": "Merzenich: Beim Begegnungscafé in Bürgewald kommen Nachbarn und Geflüchtete an einen Tisch",
+   "teaser": "Ende November las der Weihnachtsmann den Kindern vor. Das nächste Treffen steht ganz im Zeichen des Karnevals.",
+   "kicker": "Miteinander · Bürgewald",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "buergewald",
+   "datum": "2026-11-28T18:00:00+01:00",
+   "aktualisiert": "2026-11-28T18:00:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "miteinander",
+     "label": "Miteinander"
+    },
+    {
+     "slug": "buergewald",
+     "label": "Bürgewald"
+    }
+   ],
+   "bild": {
+    "src": "/assets/places/buergewald-1440.webp",
+    "srcset": "/assets/places/buergewald-720.webp 720w, /assets/places/buergewald-1440.webp 1440w",
+    "alt": "Luftbild von Bürgewald, dem früheren Morschenich-Alt",
+    "width": 1440,
+    "height": 960,
+    "fit": "",
+    "badge": "Ortsansicht",
+    "credit": "Antisyntagmatarchos / Wikimedia Commons · CC0",
+    "symbol": true,
+    "stufe": "O"
    },
    "undatiert": false,
    "abgerufen": ""
@@ -2837,6 +2951,120 @@
     "fit": "",
     "badge": "Symbolbild",
     "credit": "8080 / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-11-26-orange-day-2026-merzenich-gemeinde-gegen-gewalt-an-frauen-hilfetelefon",
+   "url": "/rathaus/orange-day-2026-merzenich-gemeinde-gegen-gewalt-an-frauen-hilfetelefon/",
+   "titel": "Merzenich setzt am Orange Day ein Zeichen gegen Gewalt an Frauen, Hilfe gibt es rund um die Uhr",
+   "teaser": "Gleichstellungsbeauftragte und Personalrat aus dem Rathaus waren bei einer Veranstaltung in Düren dabei.",
+   "kicker": "Rathaus · Gleichstellung",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-11-26T11:30:00+01:00",
+   "aktualisiert": "2026-11-26T11:30:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "rathaus",
+     "label": "Rathaus"
+    },
+    {
+     "slug": "hilfe",
+     "label": "Hilfe und Beratung"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-33-8624bfd55e.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-33-8624bfd55e-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-33-8624bfd55e-800.webp 800w, /assets/editorial-pools/aktuell/aktuell-33-8624bfd55e.jpg 800w",
+    "alt": "Rathaus Merzenich, abends rot angestrahlt",
+    "width": 800,
+    "height": 640,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Gemeinde Merzenich",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-11-25-merzenich-stromausfall-vorsorge-drk-infoabend-notfallmeldestellen-checkliste-2026",
+   "url": "/leben/merzenich-stromausfall-vorsorge-drk-infoabend-notfallmeldestellen-checkliste-2026/",
+   "titel": "Merzenich ohne Strom: Wohin im Notfall, wenn auch das Telefon tot ist?",
+   "teaser": "Das Rote Kreuz hat im Bürgerhaus erklärt, wie sich jeder vorbereiten kann. Eine Checkliste hilft beim Packen der Notfallkiste.",
+   "kicker": "Vorsorge · Stromausfall",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-11-25T14:45:00+01:00",
+   "aktualisiert": "2026-11-25T14:45:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "vorsorge",
+     "label": "Vorsorge"
+    },
+    {
+     "slug": "sicherheit",
+     "label": "Sicherheit"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/themen/themen-17-fe03b6be7a.jpg",
+    "srcset": "/assets/editorial-pools/themen/themen-17-fe03b6be7a-480.webp 480w, /assets/editorial-pools/themen/themen-17-fe03b6be7a-800.webp 800w, /assets/editorial-pools/themen/themen-17-fe03b6be7a-1200.webp 1200w, /assets/editorial-pools/themen/themen-17-fe03b6be7a.jpg 1920w",
+    "alt": "Overhead power lines, Rinkerode, Drensteinfurt, North Rhine-Westphalia, Germany",
+    "width": 1920,
+    "height": 1280,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Dietmar Rabich / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-11-25-historische-muehle-heimatmuseum-merzenich-restauriert-leader-schaubetrieb-2027",
+   "url": "/leben/historische-muehle-heimatmuseum-merzenich-restauriert-leader-schaubetrieb-2027/",
+   "titel": "Merzenich und seine alte Mühle: Die Technik ist restauriert, für Besucher fehlen noch ein paar Schritte",
+   "teaser": "Im Heimatmuseum soll sich bald wieder zeigen lassen, wie aus Korn Mehl wird. Dafür werden Menschen ausgebildet.",
+   "kicker": "Heimat · Museum",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-11-25T10:00:00+01:00",
+   "aktualisiert": "2026-11-25T10:00:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "heimat",
+     "label": "Heimat"
+    },
+    {
+     "slug": "museum",
+     "label": "Museum"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-07-d923824479.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-07-d923824479-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-07-d923824479-800.webp 800w, /assets/editorial-pools/aktuell/aktuell-07-d923824479-1200.webp 1200w, /assets/editorial-pools/aktuell/aktuell-07-d923824479.jpg 1920w",
+    "alt": "Ehemalige Merzenicher Windmühle",
+    "width": 1920,
+    "height": 2044,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Karl-Heinz Meurer / Wikimedia Commons · CC BY-SA 3.0",
     "symbol": true,
     "stufe": "B"
    },
@@ -2959,6 +3187,44 @@
     "fit": "",
     "badge": "Symbolbild",
     "credit": "Gemeinde Merzenich",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-11-23-wunschbaum-soccerhalle-merzenich-1211-wuensche-senioren-pflegeheime-2026",
+   "url": "/leben/wunschbaum-soccerhalle-merzenich-1211-wuensche-senioren-pflegeheime-2026/",
+   "titel": "Merzenich hilft: 1.211 Wünsche älterer Menschen hingen am Baum in der Soccerhalle",
+   "teaser": "Mehr als die Hälfte war nach drei Stunden vergeben. Die Aktion wächst, im Jahr davor waren es rund 1.000 Zettel.",
+   "kicker": "Miteinander · Advent",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-11-23T15:00:00+01:00",
+   "aktualisiert": "2026-11-23T15:00:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "miteinander",
+     "label": "Miteinander"
+    },
+    {
+     "slug": "senioren",
+     "label": "Senioren"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43.jpg",
+    "srcset": "/assets/editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43-480.webp 480w, /assets/editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43-800.webp 800w, /assets/editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43-1200.webp 1200w, /assets/editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43.jpg 1920w",
+    "alt": "Mittelalterlicher Weihnachtsmarkt auf Schloss Merode bei Düren. Westseite 2015",
+    "width": 1920,
+    "height": 1161,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Cyberolm / Wikimedia Commons · CC BY-SA 4.0",
     "symbol": true,
     "stufe": "B"
    },
@@ -12640,7 +12906,7 @@
   "editorial-pools/themen/themen-28-0db85162b4": 1,
   "editorial-pools/themen/themen-32-afa00764e4": 1,
   "editorial-pools/veranstaltungen/veranstaltungen-10-5df0764e43": 1,
-  "editorial-pools/veranstaltungen/veranstaltungen-15-ab46720923": 1,
+  "editorial-pools/veranstaltungen/veranstaltungen-17-1d32f7da5a": 1,
   "editorial-pools/veranstaltungen/veranstaltungen-18-246e60a7fc": 1,
   "editorial-pools/wirtschaft/wirtschaft-05-94380a1858": 1,
   "places/buergewald": 1,
