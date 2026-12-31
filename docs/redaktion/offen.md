@@ -137,7 +137,7 @@ Textstatus: T1 belegter Entwurf (Endabnahme nötig), T1-B Bestandsentwurf ohne e
 
 ## Jüngste Läufe
 
-- 2026-12-31 nachtrag-1 (Claude): 19 Meldungen nachgetragen. – Commit folgt
+- 2026-12-31 nachtrag-1 (Claude): 19 Meldungen nachgetragen. – Commit 489521f532
 - 2026-12-31 nachmittags (Claude): 2 nachgeholte Meldungen, 2 Termine, 2 Korrekturen. – Commit a80fa0d6b3
 - 2026-12-31 nachhol (Claude): Nachholpaket aus den Läufen vom 30. und 31.12.: 4 neue Meldungen (Lindenplatz, Haushaltsentwurf 2027, Gleisarbeiten und S19, tu! Hambach 2027), 3 neue Termine, 17 Termine bestätigt. – Commit db4a7d0e
 - 2026-12-26 nachhol (Claude): Nachhol-Lauf für die ausgefallenen Läufe 25.11. bis 26.12. auf Auftrag des Betreibers: 9 neue Meldungen (Gemeinderat 03.12., Haushalt 2027, Jahreswechsel-Service, Fußball Winterpause, Hambach Loop, A4, Festschrift, Bürgewald, Wehrleitung), 37 neue Termine bis 28.02.2027, Sportstand neu. – Commit e0057f75

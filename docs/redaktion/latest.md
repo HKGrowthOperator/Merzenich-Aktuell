@@ -1,6 +1,6 @@
 # Aktueller Recherche-Einstieg
 
-Jüngstes Dossier: [31.12.2026, Nachtrag 1](dossiers/2026-12-31-claude-nachtrag-1.md): Themen vom 10. bis 31. Dezember, die während des Upload-Ausfalls liegen geblieben sind. 19 Meldungen (Commit `folgt`).
+Jüngstes Dossier: [31.12.2026, Nachtrag 1](dossiers/2026-12-31-claude-nachtrag-1.md): Themen vom 10. bis 31. Dezember, die während des Upload-Ausfalls liegen geblieben sind. 19 Meldungen (Commit `489521f532`).
 
 Davor: [31.12.2026, Nachholpaket Teil 2](dossiers/2026-12-31-claude-nachmittags.md): Winterdienstgebühr, BSC-Kreismeister, zwei Termine, zwei Korrekturen (Commit `a80fa0d6b3`). Davor: [31.12.2026, Claude-Nachholpaket](dossiers/2026-12-31-claude-nachhol.md) mit den fertigen Meldungen vom 30. und 31.12.
 
