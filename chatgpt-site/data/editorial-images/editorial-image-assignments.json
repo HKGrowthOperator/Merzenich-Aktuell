@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T20:30:51.436Z",
+  "updatedAt": "2026-12-31T10:33:26.475Z",
   "assignments": {
     "/vereine/feuerwehr-girbelsrath-10-jahre/": {
       "imageId": "web-feuerwehr-01-cacd4041",
@@ -2033,6 +2033,42 @@
       "assignedAt": "2026-12-26T20:30:51.435Z",
       "articleId": "2026-12-26-merzenich-hambach-loop-foerderung-10-6-millionen-euro-erste-23-kilometer",
       "articleDate": "2026-12-26T21:30:00+01:00"
+    },
+    "/rathaus/merzenich-lindenplatz-burgstrasse-investor-zieht-sich-zurueck-gemeinde-sucht-neue-interessenten-2027/": {
+      "imageId": "web-aktuell-34-12d812f7",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-12-31T10:33:26.475Z",
+      "articleId": "2026-12-31-merzenich-lindenplatz-burgstrasse-investor-zieht-sich-zurueck-gemeinde-sucht-neue-interessenten-2027",
+      "articleDate": "2026-12-31T11:50:00+01:00"
+    },
+    "/rathaus/merzenich-haushaltsentwurf-2027-minus-5-7-millionen-ueberschuldung-2028-grundsteuer-b-hebesaetze-bis-2036/": {
+      "imageId": "web-aktuell-33-8624bfd5",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-12-31T10:33:26.475Z",
+      "articleId": "2026-12-31-merzenich-haushaltsentwurf-2027-minus-5-7-millionen-ueberschuldung-2028-grundsteuer-b-hebesaetze-bis-2036",
+      "articleDate": "2026-12-31T11:52:00+01:00"
+    },
+    "/leben/s19-merzenich-gleisarbeiten-6-januar-2027-nachtlaerm-buir-zugausfall-koeln-stellwerk/": {
+      "imageId": "web-aktuell-17-3eaf51d1",
+      "pool": "aktuell",
+      "motiv": "bahnsteig-merzenich",
+      "regel": "verkehr.bahn.merzenich",
+      "assignedAt": "2026-12-31T10:33:26.475Z",
+      "articleId": "2026-12-31-s19-merzenich-gleisarbeiten-6-januar-2027-nachtlaerm-buir-zugausfall-koeln-stellwerk",
+      "articleDate": "2026-12-31T11:54:00+01:00"
+    },
+    "/leben/tu-hambach-2027-buergewald-merzenich-23-bis-26-juni-aufruf-mitgestaltung/": {
+      "imageId": "web-themen-25-7e1a7afd",
+      "pool": "themen",
+      "motiv": "morschenich-alt-leerstand",
+      "regel": "leben.buergewald",
+      "assignedAt": "2026-12-31T10:33:26.475Z",
+      "articleId": "2026-12-31-tu-hambach-2027-buergewald-merzenich-23-bis-26-juni-aufruf-mitgestaltung",
+      "articleDate": "2026-12-31T11:56:00+01:00"
     }
   }
 }

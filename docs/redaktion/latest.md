@@ -1,6 +1,8 @@
 # Aktueller Recherche-Einstieg
 
-Jüngstes Dossier: [26.12.2026, Claude-Nachhol-Lauf](dossiers/2026-12-26-claude-nachhol.md) für die ausgefallenen Läufe 25.11. bis 26.12.
+Jüngstes Dossier: [31.12.2026, Claude-Nachholpaket](dossiers/2026-12-31-claude-nachhol.md) mit den fertigen Meldungen vom 30. und 31.12.
+
+**Umgesetzt am 31.12. (Nachholpaket):** 4 neue Meldungen (Lindenplatz, Haushaltsentwurf 2027, Gleisarbeiten und S19 im Januar, tu! Hambach 2027), 3 neue Termine, 17 bestätigt. Commit `db4a7d0e`.
 
 **Umgesetzt am 26.12. (Nachhol-Lauf):** 9 neue Meldungen (Gemeinderat 03.12. mit Hebesätzen, Hundesteuer und Abwasser 2027; Haushalt 2027 verschoben; Merzenich zwischen den Jahren; Fußball zur Winterpause; Hambach Loop; A4-Baustelle; Festschrift 800 Jahre; Bürgewald; Wehrleitung), 37 neue Termine bis 28.02.2027, Sportstand neu. Ab 27.12. wieder feste Läufe. Commit `e0057f75`.
 

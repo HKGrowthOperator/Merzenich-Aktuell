@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:sternsinger-aussendung-st-laurentius-merzenich-2027-01-06@merzenich-akt
  uell.de
-DTSTAMP:20261226T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART:20270106T090000Z
 SUMMARY:Aussendung der Sternsinger mit Empfang im Rathaus
 DESCRIPTION:Am Mittwoch\, 6. Januar\, werden die Sternsinger um 10 Uhr in S

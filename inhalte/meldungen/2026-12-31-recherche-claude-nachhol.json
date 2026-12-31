@@ -1,0 +1,495 @@
+{
+  "hinweis": "Nachholpaket 31.12.2026 (Claude): fertige Meldungen der Läufe vom 30. und 31.12., die mangels Schreibrecht nicht hochgeladen wurden. Dubletten zusammengeführt.",
+  "redaktionsstandard": 2,
+  "meldungen": [
+    {
+      "slug": "merzenich-lindenplatz-burgstrasse-investor-zieht-sich-zurueck-gemeinde-sucht-neue-interessenten-2027",
+      "ressort": "rathaus",
+      "ortsteil": "merzenich",
+      "kicker": "Rathaus · Ortskern",
+      "titel": "Lindenplatz in Merzenich: Bauprojekt geplatzt, Gemeinde will neue Investoren gezielt ansprechen",
+      "dek": "Der bisherige Interessent für das Grundstück an der Burgstraße hat seinen Bauantrag zurückgezogen. Wohnungen, Gewerbe und möglichst Gastronomie sollen trotzdem kommen.",
+      "datum": "2026-12-31T11:56:00+01:00",
+      "artikeltyp": "kurzmeldung",
+      "relevanz": 2,
+      "ortsbezug": "Gemeindeeigenes Grundstück am Lindenplatz und an der Burgstraße im Ortskern von Merzenich.",
+      "themen": [
+        [
+          "ortskern",
+          "Ortskern"
+        ],
+        [
+          "bauen",
+          "Bauen"
+        ],
+        [
+          "gemeinderat",
+          "Gemeinderat"
+        ]
+      ],
+      "bildklasse": "rathaus.rat",
+      "absaetze": [
+        "Für die Lücke am Merzenicher Lindenplatz beginnt die Suche von vorn. Der Gastronom aus dem Ort, der dort bauen wollte, hat seinen Bauantrag zurückgenommen. Das steht in der Beschlussvorlage 167/2026, die die Gemeindeverwaltung am 30. Dezember ins Ratsinformationssystem gestellt hat. Geplant waren Wohnungen, Büros, eine Gaststätte und eine Tagespflege. Als Gründe nennt die Verwaltung lange Verzögerungen, darunter die Bearbeitungszeit beim Kreis Düren, und gestiegene Zinsen. Wie der Kreis das sieht, geht aus der Vorlage nicht hervor.",
+        "Zur Vorgeschichte: Das Grundstück gehört der Gemeinde. Nach dem Abriss der „Alten Schmiede“ hatte die Verwaltung 2023 ein Auswahlverfahren für Investoren vorbereitet, darauf wegen des Interessenten aber verzichtet. Danach bremsten eine geologische Störzone am Rand der Fläche und archäologische Funde das Vorhaben. Nach einer Umplanung stieg zuerst der Betreiber der Tagespflege aus. Den nötigen Bebauungsplan C14 hat der Rat am 30. September 2026 in dritter Änderung beschlossen, bekannt gemacht ist er nach den Unterlagen noch nicht.",
+        "Jetzt soll es schneller gehen. Statt einer förmlichen Ausschreibung, die einen Baubeginn nach Einschätzung der Verwaltung frühestens 2028 erlauben würde, will sie bekannte Interessenten direkt ansprechen. Grundlage ist ein Exposé für rund 1.000 Quadratmeter. Gewünscht sind barrierefreie Wohnungen und Gewerbe, bevorzugt mit Restaurant oder Brauhaus. Der Neubau soll mindestens den Energiestandard KfW 40 erreichen, auch eine Tiefgarage ist denkbar. Der Preis orientiert sich am Verkehrswert, der Bodenrichtwert beträgt 310 Euro je Quadratmeter. Welche Investoren angesprochen werden sollen, steht in einer nicht öffentlichen Anlage.",
+        "Wie es weitergeht: Am Donnerstag, 14. Januar 2027, berät der Haupt- und Finanzausschuss um 18 Uhr im Ratssaal über das Konzept, entscheiden soll der Gemeinderat am 28. Januar. Über eingereichte Projekte soll danach zuerst der Bauausschuss beraten, dann der Rat. Eine Bewerbungsfrist nennt das Exposé noch nicht, das Datum ist dort offen gelassen."
+      ],
+      "fakten": [
+        "Grundstück Lindenplatz/Burgstraße: rund 1.000 Quadratmeter, Eigentum der Gemeinde (Exposé, S. 4)",
+        "Bodenrichtwert 310 Euro je Quadratmeter, Stichtag 30.12.2026 (Exposé, S. 7)",
+        "Haupt- und Finanzausschuss 14. Januar, Gemeinderat 28. Januar 2027 (Vorlage 167/2026)"
+      ],
+      "pruefung": [
+        {
+          "aussage": "Beschlussvorlage 167/2026 vom 30.12.2026 (30. Dezember): Ein in Merzenich ansässiger Gastronom wollte neben Wohnraum Büroraum, Gastronomie und Tagespflege ansiedeln; er hat Bauantrag und Interesse zurückgezogen; Gründe Verzögerungen, u. a. lange Bearbeitungszeit beim Kreis Düren, und Anstieg der Finanzierungszinsen.",
+          "belege": [
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZfqXNf_vATyu85LeMnsLhn0_3JHalFB9yIprtWnXuXLy/Beschlussvorlage_167-2026.pdf"
+          ],
+          "stelle": "Vorlage S. 2"
+        },
+        {
+          "aussage": "Vorgeschichte: Abriss „Alte Schmiede“, 2023 Grundlagen für ein Investorenauswahlverfahren, Verzicht darauf; tektonische Störzone, archäologische Funde, Rückzug des Betreibers der Tagespflege nach der Neuplanung.",
+          "belege": [
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZfqXNf_vATyu85LeMnsLhn0_3JHalFB9yIprtWnXuXLy/Beschlussvorlage_167-2026.pdf"
+          ],
+          "stelle": "Vorlage S. 2"
+        },
+        {
+          "aussage": "Exposé: Flurstücke 543, 140, 114 und 206 m², zusammen ca. 1000 m² (rund 1.000 Quadratmeter), Eigentum der Gemeinde; Satzungsbeschluss Bebauungsplan C14, 3. Änderung, am 30.9.2026 (30. September), noch nicht rechtskräftig; barrierefreier Wohnraum und Gewerbe, bevorzugt Restaurant/Brauhaus; mindestens KfW 40-Standard; Tiefgarage möglich; Bodenrichtwert 310 €/m² zum 30.12.2026; Abgabefrist „XX.XX.2027“ offen.",
+          "belege": [
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZf-XM5o9-5xMHxxXziwCwGaTpfWUUEw8Bta9W8YEPKPz/ANL_1_zu_Drs._167-2026_Investorenauswahlverfahren_LV_Entwurf.pdf"
+          ],
+          "stelle": "Exposé S. 3 bis 7"
+        },
+        {
+          "aussage": "Förmliches Auswahlverfahren würde den Beginn mindestens in das Jahr 2028 verlagern; gezielte Ansprache bekannter Interessenten; Investorenliste als Anlage 2 nichtöffentlich; Projekte über Bau-, Planungs- und Umweltausschuss an den Rat.",
+          "belege": [
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZfqXNf_vATyu85LeMnsLhn0_3JHalFB9yIprtWnXuXLy/Beschlussvorlage_167-2026.pdf"
+          ],
+          "stelle": "Vorlage S. 1 und 3"
+        },
+        {
+          "aussage": "Beratungsfolge Haupt- und Finanzausschuss 14.01.2027 (14. Januar), Gemeinderat 28.01.2027 (28. Januar); Beginn 18 Uhr im Ratssaal.",
+          "belege": [
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZfqXNf_vATyu85LeMnsLhn0_3JHalFB9yIprtWnXuXLy/Beschlussvorlage_167-2026.pdf",
+            "https://ratsinfo.gemeinde-merzenich.de/termine.ics"
+          ],
+          "stelle": "Vorlage S. 1; termine.ics"
+        }
+      ],
+      "quelle": {
+        "name": "Gemeinde Merzenich, Beschlussvorlage 167/2026: weitere Vorgehensweise Lindenplatz/Burgstraße (30.12.2026)",
+        "url": "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZfqXNf_vATyu85LeMnsLhn0_3JHalFB9yIprtWnXuXLy/Beschlussvorlage_167-2026.pdf",
+        "stand": "2026-12-31"
+      },
+      "weitereQuellen": [
+        {
+          "name": "Gemeinde Merzenich, Exposé Investorenauswahlverfahren Lindenplatz, Entwurf (Anlage 1 zu 167/2026)",
+          "url": "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZf-XM5o9-5xMHxxXziwCwGaTpfWUUEw8Bta9W8YEPKPz/ANL_1_zu_Drs._167-2026_Investorenauswahlverfahren_LV_Entwurf.pdf",
+          "stand": "2026-12-31"
+        },
+        {
+          "name": "Gemeinde Merzenich, Sitzungskalender",
+          "url": "https://ratsinfo.gemeinde-merzenich.de/termine.ics",
+          "stand": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "slug": "merzenich-haushaltsentwurf-2027-minus-5-7-millionen-ueberschuldung-2028-grundsteuer-b-hebesaetze-bis-2036",
+      "ressort": "rathaus",
+      "ortsteil": "merzenich",
+      "kicker": "Rathaus · Haushalt",
+      "titel": "Haushalt 2027 in Merzenich: 5,7 Millionen Euro Minus, ab 2028 droht die Überschuldung",
+      "dek": "Der Entwurf für den Haushalt 2027 steht im Ratsinformationssystem. Er plant 37,6 Millionen Euro für Investitionen, neue Kredite und jedes Jahr höhere Hebesätze. Einwendungen sind ab dem 15. Januar möglich, beschließen soll der Rat am 11. März.",
+      "datum": "2026-12-31T11:58:00+01:00",
+      "artikeltyp": "standard",
+      "relevanz": 1,
+      "ortsbezug": "Die Gemeinde Merzenich legt ihren Haushaltsentwurf 2027 vor, der Steuern, Schulden und Bauprojekte in Merzenich, Golzheim, Girbelsrath, Morschenich und Bürgewald festlegt.",
+      "themen": [
+        [
+          "haushalt",
+          "Haushalt"
+        ],
+        [
+          "gemeindefinanzen",
+          "Gemeindefinanzen"
+        ],
+        [
+          "steuern",
+          "Steuern und Gebühren"
+        ],
+        [
+          "gemeinderat",
+          "Gemeinderat"
+        ]
+      ],
+      "bildklasse": "rathaus.rat",
+      "absaetze": [
+        "Die Gemeinde Merzenich rechnet für 2027 mit einem Verlust von 5.694.812 Euro. Das steht im Entwurf der Haushaltssatzung, der als Anlage zur Vorlage 163/2026 im Ratsinformationssystem abrufbar ist. Kämmerer Patrick Harzheim hat ihn aufgestellt, Bürgermeister Georg Gelhausen bestätigt, beides mit Datum vom 2. Dezember. Beschlossen ist davon noch nichts: Der Gemeinderat bekommt das Zahlenwerk am Mittwoch, 13. Januar, in einer Sondersitzung offiziell vorgelegt.",
+        "Den Erträgen von 39,7 Millionen Euro stehen Aufwendungen von 46,2 Millionen Euro gegenüber. Kleiner wird die Lücke durch eine pauschale Kürzung von 816.533 Euro, im Haushaltsrecht globaler Minderaufwand genannt; wo genau gespart wird, bleibt dabei zunächst offen. Das laufende Jahr fällt besser aus als befürchtet. Für 2026 erwartet die Verwaltung nun ein Minus von 3,4 Millionen Euro, geplant waren 5,7 Millionen. Als Gründe nennt der Vorbericht mehr Gewerbesteuer und Einsparungen.",
+        "Trotzdem schmilzt das Eigenkapital. Ende 2027 wären nach dem Entwurf noch rund 2,1 Millionen Euro übrig, Ende 2024 waren es 12,6 Millionen. Im Jahr 2028 rutscht die Gemeinde nach dieser Rechnung ins Negative, die Fachleute sprechen von bilanzieller Überschuldung: Die Schulden sind dann größer als das Vermögen. Am tiefsten Punkt fehlen 7,7 Millionen Euro, erst 2035 soll das Eigenkapital wieder positiv sein. Im Haushaltssicherungskonzept, das der Kreis Düren im Juli genehmigt hat, kam die Überschuldung noch ein Jahr früher, und das Loch war mit 12 Millionen Euro deutlich größer.",
+        "Ausgerechnet die gute Gewerbesteuer verschärft das übernächste Jahr. Weil Merzenich 2026 mehr eingenommen hat, gilt die Gemeinde als finanzstärker und bekommt 2028 weniger Geld vom Land. Die Schlüsselzuweisungen sinken nach Einschätzung der Kämmerei von 2,4 Millionen Euro im Jahr 2027 auf nur noch etwa 500.000 Euro. Für 2028 steht deshalb ein Minus von 6 Millionen Euro im Plan, rund 1,3 Millionen mehr als bisher angenommen.",
+        "Für Eigentümer, Mieter und Betriebe zählt vor allem die Tabelle mit den Hebesätzen. Die Sätze für 2027 hat der Rat am 3. Dezember schon beschlossen: 1.077 Prozent bei der Grundsteuer B und 559 bei der Gewerbesteuer. Das Konzept sieht danach jedes Jahr eine weitere Stufe vor. Die Grundsteuer B stiege 2028 auf 1.174, 2029 auf 1.279, 2032 auf 1.657 und bis 2036 auf 1.992 Prozent. Bei gleichem Messbetrag wäre das nach unserer Rechnung 2036 rund 85 Prozent mehr Grundsteuer als 2027. Für die Gewerbesteuer stehen am Ende 762 Prozent in der Tabelle. Festgelegt ist dieser Pfad nicht, über die Sätze entscheidet der Rat. Laut Entwurf lassen sich einzelne Schritte vermeiden, wenn an anderer Stelle genug gespart wird. Ohne die Mehreinnahmen gilt der Ausgleich dort aber als nicht erreichbar.",
+        "Der größte einzelne Posten bleibt die Umlage an den Kreis Düren. Sie kostet Merzenich 2027 zusammen 13,6 Millionen Euro, fast genauso viel wie im Vorjahr; 2016 waren es 7,4 Millionen. Für Personal sind 10,3 Millionen Euro eingeplant, etwa 148.000 Euro weniger als 2026. Der Entwurf nennt auch, was dem Sparen zum Opfer fällt: Die Fugen der Friedhofsmauer werden 2027 nicht saniert, dafür wären rund 171.000 Euro nötig. Auch der neue Belag für die Morschenicher Straße, etwa 105.000 Euro teuer, ist verschoben. Die Kämmerei warnt selbst vor einem wachsenden Sanierungsstau. Die Vereinsförderung bleibt auf dem Stand von 2025 eingefroren.",
+        "Gebaut werden soll trotzdem viel. Für Investitionen sind 2027 Ausgaben von 37,6 Millionen Euro vorgesehen, ein großer Teil davon mit Fördergeld. Der dickste Brocken ist der Umbau der Grundschule Golzheim mit 13 Millionen Euro. Eingerechnet sind 4,8 Millionen Euro Zuschuss, über die nach den Unterlagen noch nicht entschieden ist. Für ein neues Feuerwehrhaus in Golzheim stehen 2,5 Millionen Euro bereit, die aus Mitteln des Landes kommen sollen. Der Poolplatz ist mit 3,5 Millionen Euro angesetzt, die Mobilstation mit 3,1 Millionen, die Entwicklung von Bürgewald mit 6,7 Millionen. Für die Erneuerung der Bahnstraße sind es 2 Millionen Euro; Zuschüsse dafür werden noch geprüft.",
+        "Einen Teil davon muss sich die Gemeinde leihen. Für Investitionen darf sie nach dem Entwurf bis zu 12,8 Millionen Euro neue Kredite aufnehmen. Dazu kommen Kassenkredite, eine Art Dispo für laufende Rechnungen: Sie liegen zum Jahresbeginn bei 13,5 Millionen Euro und könnten bis Ende 2027 auf 19 Millionen wachsen, erlaubt sind höchstens 20 Millionen. Beide Kreditarten zusammen stiegen damit im Lauf des Jahres von 24,2 auf bis zu 41,8 Millionen Euro, falls alle Projekte umgesetzt werden.",
+        "Eine kleine Entlastung kommt vom Bund. Nach der Mitteilung M161/2026 hat Merzenich für 2026 aus der Altschuldenhilfe 75.015 Euro erhalten. Der Bescheid des Kommunalministeriums in Düsseldorf ist vom 30. November. Die Gemeinde bezahlt damit Zinsen, das Ergebnis für 2026 verbessert sich um diese Summe. Das Bundesprogramm läuft bis 2029. Schon im Februar hatte das Land gut eine Million Euro Altschulden der Gemeinde übernommen.",
+        "Wie geht es weiter? Einen Tag nach der Einbringung, am Donnerstag, 14. Januar, berät der Haupt- und Finanzausschuss zum ersten Mal. Am selben Tag soll der Entwurf öffentlich bekannt gegeben werden. Einwohner und Abgabepflichtige können dann vom 15. Januar bis zum 15. Februar Einwendungen erheben, über die der Rat in öffentlicher Sitzung entscheidet. Für den 11. Februar ist ein Bürgerforum zum Haushalt angekündigt; Ort und Uhrzeit stehen noch nicht in der Vorlage. Die zweite Lesung im Ausschuss folgt am 18. Februar, der Beschluss des Rates am 11. März. Der ältere Zeitplan im Vorbericht nennt dafür noch den 17. März. Danach muss die Kommunalaufsicht das Sicherungskonzept genehmigen. Bis der Haushalt gilt, voraussichtlich Ende April, wirtschaftet die Gemeinde nach den Regeln der vorläufigen Haushaltsführung."
+      ],
+      "fakten": [
+        "Geplantes Jahresergebnis 2027: minus 5.694.812 Euro nach globalem Minderaufwand von 816.533 Euro (Entwurf Haushaltssatzung, §§ 1 und 4)",
+        "Eigenkapital Ende 2027 rund 2,1 Mio. Euro, Überschuldung ab 2028, wieder positiv 2035 (Vorbericht, 6.3)",
+        "Hebesatz Grundsteuer B laut Konzept: 1.077 (2027), 1.174 (2028), 1.279 (2029), 1.992 (2036); Gewerbesteuer 559 (2027), 762 (2036) (Vorbericht, 3.3)",
+        "Investitionen 2027: 37.614.861 Euro Auszahlungen, Kreditermächtigung 12,8 Mio. Euro (Entwurf Haushaltssatzung, §§ 1 und 2)",
+        "Umbau Grundschule Golzheim 2027: 13 Mio. Euro, Förderung von 4.813.061 Euro beantragt, noch nicht entschieden (Investitionsplan)",
+        "Einwendungen 15.01. bis 15.02.2027, Bürgerforum 11.02., Ratsbeschluss 11.03.2027 (Vorlage 163/2026, S. 2)",
+        "Altschuldenhilfe des Bundes für 2026: 75.015 Euro (Mitteilung M161/2026)"
+      ],
+      "pruefung": [
+        {
+          "aussage": "Entwurf Haushaltssatzung 2027, aufgestellt vom Kämmerer Harzheim und bestätigt vom Bürgermeister Gelhausen am 02.12.2026 (2. Dezember): Erträge 39.706.627 Euro (39,7 Millionen), Aufwendungen 46.217.972 Euro (46,2 Millionen), globaler Minderaufwand 816.533 Euro, Verringerung der allgemeinen Rücklage 5.694.812 Euro (5,7 Millionen Minus).",
+          "belege": [
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZWnwCaijKGRR8wyeqEI5Sf11uG_b28pX90tLU1JbWcR1/Haushaltsentwurf_2027_Teil_1_von_2.pdf"
+          ],
+          "stelle": "Haushaltssatzung §§ 1 und 4"
+        },
+        {
+          "aussage": "Auszahlungen aus Investitionstätigkeit 2027 37.614.861 Euro (37,6 Millionen); Investitionskredite 12.800.000 Euro (12,8 Millionen); Höchstbetrag Liquiditätskredite 20.000.000 Euro (20 Millionen).",
+          "belege": [
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZWnwCaijKGRR8wyeqEI5Sf11uG_b28pX90tLU1JbWcR1/Haushaltsentwurf_2027_Teil_1_von_2.pdf"
+          ],
+          "stelle": "Haushaltssatzung §§ 1, 2 und 5"
+        },
+        {
+          "aussage": "Prognose 2026: minus 3.420.933 Euro (3,4 Millionen) statt geplant 5.686.372 Euro (5,7 Millionen), wegen höherer Gewerbesteuer und Einsparungen.",
+          "belege": [
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZWnwCaijKGRR8wyeqEI5Sf11uG_b28pX90tLU1JbWcR1/Haushaltsentwurf_2027_Teil_1_von_2.pdf"
+          ],
+          "stelle": "Vorbericht 6.1, S. 19"
+        },
+        {
+          "aussage": "Eigenkapital 12.628.756 Euro (12,6 Millionen) Ende 2024, rund 2,1 Millionen Ende 2027; bilanzielle Überschuldung ab 2028, tiefster Stand minus 7,7 Millionen, überwunden 2035. Im am 06.07.2026 genehmigten Konzept Eintritt 2027 und bis 12,0 Millionen (12 Millionen) Fehlbetrag.",
+          "belege": [
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZWnwCaijKGRR8wyeqEI5Sf11uG_b28pX90tLU1JbWcR1/Haushaltsentwurf_2027_Teil_1_von_2.pdf"
+          ],
+          "stelle": "Vorbericht 6.3 und Anlage 1; Haushaltssicherungskonzept 6.1, S. 16"
+        },
+        {
+          "aussage": "Schlüsselzuweisung 2027 2.430.429 Euro (2,4 Millionen), 2028 nach Einschätzung rund 500.000 Euro wegen hoher Gewerbesteuer 2026; Jahresergebnis 2028 minus 6.020.736 Euro (6 Millionen), 1.345.622 Euro schlechter (1,3 Millionen) als im genehmigten Konzept.",
+          "belege": [
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZWnwCaijKGRR8wyeqEI5Sf11uG_b28pX90tLU1JbWcR1/Haushaltsentwurf_2027_Teil_1_von_2.pdf"
+          ],
+          "stelle": "Vorbericht 5.1.1, S. 12; Haushaltssicherungskonzept 7.1, S. 19"
+        },
+        {
+          "aussage": "Hebesätze laut Konzept: Grundsteuer B 1.077 (2027), 1.174 (2028), 1.279 (2029), 1.657 (2032), 1.992 (2036); Gewerbesteuer 559 (2027), 762 (2036). Eigene Rechnung: 1.992 geteilt durch 1.077 ergibt plus 85 Prozent. Mehrerträge laut Entwurf unverzichtbar; weitere Einsparungen können einzelne Erhöhungen entbehrlich machen. Hebesatzsatzung 2027 am 3. Dezember beschlossen.",
+          "belege": [
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZWnwCaijKGRR8wyeqEI5Sf11uG_b28pX90tLU1JbWcR1/Haushaltsentwurf_2027_Teil_1_von_2.pdf",
+            "https://merzenich-aktuell.de/rathaus/gemeinderat-merzenich-3-dezember-2026-beschluesse-hebesaetze-hundesteuer-abwasser-2027/"
+          ],
+          "stelle": "Vorbericht 3.3, S. 7, und 6.2; Haushaltssicherungskonzept 5.3; Ratsbericht vom 26.12.2026"
+        },
+        {
+          "aussage": "Kreisumlagen 2027 13.627 Tausend Euro (13,6 Millionen) nach 13.623 Tausend Euro 2026 und 7.432 Tausend Euro 2016 (7,4 Millionen); Personal 10,272 Millionen (10,3 Millionen), rund 148.000 Euro weniger als 2026.",
+          "belege": [
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZWnwCaijKGRR8wyeqEI5Sf11uG_b28pX90tLU1JbWcR1/Haushaltsentwurf_2027_Teil_1_von_2.pdf"
+          ],
+          "stelle": "Vorbericht 5.2 und 5.2.2.4"
+        },
+        {
+          "aussage": "Nicht berücksichtigt 2027: Fugen der Friedhofsmauer (rund 171.000 Euro) und Straßenbelag Morschenicher Straße (rund 105.000 Euro); Risiko eines Sanierungsstaus; Vereinsförderung auf dem Niveau 2025 eingefroren.",
+          "belege": [
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZWnwCaijKGRR8wyeqEI5Sf11uG_b28pX90tLU1JbWcR1/Haushaltsentwurf_2027_Teil_1_von_2.pdf"
+          ],
+          "stelle": "Vorbericht 5.2.3, S. 18; Haushaltssicherungskonzept 5.2"
+        },
+        {
+          "aussage": "Investitionsplan 2027: Umbau Grundschule Golzheim 13.000.000 Euro (13 Millionen), Förderung 4.813.061 Euro (4,8 Millionen) beantragt, Entscheidung steht aus; Feuerwehrgerätehaus Golzheim 2.500.000 Euro (2,5 Millionen), Mittel aus dem NRW-Infrastrukturgesetz vorgesehen; Poolplatz 3.472.378 Euro (3,5 Millionen); Integrierte Mobilstation 3.100.000 Euro (3,1 Millionen); Bürgewald 6.736.383 Euro (6,7 Millionen); Bahnstraße 2.000.000 Euro (2 Millionen), Fördermittel werden geprüft. Spaltenzuordnung 2027 über die Summe 35.297.761 Euro nachgerechnet.",
+          "belege": [
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZWnwCaijKGRR8wyeqEI5Sf11uG_b28pX90tLU1JbWcR1/Haushaltsentwurf_2027_Teil_1_von_2.pdf"
+          ],
+          "stelle": "Anlage 2 zum Vorbericht, Investitionsplan 2027 bis 2030; Vorbericht 6.6.4"
+        },
+        {
+          "aussage": "Liquiditätskredite zu Jahresbeginn 13.500.000 Euro (13,5 Millionen), Ende 2027 voraussichtlich 19.000.000 Euro (19 Millionen); Kreditbestand gesamt rund 24,2 Millionen am 01.01.2027 und maximal rund 41,8 Millionen am 31.12.2027.",
+          "belege": [
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZW2qK0Z4a8m1LcRQEPn_vwsuqQRKrkooOxlaWgbpypEC/Haushaltsentwurf_2027_Teil_2_von_2.pdf",
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZWnwCaijKGRR8wyeqEI5Sf11uG_b28pX90tLU1JbWcR1/Haushaltsentwurf_2027_Teil_1_von_2.pdf"
+          ],
+          "stelle": "Teil 2, S. 544 Übersicht Verbindlichkeiten; Vorbericht 6.6.1, S. 21"
+        },
+        {
+          "aussage": "Mitteilung M161/2026 (Drucksache 161). Altschuldenhilfe des Bundes 2026: 75.015 Euro für Merzenich, Bescheid des MHKBD vom 30.11.2026 (30. November), für Zinsen eingesetzt und als Ertrag 2026 verbucht; Bundesmittel laufen 2026 bis 2029. Das Land übernahm im Februar 2026 Altschulden von 1.050.644 Euro (gut eine Million).",
+          "belege": [
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZZBnCn1SgiMIXm4aNEy3Os9_islQYDGNKunrJbu3Y16o/Mitteilungsvorlage_M161-2026.pdf",
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZWPfNVA2PZCPVrhRjz_wLB90v_hfCTjMMQKkSePhM3Pp/LKEG_Merzenich_358040.pdf",
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZWnwCaijKGRR8wyeqEI5Sf11uG_b28pX90tLU1JbWcR1/Haushaltsentwurf_2027_Teil_1_von_2.pdf"
+          ],
+          "stelle": "M161/2026 S. 1; Bescheid S. 1 bis 3; Vorbericht 6.4"
+        },
+        {
+          "aussage": "Vorlage 163/2026. Zeitplan: Einbringung Mittwoch, 13.01.2027 (13. Januar); 1. Lesung und Bekanntgabe 14.01.2027 (14. Januar); Einwendungsfrist 15.01. (15. Januar) bis 15.02.2027 (15. Februar); Bürgerforum 11.02.2027 (11. Februar) ohne Ort und Uhrzeit; 2. Lesung 18.02.2027 (18. Februar); Ratsbeschluss 11.03.2027 (11. März); Veröffentlichung voraussichtlich bis 30.04.2027. Der Vorbericht nennt für den Ratsbeschluss den 17.03.2027 (17. März). Haushaltssicherungskonzept genehmigungspflichtig, bis dahin vorläufige Haushaltsführung.",
+          "belege": [
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZf_NtmGdNF-pa7dl6YEvDaNQ7b3GR7ZAuw2kEA0YbVhN/Beschlussvorlage_163-2026.pdf",
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZWnwCaijKGRR8wyeqEI5Sf11uG_b28pX90tLU1JbWcR1/Haushaltsentwurf_2027_Teil_1_von_2.pdf"
+          ],
+          "stelle": "Vorlage 163/2026 S. 2; Vorbericht 2.3.2, S. 4"
+        }
+      ],
+      "quelle": {
+        "name": "Gemeinde Merzenich, Entwurf Haushaltssatzung 2027 mit Haushaltssicherungskonzept und Vorbericht (Teil 1 von 2, Stand 02.12.2026)",
+        "url": "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZWnwCaijKGRR8wyeqEI5Sf11uG_b28pX90tLU1JbWcR1/Haushaltsentwurf_2027_Teil_1_von_2.pdf",
+        "stand": "2026-12-30"
+      },
+      "weitereQuellen": [
+        {
+          "name": "Gemeinde Merzenich, Beschlussvorlage 163/2026: Einbringung der Haushaltssatzung 2027 (15.12.2026)",
+          "url": "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZf_NtmGdNF-pa7dl6YEvDaNQ7b3GR7ZAuw2kEA0YbVhN/Beschlussvorlage_163-2026.pdf",
+          "stand": "2026-12-30"
+        },
+        {
+          "name": "Gemeinde Merzenich, Entwurf Haushaltssatzung 2027 (Teil 2 von 2), Übersicht der Verbindlichkeiten",
+          "url": "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZW2qK0Z4a8m1LcRQEPn_vwsuqQRKrkooOxlaWgbpypEC/Haushaltsentwurf_2027_Teil_2_von_2.pdf",
+          "stand": "2026-12-30"
+        },
+        {
+          "name": "Gemeinde Merzenich, Mitteilungsvorlage M161/2026: Altschuldenhilfe des Bundes (15.12.2026)",
+          "url": "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZZBnCn1SgiMIXm4aNEy3Os9_islQYDGNKunrJbu3Y16o/Mitteilungsvorlage_M161-2026.pdf",
+          "stand": "2026-12-30"
+        },
+        {
+          "name": "Ministerium für Heimat, Kommunales, Bau und Digitalisierung NRW, Bescheid zur Altschuldenentlastung für die Gemeinde Merzenich (30.11.2026)",
+          "url": "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZWPfNVA2PZCPVrhRjz_wLB90v_hfCTjMMQKkSePhM3Pp/LKEG_Merzenich_358040.pdf",
+          "stand": "2026-12-30"
+        },
+        {
+          "name": "Merzenich Aktuell: Ratsbeschlüsse vom 3. Dezember 2026 zu Hebesätzen und Gebühren",
+          "url": "https://merzenich-aktuell.de/rathaus/gemeinderat-merzenich-3-dezember-2026-beschluesse-hebesaetze-hundesteuer-abwasser-2027/",
+          "stand": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "slug": "s19-merzenich-gleisarbeiten-6-januar-2027-nachtlaerm-buir-zugausfall-koeln-stellwerk",
+      "ressort": "leben",
+      "ortsteil": "merzenich",
+      "kicker": "Verkehr · Bahn",
+      "titel": "Bahn in Merzenich: Gleisarbeiten in der Nacht zum 7. Januar, danach fällt die S19 in zwei Nächten aus",
+      "dek": "Zwischen Merzenich und Buir arbeitet die Bahn vom 6. auf den 7. Januar nachts an den Gleisen, es kann laut werden. Wegen des neuen Stellwerks in Köln fahren kurz darauf in mehreren Nächten Busse statt S-Bahnen.",
+      "datum": "2026-12-31T12:00:00+01:00",
+      "artikeltyp": "kurzmeldung",
+      "relevanz": 2,
+      "ortsbezug": "Die Gleisarbeiten liegen auf der Strecke zwischen Merzenich und Buir, Anwohner in Merzenich müssen mit Lärm rechnen, und die S19 ist die S-Bahn am Bahnhof Merzenich.",
+      "themen": [
+        [
+          "bahn",
+          "Bahn"
+        ],
+        [
+          "verkehr",
+          "Verkehr"
+        ],
+        [
+          "s-bahn",
+          "S-Bahn"
+        ]
+      ],
+      "bildklasse": "verkehr.bahn.merzenich",
+      "absaetze": [
+        "Wer in Merzenich nahe der Bahnstrecke wohnt, muss Anfang Januar mit einer unruhigen Nacht rechnen. Von Mittwoch, 6. Januar, 22 Uhr, bis Donnerstag, 7. Januar, 6 Uhr, lässt die Deutsche Bahn zwischen Merzenich und Buir an den Gleisen arbeiten. Das hat die Gemeinde am 29. Dezember in Heimat-Info mitgeteilt und beruft sich dabei auf die Bahn.",
+        "Die Arbeiten sollen die Strecke betriebssicher halten. Tagsüber sei dafür wegen des dichten Zugverkehrs kein Platz, heißt es zur Begründung. Den Lärm will die Bahn so gering wie möglich halten. Ob in dieser Nacht auch Züge ausfallen, steht nicht in der Mitteilung.",
+        "Fest stehen dagegen Ausfälle in den Tagen danach. Die Bahn nimmt in Köln ein neues elektronisches Stellwerk in Betrieb und sperrt dafür große Teile des Hauptbahnhofs. Los geht es am Freitagabend, 8. Januar, um 21 Uhr, zu Ende sein soll alles am Abend des 19. Januar. Die S-Bahn fährt in dieser Zeit nach Angaben der Bahn weitgehend normal, mit Ausnahme von drei Nächten. Merzenich trifft das direkt, denn laut Verkehrsverbund Rhein-Sieg hält hier die S19.",
+        "Die erste Nacht beginnt am Freitag, 8. Januar, um 23 Uhr. Bis 5 Uhr am Samstagmorgen entfällt die S19 zwischen Köln Hansaring und Düren, also auch in Merzenich. Die zweite folgt am Donnerstag, 14. Januar, ebenfalls ab 23 Uhr: Bis 5 Uhr früh fehlt die Linie zwischen Köln-Ehrenfeld und dem Flughafen. Am härtesten wird die dritte. Am Freitag, 15. Januar, fährt die S19 ab 22 Uhr auf der ganzen Strecke nicht mehr, und zwar bis Samstag um 5 Uhr. Jedes Mal sollen Busse einspringen. Wo der Ersatzbus in Merzenich hält, nennt die Bahn in ihrer Mitteilung vom 21. Dezember nicht.",
+        "Zur Einordnung: Solche Nächte kennen Pendler hier schon. Ende Oktober fiel die S19 ab Merzenich zwei Nächte lang aus, Anfang November hielt sie nach einem Stellwerksdefekt in Köln zeitweise nicht am Flughafen. Das neue Stellwerk sollte eigentlich Ende 2025 starten, ein Softwarefehler hat das verzögert.",
+        "Wie es weitergeht: Wer in einer der Nächte fahren will, sollte die Verbindung kurz vorher in der Fahrplanauskunft oder auf zuginfo.nrw prüfen. Auch die Baustellenübersicht von go.Rheinland führt die Kölner Sperrung auf, mit Stand vom 23. Dezember."
+      ],
+      "fakten": [
+        "Gleisarbeiten zwischen Merzenich und Buir: 06.01.2027, 22 Uhr, bis 07.01.2027, 6 Uhr (Gemeinde Merzenich, Heimat-Info, 29.12.2026)",
+        "S19 entfällt Köln Hansaring bis Düren: 08.01., 23 Uhr, bis 09.01.2027, 5 Uhr (Deutsche Bahn, 21.12.2026)",
+        "S19 entfällt Köln-Ehrenfeld bis Flughafen: 14.01., 23 Uhr, bis 15.01.2027, 5 Uhr (ebenda)",
+        "S19 entfällt komplett: 15.01., 22 Uhr, bis 16.01.2027, 5 Uhr (ebenda)"
+      ],
+      "pruefung": [
+        {
+          "aussage": "Gleisbauarbeiten zwischen Merzenich und Buir in der Nacht vom 6. Januar 2027 (Mittwoch), 22 Uhr, auf den 7. Januar 2027, 6 Uhr; zur betriebssicheren Erhaltung, nur nachts wegen des dichten Zugverkehrs, Lärm möglich. Mitteilung der Gemeinde vom 29. Dezember 2026.",
+          "belege": [
+            "https://www.heimat-info.de/beitraege/35f90f5b-366b-4201-a903-c1e0d4b3a516"
+          ],
+          "stelle": "Beitrag vom 29.12.2026, 10:00 Uhr",
+          "selbstauskunft": "Amtliche Mitteilung der Gemeinde Merzenich auf ihrem Heimat-Info-Kanal, unter Berufung auf die Deutsche Bahn"
+        },
+        {
+          "aussage": "Stellwerk Köln Hauptbahnhof: Sperrung von Freitag, 8. Januar, 21 Uhr, bis Dienstag, 19. Januar 2027, 21 Uhr; S-Bahn größtenteils ohne Einschränkungen; ursprünglich Ende 2025 geplant, Softwarefehler. Pressemitteilung vom 21. Dezember 2026; go.Rheinland führt die Sperrung 08.01. bis 19.01.2027, Stand 23.12.2026 (23. Dezember).",
+          "belege": [
+            "https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/presseinformationen-regional/Baustart-im-Koelner-Bahnknoten-DB-nimmt-neues-Stellwerk-in-Betrieb--14120080",
+            "https://www.gorheinland.com/auskunft/baustellenuebersicht"
+          ],
+          "stelle": "Pressemitteilung der DB; Baustellenübersicht, Abschnitt Knoten Köln"
+        },
+        {
+          "aussage": "S 19 entfällt in der Nacht 8. Januar, 23 Uhr, bis 9. Januar, 5 Uhr, zwischen Köln Hansaring und Düren bzw. Aachen; 14. Januar, 23 Uhr, bis 15. Januar, 5 Uhr, zwischen Köln-Ehrenfeld und Köln/Bonn Flughafen; 15. Januar, 22 Uhr, bis 16. Januar, 5 Uhr, auf dem gesamten Laufweg; jeweils Ersatzverkehr mit Bussen.",
+          "belege": [
+            "https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/presseinformationen-regional/Baustart-im-Koelner-Bahnknoten-DB-nimmt-neues-Stellwerk-in-Betrieb--14120080"
+          ],
+          "stelle": "Abschnitt Zusätzliche Einschränkungen im S-Bahn-Verkehr",
+          "selbstauskunft": "Die Deutsche Bahn nennt die Ausfälle auf ihrer eigenen Infrastruktur und S-Bahn"
+        },
+        {
+          "aussage": "Am Bahnhof Merzenich hält die Linie S19.",
+          "belege": [
+            "https://www.vrs.de/en/his/haltestelle/de:05358:4738"
+          ],
+          "stelle": "Haltestellenseite Merzenich Bf"
+        },
+        {
+          "aussage": "Ausfälle der S19 ab Merzenich in zwei Nächten Ende Oktober 2026 und Stellwerksstörung in Köln Anfang November 2026.",
+          "belege": [
+            "https://merzenich-aktuell.de/leben/verkehr-ferienwoche-bahn-dueren-koeln-bismarckstrasse-a4-2026-10-26/",
+            "https://merzenich-aktuell.de/leben/s19-merzenich-flughafen-koeln-bonn-stellwerk-stoerung-umleitung-november-2026/"
+          ],
+          "stelle": "Eigenes Archiv, 25.10. und 08.11.2026",
+          "selbstauskunft": "Eigene frühere Berichte nach zuginfo.NRW und mobil.nrw"
+        }
+      ],
+      "quelle": {
+        "name": "Gemeinde Merzenich über Heimat-Info: Gleisarbeiten Merzenich (29.12.2026)",
+        "url": "https://www.heimat-info.de/beitraege/35f90f5b-366b-4201-a903-c1e0d4b3a516",
+        "stand": "2026-12-30"
+      },
+      "weitereQuellen": [
+        {
+          "name": "Deutsche Bahn, Pressemitteilung: Baustart im Kölner Bahnknoten (21.12.2026)",
+          "url": "https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/presseinformationen-regional/Baustart-im-Koelner-Bahnknoten-DB-nimmt-neues-Stellwerk-in-Betrieb--14120080",
+          "stand": "2026-12-30"
+        },
+        {
+          "name": "Verkehrsverbund Rhein-Sieg, Haltestelle Merzenich Bahnhof",
+          "url": "https://www.vrs.de/en/his/haltestelle/de:05358:4738",
+          "stand": "2026-12-30"
+        },
+        {
+          "name": "go.Rheinland, Baustellenübersicht (Stand 23.12.2026)",
+          "url": "https://www.gorheinland.com/auskunft/baustellenuebersicht",
+          "stand": "2026-12-30"
+        },
+        {
+          "name": "Merzenich Aktuell: Bahn, Bismarckstraße, A4 (25.10.2026)",
+          "url": "https://merzenich-aktuell.de/leben/verkehr-ferienwoche-bahn-dueren-koeln-bismarckstrasse-a4-2026-10-26/",
+          "stand": "2026-12-30"
+        },
+        {
+          "name": "Merzenich Aktuell: S19 hält nicht am Flughafen (08.11.2026)",
+          "url": "https://merzenich-aktuell.de/leben/s19-merzenich-flughafen-koeln-bonn-stellwerk-stoerung-umleitung-november-2026/",
+          "stand": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "slug": "tu-hambach-2027-buergewald-merzenich-23-bis-26-juni-aufruf-mitgestaltung",
+      "ressort": "leben",
+      "ortsteil": "buergewald",
+      "kicker": "Bürgewald · Strukturwandel",
+      "titel": "Bürgewald (Merzenich): „tu! Hambach“ kommt vom 23. bis 26. Juni 2027 zurück",
+      "dek": "Die Temporäre Universität Hambach plant ihre fünfte Ausgabe im früheren Tagebaudorf. Diesmal geht es um regionale Identität. Wer selbst etwas beitragen will, soll sich ab Anfang 2027 melden können.",
+      "datum": "2026-12-31T12:02:00+01:00",
+      "artikeltyp": "kurzmeldung",
+      "relevanz": 3,
+      "ortsbezug": "Die tu! Hambach findet in Bürgewald in der Gemeinde Merzenich statt, die Gemeinde trägt die Veranstaltung mit.",
+      "themen": [
+        [
+          "buergewald",
+          "Bürgewald"
+        ],
+        [
+          "strukturwandel",
+          "Strukturwandel"
+        ],
+        [
+          "veranstaltungen",
+          "Veranstaltungen"
+        ]
+      ],
+      "bildklasse": "leben.buergewald",
+      "absaetze": [
+        "In Bürgewald wird auch im kommenden Sommer diskutiert, gebaut und gefeiert. Die nächste „tu! Hambach“ ist von Mittwoch, 23. Juni, bis Samstag, 26. Juni 2027, geplant. Den Termin hat die Gemeinde Merzenich am 28. Dezember in Heimat-Info bekannt gegeben. Das Motto lautet „Regionale Identität(en) im Wandel“.",
+        "Die Abkürzung steht für Temporäre Universität Hambach. Gemeint ist keine Hochschule mit Einschreibung, sondern ein offenes Treffen auf Zeit: Forschende, Studierende, Vereine und Nachbarn sprechen darüber, was nach der Braunkohle aus der Gegend wird. Getragen wird das Format nach Angaben der RWTH Aachen von der Hochschule, der Neuland Hambach GmbH und der Gemeinde Merzenich.",
+        "Zur Einordnung: 2027 wäre es die fünfte Ausgabe. Den Anfang machte 2023 eine Projektwoche vom 17. bis 24. Juni, damals hieß der Ort noch Morschenich-Alt. 2024 dauerte das Treffen vier Tage, 2025 nur zwei. In diesem Jahr waren es fünf, vom 10. bis 14. Juni. Mehr als 70 Initiativen, Vereine und Einzelpersonen hatten laut RWTH am Programm 2026 mitgearbeitet, mit Workshops, Vorträgen, Ausstellungen, Musik und Filmen. Zentrum war die ehemalige Kita an der Ellener Straße.",
+        "Für Bürgewald fällt der Termin in ein Jahr mit vielen offenen Fragen. Im Februar und März sind zwei Workshops zum geplanten Gemeinschaftsort rund um die Kirche angesetzt, darüber hat Merzenich Aktuell am 26. Dezember berichtet. Nach dem Haushaltsentwurf der Gemeinde sind für die Entwicklung des Ortes 2027 rund 6,7 Millionen Euro vorgesehen, der größte Teil davon Fördergeld.",
+        "Wie es weitergeht: Anfang 2027 soll ein Aufruf zum Mitgestalten starten, ein genaues Datum nennt die Gemeinde nicht. Auch Uhrzeiten, Veranstaltungsorte und Programm sind noch offen. Vereine und Gruppen aus Merzenich und den Ortsteilen, die einen Beitrag planen, können sich den Zeitraum schon vormerken. In unserem Terminkalender steht er ebenfalls, Einzelheiten ergänzen wir, sobald sie veröffentlicht sind."
+      ],
+      "fakten": [
+        "Termin: 23. bis 26. Juni 2027 in Bürgewald, Motto „Regionale Identität(en) im Wandel“ (Gemeinde Merzenich, Heimat-Info, 28.12.2026)",
+        "Bisherige Ausgaben: 17. bis 24.06.2023, 12. bis 15.06.2024, 27. und 28.06.2025, 10. bis 14.06.2026 (RWTH Aachen, REVIERa)",
+        "Träger: RWTH Aachen, Neuland Hambach GmbH, Gemeinde Merzenich (ebenda)"
+      ],
+      "pruefung": [
+        {
+          "aussage": "Die tu! Hambach 2027 ist vom 23. bis 26. Juni 2027 (Mittwoch bis Samstag) in Bürgewald geplant, Motto „Regionale Identität(en) im Wandel“, Aufruf zur Mitgestaltung Anfang 2027; Mitteilung vom 28. Dezember 2026.",
+          "belege": [
+            "https://www.heimat-info.de/beitraege/14ca1964-f01c-47a8-8fa9-8bce23d2aae9"
+          ],
+          "stelle": "Beitrag vom 28.12.2026, 10:00 Uhr",
+          "selbstauskunft": "Die Gemeinde Merzenich ist Mitträgerin und kündigt die eigene Veranstaltung auf ihrem Kanal an"
+        },
+        {
+          "aussage": "Gemeinsame Initiative der RWTH Aachen, der Neuland Hambach GmbH und der Gemeinde Merzenich. Ausgaben: 17. bis 24. Juni 2023 (Projektwoche, Morschenich-Alt), 12. bis 15. Juni 2024 (vier Tage), 27. und 28. Juni 2025 (zwei Tage), 10. bis 14. Juni 2026 (fünf Tage); 2027 wäre die fünfte.",
+          "belege": [
+            "https://www.reviera.rwth-aachen.de/cms/reviera/Transformation-gestalten/~bkeurw/tu-Temporaere-Universitaet/",
+            "https://www.reviera.rwth-aachen.de/cms/reviera/Aktivitaeten/~boppej/Rueckblick-tu-Hambach/"
+          ],
+          "stelle": "Seite tu! Temporäre Universität; Nachlese 2025",
+          "selbstauskunft": "Die RWTH Aachen ist Mitveranstalterin und nennt ihre eigenen Veranstaltungsdaten"
+        },
+        {
+          "aussage": "2026: Hauptort ehemalige Kita in Bürgewald, Ellener Straße; Programm mit über 70 Initiativen, Vereinen, Institutionen und Einzelpersonen; Workshops, Vorträge, Ausstellungen, Musik, Filme.",
+          "belege": [
+            "https://www.reviera.rwth-aachen.de/cms/reviera/Aktivitaeten/~bsteiv/Save-the-date-tu-Hambach/"
+          ],
+          "stelle": "Programmseite vom 19.05.2026",
+          "selbstauskunft": "Die RWTH Aachen ist Mitveranstalterin und beschreibt das eigene Programm"
+        },
+        {
+          "aussage": "Haushaltsentwurf 2027: 6.736.383 Euro (rund 6,7 Millionen) für die Entwicklung Bürgewald, Förderung 97,5 Prozent. Zwei Workshops am 2. Februar und 4. März 2027, Bericht vom 26. Dezember 2026.",
+          "belege": [
+            "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZWnwCaijKGRR8wyeqEI5Sf11uG_b28pX90tLU1JbWcR1/Haushaltsentwurf_2027_Teil_1_von_2.pdf",
+            "https://merzenich-aktuell.de/rathaus/buergewald-merzenich-kirche-stuetzkonstruktion-workshops-gemeinschaftlicher-ort-februar-maerz-2027/"
+          ],
+          "stelle": "Investitionsplan, I-511-005; eigener Bericht"
+        }
+      ],
+      "quelle": {
+        "name": "Gemeinde Merzenich über Heimat-Info: tu! Hambach auch 2027 (28.12.2026)",
+        "url": "https://www.heimat-info.de/beitraege/14ca1964-f01c-47a8-8fa9-8bce23d2aae9",
+        "stand": "2026-12-30"
+      },
+      "weitereQuellen": [
+        {
+          "name": "RWTH Aachen, REVIERa: tu! Temporäre Universität Hambach",
+          "url": "https://www.reviera.rwth-aachen.de/cms/reviera/Transformation-gestalten/~bkeurw/tu-Temporaere-Universitaet/",
+          "stand": "2026-12-30"
+        },
+        {
+          "name": "RWTH Aachen, REVIERa: Programm tu! Hambach 2026 (19.05.2026)",
+          "url": "https://www.reviera.rwth-aachen.de/cms/reviera/Aktivitaeten/~bsteiv/Save-the-date-tu-Hambach/",
+          "stand": "2026-12-30"
+        },
+        {
+          "name": "RWTH Aachen, REVIERa: Nachlese tu! Hambach 2025",
+          "url": "https://www.reviera.rwth-aachen.de/cms/reviera/Aktivitaeten/~boppej/Rueckblick-tu-Hambach/",
+          "stand": "2026-12-30"
+        },
+        {
+          "name": "Gemeinde Merzenich, Entwurf Haushaltssatzung 2027, Investitionsplan",
+          "url": "https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZWnwCaijKGRR8wyeqEI5Sf11uG_b28pX90tLU1JbWcR1/Haushaltsentwurf_2027_Teil_1_von_2.pdf",
+          "stand": "2026-12-30"
+        },
+        {
+          "name": "Merzenich Aktuell: Kirche Bürgewald und Workshops (26.12.2026)",
+          "url": "https://merzenich-aktuell.de/rathaus/buergewald-merzenich-kirche-stuetzkonstruktion-workshops-gemeinschaftlicher-ort-februar-maerz-2027/",
+          "stand": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}

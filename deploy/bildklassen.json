@@ -388,6 +388,13 @@
         "seminarraum"
       ]
     },
+    "verkehr.bahn.merzenich": {
+      "titel": "Bahnthema am Haltepunkt Merzenich (Archivfoto des Bahnsteigs, kein Foto der Arbeiten)",
+      "motive": [
+        "bahnsteig-merzenich",
+        "s-bahn"
+      ]
+    },
     "verkehr.bahn": {
       "titel": "Bahn und S-Bahn: Störung, Zugausfall, Umleitung, Ersatzverkehr (Symbolbild, kein Foto des gemeldeten Ereignisses)",
       "motive": [

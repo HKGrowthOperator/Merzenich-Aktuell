@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:fruehstuecks-und-spieletreff-fuer-senior-innen-merzenich-2027-01-06@mer
  zenich-aktuell.de
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART:20270106T080000Z
 DTEND:20270106T100000Z
 SUMMARY:Frühstücks- und Spieletreff für Senior:innen

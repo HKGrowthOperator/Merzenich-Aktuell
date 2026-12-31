@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:tu! Hambach 2027 in Bürgewald
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:tu-hambach-buergewald-2027-06-23@merzenich-aktuell.de
+DTSTAMP:20261231T060000Z
+DTSTART:20270622T220000Z
+DTEND:20270626T215900Z
+SUMMARY:tu! Hambach 2027 in Bürgewald
+DESCRIPTION:Vom 23. bis 26. Juni 2027 findet in Bürgewald wieder die tu! H
+ ambach statt. Das Motto lautet „Regionale Identität(en) im Wandel“.\n
+ Veranstalter: tu! Hambach\nhttps://merzenichaktuell.hk-growthoperator.de/t
+ ermine/tu-hambach-buergewald-2027-06-23/
+LOCATION:Bürgewald
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/tu-hambach-buerge
+ wald-2027-06-23/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

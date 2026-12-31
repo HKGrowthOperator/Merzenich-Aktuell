@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-26T21:30:00+01:00",
- "anzahl": 259,
+ "generated": "2026-12-31T12:02:00+01:00",
+ "anzahl": 263,
  "bestand": {
-  "gesamt": 259,
+  "gesamt": 263,
   "ressorts": {
    "nachrichten": 0,
    "blaulicht": 76,
    "sport": 35,
-   "rathaus": 55,
-   "leben": 57,
+   "rathaus": 57,
+   "leben": 59,
    "wirtschaft": 9,
    "tipp": 0,
    "menschen": 7,
@@ -16,16 +16,16 @@
    "kultur": 0
   },
   "ortsteile": {
-   "merzenich": 185,
+   "merzenich": 188,
    "golzheim": 28,
    "girbelsrath": 23,
    "morschenich": 13,
-   "buergewald": 10,
+   "buergewald": 11,
    "region": 0
   },
   "listen": {
    "/nachrichten/": {
-    "anzahl": 259,
+    "anzahl": 263,
     "liste": "gepflegt"
    },
    "/blaulicht/": {
@@ -37,11 +37,11 @@
     "liste": "gepflegt"
    },
    "/rathaus/": {
-    "anzahl": 55,
+    "anzahl": 57,
     "liste": "gepflegt"
    },
    "/leben/": {
-    "anzahl": 57,
+    "anzahl": 59,
     "liste": "gepflegt"
    },
    "/wirtschaft/": {
@@ -65,7 +65,7 @@
     "liste": "keine Seite"
    },
    "/merzenich/": {
-    "anzahl": 185,
+    "anzahl": 188,
     "liste": "gepflegt"
    },
    "/golzheim/": {
@@ -81,7 +81,7 @@
     "liste": "gepflegt"
    },
    "/buergewald/": {
-    "anzahl": 10,
+    "anzahl": 11,
     "liste": "gepflegt"
    }
   },
@@ -101,6 +101,178 @@
  },
  "hinweis": "Kanonischer Inhaltsindex, erzeugt von deploy/inhaltsindex.mjs aus den Artikelseiten. Alle Listen, Feeds und die Startseite werden daraus gebaut.",
  "artikel": [
+  {
+   "id": "2026-12-31-tu-hambach-2027-buergewald-merzenich-23-bis-26-juni-aufruf-mitgestaltung",
+   "url": "/leben/tu-hambach-2027-buergewald-merzenich-23-bis-26-juni-aufruf-mitgestaltung/",
+   "titel": "Bürgewald (Merzenich): „tu! Hambach“ kommt vom 23. bis 26. Juni 2027 zurück",
+   "teaser": "Die Temporäre Universität Hambach plant ihre fünfte Ausgabe im früheren Tagebaudorf. Diesmal geht es um regionale Identität. Wer selbst etwas beitragen will, soll sich ab Anfang 2027 melden können.",
+   "kicker": "Bürgewald · Strukturwandel",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "buergewald",
+   "datum": "2026-12-31T12:02:00+01:00",
+   "aktualisiert": "2026-12-31T12:02:00+01:00",
+   "lesezeit": "2 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "buergewald",
+     "label": "Bürgewald"
+    },
+    {
+     "slug": "strukturwandel",
+     "label": "Strukturwandel"
+    },
+    {
+     "slug": "veranstaltungen",
+     "label": "Veranstaltungen"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/themen/themen-25-7e1a7afdf3.jpg",
+    "srcset": "/assets/editorial-pools/themen/themen-25-7e1a7afdf3-480.webp 480w, /assets/editorial-pools/themen/themen-25-7e1a7afdf3-800.webp 800w, /assets/editorial-pools/themen/themen-25-7e1a7afdf3-1200.webp 1200w, /assets/editorial-pools/themen/themen-25-7e1a7afdf3.jpg 1920w",
+    "alt": "Eine der Hauptstraßen des Geisterortes Morschenich bei Merzenich. Leerstand bedingt durch den Tagebau Hambach der RWE",
+    "width": 1920,
+    "height": 1440,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Stefan Oberreuter / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-31-s19-merzenich-gleisarbeiten-6-januar-2027-nachtlaerm-buir-zugausfall-koeln-stellwerk",
+   "url": "/leben/s19-merzenich-gleisarbeiten-6-januar-2027-nachtlaerm-buir-zugausfall-koeln-stellwerk/",
+   "titel": "Bahn in Merzenich: Gleisarbeiten in der Nacht zum 7. Januar, danach fällt die S19 in zwei Nächten aus",
+   "teaser": "Zwischen Merzenich und Buir arbeitet die Bahn vom 6. auf den 7. Januar nachts an den Gleisen, es kann laut werden. Wegen des neuen Stellwerks in Köln fahren kurz darauf in mehreren Nächten Busse statt S-Bahnen.",
+   "kicker": "Verkehr · Bahn",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-31T12:00:00+01:00",
+   "aktualisiert": "2026-12-31T12:00:00+01:00",
+   "lesezeit": "2 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "bahn",
+     "label": "Bahn"
+    },
+    {
+     "slug": "verkehr",
+     "label": "Verkehr"
+    },
+    {
+     "slug": "s-bahn",
+     "label": "S-Bahn"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-17-3eaf51d153.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-17-3eaf51d153-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-17-3eaf51d153-800.webp 800w, /assets/editorial-pools/aktuell/aktuell-17-3eaf51d153-1200.webp 1200w, /assets/editorial-pools/aktuell/aktuell-17-3eaf51d153.jpg 1920w",
+    "alt": "S12 Haltepunkt Merzenich, Bahnsteig",
+    "width": 1920,
+    "height": 1440,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Michel Voss / Wikimedia Commons · CC BY-SA 3.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-31-merzenich-haushaltsentwurf-2027-minus-5-7-millionen-ueberschuldung-2028-grundsteuer-b-hebesaetze-bis-2036",
+   "url": "/rathaus/merzenich-haushaltsentwurf-2027-minus-5-7-millionen-ueberschuldung-2028-grundsteuer-b-hebesaetze-bis-2036/",
+   "titel": "Haushalt 2027 in Merzenich: 5,7 Millionen Euro Minus, ab 2028 droht die Überschuldung",
+   "teaser": "Der Entwurf für den Haushalt 2027 steht im Ratsinformationssystem. Er plant 37,6 Millionen Euro für Investitionen, neue Kredite und jedes Jahr höhere Hebesätze. Einwendungen sind ab dem 15. Januar möglich, beschließen soll der Rat am 11. März.",
+   "kicker": "Rathaus · Haushalt",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-31T11:58:00+01:00",
+   "aktualisiert": "2026-12-31T11:58:00+01:00",
+   "lesezeit": "5 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "haushalt",
+     "label": "Haushalt"
+    },
+    {
+     "slug": "gemeindefinanzen",
+     "label": "Gemeindefinanzen"
+    },
+    {
+     "slug": "steuern",
+     "label": "Steuern und Gebühren"
+    },
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-33-8624bfd55e.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-33-8624bfd55e-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-33-8624bfd55e-800.webp 800w, /assets/editorial-pools/aktuell/aktuell-33-8624bfd55e.jpg 800w",
+    "alt": "Rathaus Merzenich, abends rot angestrahlt",
+    "width": 800,
+    "height": 640,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Gemeinde Merzenich",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-31-merzenich-lindenplatz-burgstrasse-investor-zieht-sich-zurueck-gemeinde-sucht-neue-interessenten-2027",
+   "url": "/rathaus/merzenich-lindenplatz-burgstrasse-investor-zieht-sich-zurueck-gemeinde-sucht-neue-interessenten-2027/",
+   "titel": "Lindenplatz in Merzenich: Bauprojekt geplatzt, Gemeinde will neue Investoren gezielt ansprechen",
+   "teaser": "Der bisherige Interessent für das Grundstück an der Burgstraße hat seinen Bauantrag zurückgezogen. Wohnungen, Gewerbe und möglichst Gastronomie sollen trotzdem kommen.",
+   "kicker": "Rathaus · Ortskern",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-31T11:56:00+01:00",
+   "aktualisiert": "2026-12-31T11:56:00+01:00",
+   "lesezeit": "2 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "ortskern",
+     "label": "Ortskern"
+    },
+    {
+     "slug": "bauen",
+     "label": "Bauen"
+    },
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-34-12d812f7a9.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-34-12d812f7a9-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-34-12d812f7a9.jpg 600w",
+    "alt": "Rathaus Merzenich mit Rosenbeet",
+    "width": 600,
+    "height": 800,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Gemeinde Merzenich",
+    "symbol": true,
+    "stufe": "C"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
   {
    "id": "2026-12-26-buergewald-merzenich-kirche-stuetzkonstruktion-workshops-gemeinschaftlicher-ort-februar-maerz-2027",
    "url": "/rathaus/buergewald-merzenich-kirche-stuetzkonstruktion-workshops-gemeinschaftlicher-ort-februar-maerz-2027/",
@@ -10733,11 +10905,21 @@
   }
  ],
  "aufmacher": {
-  "id": "2026-12-26-buergewald-merzenich-kirche-stuetzkonstruktion-workshops-gemeinschaftlicher-ort-februar-maerz-2027",
-  "url": "/rathaus/buergewald-merzenich-kirche-stuetzkonstruktion-workshops-gemeinschaftlicher-ort-februar-maerz-2027/",
-  "titel": "Bürgewald (Merzenich): Kirche gestützt, Workshops zum Gemeinschaftsort am 2. Februar und 4. März"
+  "id": "2026-12-31-tu-hambach-2027-buergewald-merzenich-23-bis-26-juni-aufruf-mitgestaltung",
+  "url": "/leben/tu-hambach-2027-buergewald-merzenich-23-bis-26-juni-aufruf-mitgestaltung/",
+  "titel": "Bürgewald (Merzenich): „tu! Hambach“ kommt vom 23. bis 26. Juni 2027 zurück"
  },
  "nebenmeldungen": [
+  {
+   "id": "2026-12-31-s19-merzenich-gleisarbeiten-6-januar-2027-nachtlaerm-buir-zugausfall-koeln-stellwerk",
+   "url": "/leben/s19-merzenich-gleisarbeiten-6-januar-2027-nachtlaerm-buir-zugausfall-koeln-stellwerk/",
+   "titel": "Bahn in Merzenich: Gleisarbeiten in der Nacht zum 7. Januar, danach fällt die S19 in zwei Nächten aus"
+  },
+  {
+   "id": "2026-12-31-merzenich-haushaltsentwurf-2027-minus-5-7-millionen-ueberschuldung-2028-grundsteuer-b-hebesaetze-bis-2036",
+   "url": "/rathaus/merzenich-haushaltsentwurf-2027-minus-5-7-millionen-ueberschuldung-2028-grundsteuer-b-hebesaetze-bis-2036/",
+   "titel": "Haushalt 2027 in Merzenich: 5,7 Millionen Euro Minus, ab 2028 droht die Überschuldung"
+  },
   {
    "id": "2026-12-26-feuerwehr-merzenich-wehrleitung-bestaetigt-zweiter-stellvertretender-wehrleiter-2026",
    "url": "/rathaus/feuerwehr-merzenich-wehrleitung-bestaetigt-zweiter-stellvertretender-wehrleiter-2026/",
@@ -10747,16 +10929,6 @@
    "id": "2026-12-26-merzenich-hambach-loop-foerderung-10-6-millionen-euro-erste-23-kilometer",
    "url": "/rathaus/merzenich-hambach-loop-foerderung-10-6-millionen-euro-erste-23-kilometer/",
    "titel": "Merzenich am Hambach Loop: Bund und Land geben 10,6 Millionen Euro für 23 Kilometer Rundweg"
-  },
-  {
-   "id": "2026-12-26-a4-merzenich-langerwehe-deckensanierung-engstellen-richtung-aachen-bis-15-maerz-2027",
-   "url": "/leben/a4-merzenich-langerwehe-deckensanierung-engstellen-richtung-aachen-bis-15-maerz-2027/",
-   "titel": "A4 bei Merzenich: Engstellen Richtung Aachen bis 15. März wegen Deckensanierung"
-  },
-  {
-   "id": "2026-12-26-festschrift-800-jahre-merzenich-erschienen-preis-35-euro-verkauf-rathaus",
-   "url": "/leben/festschrift-800-jahre-merzenich-erschienen-preis-35-euro-verkauf-rathaus/",
-   "titel": "Festschrift „800 Jahre Merzenich“ erschienen: 35 Euro im Rathaus, ab Februar 40 Euro"
   }
  ],
  "startseitenMotive": {
@@ -10774,10 +10946,11 @@
   "editorial-pools/aktuell/aktuell-04-01b3540d7f": 1,
   "editorial-pools/aktuell/aktuell-07-d923824479": 2,
   "editorial-pools/aktuell/aktuell-13-33d9d347f2": 1,
+  "editorial-pools/aktuell/aktuell-17-3eaf51d153": 1,
   "editorial-pools/aktuell/aktuell-31-57ea8000a6": 2,
   "editorial-pools/aktuell/aktuell-32-24be9a0c1c": 2,
   "editorial-pools/aktuell/aktuell-33-8624bfd55e": 2,
-  "editorial-pools/aktuell/aktuell-34-12d812f7a9": 1,
+  "editorial-pools/aktuell/aktuell-34-12d812f7a9": 2,
   "editorial-pools/blaulicht/blaulicht-10-85fcb93e91": 1,
   "editorial-pools/blaulicht/blaulicht-13-f2236bb05e": 1,
   "editorial-pools/digitaldetail/digitaldetail-01-8758d856d5": 1,
@@ -10785,7 +10958,6 @@
   "editorial-pools/feuerwehr/feuerwehr-05-64a62b437a": 1,
   "editorial-pools/feuerwehr/feuerwehr-17-06a888ad36": 1,
   "editorial-pools/feuerwehr/feuerwehr-19-1b61ac5382": 1,
-  "editorial-pools/polizei/polizei-10-b2dae76ca0": 1,
   "editorial-pools/technik/technik-04-149fab0f23": 1,
   "editorial-pools/themen/themen-07-fe61f0f669": 1,
   "editorial-pools/themen/themen-12-1e67d8491e": 1,
@@ -10805,15 +10977,14 @@
   "places/golzheim": 1,
   "places/merzenich": 1,
   "places/morschenich": 1,
-  "responsive/0f626136429ef9": 1,
   "responsive/37c79d0e603f3a": 1,
   "responsive/49833d3edfa958": 1,
   "responsive/5191bb10b6a3de": 1
  },
  "buehnenMotive": [
+  "editorial-pools/aktuell/aktuell-17-3eaf51d153",
   "editorial-pools/aktuell/aktuell-33-8624bfd55e",
   "editorial-pools/feuerwehr/feuerwehr-05-64a62b437a",
-  "editorial-pools/themen/themen-07-fe61f0f669",
   "editorial-pools/themen/themen-25-7e1a7afdf3",
   "editorial-pools/wirtschaft/wirtschaft-05-94380a1858"
  ],
