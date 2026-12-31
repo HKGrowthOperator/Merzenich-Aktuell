@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-12-26-claude-nachhol.md",
+  "latest_dossier": "dossiers/2026-12-31-claude-nachhol.md",
   "source_check_window": {
     "start": "2026-12-11T12:04:51+01:00",
     "end": "2026-12-11T12:08:00+01:00",
@@ -16494,6 +16494,66 @@
       "article_id": null,
       "implementation_commit": "e0057f75",
       "notes": "Nachhol-Lauf 26.12. (Zeitraum 25.11. bis 26.12.) umgesetzt."
+    },
+    {
+      "id": "MA-LINDENPLATZ-INVESTOREN-2027",
+      "priority": "P2",
+      "location_section": "Gemeinde",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "dossier": "dossiers/2026-12-31-claude-nachhol.md",
+      "workflow_status": "uebernommen",
+      "last_checked_at": "2026-12-31T12:02:00+01:00",
+      "article_path": "/rathaus/merzenich-lindenplatz-burgstrasse-investor-zieht-sich-zurueck-gemeinde-sucht-neue-interessenten-2027/",
+      "article_id": null,
+      "implementation_commit": "db4a7d0e",
+      "notes": "Nachholpaket 31.12. umgesetzt."
+    },
+    {
+      "id": "MA-HAUSHALTSENTWURF-2027",
+      "priority": "P2",
+      "location_section": "Gemeinde",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "dossier": "dossiers/2026-12-31-claude-nachhol.md",
+      "workflow_status": "uebernommen",
+      "last_checked_at": "2026-12-31T12:02:00+01:00",
+      "article_path": "/rathaus/merzenich-haushaltsentwurf-2027-minus-5-7-millionen-ueberschuldung-2028-grundsteuer-b-hebesaetze-bis-2036/",
+      "article_id": null,
+      "implementation_commit": "db4a7d0e",
+      "notes": "Nachholpaket 31.12. umgesetzt."
+    },
+    {
+      "id": "MA-S19-GLEISARBEITEN-JANUAR-2027",
+      "priority": "P2",
+      "location_section": "Gemeinde",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "dossier": "dossiers/2026-12-31-claude-nachhol.md",
+      "workflow_status": "uebernommen",
+      "last_checked_at": "2026-12-31T12:02:00+01:00",
+      "article_path": "/leben/s19-merzenich-gleisarbeiten-6-januar-2027-nachtlaerm-buir-zugausfall-koeln-stellwerk/",
+      "article_id": null,
+      "implementation_commit": "db4a7d0e",
+      "notes": "Nachholpaket 31.12. umgesetzt."
+    },
+    {
+      "id": "MA-TU-HAMBACH-2027",
+      "priority": "P2",
+      "location_section": "Gemeinde",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "dossier": "dossiers/2026-12-31-claude-nachhol.md",
+      "workflow_status": "uebernommen",
+      "last_checked_at": "2026-12-31T12:02:00+01:00",
+      "article_path": "/leben/tu-hambach-2027-buergewald-merzenich-23-bis-26-juni-aufruf-mitgestaltung/",
+      "article_id": null,
+      "implementation_commit": "db4a7d0e",
+      "notes": "Nachholpaket 31.12. umgesetzt."
     }
   ],
   "archive": {
@@ -21210,6 +21270,19 @@
       "implementation_commit": "e0057f75",
       "summary": "Nachhol-Lauf für die ausgefallenen Läufe 25.11. bis 26.12. auf Auftrag des Betreibers: 9 neue Meldungen (Gemeinderat 03.12., Haushalt 2027, Jahreswechsel-Service, Fußball Winterpause, Hambach Loop, A4, Festschrift, Bürgewald, Wehrleitung), 37 neue Termine bis 28.02.2027, Sportstand neu.",
       "new_articles": 9,
+      "corrections": 0
+    },
+    {
+      "date": "2026-12-31",
+      "edition": "nachhol",
+      "by": "Claude",
+      "dossier": "dossiers/2026-12-31-claude-nachhol.md",
+      "compared_with": "dossiers/2026-12-12-mittags.md",
+      "compared_with_claude": "dossiers/2026-12-26-claude-nachhol.md",
+      "base_commit": "68c8d71a",
+      "implementation_commit": "db4a7d0e",
+      "summary": "Nachholpaket aus den Läufen vom 30. und 31.12.: 4 neue Meldungen (Lindenplatz, Haushaltsentwurf 2027, Gleisarbeiten und S19, tu! Hambach 2027), 3 neue Termine, 17 Termine bestätigt.",
+      "new_articles": 4,
       "corrections": 0
     }
   ]
