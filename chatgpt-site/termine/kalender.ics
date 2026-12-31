@@ -429,7 +429,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jahresabschlussmesse-st-laurentius-merzenich-2026-12-31@merzenich-aktue
  ll.de
-DTSTAMP:20261226T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART:20261231T153000Z
 SUMMARY:Jahresabschlussmesse in St. Laurentius
 DESCRIPTION:An Silvester\, Donnerstag\, 31. Dezember\, feiert die Pfarrgeme
@@ -444,7 +444,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:neujahrsmesse-golzheim-2027-01-01@merzenich-aktuell.de
-DTSTAMP:20261226T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART:20270101T100000Z
 SUMMARY:Neujahrsmesse zum Hochfest der Gottesmutter Maria in Golzheim
 DESCRIPTION:Am Neujahrstag\, Freitag\, 1. Januar\, feiert die Pfarrgemeinde
@@ -459,7 +459,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:taize-gottesdienst-morschenich-2027-01-03@merzenich-aktuell.de
-DTSTAMP:20261116T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART:20270103T160000Z
 SUMMARY:Taizé-Gottesdienst in der Lambertuskapelle Morschenich
 DESCRIPTION:Am Sonntag\, 3. Januar 2027\, wird um 17 Uhr in Morschenich ein
@@ -474,7 +474,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fruehstuecks-und-spieletreff-fuer-senior-innen-merzenich-2027-01-06@mer
  zenich-aktuell.de
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART:20270106T080000Z
 DTEND:20270106T100000Z
 SUMMARY:Frühstücks- und Spieletreff für Senior:innen
@@ -491,7 +491,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sternsinger-aussendung-st-laurentius-merzenich-2027-01-06@merzenich-akt
  uell.de
-DTSTAMP:20261226T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART:20270106T090000Z
 SUMMARY:Aussendung der Sternsinger mit Empfang im Rathaus
 DESCRIPTION:Am Mittwoch\, 6. Januar\, werden die Sternsinger um 10 Uhr in S
@@ -506,7 +506,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:schadstoffmobil-merzenich-2027-01-08@merzenich-aktuell.de
-DTSTAMP:20261226T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART:20270108T150000Z
 DTEND:20270108T170000Z
 SUMMARY:Schadstoffmobil am Schützenplatz
@@ -523,7 +523,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tanzturnier-kg-jonge-vom-berg-weinberghalle-2027-01-09@merzenich-aktuel
  l.de
-DTSTAMP:20261103T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART:20270109T080000Z
 DTEND:20270109T160000Z
 SUMMARY:Tanzturnier der KG Jonge vom Berg in der Weinberghalle
@@ -540,7 +540,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dankmesse-sternsinger-st-laurentius-merzenich-2027-01-10@merzenich-aktu
  ell.de
-DTSTAMP:20261226T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART:20270110T083000Z
 SUMMARY:Dankmesse der Sternsinger
 DESCRIPTION:Nach ihren Hausbesuchen feiern die Sternsinger am Sonntag\, 10.
@@ -556,7 +556,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:kg-golzheim-karnevalistischer-fruehschoppen-2027-01-10@merzenich-aktuel
  l.de
-DTSTAMP:20261112T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART:20270110T100000Z
 SUMMARY:Karnevalistischer Frühschoppen der KG Golzheim
 DESCRIPTION:Die KG Mir hahle Poohl Golzheim empfängt am Sonntag\, 10. Janu
@@ -572,7 +572,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:firmvorbereitung-startnachmittag-morschenich-2027-01-10@merzenich-aktue
  ll.de
-DTSTAMP:20261226T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART:20270110T130000Z
 DTEND:20270110T143000Z
 SUMMARY:Info- und Startnachmittag zur Firmvorbereitung 2027
@@ -589,7 +589,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:vhs-bildvortrag-wien-marienhof-2027-01-12@merzenich-aktuell.de
-DTSTAMP:20261104T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART:20270112T143000Z
 DTEND:20270112T153000Z
 SUMMARY:VHS-Bildvortrag „Wien“ im Seniorenhaus Marienhof
@@ -605,7 +605,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:gemeinderat-sitzung-2027-01-13@merzenich-aktuell.de
-DTSTAMP:20261226T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART:20270113T170000Z
 SUMMARY:9. Sitzung des Gemeinderates: Einbringung des Haushalts 2027
 DESCRIPTION:Der Gemeinderat kommt am Mittwoch\, 13. Januar\, um 18 Uhr im R
@@ -620,7 +620,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jugendgremium-sitzung-2027-01-13@merzenich-aktuell.de
-DTSTAMP:20261226T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART:20270113T170000Z
 DTEND:20270113T183000Z
 SUMMARY:Sitzung des Jugendgremiums
@@ -635,7 +635,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:weihnachtsbaumabfuhr-merzenich-2027-01-14@merzenich-aktuell.de
-DTSTAMP:20261226T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART:20270114T050000Z
 SUMMARY:Abfuhr der Weihnachtsbäume
 DESCRIPTION:Am Donnerstag\, 14. Januar\, werden die Weihnachtsbäume abgeho
@@ -649,13 +649,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:haupt-und-finanzausschuss-sitzung-2027-01-14@merzenich-aktuell.de
-DTSTAMP:20261226T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART:20270114T170000Z
 SUMMARY:Haupt- und Finanzausschuss: Haushalt 2027 in erster Lesung
 DESCRIPTION:Am Donnerstag\, 14. Januar\, berät der Haupt- und Finanzaussch
- uss um 18 Uhr im Ratssaal den Haushaltsentwurf 2027 in erster Lesung.\nVer
- anstalter: Gemeinde Merzenich\nhttps://merzenichaktuell.hk-growthoperator.
- de/termine/haupt-und-finanzausschuss-sitzung-2027-01-14/
+ uss um 18 Uhr im Ratssaal den Haushaltsentwurf 2027 in erster Lesung. Weit
+ ere Themen sind der Lindenplatz und die Gebühren für den Winterdienst.\n
+ Veranstalter: Gemeinde Merzenich\nhttps://merzenichaktuell.hk-growthoperat
+ or.de/termine/haupt-und-finanzausschuss-sitzung-2027-01-14/
 LOCATION:Rathaus Merzenich\, Ratssaal
 URL:https://merzenichaktuell.hk-growthoperator.de/termine/haupt-und-finanza
  usschuss-sitzung-2027-01-14/
@@ -774,7 +775,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:schluesseluebergabe-weinberghalle-merzenich-2027-01-24@merzenich-aktuel
  l.de
-DTSTAMP:20261226T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART:20270124T101100Z
 SUMMARY:Schlüsselübergabe: Zosamme sin mir jeck in Merzenich
 DESCRIPTION:Am Sonntag\, 24. Januar\, übernehmen die Jecken um 11.11 Uhr i
@@ -1033,7 +1034,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:gluehweinschoppeln-merzenich-2027-02-13@merzenich-aktuell.de
-DTSTAMP:20261210T060000Z
+DTSTAMP:20261231T060000Z
 DTSTART:20270213T150000Z
 DTEND:20270213T230000Z
 SUMMARY:Glühweinschoppeln
@@ -1105,6 +1106,35 @@ URL:https://merzenichaktuell.hk-growthoperator.de/termine/haupt-und-finanza
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ausschuss-soziales-schule-sport-kultur-sitzung-2027-02-24@merzenich-akt
+ uell.de
+DTSTAMP:20261231T060000Z
+DTSTART:20270224T170000Z
+SUMMARY:Ausschuss für Soziales\, Schule\, Sport und Kultur
+DESCRIPTION:Der Ausschuss für Soziales\, Schule\, Sport und Kultur tagt am
+  Mittwoch\, 24. Februar\, um 18 Uhr im Ratssaal des Rathauses.\nVeranstalt
+ er: Gemeinde Merzenich\nhttps://merzenichaktuell.hk-growthoperator.de/term
+ ine/ausschuss-soziales-schule-sport-kultur-sitzung-2027-02-24/
+LOCATION:Rathaus Merzenich\, Ratssaal
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/ausschuss-soziale
+ s-schule-sport-kultur-sitzung-2027-02-24/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bau-planungs-umweltausschuss-sitzung-2027-02-25@merzenich-aktuell.de
+DTSTAMP:20261231T060000Z
+DTSTART:20270225T170000Z
+SUMMARY:Bau-\, Planungs- und Umweltausschuss
+DESCRIPTION:Der Bau-\, Planungs- und Umweltausschuss tagt am Donnerstag\, 2
+ 5. Februar\, um 18 Uhr im Ratssaal des Rathauses.\nVeranstalter: Gemeinde 
+ Merzenich\nhttps://merzenichaktuell.hk-growthoperator.de/termine/bau-planu
+ ngs-umweltausschuss-sitzung-2027-02-25/
+LOCATION:Rathaus Merzenich\, Ratssaal
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/bau-planungs-umwe
+ ltausschuss-sitzung-2027-02-25/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:brass-meets-swing-weinberghalle-merzenich-2027-02-28@merzenich-aktuell.
  de
 DTSTAMP:20261226T060000Z
@@ -1118,6 +1148,21 @@ DESCRIPTION:Die Brass Band Düren und die Uni Big Band Siegen spielen am So
 LOCATION:Weinberghalle Merzenich
 URL:https://merzenichaktuell.hk-growthoperator.de/termine/brass-meets-swing
  -weinberghalle-merzenich-2027-02-28/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tu-hambach-buergewald-2027-06-23@merzenich-aktuell.de
+DTSTAMP:20261231T060000Z
+DTSTART:20270622T220000Z
+DTEND:20270626T215900Z
+SUMMARY:tu! Hambach 2027 in Bürgewald
+DESCRIPTION:Vom 23. bis 26. Juni 2027 findet in Bürgewald wieder die tu! H
+ ambach statt. Das Motto lautet „Regionale Identität(en) im Wandel“.\n
+ Veranstalter: tu! Hambach\nhttps://merzenichaktuell.hk-growthoperator.de/t
+ ermine/tu-hambach-buergewald-2027-06-23/
+LOCATION:Bürgewald
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/tu-hambach-buerge
+ wald-2027-06-23/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

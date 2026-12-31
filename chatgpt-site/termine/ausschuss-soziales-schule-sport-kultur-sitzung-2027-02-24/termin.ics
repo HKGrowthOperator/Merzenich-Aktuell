@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ausschuss für Soziales\, Schule\, Sport und Kultur
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ausschuss-soziales-schule-sport-kultur-sitzung-2027-02-24@merzenich-akt
+ uell.de
+DTSTAMP:20261231T060000Z
+DTSTART:20270224T170000Z
+SUMMARY:Ausschuss für Soziales\, Schule\, Sport und Kultur
+DESCRIPTION:Der Ausschuss für Soziales\, Schule\, Sport und Kultur tagt am
+  Mittwoch\, 24. Februar\, um 18 Uhr im Ratssaal des Rathauses.\nVeranstalt
+ er: Gemeinde Merzenich\nhttps://merzenichaktuell.hk-growthoperator.de/term
+ ine/ausschuss-soziales-schule-sport-kultur-sitzung-2027-02-24/
+LOCATION:Rathaus Merzenich\, Ratssaal
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/ausschuss-soziale
+ s-schule-sport-kultur-sitzung-2027-02-24/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bau-\, Planungs- und Umweltausschuss
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:bau-planungs-umweltausschuss-sitzung-2027-02-25@merzenich-aktuell.de
+DTSTAMP:20261231T060000Z
+DTSTART:20270225T170000Z
+SUMMARY:Bau-\, Planungs- und Umweltausschuss
+DESCRIPTION:Der Bau-\, Planungs- und Umweltausschuss tagt am Donnerstag\, 2
+ 5. Februar\, um 18 Uhr im Ratssaal des Rathauses.\nVeranstalter: Gemeinde 
+ Merzenich\nhttps://merzenichaktuell.hk-growthoperator.de/termine/bau-planu
+ ngs-umweltausschuss-sitzung-2027-02-25/
+LOCATION:Rathaus Merzenich\, Ratssaal
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/bau-planungs-umwe
+ ltausschuss-sitzung-2027-02-25/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

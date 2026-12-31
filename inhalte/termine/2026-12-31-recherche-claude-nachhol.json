@@ -1,0 +1,79 @@
+{
+ "hinweis": "Morgenlauf 31.12.2026 (Claude): Sitzungskalender der Gemeinde und Heimat-Info, je Termin selbst gelesen.",
+ "termine": [
+  {
+   "slug": "ausschuss-soziales-schule-sport-kultur-sitzung-2027-02-24",
+   "titel": "Ausschuss für Soziales, Schule, Sport und Kultur",
+   "start": "2027-02-24T18:00:00+01:00",
+   "ort": "Rathaus Merzenich, Ratssaal",
+   "adresse": "Valdersweg 1, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Politik",
+   "veranstalter": "Gemeinde Merzenich",
+   "beschreibung": "Der Ausschuss für Soziales, Schule, Sport und Kultur tagt am Mittwoch, 24. Februar, um 18 Uhr im Ratssaal des Rathauses.",
+   "absaetze": [
+    "Nach dem Sitzungskalender der Gemeinde kommt der Ausschuss für Soziales, Schule, Sport und Kultur am Mittwoch, 24. Februar 2027, um 18 Uhr im Ratssaal am Valdersweg zusammen. Eine Tagesordnung war am 31. Dezember noch nicht veröffentlicht."
+   ],
+   "links": [
+    [
+     "Sitzungskalender (ICS)",
+     "https://ratsinfo.gemeinde-merzenich.de/termine.ics"
+    ]
+   ],
+   "quelle": {
+    "name": "Sitzungskalender im Ratsinformationssystem der Gemeinde Merzenich (Ausschuss für Soziales, Schule, Sport und Kultur)",
+    "url": "https://ratsinfo.gemeinde-merzenich.de/tops/?__=UGhVM0hpd2NXNFdFcExjZd8vPM-d9Mz0fSD2-I9yqsc",
+    "stand": "2026-12-31"
+   },
+   "ortsbezug": "Sitzung des Merzenicher Fachausschusses im Rathaus Merzenich."
+  },
+  {
+   "slug": "bau-planungs-umweltausschuss-sitzung-2027-02-25",
+   "titel": "Bau-, Planungs- und Umweltausschuss",
+   "start": "2027-02-25T18:00:00+01:00",
+   "ort": "Rathaus Merzenich, Ratssaal",
+   "adresse": "Valdersweg 1, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Politik",
+   "veranstalter": "Gemeinde Merzenich",
+   "beschreibung": "Der Bau-, Planungs- und Umweltausschuss tagt am Donnerstag, 25. Februar, um 18 Uhr im Ratssaal des Rathauses.",
+   "absaetze": [
+    "Nach dem Sitzungskalender der Gemeinde kommt der Bau-, Planungs- und Umweltausschuss am Donnerstag, 25. Februar 2027, um 18 Uhr im Ratssaal am Valdersweg zusammen. Eine Tagesordnung war am 31. Dezember noch nicht veröffentlicht."
+   ],
+   "links": [
+    [
+     "Sitzungskalender (ICS)",
+     "https://ratsinfo.gemeinde-merzenich.de/termine.ics"
+    ]
+   ],
+   "quelle": {
+    "name": "Sitzungskalender im Ratsinformationssystem der Gemeinde Merzenich (Bau-, Planungs- und Umweltausschuss)",
+    "url": "https://ratsinfo.gemeinde-merzenich.de/tops/?__=UGhVM0hpd2NXNFdFcExjZa3SKjk_AFN_lJvSUGD8nOs",
+    "stand": "2026-12-31"
+   },
+   "ortsbezug": "Sitzung des Merzenicher Fachausschusses im Rathaus Merzenich."
+  },
+  {
+   "slug": "tu-hambach-buergewald-2027-06-23",
+   "titel": "tu! Hambach 2027 in Bürgewald",
+   "start": "2027-06-23T00:00:00+02:00",
+   "ende": "2027-06-26T23:59:00+02:00",
+   "ort": "Bürgewald",
+   "adresse": "Bürgewald, 52399 Merzenich",
+   "ortsteil": "Bürgewald",
+   "kategorie": "Kultur",
+   "veranstalter": "tu! Hambach",
+   "beschreibung": "Vom 23. bis 26. Juni 2027 findet in Bürgewald wieder die tu! Hambach statt. Das Motto lautet „Regionale Identität(en) im Wandel“.",
+   "absaetze": [
+    "Die Gemeinde Merzenich kündigt für Mittwoch, 23. Juni, bis Samstag, 26. Juni 2027, eine neue Ausgabe der tu! Hambach in Bürgewald an. Uhrzeiten und Programm sind noch nicht veröffentlicht.",
+    "Wer selbst etwas beitragen möchte, soll sich ab Anfang 2027 melden können; dann startet nach Angaben der Gemeinde ein Aufruf zum Mitgestalten."
+   ],
+   "quelle": {
+    "name": "Gemeinde Merzenich auf Heimat-Info: tu! Hambach auch 2027 (28.12.2026)",
+    "url": "https://www.heimat-info.de/beitraege/14ca1964-f01c-47a8-8fa9-8bce23d2aae9",
+    "stand": "2026-12-31"
+   },
+   "ortsbezug": "Veranstaltung in Bürgewald, Ortsteil der Gemeinde Merzenich."
+  }
+ ]
+}
