@@ -35,7 +35,7 @@
     "flaeche": 2,
     "verkehr": 20,
     "tipp": 21,
-    "themen": 33,
+    "themen": 34,
     "menschen": 20
   },
   "images": [
@@ -17694,6 +17694,34 @@
       "locality": "Deutschland / überregional",
       "geprueft": true,
       "checksum": "d5b8dfb4a1023a257f0d62e5900efda966b1fb529404acae9ca37923ed6426f2"
+    },
+    {
+      "id": "web-themen-34-a460ee43",
+      "pool": "themen",
+      "src": "/assets/editorial-pools/themen/themen-34-a460ee4378.jpg",
+      "alt": "textiles gathering box in Naumburg (Saale), Germany",
+      "credit": "Symbolbild · Reise Reise / Wikimedia Commons · CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANaumburg_Altkleidercontainer_DRK.jpg",
+      "sourceTitle": "File:Naumburg Altkleidercontainer DRK.jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Naumburg_Altkleidercontainer_DRK.jpg/1920px-Naumburg_Altkleidercontainer_DRK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "rightsCheckedAt": "2026-12-31",
+      "tags": [
+        "symbolbild",
+        "thema",
+        "naumburg",
+        "altkleidercontainer"
+      ],
+      "width": 1600,
+      "height": 2133,
+      "format": "jpg",
+      "symbol": true,
+      "photo": true,
+      "locality": "Deutschland / überregional",
+      "geprueft": true,
+      "checksum": "d580d21b901f23059ca283b01e689e72ecae3d4897777e7f6bb33a7a704e4f62"
     },
     {
       "id": "web-menschen-01-686bb6fb",

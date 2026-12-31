@@ -178,7 +178,7 @@ function hauptteil(m, index) {
   <div class="byline">
     <span class="avatar" aria-hidden="true">MA</span>
     <span class="who"><b><a href="/autor/redaktion/" rel="author">Redaktion Merzenich Aktuell</a></b><span>Lokalredaktion</span></span>
-    <span class="dates">Veröffentlicht <time datetime="${esc(m.datum)}">${esc(datumLang(m.datum))}</time><br><span class="readtime">${lesezeit(m)}</span></span>
+    <span class="dates">${m.nachgetragen ? 'Vom' : 'Veröffentlicht'} <time datetime="${esc(m.datum)}">${esc(datumLang(m.datum))}</time>${m.nachgetragen ? ` · nachgetragen am ${esc(datumLang(m.nachgetragen))}` : ''}<br><span class="readtime">${lesezeit(m)}</span></span>
   </div>
 </div></div>
 <div class="shell article-grid">

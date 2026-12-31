@@ -100,6 +100,8 @@ const MOTIV_ALT = {
   fussball: 'Fußballplatz',
   sporthalle: 'Sporthalle',
   'karambol-billard': 'Drei Karambol-Bälle auf einem Billardtisch',
+  'altkleidercontainer': 'Weißer Altkleidercontainer mit Hinweis auf gebündelte Schuhspenden',
+  'st-laurentius-merzenich': 'Pfarrkirche St. Laurentius in Merzenich',
   tennisplatz: 'Tennisplatz',
   stadion: 'Stadion',
   rettungswagen: 'Rettungswagen',

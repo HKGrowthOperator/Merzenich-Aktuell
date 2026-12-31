@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-12-31-claude-nachmittags.md",
+  "latest_dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
   "source_check_window": {
     "start": "2026-12-11T12:04:51+01:00",
     "end": "2026-12-11T12:08:00+01:00",
@@ -16606,6 +16606,424 @@
           "heading": "1. Umgesetzt"
         }
       ]
+    },
+    {
+      "id": "MA-NACHTRAG-1-MERZENICH-4-BIS-10-JANUAR-2027-RATHAUS-S",
+      "priority": "P2",
+      "location_section": "Merzenich / Leben",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "last_checked_at": "2026-12-31 nachtrag-1 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-1.json → /leben/merzenich-4-bis-10-januar-2027-rathaus-sternsinger-tanzturnier-schadstoffmobil/",
+      "article_id": null,
+      "implementation_commit": "489521f532",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-1-STERNSINGER-MERZENICH-6-JANUAR-2027-AUSS",
+      "priority": "P2",
+      "location_section": "Merzenich / Leben",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "last_checked_at": "2026-12-31 nachtrag-1 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-1.json → /leben/sternsinger-merzenich-6-januar-2027-aussendung-st-laurentius-spenden-bolivien/",
+      "article_id": null,
+      "implementation_commit": "489521f532",
+      "notes": "Claude 31.12.: nachgetragen, Pfarrgemeinden Merzenich und Niederzier, Pfarrbrief Dezember 2026/Januar 2027",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-1-FIRMVORBEREITUNG-2027-MERZENICH-NIEDERZI",
+      "priority": "P2",
+      "location_section": "Morschenich / Leben",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "last_checked_at": "2026-12-31 nachtrag-1 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-1.json → /leben/firmvorbereitung-2027-merzenich-niederzier-startnachmittag-morschenich-10-januar/",
+      "article_id": null,
+      "implementation_commit": "489521f532",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-1-MERZENICH-SCHLUESSELUEBERGABE-24-JANUAR",
+      "priority": "P2",
+      "location_section": "Merzenich / Vereine",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "last_checked_at": "2026-12-31 nachtrag-1 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-1.json → /vereine/merzenich-schluesseluebergabe-24-januar-2027-kraetzchensitzung-23-januar-weinberghalle-karneval/",
+      "article_id": null,
+      "implementation_commit": "489521f532",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-1-PADELGAME-MERZENICH-ALTE-TENNISHALLE-ELF",
+      "priority": "P2",
+      "location_section": "Merzenich / Wirtschaft",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "last_checked_at": "2026-12-31 nachtrag-1 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-1.json → /wirtschaft/padelgame-merzenich-alte-tennishalle-elf-courts-softopening-2026/",
+      "article_id": null,
+      "implementation_commit": "489521f532",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-1-ALTKLEIDER-CONTAINER-MERZENICH-MUELL-KOS",
+      "priority": "P2",
+      "location_section": "Merzenich / Rathaus",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "last_checked_at": "2026-12-31 nachtrag-1 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-1.json → /rathaus/altkleider-container-merzenich-muell-kostenlos-abgeben-rurbenden-ordnungsamt/",
+      "article_id": null,
+      "implementation_commit": "489521f532",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-1-BUERGERMEISTER-GELHAUSEN-JAHRESRUECKBLIC",
+      "priority": "P2",
+      "location_section": "Merzenich / Rathaus",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "last_checked_at": "2026-12-31 nachtrag-1 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-1.json → /rathaus/buergermeister-gelhausen-jahresrueckblick-2026-merzenich-ausblick-grundschule-golzheim-bau-turbo/",
+      "article_id": null,
+      "implementation_commit": "489521f532",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-1-TV-MERZENICH-PETRA-RUEBBEN-GIBT-KURSE-AB",
+      "priority": "P2",
+      "location_section": "Merzenich / Vereine",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "last_checked_at": "2026-12-31 nachtrag-1 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-1.json → /vereine/tv-merzenich-petra-ruebben-gibt-kurse-ab-uebungsleitung-rueckengymnastik-gesucht-2027/",
+      "article_id": null,
+      "implementation_commit": "489521f532",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-1-FC-GOLZHEIM-JAHRESHAUPTVERSAMMLUNG-2026",
+      "priority": "P2",
+      "location_section": "Golzheim / Sport",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "last_checked_at": "2026-12-31 nachtrag-1 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-1.json → /sport/fc-golzheim-jahreshauptversammlung-2026-merzenich-sportheim-sportwoche-juli-2027/",
+      "article_id": null,
+      "implementation_commit": "489521f532",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-1-FRUEHSTUECK-UE60-MORSCHENICH-MERZENICH-J",
+      "priority": "P2",
+      "location_section": "Morschenich / Leben",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "last_checked_at": "2026-12-31 nachtrag-1 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-1.json → /leben/fruehstueck-ue60-morschenich-merzenich-jahresrueckblick-2026-ausflug-zons-weiberfastnacht-2027/",
+      "article_id": null,
+      "implementation_commit": "489521f532",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-1-KGS-MERZENICH-WEIHNACHTEN-IM-SCHUHKARTON",
+      "priority": "P2",
+      "location_section": "Merzenich / Leben",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "last_checked_at": "2026-12-31 nachtrag-1 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-1.json → /leben/kgs-merzenich-weihnachten-im-schuhkarton-98-pakete-2026/",
+      "article_id": null,
+      "implementation_commit": "489521f532",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-1-JENNIFER-TEEGE-LESUNG-GESAMTSCHULE-NIEDE",
+      "priority": "P2",
+      "location_section": "Merzenich / Leben",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "last_checked_at": "2026-12-31 nachtrag-1 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-1.json → /leben/jennifer-teege-lesung-gesamtschule-niederzier-merzenich-300-besucher-amon-goeth-2026/",
+      "article_id": null,
+      "implementation_commit": "489521f532",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-1-MERZENICH-QUIEVRECHAIN-GEDENKEN-11-NOVEM",
+      "priority": "P2",
+      "location_section": "Merzenich / Leben",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "last_checked_at": "2026-12-31 nachtrag-1 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-1.json → /leben/merzenich-quievrechain-gedenken-11-november-2026-frasnoy-gelhausen-trompete-gesamtschule/",
+      "article_id": null,
+      "implementation_commit": "489521f532",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-1-VHS-RUR-EIFEL-PROGRAMM-FRUEHJAHR-2027-ME",
+      "priority": "P2",
+      "location_section": "Merzenich / Leben",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "last_checked_at": "2026-12-31 nachtrag-1 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-1.json → /leben/vhs-rur-eifel-programm-fruehjahr-2027-merzenich-billard-kurs-400-angebote/",
+      "article_id": null,
+      "implementation_commit": "489521f532",
+      "notes": "Claude 31.12.: nachgetragen, Heimat-Info, VHS Rur-Eifel: Programmheft Frühjahr/Sommer 2027 (11.12.2026)",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-1-GRAFFITI-CONTAINER-HEIMATVEREIN-MERZENIC",
+      "priority": "P2",
+      "location_section": "Merzenich / Leben",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "last_checked_at": "2026-12-31 nachtrag-1 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-1.json → /leben/graffiti-container-heimatverein-merzenich-klosterstrasse-jugendliche-spray-aktion/",
+      "article_id": null,
+      "implementation_commit": "489521f532",
+      "notes": "Claude 31.12.: nachgetragen, Heimat-Info, Gemeinde Merzenich: Spray-Aktion „Macht unseren Container bunt“ (9.12.2026)",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-1-GOLZHEIM-PFARRER-OTTO-CURTIUS-300-TODEST",
+      "priority": "P2",
+      "location_section": "Golzheim / Leben",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "last_checked_at": "2026-12-31 nachtrag-1 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-1.json → /leben/golzheim-pfarrer-otto-curtius-300-todestag-merzenich-kirchenbuch-1677-schuetzenkoenig/",
+      "article_id": null,
+      "implementation_commit": "489521f532",
+      "notes": "Claude 31.12.: nachgetragen, Pfarrgemeinden Merzenich und Niederzier, Pfarrbrief Dezember 2026/Januar 2027",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-1-GOLZHEIM-VOLKSMISSION-1891-MERZENICH-KIR",
+      "priority": "P2",
+      "location_section": "Golzheim / Leben",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "last_checked_at": "2026-12-31 nachtrag-1 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-1.json → /leben/golzheim-volksmission-1891-merzenich-kirchengeschichte-brand-1895-neue-kirche-kreuz-1954/",
+      "article_id": null,
+      "implementation_commit": "489521f532",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-1-KARNEVAL-MERZENICH-KG-JONGE-VOM-BERG-140",
+      "priority": "P2",
+      "location_section": "Merzenich / Vereine",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "last_checked_at": "2026-12-31 nachtrag-1 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-1.json → /vereine/karneval-merzenich-kg-jonge-vom-berg-1400-jecke-festzelt-kg-golzheim-prinzessin-alina/",
+      "article_id": null,
+      "implementation_commit": "489521f532",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-1-WALDTAG-GESAMTSCHULE-NIEDERZIER-MERZENIC",
+      "priority": "P2",
+      "location_section": "Merzenich / Leben",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "last_checked_at": "2026-12-31 nachtrag-1 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-1.json → /leben/waldtag-gesamtschule-niederzier-merzenich-jahrgang-6-erbwald-huetten-2026/",
+      "article_id": null,
+      "implementation_commit": "489521f532",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
     }
   ],
   "archive": {
@@ -21345,6 +21763,15 @@
       "compared_with": "dossiers/2026-12-31-claude-nachhol.md",
       "implementation_commit": "a80fa0d6b3",
       "summary": "2 nachgeholte Meldungen, 2 Termine, 2 Korrekturen."
+    },
+    {
+      "date": "2026-12-31",
+      "edition": "nachtrag-1",
+      "by": "Claude",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "compared_with": "dossiers/2026-12-31-claude-nachmittags.md",
+      "implementation_commit": "489521f532",
+      "summary": "19 Meldungen nachgetragen."
     }
   ]
 }
