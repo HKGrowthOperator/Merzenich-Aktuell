@@ -142,7 +142,7 @@ Textstatus: T1 belegter Entwurf (Endabnahme nötig), T1-B Bestandsentwurf ohne e
 
 ## Jüngste Läufe
 
-- 2026-12-31 nachtrag-3 (Claude): 7 Meldungen nachgetragen. – Commit folgt
+- 2026-12-31 nachtrag-3 (Claude): 7 Meldungen nachgetragen. – Commit 70d76a880d
 - 2026-12-31 nachtrag-2 (Claude): 19 Meldungen nachgetragen. – Commit 5ebfeb4e0e
 - 2026-12-31 nachtrag-1 (Claude): 19 Meldungen nachgetragen. – Commit 489521f532
 - 2026-12-31 nachmittags (Claude): 2 nachgeholte Meldungen, 2 Termine, 2 Korrekturen. – Commit a80fa0d6b3

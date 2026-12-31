@@ -1,6 +1,6 @@
 # Aktueller Recherche-Einstieg
 
-Jüngstes Dossier: [31.12.2026, Nachtrag 3](dossiers/2026-12-31-claude-nachtrag-3.md): Themen vom 23. bis 30. November. 7 Meldungen (Commit `folgt`).
+Jüngstes Dossier: [31.12.2026, Nachtrag 3](dossiers/2026-12-31-claude-nachtrag-3.md): Themen vom 23. bis 30. November. 7 Meldungen (Commit `70d76a880d`).
 
 Davor: [31.12.2026, Nachtrag 2](dossiers/2026-12-31-claude-nachtrag-2.md): Themen vom 30. November bis 9. Dezember, vor allem die Beschlüsse der Ratssitzung vom 3. Dezember. 19 Meldungen (Commit `5ebfeb4e0e`).
 
