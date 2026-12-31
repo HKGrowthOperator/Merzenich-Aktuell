@@ -44,7 +44,7 @@ Das Feld `nachgetragen` nennt den Tag der Veröffentlichung, `datum` den Tag des
 
 ## 7. QA, Commit, Abgleich
 
-Inhaltscommit `folgt`.
+Inhaltscommit `5ebfeb4e0e`.
 
 ## 8. Bildprüfung
 

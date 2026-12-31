@@ -140,7 +140,7 @@ Textstatus: T1 belegter Entwurf (Endabnahme nötig), T1-B Bestandsentwurf ohne e
 
 ## Jüngste Läufe
 
-- 2026-12-31 nachtrag-2 (Claude): 19 Meldungen nachgetragen. – Commit folgt
+- 2026-12-31 nachtrag-2 (Claude): 19 Meldungen nachgetragen. – Commit 5ebfeb4e0e
 - 2026-12-31 nachtrag-1 (Claude): 19 Meldungen nachgetragen. – Commit 489521f532
 - 2026-12-31 nachmittags (Claude): 2 nachgeholte Meldungen, 2 Termine, 2 Korrekturen. – Commit a80fa0d6b3
 - 2026-12-31 nachhol (Claude): Nachholpaket aus den Läufen vom 30. und 31.12.: 4 neue Meldungen (Lindenplatz, Haushaltsentwurf 2027, Gleisarbeiten und S19, tu! Hambach 2027), 3 neue Termine, 17 Termine bestätigt. – Commit db4a7d0e
