@@ -1,31 +1,31 @@
 {
  "generated": "2026-12-31T15:28:00+01:00",
- "anzahl": 284,
+ "anzahl": 303,
  "bestand": {
-  "gesamt": 284,
+  "gesamt": 303,
   "ressorts": {
    "nachrichten": 0,
    "blaulicht": 76,
    "sport": 37,
-   "rathaus": 60,
-   "leben": 71,
+   "rathaus": 75,
+   "leben": 74,
    "wirtschaft": 10,
    "tipp": 0,
    "menschen": 7,
-   "vereine": 23,
+   "vereine": 24,
    "kultur": 0
   },
   "ortsteile": {
-   "merzenich": 204,
-   "golzheim": 31,
+   "merzenich": 221,
+   "golzheim": 32,
    "girbelsrath": 23,
-   "morschenich": 15,
+   "morschenich": 16,
    "buergewald": 11,
    "region": 0
   },
   "listen": {
    "/nachrichten/": {
-    "anzahl": 284,
+    "anzahl": 303,
     "liste": "gepflegt"
    },
    "/blaulicht/": {
@@ -37,11 +37,11 @@
     "liste": "gepflegt"
    },
    "/rathaus/": {
-    "anzahl": 60,
+    "anzahl": 75,
     "liste": "gepflegt"
    },
    "/leben/": {
-    "anzahl": 71,
+    "anzahl": 74,
     "liste": "gepflegt"
    },
    "/wirtschaft/": {
@@ -57,7 +57,7 @@
     "liste": "gepflegt"
    },
    "/vereine/": {
-    "anzahl": 23,
+    "anzahl": 24,
     "liste": "kein Feed"
    },
    "/kultur/": {
@@ -65,11 +65,11 @@
     "liste": "keine Seite"
    },
    "/merzenich/": {
-    "anzahl": 204,
+    "anzahl": 221,
     "liste": "gepflegt"
    },
    "/golzheim/": {
-    "anzahl": 31,
+    "anzahl": 32,
     "liste": "gepflegt"
    },
    "/girbelsrath/": {
@@ -77,7 +77,7 @@
     "liste": "gepflegt"
    },
    "/morschenich/": {
-    "anzahl": 15,
+    "anzahl": 16,
     "liste": "gepflegt"
    },
    "/buergewald/": {
@@ -1906,6 +1906,44 @@
    "abgerufen": ""
   },
   {
+   "id": "2026-12-09-gluehweinfenster-morschenich-merzenich-buergewaldzentrum-sv-schuetzen-2026",
+   "url": "/vereine/gluehweinfenster-morschenich-merzenich-buergewaldzentrum-sv-schuetzen-2026/",
+   "titel": "Merzenich im Advent: Das Glühweinfenster in Morschenich bringt trotz Eiseskälte das Dorf zusammen",
+   "teaser": "Sportverein und Schützen luden vor das Bürgewaldzentrum. Drinnen hingen große Bilder vom Wald.",
+   "kicker": "Dorfleben · Advent",
+   "ressort": "vereine",
+   "ressortLabel": "Vereine",
+   "ort": "MERZENICH",
+   "ortsteil": "morschenich",
+   "datum": "2026-12-09T18:00:00+01:00",
+   "aktualisiert": "2026-12-09T18:00:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "advent",
+     "label": "Advent"
+    },
+    {
+     "slug": "morschenich",
+     "label": "Morschenich"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/themen/themen-29-9dd9c31b5a.jpg",
+    "srcset": "/assets/editorial-pools/themen/themen-29-9dd9c31b5a-480.webp 480w, /assets/editorial-pools/themen/themen-29-9dd9c31b5a-800.webp 800w, /assets/editorial-pools/themen/themen-29-9dd9c31b5a-1200.webp 1200w, /assets/editorial-pools/themen/themen-29-9dd9c31b5a.jpg 1920w",
+    "alt": "Mulled wine on the Christmas market in Osnabrück in Germany in 2015",
+    "width": 1920,
+    "height": 1709,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Basotxerri / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
    "id": "2026-12-08-einsatz-150-person-hinter-tuer-merzenich",
    "url": "/blaulicht/einsatz-150-person-hinter-tuer-merzenich/",
    "titel": "Feuerwehr Merzenich: Person hinter Tür in Merzenich (Einsatz 150/26)",
@@ -1944,6 +1982,44 @@
    "abgerufen": ""
   },
   {
+   "id": "2026-12-08-merzenich-schiedspersonen-neuhaus-gronimus-schiedsamt-dezember-2026",
+   "url": "/rathaus/merzenich-schiedspersonen-neuhaus-gronimus-schiedsamt-dezember-2026/",
+   "titel": "Merzenich hat einen neuen Schiedsmann: Jörg Neuhaus vermittelt, wenn Nachbarn streiten",
+   "teaser": "Hans-Peter Gronimus bleibt als Stellvertreter dabei. Was das Schiedsamt kann und wann der Weg dorthin Pflicht ist.",
+   "kicker": "Rathaus · Ehrenamt",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-08T10:00:00+01:00",
+   "aktualisiert": "2026-12-08T10:00:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "rathaus",
+     "label": "Rathaus"
+    },
+    {
+     "slug": "ehrenamt",
+     "label": "Ehrenamt"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-33-8624bfd55e.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-33-8624bfd55e-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-33-8624bfd55e-800.webp 800w, /assets/editorial-pools/aktuell/aktuell-33-8624bfd55e.jpg 800w",
+    "alt": "Rathaus Merzenich, abends rot angestrahlt",
+    "width": 800,
+    "height": 640,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Gemeinde Merzenich",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
    "id": "2026-12-07-narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06",
    "url": "/sport/narciso-lubaca-sc-merzenich-icon-league-champion-2026-12-06/",
    "titel": "Von Merzenich zum Titel: SCM-Spieler Narciso Lubaça gewinnt mit Two Stripes United die Icon League",
@@ -1975,6 +2051,724 @@
     "fit": "",
     "badge": "Foto des Vereins",
     "credit": "SC Merzenich",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-07-merzenich-rathaus-ausstellung-konsum-im-wandel-verbraucherzentrale-bis-5-januar-2027",
+   "url": "/leben/merzenich-rathaus-ausstellung-konsum-im-wandel-verbraucherzentrale-bis-5-januar-2027/",
+   "titel": "Merzenich: Ausstellung über bewussten Konsum im Rathaus ist nur noch am 4. Januar zu sehen",
+   "teaser": "Sechs Stationen der Verbraucherzentrale zeigen, wie sich im Alltag Geld, Energie und Lebensmittel sparen lassen.",
+   "kicker": "Ausstellung · Rathaus",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-07T12:00:00+01:00",
+   "aktualisiert": "2026-12-07T12:00:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "ausstellung",
+     "label": "Ausstellung"
+    },
+    {
+     "slug": "klima",
+     "label": "Klima und Umwelt"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-34-12d812f7a9.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-34-12d812f7a9-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-34-12d812f7a9.jpg 600w",
+    "alt": "Rathaus Merzenich mit Rosenbeet",
+    "width": 600,
+    "height": 800,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Gemeinde Merzenich",
+    "symbol": true,
+    "stufe": "C"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-04-merzenich-corhelper-ehrenpreis-soziales-engagement-kreis-dueren-gemeinde-schlug-vor",
+   "url": "/leben/merzenich-corhelper-ehrenpreis-soziales-engagement-kreis-dueren-gemeinde-schlug-vor/",
+   "titel": "Merzenich schlug sie vor: Corhelper erhalten den Ehrenpreis des Kreises Düren für soziales Engagement",
+   "teaser": "Die Freiwilligen eilen bei einem Herzstillstand in ihrer Nähe zu Hilfe. Die App sucht weiter Menschen, die mitmachen.",
+   "kicker": "Ehrenamt · Rettung",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-04T10:00:00+01:00",
+   "aktualisiert": "2026-12-04T10:00:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "ehrenamt",
+     "label": "Ehrenamt"
+    },
+    {
+     "slug": "gesundheit",
+     "label": "Gesundheit"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/blaulicht/blaulicht-10-85fcb93e91.jpg",
+    "srcset": "/assets/editorial-pools/blaulicht/blaulicht-10-85fcb93e91-480.webp 480w, /assets/editorial-pools/blaulicht/blaulicht-10-85fcb93e91-800.webp 800w, /assets/editorial-pools/blaulicht/blaulicht-10-85fcb93e91-1200.webp 1200w, /assets/editorial-pools/blaulicht/blaulicht-10-85fcb93e91.jpg 1920w",
+    "alt": "Rettungswagen",
+    "width": 1920,
+    "height": 1280,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Frank Vincentz / Wikimedia Commons · CC BY-SA 3.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-03-buergerrat-rheinisches-revier-zehn-empfehlungen-merzenich-buergewald-dezember-2026",
+   "url": "/rathaus/buergerrat-rheinisches-revier-zehn-empfehlungen-merzenich-buergewald-dezember-2026/",
+   "titel": "Was Merzenich vom Bürgerrat im Revier hat: Zehn Empfehlungen reichen vom Bus bis zum Seenland",
+   "teaser": "100 ausgeloste Menschen haben Vorschläge für die Region gemacht. Mehrere passen genau zu Themen, die den Ort beschäftigen.",
+   "kicker": "Gemeinderat · Strukturwandel",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-03T19:14:00+01:00",
+   "aktualisiert": "2026-12-03T19:14:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "politik",
+     "label": "Politik"
+    },
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    },
+    {
+     "slug": "strukturwandel",
+     "label": "Strukturwandel"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/wirtschaft/wirtschaft-01-561359542b.jpg",
+    "srcset": "/assets/editorial-pools/wirtschaft/wirtschaft-01-561359542b-480.webp 480w, /assets/editorial-pools/wirtschaft/wirtschaft-01-561359542b-800.webp 800w, /assets/editorial-pools/wirtschaft/wirtschaft-01-561359542b-1200.webp 1200w, /assets/editorial-pools/wirtschaft/wirtschaft-01-561359542b.jpg 1920w",
+    "alt": "Tagebau Hambach",
+    "width": 1920,
+    "height": 1440,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Johannes Fasolt / Wikimedia Commons · gemeinfrei",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-03-grundschule-golzheim-merzenich-rat-beschluss-umbau-dezember-2026-zweites-foerderprogramm",
+   "url": "/rathaus/grundschule-golzheim-merzenich-rat-beschluss-umbau-dezember-2026-zweites-foerderprogramm/",
+   "titel": "Merzenich hält am Umbau der Golzheimer Grundschule fest, der Eigenanteil wird Thema im Haushalt",
+   "teaser": "Der Rat hat die angepasste Planung einstimmig bestätigt. Der Bürgermeister berichtete von einem zweiten Fördertopf.",
+   "kicker": "Gemeinderat · Schule",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "golzheim",
+   "datum": "2026-12-03T19:14:00+01:00",
+   "aktualisiert": "2026-12-03T19:14:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "politik",
+     "label": "Politik"
+    },
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    },
+    {
+     "slug": "schule",
+     "label": "Schule"
+    },
+    {
+     "slug": "golzheim",
+     "label": "Golzheim"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/schule/schule-12-e8ff2c48df.jpg",
+    "srcset": "/assets/editorial-pools/schule/schule-12-e8ff2c48df-480.webp 480w, /assets/editorial-pools/schule/schule-12-e8ff2c48df-800.webp 800w, /assets/editorial-pools/schule/schule-12-e8ff2c48df-1200.webp 1200w, /assets/editorial-pools/schule/schule-12-e8ff2c48df.jpg 1920w",
+    "alt": "Schulräume/Klassenzimmer der privaten katholischen Grundschule im Haus St. Marien in Neumarkt in der Oberpfalz:",
+    "width": 1920,
+    "height": 1280,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "DALIBRI / Wikimedia Commons · CC BY-SA 3.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-03-merzenich-alte-kirche-heiraten-entgelte-ab-januar-2027-beschlossen",
+   "url": "/rathaus/merzenich-alte-kirche-heiraten-entgelte-ab-januar-2027-beschlossen/",
+   "titel": "Merzenich: Heiraten in der Alten Kirche kostet ab dem 1. Januar 150 oder 250 Euro",
+   "teaser": "Der Rat hat die neuen Entgelte einstimmig beschlossen. Sie gelten auch für freie Trauungen.",
+   "kicker": "Gemeinderat · Heiraten",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-03T19:14:00+01:00",
+   "aktualisiert": "2026-12-03T19:14:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "politik",
+     "label": "Politik"
+    },
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    },
+    {
+     "slug": "heiraten",
+     "label": "Heiraten"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-04-01b3540d7f.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-04-01b3540d7f-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-04-01b3540d7f-800.webp 800w, /assets/editorial-pools/aktuell/aktuell-04-01b3540d7f-1200.webp 1200w, /assets/editorial-pools/aktuell/aktuell-04-01b3540d7f.jpg 1920w",
+    "alt": "Alte katholische Pfarrkirche in Merzenich",
+    "width": 1920,
+    "height": 1440,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Karl-Heinz Meurer / Wikimedia Commons · CC BY-SA 3.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-03-merzenich-ausschuesse-rat-sitzungstermine-2027-donnerstag-oeffentlich",
+   "url": "/rathaus/merzenich-ausschuesse-rat-sitzungstermine-2027-donnerstag-oeffentlich/",
+   "titel": "Merzenich: Wann der Rat und die Ausschüsse 2027 tagen, die Sitzungen bleiben beim Donnerstag",
+   "teaser": "Der Vorschlag, Sitzungen in einer Woche zu bündeln, ist vom Tisch. Los geht es am 13. Januar mit dem Haushalt.",
+   "kicker": "Gemeinderat · Termine",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-03T19:14:00+01:00",
+   "aktualisiert": "2026-12-03T19:14:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "politik",
+     "label": "Politik"
+    },
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    },
+    {
+     "slug": "termine",
+     "label": "Termine"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-33-8624bfd55e.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-33-8624bfd55e-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-33-8624bfd55e-800.webp 800w, /assets/editorial-pools/aktuell/aktuell-33-8624bfd55e.jpg 800w",
+    "alt": "Rathaus Merzenich, abends rot angestrahlt",
+    "width": 800,
+    "height": 640,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Gemeinde Merzenich",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-03-merzenich-bau-turbo-leitlinien-beschlossen-dezember-2026-buergewald-eigene-regeln",
+   "url": "/rathaus/merzenich-bau-turbo-leitlinien-beschlossen-dezember-2026-buergewald-eigene-regeln/",
+   "titel": "Merzenich hat jetzt Regeln für den Bau-Turbo: Ab sieben Wohnungen entscheidet die Politik mit",
+   "teaser": "Der Rat hat die Leitlinien einstimmig genehmigt. Für Bürgewald folgen im neuen Jahr eigene Vorgaben.",
+   "kicker": "Gemeinderat · Bauen",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-03T19:14:00+01:00",
+   "aktualisiert": "2026-12-03T19:14:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "politik",
+     "label": "Politik"
+    },
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    },
+    {
+     "slug": "bauen",
+     "label": "Bauen und Wohnen"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-04-01b3540d7f.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-04-01b3540d7f-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-04-01b3540d7f-800.webp 800w, /assets/editorial-pools/aktuell/aktuell-04-01b3540d7f-1200.webp 1200w, /assets/editorial-pools/aktuell/aktuell-04-01b3540d7f.jpg 1920w",
+    "alt": "Alte katholische Pfarrkirche in Merzenich",
+    "width": 1920,
+    "height": 1440,
+    "fit": "",
+    "badge": "Ortsansicht",
+    "credit": "Karl-Heinz Meurer / Wikimedia Commons · CC BY-SA 3.0",
+    "symbol": true,
+    "stufe": "O"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-03-merzenich-baustellen-stand-dezember-2026-lindenplatz-valdersweg-bahnstrasse-spielplatz-golzheim",
+   "url": "/rathaus/merzenich-baustellen-stand-dezember-2026-lindenplatz-valdersweg-bahnstrasse-spielplatz-golzheim/",
+   "titel": "Merzenich und seine Baustellen: Was am Lindenplatz, am Valdersweg und in Golzheim noch offen ist",
+   "teaser": "Im Rat ging es um eine Baugrube vor dem Rathaus, einen gesperrten Spielplatz und drei Vorhaben an derselben Stelle.",
+   "kicker": "Gemeinderat · Baustellen",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-03T19:14:00+01:00",
+   "aktualisiert": "2026-12-03T19:14:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "politik",
+     "label": "Politik"
+    },
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    },
+    {
+     "slug": "baustellen",
+     "label": "Baustellen"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/themen/themen-06-bc6b8eed4f.jpg",
+    "srcset": "/assets/editorial-pools/themen/themen-06-bc6b8eed4f-480.webp 480w, /assets/editorial-pools/themen/themen-06-bc6b8eed4f-800.webp 800w, /assets/editorial-pools/themen/themen-06-bc6b8eed4f-1200.webp 1200w, /assets/editorial-pools/themen/themen-06-bc6b8eed4f.jpg 1920w",
+    "alt": "Baustellenabsperrung Dohnaischer Platz, für Bau eines Abwassersammlers",
+    "width": 1920,
+    "height": 1277,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "VSchagow / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-03-merzenich-brandschutzbedarfsplan-rat-beschlossen-dezember-2026-feuerwehrhaus-golzheim",
+   "url": "/rathaus/merzenich-brandschutzbedarfsplan-rat-beschlossen-dezember-2026-feuerwehrhaus-golzheim/",
+   "titel": "Merzenich beschließt den neuen Brandschutzplan: Als größter Posten steht das Feuerwehrhaus Golzheim an",
+   "teaser": "Der Rat hat der Fortschreibung einstimmig zugestimmt. Das Geld muss er in den kommenden Haushalten noch bereitstellen.",
+   "kicker": "Gemeinderat · Feuerwehr",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-03T19:14:00+01:00",
+   "aktualisiert": "2026-12-03T19:14:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "politik",
+     "label": "Politik"
+    },
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    },
+    {
+     "slug": "feuerwehr",
+     "label": "Feuerwehr"
+    },
+    {
+     "slug": "golzheim",
+     "label": "Golzheim"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/feuerwehr/feuerwehr-06-4cdb4dc357.jpg",
+    "srcset": "/assets/editorial-pools/feuerwehr/feuerwehr-06-4cdb4dc357-480.webp 480w, /assets/editorial-pools/feuerwehr/feuerwehr-06-4cdb4dc357-800.webp 800w, /assets/editorial-pools/feuerwehr/feuerwehr-06-4cdb4dc357-1200.webp 1200w, /assets/editorial-pools/feuerwehr/feuerwehr-06-4cdb4dc357.jpg 1536w",
+    "alt": "Feuerwehrhaus mit Einsatzfahrzeugen",
+    "width": 1536,
+    "height": 912,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "J.-H. Janßen / Wikimedia Commons · CC BY-SA 3.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-03-merzenich-calisthenics-park-jugendgremium-rat-beschliesst-pruefung-planung-dezember-2026",
+   "url": "/rathaus/merzenich-calisthenics-park-jugendgremium-rat-beschliesst-pruefung-planung-dezember-2026/",
+   "titel": "Merzenich plant einen Calisthenics-Park: Der Rat greift den ersten Wunsch der Jugendlichen auf",
+   "teaser": "Bei der nächsten Sitzung soll das Ergebnis der Prüfung vorliegen. Hundeauslauf, Pumptrack und drei weitere Themen müssen warten.",
+   "kicker": "Gemeinderat · Jugend",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-03T19:14:00+01:00",
+   "aktualisiert": "2026-12-03T19:14:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "politik",
+     "label": "Politik"
+    },
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    },
+    {
+     "slug": "jugend",
+     "label": "Jugend"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c-800.webp 800w, /assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c-1200.webp 1200w, /assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c.jpg 1200w",
+    "alt": "Rathaus Merzenich mit Fahnen und Vorplatz",
+    "width": 1200,
+    "height": 900,
+    "fit": "",
+    "badge": "Ortsansicht",
+    "credit": "Gemeinde Merzenich · Gemeindebild, zur Veröffentlichung überlassen",
+    "symbol": true,
+    "stufe": "O"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-03-merzenich-dorfauto-rat-beschluss-dezember-2026-carsharing-leader-ladesaeule-spd-dagegen",
+   "url": "/rathaus/merzenich-dorfauto-rat-beschluss-dezember-2026-carsharing-leader-ladesaeule-spd-dagegen/",
+   "titel": "Merzenich bekommt ein Dorfauto: Rat gibt grünes Licht für das Carsharing, die SPD stimmt dagegen",
+   "teaser": "Die Ausschreibung kann im Januar beginnen. Zum Projekt gehört eine Ladesäule, an der auch andere laden dürfen.",
+   "kicker": "Gemeinderat · Mobilität",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-03T19:14:00+01:00",
+   "aktualisiert": "2026-12-03T19:14:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "politik",
+     "label": "Politik"
+    },
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    },
+    {
+     "slug": "verkehr",
+     "label": "Verkehr"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-13-33d9d347f2.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-13-33d9d347f2-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-13-33d9d347f2-800.webp 800w, /assets/editorial-pools/aktuell/aktuell-13-33d9d347f2-1200.webp 1200w, /assets/editorial-pools/aktuell/aktuell-13-33d9d347f2.jpg 1920w",
+    "alt": "Katholische Pfarrkirche St. Laurentius in Merzenich",
+    "width": 1920,
+    "height": 1280,
+    "fit": "",
+    "badge": "Ortsansicht",
+    "credit": "Käthe und Bernd Limburg / Wikimedia Commons · CC BY-SA 3.0 DE",
+    "symbol": true,
+    "stufe": "O"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-03-merzenich-jahresabschluss-2025-minus-2-5-millionen-ruecklage-rat-dezember-2026",
+   "url": "/rathaus/merzenich-jahresabschluss-2025-minus-2-5-millionen-ruecklage-rat-dezember-2026/",
+   "titel": "Merzenich schließt das Jahr 2025 mit einem Minus von rund 2,5 Millionen Euro ab",
+   "teaser": "Der Rat hat den geprüften Abschluss gebilligt. Der Fehlbetrag geht zulasten der allgemeinen Rücklage.",
+   "kicker": "Gemeinderat · Finanzen",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-03T19:14:00+01:00",
+   "aktualisiert": "2026-12-03T19:14:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "politik",
+     "label": "Politik"
+    },
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    },
+    {
+     "slug": "finanzen",
+     "label": "Finanzen"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-34-12d812f7a9.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-34-12d812f7a9-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-34-12d812f7a9.jpg 600w",
+    "alt": "Rathaus Merzenich mit Rosenbeet",
+    "width": 600,
+    "height": 800,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Gemeinde Merzenich",
+    "symbol": true,
+    "stufe": "C"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-03-merzenich-kita-gesellschaft-patronatserklaerung-rat-beschluss-dezember-2026",
+   "url": "/rathaus/merzenich-kita-gesellschaft-patronatserklaerung-rat-beschluss-dezember-2026/",
+   "titel": "Merzenich steht für die Verluste seiner Kita-Gesellschaft ein: Der Rat stimmt der Garantie zu",
+   "teaser": "Die Erklärung gilt bis Ende 2028. Vorher muss die Gemeinde die Kommunalaufsicht informieren und einen Monat warten.",
+   "kicker": "Gemeinderat · Kitas",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-03T19:14:00+01:00",
+   "aktualisiert": "2026-12-03T19:14:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "politik",
+     "label": "Politik"
+    },
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    },
+    {
+     "slug": "kita",
+     "label": "Kita"
+    },
+    {
+     "slug": "finanzen",
+     "label": "Finanzen"
+    }
+   ],
+   "bild": {
+    "src": "/assets/places/merzenich-st-laurentius-1440.webp",
+    "srcset": "/assets/places/merzenich-st-laurentius-720.webp 720w, /assets/places/merzenich-st-laurentius-1440.webp 1440w",
+    "alt": "St. Laurentius in Merzenich von Südosten",
+    "width": 1440,
+    "height": 960,
+    "fit": "",
+    "badge": "Ortsansicht",
+    "credit": "Kilind / Wikimedia Commons (bearbeitet) · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "O"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-03-merzenich-shared-service-center-digitalisierungscheck-rat-beschluss-dezember-2026",
+   "url": "/rathaus/merzenich-shared-service-center-digitalisierungscheck-rat-beschluss-dezember-2026/",
+   "titel": "Merzenich teilt sich künftig Aufgaben mit Nachbarkommunen: Den Anfang macht die Denkmalbehörde",
+   "teaser": "Der Rat hat die Beteiligung für mindestens fünf Jahre beschlossen. Auch beim digitalen Rathaus geht es weiter, eine Liste fehlt noch.",
+   "kicker": "Gemeinderat · Verwaltung",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-03T19:14:00+01:00",
+   "aktualisiert": "2026-12-03T19:14:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "politik",
+     "label": "Politik"
+    },
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    },
+    {
+     "slug": "verwaltung",
+     "label": "Verwaltung"
+    },
+    {
+     "slug": "digital",
+     "label": "Digitales"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-33-8624bfd55e.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-33-8624bfd55e-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-33-8624bfd55e-800.webp 800w, /assets/editorial-pools/aktuell/aktuell-33-8624bfd55e.jpg 800w",
+    "alt": "Rathaus Merzenich, abends rot angestrahlt",
+    "width": 800,
+    "height": 640,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Gemeinde Merzenich",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-03-merzenich-solarparks-a4-golzheim-rat-beschluss-dezember-2026-rwe-beteiligung-buergewald",
+   "url": "/rathaus/merzenich-solarparks-a4-golzheim-rat-beschluss-dezember-2026-rwe-beteiligung-buergewald/",
+   "titel": "Merzenich bringt zwei Solarparks voran: Rat stimmt für die Pläne an der A4 und bei Golzheim",
+   "teaser": "Beide Beschlüsse fielen einstimmig. Für Bürgewald wird geprüft, ob der Ort von der Energie nebenan profitieren kann.",
+   "kicker": "Gemeinderat · Energie",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-03T19:14:00+01:00",
+   "aktualisiert": "2026-12-03T19:14:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "politik",
+     "label": "Politik"
+    },
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    },
+    {
+     "slug": "energie",
+     "label": "Energie"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/themen/themen-23-f5560260b4.jpg",
+    "srcset": "/assets/editorial-pools/themen/themen-23-f5560260b4-480.webp 480w, /assets/editorial-pools/themen/themen-23-f5560260b4-800.webp 800w, /assets/editorial-pools/themen/themen-23-f5560260b4-1200.webp 1200w, /assets/editorial-pools/themen/themen-23-f5560260b4.jpg 1920w",
+    "alt": "Solar Park in the morning mist, Dülmen, North Rhine-Westphalia, Germany",
+    "width": 1920,
+    "height": 830,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Dietmar Rabich / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-03-merzenich-uebernachtungssteuer-abgelehnt-rat-dezember-2026-buergewald",
+   "url": "/rathaus/merzenich-uebernachtungssteuer-abgelehnt-rat-dezember-2026-buergewald/",
+   "titel": "Merzenich verzichtet vorerst auf eine Übernachtungssteuer, will die Idee aber für Bürgewald aufheben",
+   "teaser": "Der Beschluss fiel mit den Stimmen von CDU und Bürgermeister, neun Ratsmitglieder waren dagegen. Der Aufwand lohne sich bei so wenigen Betrieben nicht.",
+   "kicker": "Gemeinderat · Steuern",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-03T19:14:00+01:00",
+   "aktualisiert": "2026-12-03T19:14:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "politik",
+     "label": "Politik"
+    },
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    },
+    {
+     "slug": "steuern",
+     "label": "Steuern"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-34-12d812f7a9.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-34-12d812f7a9-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-34-12d812f7a9.jpg 600w",
+    "alt": "Rathaus Merzenich mit Rosenbeet",
+    "width": 600,
+    "height": 800,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Gemeinde Merzenich",
+    "symbol": true,
+    "stufe": "C"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-11-30-merzenich-cubity-architekturstudierende-kyoto-koeln-workshop-buergewald-november-2026",
+   "url": "/leben/merzenich-cubity-architekturstudierende-kyoto-koeln-workshop-buergewald-november-2026/",
+   "titel": "Merzenich trifft Kyoto: Studierende entwerfen im CUBITY ein Bauwerk auf Zeit für die Tagebaukante",
+   "teaser": "Elf junge Leute aus Japan und Köln wohnten und arbeiteten im November zusammen unter einem Dach.",
+   "kicker": "Bildung · Architektur",
+   "ressort": "leben",
+   "ressortLabel": "Leben",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-11-30T10:30:00+01:00",
+   "aktualisiert": "2026-11-30T10:30:00+01:00",
+   "lesezeit": "1 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "bildung",
+     "label": "Bildung"
+    },
+    {
+     "slug": "strukturwandel",
+     "label": "Strukturwandel"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/wirtschaft/wirtschaft-05-94380a1858.jpg",
+    "srcset": "/assets/editorial-pools/wirtschaft/wirtschaft-05-94380a1858-480.webp 480w, /assets/editorial-pools/wirtschaft/wirtschaft-05-94380a1858-800.webp 800w, /assets/editorial-pools/wirtschaft/wirtschaft-05-94380a1858-1200.webp 1200w, /assets/editorial-pools/wirtschaft/wirtschaft-05-94380a1858.jpg 1920w",
+    "alt": "Schaufelradbagger 286 im Tagebau Hambach",
+    "width": 1920,
+    "height": 1280,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Anıl Öztaş / Wikimedia Commons · CC BY-SA 4.0",
     "symbol": true,
     "stufe": "B"
    },

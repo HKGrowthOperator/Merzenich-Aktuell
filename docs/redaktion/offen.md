@@ -1,12 +1,12 @@
 # Offene Themen aus dem Register
 
-Automatisch aus [register.json](register.json) erzeugt (deploy/register-pflege.mjs). Stand des Registers: dossiers/2026-12-31-claude-nachtrag-1.md. Nicht von Hand bearbeiten; Status im Register pflegen, dann neu erzeugen.
+Automatisch aus [register.json](register.json) erzeugt (deploy/register-pflege.mjs). Stand des Registers: dossiers/2026-12-31-claude-nachtrag-2.md. Nicht von Hand bearbeiten; Status im Register pflegen, dann neu erzeugen.
 
 ## Zahlen
 
 | Status | Themen |
 |---|---:|
-| uebernommen | 123 |
+| uebernommen | 142 |
 | archiv_refresh_noetig | 96 |
 | gesperrt | 40 |
 | recherche_gesperrt | 18 |
@@ -53,6 +53,7 @@ Textstatus: T1 belegter Entwurf (Endabnahme nötig), T1-B Bestandsentwurf ohne e
 - Quelle: https://www.dueren.de/de/verwaltung-politik/stadtverwaltung/presse/pressemitteilung/ffnungszeiten-des-stadt-und-kreisarchivs-dueren-im-oktober-und-november (Stadt Düren)
 - Quelle: https://www.kreis-dueren.de/kreishaus/amt/amt10/stadt-kreisarchiv.php (Kreis Düren / Stadt- und Kreisarchiv)
 - Möglicher Bestand (Stichwort): `merzenich-shared-service-center-kreis-dueren-denkmalbehoerde-digitalisierungscheck-2026` – Merzenich soll Aufgaben mit anderen Kommunen im Kreis Düren bündeln: zuerst die Denkmalbehörde (2026-11-14, inhalte/meldungen/2026-11-14-recherche-claude-nachmittags.json)
+- Möglicher Bestand (Stichwort): `merzenich-shared-service-center-digitalisierungscheck-rat-beschluss-dezember-2026` – Merzenich teilt sich künftig Aufgaben mit Nachbarkommunen: Den Anfang macht die Denkmalbehörde (2026-12-03, inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json)
 - Notiz: ChatGPT 28.10. morgens: T1; Kreis-Presse, Stadt-Presse und Einrichtungsdetail tatsächlich gelesen. Offen: Verfügbare Besuchstermine und gewünschte Aktenbestände vor Anfahrt bestätigen. Keine konkrete Merzenich-Akte ohne Findbuchbeleg nennen. Historische Umsetzung bleibt erhalten.
 
 ### MA-AMPRION-BAUSTART · P2 · T1/B0 · zur_abnahme
@@ -93,6 +94,7 @@ Textstatus: T1 belegter Entwurf (Endabnahme nötig), T1-B Bestandsentwurf ohne e
 - Dossier: [2026-10-27-abends.md](dossiers/2026-10-27-abends.md), [2026-10-23-morgens.md](dossiers/2026-10-23-morgens.md), [2026-10-22-morgens.md](dossiers/2026-10-22-morgens.md)
 - Quelle: https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZXGdzugBlDh1kR-iRHD4ZXtVRW-AA_MbaqeIHuim_Mwf/Mitteilungsvorlage_M135-2026.pdf (Gemeinde Merzenich, StabIW)
 - Möglicher Bestand (Stichwort): `leader-inde-rur-sieben-neue-projekte-ideen-bis-januar-2027` – LEADER an Inde und Rur: sieben neue Projekte, Ideen bis 27. Januar 2027 (2026-10-17, inhalte/meldungen/2026-10-17-leader.json)
+- Möglicher Bestand (Stichwort): `merzenich-dorfauto-rat-beschluss-dezember-2026-carsharing-leader-ladesaeule-spd-dagegen` – Merzenich bekommt ein Dorfauto: Rat gibt grünes Licht für das Carsharing, die SPD stimmt dagegen (2026-12-03, inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json)
 - Notiz: Historisches Thema: ursprünglichen Text-/Bildstatus im referenzierten Dossier lesen. Vor Übernahme aktuellen Artikelbestand, Ereignisablauf und neuere Quellen prüfen. Kein neuer Freigabestatus aus Archivimport abgeleitet. | ChatGPT 27.10. abends: MA-LEADER-270127, T1-B; Amtliche Mitteilung gelesen; 
 
 ### MA-LEADER-LETZTAUFRUF · P2 · T1-B/B0 · zur_abnahme
@@ -102,6 +104,7 @@ Textstatus: T1 belegter Entwurf (Endabnahme nötig), T1-B Bestandsentwurf ohne e
 - Quelle: https://ratsinfo.gemeinde-merzenich.de/sdnetrim/UGhVM0hpd2NXNFdFcExjZXGdzugBlDh1kR-iRHD4ZXtVRW-AA_MbaqeIHuim_Mwf/Mitteilungsvorlage_M135-2026_1._Nachtrag.pdf (Gemeinde Merzenich, Mitteilung M135/2026 1.Nachtrag)
 - Quelle: https://www.heimat-info.de/beitraege/0c128ba6-9a1c-4aba-817e-ce9861142bad (LAG Rheinisches Revier an Inde und Rur)
 - Möglicher Bestand (gleiche Quelle): `leader-inde-rur-sieben-neue-projekte-ideen-bis-januar-2027` – LEADER an Inde und Rur: sieben neue Projekte, Ideen bis 27. Januar 2027 (2026-10-17, inhalte/meldungen/2026-10-17-leader.json)
+- Möglicher Bestand (Stichwort): `merzenich-dorfauto-rat-beschluss-dezember-2026-carsharing-leader-ladesaeule-spd-dagegen` – Merzenich bekommt ein Dorfauto: Rat gibt grünes Licht für das Carsharing, die SPD stimmt dagegen (2026-12-03, inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json)
 - Notiz: Historisches Thema: ursprünglichen Text-/Bildstatus im referenzierten Dossier lesen. Vor Übernahme aktuellen Artikelbestand, Ereignisablauf und neuere Quellen prüfen. Kein neuer Freigabestatus aus Archivimport abgeleitet.
 
 ### MA-MODELLBAHN-2111 · P2 · T1-B/B0 · neu
@@ -137,7 +140,7 @@ Textstatus: T1 belegter Entwurf (Endabnahme nötig), T1-B Bestandsentwurf ohne e
 
 ## Jüngste Läufe
 
+- 2026-12-31 nachtrag-2 (Claude): 19 Meldungen nachgetragen. – Commit folgt
 - 2026-12-31 nachtrag-1 (Claude): 19 Meldungen nachgetragen. – Commit 489521f532
 - 2026-12-31 nachmittags (Claude): 2 nachgeholte Meldungen, 2 Termine, 2 Korrekturen. – Commit a80fa0d6b3
 - 2026-12-31 nachhol (Claude): Nachholpaket aus den Läufen vom 30. und 31.12.: 4 neue Meldungen (Lindenplatz, Haushaltsentwurf 2027, Gleisarbeiten und S19, tu! Hambach 2027), 3 neue Termine, 17 Termine bestätigt. – Commit db4a7d0e
-- 2026-12-26 nachhol (Claude): Nachhol-Lauf für die ausgefallenen Läufe 25.11. bis 26.12. auf Auftrag des Betreibers: 9 neue Meldungen (Gemeinderat 03.12., Haushalt 2027, Jahreswechsel-Service, Fußball Winterpause, Hambach Loop, A4, Festschrift, Bürgewald, Wehrleitung), 37 neue Termine bis 28.02.2027, Sportstand neu. – Commit e0057f75

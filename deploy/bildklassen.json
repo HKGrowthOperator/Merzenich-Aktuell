@@ -539,6 +539,28 @@
       "motive": [
         "st-laurentius-merzenich"
       ]
+    },
+    "kirche.alte": {
+      "titel": "Alte Kirche Merzenich, Trauungen",
+      "motive": [
+        "kirche-merzenich"
+      ]
+    },
+    "verkehr.dorfauto": {
+      "titel": "Carsharing und Dorfauto; noch kein gesichtetes Foto",
+      "motive": []
+    },
+    "leben.kita": {
+      "titel": "Kitas der Gemeinde; noch kein gesichtetes Foto",
+      "motive": []
+    },
+    "leben.bauen": {
+      "titel": "Bauen und Wohnen; noch kein gesichtetes Foto",
+      "motive": []
+    },
+    "leben.begegnung": {
+      "titel": "Treffen und Begegnung; noch kein gesichtetes Foto",
+      "motive": []
     }
   }
 }

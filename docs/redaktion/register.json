@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
+  "latest_dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
   "source_check_window": {
     "start": "2026-12-11T12:04:51+01:00",
     "end": "2026-12-11T12:08:00+01:00",
@@ -17024,6 +17024,424 @@
           "heading": "1. Umgesetzt"
         }
       ]
+    },
+    {
+      "id": "MA-NACHTRAG-2-MERZENICH-CALISTHENICS-PARK-JUGENDGREMIU",
+      "priority": "P2",
+      "location_section": "Merzenich / Rathaus",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "last_checked_at": "2026-12-31 nachtrag-2 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json → /rathaus/merzenich-calisthenics-park-jugendgremium-rat-beschliesst-pruefung-planung-dezember-2026/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, öffentliche Niederschrift der Ratssitzung vom 3. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-2-MERZENICH-DORFAUTO-RAT-BESCHLUSS-DEZEMBE",
+      "priority": "P2",
+      "location_section": "Merzenich / Rathaus",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "last_checked_at": "2026-12-31 nachtrag-2 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json → /rathaus/merzenich-dorfauto-rat-beschluss-dezember-2026-carsharing-leader-ladesaeule-spd-dagegen/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, öffentliche Niederschrift der Ratssitzung vom 3. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-2-GRUNDSCHULE-GOLZHEIM-MERZENICH-RAT-BESCH",
+      "priority": "P2",
+      "location_section": "Golzheim / Rathaus",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "last_checked_at": "2026-12-31 nachtrag-2 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json → /rathaus/grundschule-golzheim-merzenich-rat-beschluss-umbau-dezember-2026-zweites-foerderprogramm/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, öffentliche Niederschrift der Ratssitzung vom 3. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-2-MERZENICH-SOLARPARKS-A4-GOLZHEIM-RAT-BES",
+      "priority": "P2",
+      "location_section": "Merzenich / Rathaus",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "last_checked_at": "2026-12-31 nachtrag-2 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json → /rathaus/merzenich-solarparks-a4-golzheim-rat-beschluss-dezember-2026-rwe-beteiligung-buergewald/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, öffentliche Niederschrift der Ratssitzung vom 3. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-2-MERZENICH-BRANDSCHUTZBEDARFSPLAN-RAT-BES",
+      "priority": "P2",
+      "location_section": "Merzenich / Rathaus",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "last_checked_at": "2026-12-31 nachtrag-2 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json → /rathaus/merzenich-brandschutzbedarfsplan-rat-beschlossen-dezember-2026-feuerwehrhaus-golzheim/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, öffentliche Niederschrift der Ratssitzung vom 3. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-2-MERZENICH-KITA-GESELLSCHAFT-PATRONATSERK",
+      "priority": "P2",
+      "location_section": "Merzenich / Rathaus",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "last_checked_at": "2026-12-31 nachtrag-2 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json → /rathaus/merzenich-kita-gesellschaft-patronatserklaerung-rat-beschluss-dezember-2026/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, öffentliche Niederschrift der Ratssitzung vom 3. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-2-MERZENICH-ALTE-KIRCHE-HEIRATEN-ENTGELTE",
+      "priority": "P2",
+      "location_section": "Merzenich / Rathaus",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "last_checked_at": "2026-12-31 nachtrag-2 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json → /rathaus/merzenich-alte-kirche-heiraten-entgelte-ab-januar-2027-beschlossen/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, öffentliche Niederschrift der Ratssitzung vom 3. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-2-MERZENICH-SHARED-SERVICE-CENTER-DIGITALI",
+      "priority": "P2",
+      "location_section": "Merzenich / Rathaus",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "last_checked_at": "2026-12-31 nachtrag-2 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json → /rathaus/merzenich-shared-service-center-digitalisierungscheck-rat-beschluss-dezember-2026/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, öffentliche Niederschrift der Ratssitzung vom 3. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-2-MERZENICH-JAHRESABSCHLUSS-2025-MINUS-2-5",
+      "priority": "P2",
+      "location_section": "Merzenich / Rathaus",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "last_checked_at": "2026-12-31 nachtrag-2 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json → /rathaus/merzenich-jahresabschluss-2025-minus-2-5-millionen-ruecklage-rat-dezember-2026/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, öffentliche Niederschrift der Ratssitzung vom 3. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-2-MERZENICH-UEBERNACHTUNGSSTEUER-ABGELEHNT",
+      "priority": "P2",
+      "location_section": "Merzenich / Rathaus",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "last_checked_at": "2026-12-31 nachtrag-2 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json → /rathaus/merzenich-uebernachtungssteuer-abgelehnt-rat-dezember-2026-buergewald/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, öffentliche Niederschrift der Ratssitzung vom 3. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-2-MERZENICH-BAU-TURBO-LEITLINIEN-BESCHLOSS",
+      "priority": "P2",
+      "location_section": "Merzenich / Rathaus",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "last_checked_at": "2026-12-31 nachtrag-2 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json → /rathaus/merzenich-bau-turbo-leitlinien-beschlossen-dezember-2026-buergewald-eigene-regeln/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, öffentliche Niederschrift der Ratssitzung vom 3. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-2-MERZENICH-BAUSTELLEN-STAND-DEZEMBER-2026",
+      "priority": "P2",
+      "location_section": "Merzenich / Rathaus",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "last_checked_at": "2026-12-31 nachtrag-2 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json → /rathaus/merzenich-baustellen-stand-dezember-2026-lindenplatz-valdersweg-bahnstrasse-spielplatz-golzheim/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, öffentliche Niederschrift der Ratssitzung vom 3. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-2-MERZENICH-AUSSCHUESSE-RAT-SITZUNGSTERMIN",
+      "priority": "P2",
+      "location_section": "Merzenich / Rathaus",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "last_checked_at": "2026-12-31 nachtrag-2 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json → /rathaus/merzenich-ausschuesse-rat-sitzungstermine-2027-donnerstag-oeffentlich/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, öffentliche Niederschrift der Ratssitzung vom 3. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-2-BUERGERRAT-RHEINISCHES-REVIER-ZEHN-EMPFE",
+      "priority": "P2",
+      "location_section": "Merzenich / Rathaus",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "last_checked_at": "2026-12-31 nachtrag-2 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json → /rathaus/buergerrat-rheinisches-revier-zehn-empfehlungen-merzenich-buergewald-dezember-2026/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, öffentliche Niederschrift der Ratssitzung vom 3. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-2-MERZENICH-CORHELPER-EHRENPREIS-SOZIALES",
+      "priority": "P2",
+      "location_section": "Merzenich / Leben",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "last_checked_at": "2026-12-31 nachtrag-2 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json → /leben/merzenich-corhelper-ehrenpreis-soziales-engagement-kreis-dueren-gemeinde-schlug-vor/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, öffentliche Niederschrift der Ratssitzung vom 3. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-2-MERZENICH-SCHIEDSPERSONEN-NEUHAUS-GRONIM",
+      "priority": "P2",
+      "location_section": "Merzenich / Rathaus",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "last_checked_at": "2026-12-31 nachtrag-2 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json → /rathaus/merzenich-schiedspersonen-neuhaus-gronimus-schiedsamt-dezember-2026/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, öffentliche Niederschrift der Ratssitzung vom 3. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-2-MERZENICH-CUBITY-ARCHITEKTURSTUDIERENDE",
+      "priority": "P2",
+      "location_section": "Merzenich / Leben",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "last_checked_at": "2026-12-31 nachtrag-2 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json → /leben/merzenich-cubity-architekturstudierende-kyoto-koeln-workshop-buergewald-november-2026/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Heimat-Info, Gemeinde Merzenich: Studierende aus Kyoto und Köln (30.11.2026)",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-2-MERZENICH-RATHAUS-AUSSTELLUNG-KONSUM-IM",
+      "priority": "P2",
+      "location_section": "Merzenich / Leben",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "last_checked_at": "2026-12-31 nachtrag-2 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json → /leben/merzenich-rathaus-ausstellung-konsum-im-wandel-verbraucherzentrale-bis-5-januar-2027/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Heimat-Info, Gemeinde Merzenich: Ausstellung „Konsum im Wandel“ (1.12.2026)",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-NACHTRAG-2-GLUEHWEINFENSTER-MORSCHENICH-MERZENICH-B",
+      "priority": "P2",
+      "location_section": "Morschenich / Vereine",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "last_checked_at": "2026-12-31 nachtrag-2 Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachtrag-2.json → /vereine/gluehweinfenster-morschenich-merzenich-buergewaldzentrum-sv-schuetzen-2026/",
+      "article_id": null,
+      "implementation_commit": "folgt",
+      "notes": "Claude 31.12.: nachgetragen, Gemeinde Merzenich, Amtsblatt 13/2026 vom 11. Dezember 2026",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
     }
   ],
   "archive": {
@@ -21771,6 +22189,15 @@
       "dossier": "dossiers/2026-12-31-claude-nachtrag-1.md",
       "compared_with": "dossiers/2026-12-31-claude-nachmittags.md",
       "implementation_commit": "489521f532",
+      "summary": "19 Meldungen nachgetragen."
+    },
+    {
+      "date": "2026-12-31",
+      "edition": "nachtrag-2",
+      "by": "Claude",
+      "dossier": "dossiers/2026-12-31-claude-nachtrag-2.md",
+      "compared_with": "dossiers/2026-12-31-claude-nachtrag-1.md",
+      "implementation_commit": "folgt",
       "summary": "19 Meldungen nachgetragen."
     }
   ]
