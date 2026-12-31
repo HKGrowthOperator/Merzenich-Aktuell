@@ -1,6 +1,6 @@
 # Aktueller Recherche-Einstieg
 
-Jüngstes Dossier: [31.12.2026, Claude-Nachholpaket](dossiers/2026-12-31-claude-nachhol.md) mit den fertigen Meldungen vom 30. und 31.12.
+Jüngstes Dossier: [31.12.2026, Nachholpaket Teil 2](dossiers/2026-12-31-claude-nachmittags.md): Winterdienstgebühr, BSC-Kreismeister, zwei Termine, zwei Korrekturen (Commit `a80fa0d6b3`). Davor: [31.12.2026, Claude-Nachholpaket](dossiers/2026-12-31-claude-nachhol.md) mit den fertigen Meldungen vom 30. und 31.12.
 
 **Umgesetzt am 31.12. (Nachholpaket):** 4 neue Meldungen (Lindenplatz, Haushaltsentwurf 2027, Gleisarbeiten und S19 im Januar, tu! Hambach 2027), 3 neue Termine, 17 bestätigt. Commit `db4a7d0e`.
 
