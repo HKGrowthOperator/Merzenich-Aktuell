@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-31T12:02:00+01:00",
- "anzahl": 263,
+ "generated": "2026-12-31T15:24:00+01:00",
+ "anzahl": 265,
  "bestand": {
-  "gesamt": 263,
+  "gesamt": 265,
   "ressorts": {
    "nachrichten": 0,
    "blaulicht": 76,
-   "sport": 35,
-   "rathaus": 57,
+   "sport": 36,
+   "rathaus": 58,
    "leben": 59,
    "wirtschaft": 9,
    "tipp": 0,
@@ -16,7 +16,7 @@
    "kultur": 0
   },
   "ortsteile": {
-   "merzenich": 188,
+   "merzenich": 190,
    "golzheim": 28,
    "girbelsrath": 23,
    "morschenich": 13,
@@ -25,7 +25,7 @@
   },
   "listen": {
    "/nachrichten/": {
-    "anzahl": 263,
+    "anzahl": 265,
     "liste": "gepflegt"
    },
    "/blaulicht/": {
@@ -33,11 +33,11 @@
     "liste": "gepflegt"
    },
    "/sport/": {
-    "anzahl": 35,
+    "anzahl": 36,
     "liste": "gepflegt"
    },
    "/rathaus/": {
-    "anzahl": 57,
+    "anzahl": 58,
     "liste": "gepflegt"
    },
    "/leben/": {
@@ -65,7 +65,7 @@
     "liste": "keine Seite"
    },
    "/merzenich/": {
-    "anzahl": 188,
+    "anzahl": 190,
     "liste": "gepflegt"
    },
    "/golzheim/": {
@@ -101,6 +101,86 @@
  },
  "hinweis": "Kanonischer Inhaltsindex, erzeugt von deploy/inhaltsindex.mjs aus den Artikelseiten. Alle Listen, Feeds und die Startseite werden daraus gebaut.",
  "artikel": [
+  {
+   "id": "2026-12-31-merzenich-winterdienst-gebuehr-strassenreinigung-trennung-anlieger-schulwege-2027",
+   "url": "/rathaus/merzenich-winterdienst-gebuehr-strassenreinigung-trennung-anlieger-schulwege-2027/",
+   "titel": "Winterdienst in Merzenich: Gemeinde plant eigene Gebühr, Anlieger an 13 Stellen könnten neu zahlen",
+   "teaser": "Kehren und Schneeräumen sollen in Merzenich künftig getrennt abgerechnet werden. Offen ist, ob Anlieger an Schul- und Kitawegen zahlen müssen, wo die Gemeinde räumt. Der Ausschuss berät am 14. Januar.",
+   "kicker": "Rathaus · Gebühren",
+   "ressort": "rathaus",
+   "ressortLabel": "Rathaus & Politik",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-31T15:24:00+01:00",
+   "aktualisiert": "2026-12-31T15:24:00+01:00",
+   "lesezeit": "4 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "steuern",
+     "label": "Steuern und Gebühren"
+    },
+    {
+     "slug": "winterdienst",
+     "label": "Winterdienst"
+    },
+    {
+     "slug": "gemeinderat",
+     "label": "Gemeinderat"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/aktuell/aktuell-34-12d812f7a9.jpg",
+    "srcset": "/assets/editorial-pools/aktuell/aktuell-34-12d812f7a9-480.webp 480w, /assets/editorial-pools/aktuell/aktuell-34-12d812f7a9.jpg 600w",
+    "alt": "Rathaus Merzenich mit Rosenbeet",
+    "width": 600,
+    "height": 800,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "Gemeinde Merzenich",
+    "symbol": true,
+    "stufe": "C"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
+  {
+   "id": "2026-12-31-bsc-merzenich-billard-kreismeisterschaften-2026-15-titel-26-podestplaetze",
+   "url": "/sport/bsc-merzenich-billard-kreismeisterschaften-2026-15-titel-26-podestplaetze/",
+   "titel": "BSC Merzenich holt 15 Kreismeistertitel im Billard, jetzt kommen die Landesmeisterschaften",
+   "teaser": "Der Billardsportclub aus Merzenich hat Bilanz der Kreismeisterschaften gezogen: elf Titel am kleinen Tisch, vier am großen. Gegner waren drei Vereine aus Düren, Gürzenich und Winden.",
+   "kicker": "Sport · Billard",
+   "ressort": "sport",
+   "ressortLabel": "Sport",
+   "ort": "MERZENICH",
+   "ortsteil": "merzenich",
+   "datum": "2026-12-31T15:22:00+01:00",
+   "aktualisiert": "2026-12-31T15:22:00+01:00",
+   "lesezeit": "2 Min. Lesezeit",
+   "themen": [
+    {
+     "slug": "billard",
+     "label": "Billard"
+    },
+    {
+     "slug": "sport",
+     "label": "Sport"
+    }
+   ],
+   "bild": {
+    "src": "/assets/editorial-pools/themen/themen-33-49c3f51093.jpg",
+    "srcset": "/assets/editorial-pools/themen/themen-33-49c3f51093-480.webp 480w, /assets/editorial-pools/themen/themen-33-49c3f51093-800.webp 800w, /assets/editorial-pools/themen/themen-33-49c3f51093.jpg 1060w",
+    "alt": "Drei Karambol-Bälle auf einem Billardtisch",
+    "width": 1060,
+    "height": 824,
+    "fit": "",
+    "badge": "Symbolbild",
+    "credit": "SMcCandlish / Wikimedia Commons · CC BY-SA 4.0",
+    "symbol": true,
+    "stufe": "B"
+   },
+   "undatiert": false,
+   "abgerufen": ""
+  },
   {
    "id": "2026-12-31-tu-hambach-2027-buergewald-merzenich-23-bis-26-juni-aufruf-mitgestaltung",
    "url": "/leben/tu-hambach-2027-buergewald-merzenich-23-bis-26-juni-aufruf-mitgestaltung/",
@@ -10095,14 +10175,14 @@
     }
    ],
    "bild": {
-    "src": "/assets/editorial-pools/sport/sport-20-f1adf37954.jpg",
-    "srcset": "/assets/editorial-pools/sport/sport-20-f1adf37954-480.webp 480w, /assets/editorial-pools/sport/sport-20-f1adf37954-800.webp 800w, /assets/editorial-pools/sport/sport-20-f1adf37954-1200.webp 1200w, /assets/editorial-pools/sport/sport-20-f1adf37954.jpg 1504w",
-    "alt": "Sporthalle",
-    "width": 1504,
-    "height": 800,
+    "src": "/assets/editorial-pools/themen/themen-33-49c3f51093.jpg",
+    "srcset": "/assets/editorial-pools/themen/themen-33-49c3f51093-480.webp 480w, /assets/editorial-pools/themen/themen-33-49c3f51093-800.webp 800w, /assets/editorial-pools/themen/themen-33-49c3f51093.jpg 1060w",
+    "alt": "Drei Karambol-Bälle auf einem Billardtisch",
+    "width": 1060,
+    "height": 824,
     "fit": "",
     "badge": "Symbolbild",
-    "credit": "J.-H. Janßen / Wikimedia Commons · CC BY-SA 3.0",
+    "credit": "SMcCandlish / Wikimedia Commons · CC BY-SA 4.0",
     "symbol": true,
     "stufe": "B"
    },

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Merzenich Aktuell",
   "timezone": "Europe/Berlin",
-  "latest_dossier": "dossiers/2026-12-31-claude-nachhol.md",
+  "latest_dossier": "dossiers/2026-12-31-claude-nachmittags.md",
   "source_check_window": {
     "start": "2026-12-11T12:04:51+01:00",
     "end": "2026-12-11T12:08:00+01:00",
@@ -14731,10 +14731,10 @@
       "text_status": "Korrektur erforderlich",
       "image_status": null,
       "dossier": "dossiers/2026-11-27-morgens.md",
-      "workflow_status": "offen",
+      "workflow_status": "uebernommen",
       "article_path": "inhalte/meldungen/2026-11-21-recherche-claude-morgens.json",
-      "implementation_commit": null,
-      "notes": "QuellenbezogenerNachtragzurWochenvorschau: Schlich–Girbelsrath26.11.Ausfall/Abgesagt. DFB-Anzeigebereits26.11.vorhanden, damalsbeiPrüfungübersehen. KeineGründe/Ersatzterminebelegt.",
+      "implementation_commit": "a80fa0d6b3",
+      "notes": "QuellenbezogenerNachtragzurWochenvorschau: Schlich–Girbelsrath26.11.Ausfall/Abgesagt. DFB-Anzeigebereits26.11.vorhanden, damalsbeiPrüfungübersehen. KeineGründe/Ersatzterminebelegt. | Claude 31.12.: Korrektur umgesetzt, Neuansetzung 25.03.2027, 19.30 Uhr.",
       "sources": [
         {
           "key": "weeklive",
@@ -14950,6 +14950,14 @@
           "dossier": "dossiers/2026-12-11-mittags.md",
           "note": "Erneuter Freitagsabgleich, historischer Korrekturauftrag offen. Keine neue bestätigte Spieländerung für Gemeinde-Spiele.",
           "implementation": "keine_Artikelumsetzung_durch_diesen_Lauf"
+        }
+      ],
+      "last_checked_at": "2026-12-31 nachmittags Europe/Berlin",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachmittags.md",
+          "heading": "1. Umgesetzt"
         }
       ]
     },
@@ -16554,6 +16562,50 @@
       "article_id": null,
       "implementation_commit": "db4a7d0e",
       "notes": "Nachholpaket 31.12. umgesetzt."
+    },
+    {
+      "id": "MA-WINTERDIENST-GEBUEHR-2027",
+      "priority": "P1",
+      "location_section": "Merzenich / Rathaus",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachmittags.md",
+      "last_checked_at": "2026-12-31 nachmittags Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachmittags.json → /rathaus/merzenich-winterdienst-gebuehr-strassenreinigung-trennung-anlieger-schulwege-2027/",
+      "article_id": null,
+      "implementation_commit": "a80fa0d6b3",
+      "notes": "Claude 31.12.: Vorlagen 165/2026 und 166/2026; Folge nach HFA 14.01. und Rat 28.01.",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachmittags.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
+    },
+    {
+      "id": "MA-BSC-KREISMEISTER-2026",
+      "priority": "P2",
+      "location_section": "Merzenich / Sport",
+      "change_type": "Neu",
+      "text_status": "T1",
+      "image_status": "B1",
+      "workflow_status": "uebernommen",
+      "dossier": "dossiers/2026-12-31-claude-nachmittags.md",
+      "last_checked_at": "2026-12-31 nachmittags Europe/Berlin",
+      "article_path": "inhalte/meldungen/2026-12-31-recherche-claude-nachmittags.json → /sport/bsc-merzenich-billard-kreismeisterschaften-2026-15-titel-26-podestplaetze/",
+      "article_id": null,
+      "implementation_commit": "a80fa0d6b3",
+      "notes": "Claude 31.12.: Vereinsmeldung vom 29.12.",
+      "dossier_history": [
+        {
+          "date": "2026-12-31",
+          "dossier": "dossiers/2026-12-31-claude-nachmittags.md",
+          "heading": "1. Umgesetzt"
+        }
+      ]
     }
   ],
   "archive": {
@@ -21284,6 +21336,15 @@
       "summary": "Nachholpaket aus den Läufen vom 30. und 31.12.: 4 neue Meldungen (Lindenplatz, Haushaltsentwurf 2027, Gleisarbeiten und S19, tu! Hambach 2027), 3 neue Termine, 17 Termine bestätigt.",
       "new_articles": 4,
       "corrections": 0
+    },
+    {
+      "date": "2026-12-31",
+      "edition": "nachmittags",
+      "by": "Claude",
+      "dossier": "dossiers/2026-12-31-claude-nachmittags.md",
+      "compared_with": "dossiers/2026-12-31-claude-nachhol.md",
+      "implementation_commit": "a80fa0d6b3",
+      "summary": "2 nachgeholte Meldungen, 2 Termine, 2 Korrekturen."
     }
   ]
 }

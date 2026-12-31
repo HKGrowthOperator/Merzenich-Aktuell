@@ -99,6 +99,7 @@ const POOL_MOTIV = {
 const MOTIV_ALT = {
   fussball: 'Fußballplatz',
   sporthalle: 'Sporthalle',
+  'karambol-billard': 'Drei Karambol-Bälle auf einem Billardtisch',
   tennisplatz: 'Tennisplatz',
   stadion: 'Stadion',
   rettungswagen: 'Rettungswagen',

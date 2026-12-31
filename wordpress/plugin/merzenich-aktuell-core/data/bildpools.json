@@ -34,7 +34,7 @@
   "flaeche": 2,
   "verkehr": 20,
   "tipp": 21,
-  "themen": 32,
+  "themen": 33,
   "menschen": 20
  },
  "bilder": [
@@ -7835,6 +7835,20 @@
    "geprueft": true,
    "geprueftAm": "2026-12-15",
    "ort": "Merzenich"
+  },
+  {
+   "id": "web-themen-33-49c3f510",
+   "pool": "themen",
+   "datei": "/assets/editorial-pools/themen/themen-33-49c3f51093-800.webp",
+   "alt": "A standard set of carom billiards balls (61.5 mm [2 7 ⁄ 16 in] diameter), including a red object ball , a plain white cue ball , a dotted cue ball for the opponent. Some games use ",
+   "credit": "Symbolbild · SMcCandlish / Wikimedia Commons · CC BY-SA 4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File%3ACarom_billiards_balls.jpg",
+   "titel": "File:Carom billiards balls.jpg",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "geprueft": true,
+   "geprueftAm": "2026-12-31",
+   "ort": "Deutschland / überregional"
   },
   {
    "id": "web-menschen-01-686bb6fb",

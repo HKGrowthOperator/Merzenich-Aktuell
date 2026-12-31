@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T10:33:26.475Z",
+  "updatedAt": "2026-12-31T14:30:15.072Z",
   "assignments": {
     "/vereine/feuerwehr-girbelsrath-10-jahre/": {
       "imageId": "web-feuerwehr-01-cacd4041",
@@ -710,15 +710,6 @@
       "assignedAt": "2026-10-28T09:39:03.888Z",
       "articleId": "2026-02-25-werkzeug-aus-transporter-in-der-lohe",
       "articleDate": "2026-02-25T09:20:00+01:00"
-    },
-    "/sport/bsc-merzenich-la-rocca-europameister/": {
-      "imageId": "web-sport-20-f1adf379",
-      "pool": "sport",
-      "motiv": "sporthalle",
-      "regel": "sport.billard",
-      "assignedAt": "2026-10-28T09:39:03.888Z",
-      "articleId": "2026-03-13-bsc-merzenich-la-rocca-europameister",
-      "articleDate": "2026-03-13T14:43:00+01:00"
     },
     "/blaulicht/einbruch-buirer-strasse-waffenschrank/": {
       "imageId": "web-polizei-10-b2dae76c",
@@ -2069,6 +2060,33 @@
       "assignedAt": "2026-12-31T10:33:26.475Z",
       "articleId": "2026-12-31-tu-hambach-2027-buergewald-merzenich-23-bis-26-juni-aufruf-mitgestaltung",
       "articleDate": "2026-12-31T11:56:00+01:00"
+    },
+    "/rathaus/merzenich-winterdienst-gebuehr-strassenreinigung-trennung-anlieger-schulwege-2027/": {
+      "imageId": "web-aktuell-34-12d812f7",
+      "pool": "aktuell",
+      "motiv": "rathaus-merzenich",
+      "regel": "rathaus.rat",
+      "assignedAt": "2026-12-31T14:28:29.014Z",
+      "articleId": "2026-12-31-merzenich-winterdienst-gebuehr-strassenreinigung-trennung-anlieger-schulwege-2027",
+      "articleDate": "2026-12-31T15:24:00+01:00"
+    },
+    "/sport/bsc-merzenich-la-rocca-europameister/": {
+      "imageId": "web-themen-33-49c3f510",
+      "pool": "themen",
+      "motiv": "karambol-billard",
+      "regel": "sport.billard",
+      "assignedAt": "2026-12-31T14:30:15.069Z",
+      "articleId": "2026-03-13-bsc-merzenich-la-rocca-europameister",
+      "articleDate": "2026-03-13T14:43:00+01:00"
+    },
+    "/sport/bsc-merzenich-billard-kreismeisterschaften-2026-15-titel-26-podestplaetze/": {
+      "imageId": "web-themen-33-49c3f510",
+      "pool": "themen",
+      "motiv": "karambol-billard",
+      "regel": "sport.billard",
+      "assignedAt": "2026-12-31T14:30:15.072Z",
+      "articleId": "2026-12-31-bsc-merzenich-billard-kreismeisterschaften-2026-15-titel-26-podestplaetze",
+      "articleDate": "2026-12-31T15:22:00+01:00"
     }
   }
 }

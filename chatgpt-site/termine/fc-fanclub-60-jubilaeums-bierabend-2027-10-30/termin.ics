@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Merzenich Aktuell//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:60. Jubiläums-Bierabend des 1. FC Köln Fanclubs Merzenich
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fc-fanclub-60-jubilaeums-bierabend-2027-10-30@merzenich-aktuell.de
+DTSTAMP:20261231T060000Z
+DTSTART:20271030T174500Z
+DTEND:20271030T230000Z
+SUMMARY:60. Jubiläums-Bierabend des 1. FC Köln Fanclubs Merzenich
+DESCRIPTION:Der Merzenicher FC-Fanclub feiert 2027 sein 60-jähriges Besteh
+ en mit einem Bierabend am Samstag\, 30. Oktober\, ab 19.45 Uhr in der Wein
+ berghalle.\nVeranstalter: 1. FC Köln Fanclub Merzenich 1967\nhttps://merz
+ enichaktuell.hk-growthoperator.de/termine/fc-fanclub-60-jubilaeums-bierabe
+ nd-2027-10-30/
+LOCATION:Weinberghalle Merzenich
+URL:https://merzenichaktuell.hk-growthoperator.de/termine/fc-fanclub-60-jub
+ ilaeums-bierabend-2027-10-30/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,60 @@
+{
+ "hinweis": "Nachmittagslauf 31.12.2026 (Claude): Sitzungskalender (termine.ics) selbst gelesen.",
+ "termine": [
+  {
+   "slug": "jugendgremium-sitzung-2027-02-24",
+   "titel": "Sitzung des Jugendgremiums",
+   "start": "2027-02-24T18:00:00+01:00",
+   "ende": "2027-02-24T19:30:00+01:00",
+   "ort": "Bürgerhaus Merzenich oder online, siehe Ratsinformationssystem",
+   "ortsteil": "Merzenich",
+   "kategorie": "Jugend",
+   "veranstalter": "Gemeinde Merzenich",
+   "beschreibung": "Das Jugendgremium tagt am Mittwoch, 24. Februar, von 18 bis 19.30 Uhr. Zum Ort nennt das Ratsinformationssystem zwei Angaben.",
+   "absaetze": [
+    "Der Sitzungskalender der Gemeinde führt für Mittwoch, 24. Februar 2027, von 18 bis 19.30 Uhr eine Sitzung des Jugendgremiums auf.",
+    "Als Ort ist ein externer Termin online eingetragen, in der Bemerkung steht das Bürgerhaus Merzenich. Wer kommen möchte, sollte den Ort kurz vorher auf der Sitzungsseite prüfen."
+   ],
+   "links": [
+    [
+     "Sitzungskalender (ICS)",
+     "https://ratsinfo.gemeinde-merzenich.de/termine.ics"
+    ]
+   ],
+   "quelle": {
+    "name": "Sitzungskalender im Ratsinformationssystem der Gemeinde Merzenich (Jugendgremium 24.02.2027)",
+    "url": "https://ratsinfo.gemeinde-merzenich.de/tops/?__=UGhVM0hpd2NXNFdFcExjZSK7WqZ5Rizqwf9YkjgBm6U",
+    "stand": "2026-12-31"
+   },
+   "ortsbezug": "Sitzung des Merzenicher Jugendgremiums."
+  },
+  {
+   "slug": "fc-fanclub-60-jubilaeums-bierabend-2027-10-30",
+   "titel": "60. Jubiläums-Bierabend des 1. FC Köln Fanclubs Merzenich",
+   "start": "2027-10-30T19:45:00+02:00",
+   "ende": "2027-10-31T01:00:00+02:00",
+   "ort": "Weinberghalle Merzenich",
+   "adresse": "Schulstraße, 52399 Merzenich",
+   "ortsteil": "Merzenich",
+   "kategorie": "Vereine",
+   "veranstalter": "1. FC Köln Fanclub Merzenich 1967",
+   "beschreibung": "Der Merzenicher FC-Fanclub feiert 2027 sein 60-jähriges Bestehen mit einem Bierabend am Samstag, 30. Oktober, ab 19.45 Uhr in der Weinberghalle.",
+   "absaetze": [
+    "Am Samstag, 30. Oktober 2027, richtet der 1. FC Köln Fanclub Merzenich 1967 seinen 60. Bierabend in der Weinberghalle aus. Beginn ist nach dem Eintrag des Vereins um 19.45 Uhr.",
+    "Der Abend steht im Zeichen des Jubiläums: Der Fanclub besteht dann seit 60 Jahren. Karten lassen sich beim Verein schon vormerken, das Programm soll später folgen."
+   ],
+   "links": [
+    [
+     "Veranstaltung bei Heimat-Info",
+     "https://www.heimat-info.de/veranstaltungen/9b095c2d-8de8-47ae-8999-d76e14cce915"
+    ]
+   ],
+   "quelle": {
+    "name": "1. FC Köln Fanclub Merzenich 1967, Heimat-Info",
+    "url": "https://www.heimat-info.de/veranstaltungen/9b095c2d-8de8-47ae-8999-d76e14cce915",
+    "stand": "2026-12-31"
+   },
+   "ortsbezug": "Veranstaltung eines Merzenicher Vereins in der Weinberghalle."
+  }
+ ]
+}
