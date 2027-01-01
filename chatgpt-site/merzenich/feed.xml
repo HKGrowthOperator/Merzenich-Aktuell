@@ -7,10 +7,21 @@
 <language>de-DE</language>
 <copyright>© 2026 Merzenich Aktuell</copyright>
 <managingEditor>redaktion@merzenich-aktuell.de (Redaktion Merzenich Aktuell)</managingEditor>
-<lastBuildDate>Thu, 31 Dec 2026 14:28:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 13:41:00 GMT</lastBuildDate>
 <image><url>https://merzenichaktuell.hk-growthoperator.de/assets/img/avatar-1024.png</url><title>Merzenich Aktuell – Merzenich</title><link>https://merzenichaktuell.hk-growthoperator.de/merzenich/</link></image>
 <atom:link href="https://merzenichaktuell.hk-growthoperator.de/merzenich/feed.xml" rel="self" type="application/rss+xml"/>
 <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+<item>
+<title>Feuerwehr Merzenich: Essen auf Herd in Merzenich (Einsatz 153/26)</title>
+<link>https://merzenichaktuell.hk-growthoperator.de/blaulicht/einsatz-153-essen-auf-herd-merzenich/</link>
+<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/blaulicht/einsatz-153-essen-auf-herd-merzenich/</guid>
+<pubDate>Fri, 01 Jan 2027 13:41:00 GMT</pubDate>
+<category>Blaulicht</category>
+<category>Merzenich</category>
+<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
+<description>Die Freiwillige Feuerwehr Merzenich ist am Donnerstag, 31. Dezember 2026, nach Merzenich alarmiert worden. Die Meldung lautete „Essen auf Herd“.</description>
+<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/brand/brand-19-6a048a0c3d.jpg" medium="image"><media:credit>Nassauer27 / Wikimedia Commons · CC BY-SA 4.0</media:credit><media:description>Feuerwehr beim Löschen eines Brandes</media:description></media:content>
+</item>
 <item>
 <title>Merzenich vom 4. bis 10. Januar: Rathaus öffnet, Sternsinger ziehen los, Tanzturnier am Samstag</title>
 <link>https://merzenichaktuell.hk-growthoperator.de/leben/merzenich-4-bis-10-januar-2027-rathaus-sternsinger-tanzturnier-schadstoffmobil/</link>
@@ -329,17 +340,6 @@
 <dc:creator>Redaktion Merzenich Aktuell</dc:creator>
 <description>Georg Gelhausen blickt im Amtsblatt auf 2026 zurück. Für das neue Jahr kündigt er den Umbau der Golzheimer Grundschule an.</description>
 <media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/aktuell/aktuell-33-8624bfd55e.jpg" medium="image"><media:credit>Gemeinde Merzenich</media:credit><media:description>Rathaus Merzenich, abends rot angestrahlt</media:description></media:content>
-</item>
-<item>
-<title>TV Merzenich: Petra Rübben hört nach 30 Jahren auf, für Mittwoch fehlt noch jemand</title>
-<link>https://merzenichaktuell.hk-growthoperator.de/vereine/tv-merzenich-petra-ruebben-gibt-kurse-ab-uebungsleitung-rueckengymnastik-gesucht-2027/</link>
-<guid isPermaLink="true">https://merzenichaktuell.hk-growthoperator.de/vereine/tv-merzenich-petra-ruebben-gibt-kurse-ab-uebungsleitung-rueckengymnastik-gesucht-2027/</guid>
-<pubDate>Fri, 11 Dec 2026 09:30:00 GMT</pubDate>
-<category>Vereine</category>
-<category>Merzenich</category>
-<dc:creator>Redaktion Merzenich Aktuell</dc:creator>
-<description>Die Übungsleiterin gibt ihre Gymnastikkurse zum Jahresende ab. Der neue Vorstand sucht Nachfolger und plant das Eltern-Kind-Turnen neu.</description>
-<media:content url="https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/sport/sport-20-f1adf37954.jpg" medium="image"><media:credit>J.-H. Janßen / Wikimedia Commons · CC BY-SA 3.0</media:credit><media:description>Sporthalle</media:description></media:content>
 </item>
 </channel>
 </rss>

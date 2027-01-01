@@ -1,0 +1,45 @@
+{
+  "hinweis": "Automatisch aus den Quellen der Feuerwehr Merzenich angelegt (deploy/automatik-feuerwehr.mjs). Text nur aus den Feldern der Quelle und einem gekennzeichneten Zitat. Erscheint direkt auf der Seite, sortiert nach relevanz (Entscheidung Luis Kummer 03.11.2026); die Redaktion prüft im nächsten Lauf nach.",
+  "redaktionsstandard": 2,
+  "meldungen": [
+    {
+      "slug": "einsatz-153-essen-auf-herd-merzenich",
+      "ressort": "blaulicht",
+      "ortsteil": "merzenich",
+      "kicker": "Feuerwehr · 153/26",
+      "titel": "Feuerwehr Merzenich: Essen auf Herd in Merzenich (Einsatz 153/26)",
+      "dek": "Die Freiwillige Feuerwehr Merzenich ist am Donnerstag, 31. Dezember 2026, nach Merzenich alarmiert worden. Die Meldung lautete „Essen auf Herd“.",
+      "datum": "2027-01-01T14:41:00+01:00",
+      "artikeltyp": "kurzmeldung",
+      "relevanz": 2,
+      "fakten": [
+        "Einsatz 153/26 der Freiwilligen Feuerwehr Merzenich",
+        "Alarmierung: Donnerstag, 31. Dezember 2026",
+        "Einsatzort: Merzenich, An der Windmühle",
+        "Meldung: Essen auf Herd",
+        "Eingesetzte Kräfte: Löschgruppe Merzenich, Rettungsdienst"
+      ],
+      "absaetze": [
+        "Einsatzort war Merzenich, An der Windmühle. Das Einsatzstichwort lautete „BD1“. Im Einsatz waren: Löschgruppe Merzenich und Rettungsdienst.",
+        "Die Feuerwehr schreibt dazu: „Die Löschgruppe Merzenich wurde gemeinsam mit dem Rettungsdienst zur Straße An der Windmühle alarmiert. Gemeldet wurde angebranntes Essen auf dem Herd.“ Es war der 153. Einsatz der Freiwilligen Feuerwehr Merzenich im Jahr 2026.",
+        "Grundlage dieser Meldung ist der Beitrag der Feuerwehr in der Heimat-Info-App vom 31. Dezember 2026; daraus stammen Einsatzort, Meldebild, Kräfte und die zitierten Sätze. Die Redaktion ergänzt die Meldung, wenn Feuerwehr oder Polizei mehr mitteilen."
+      ],
+      "themen": [
+        [
+          "feuerwehr",
+          "Feuerwehr"
+        ],
+        [
+          "rettungsdienst",
+          "Rettungsdienst"
+        ]
+      ],
+      "bildklasse": "blaulicht.feuer",
+      "quelle": {
+        "name": "Freiwillige Feuerwehr Merzenich, Beitrag in der Heimat-Info-App vom 31.12.2026",
+        "url": "https://www.heimat-info.de/beitraege/ca9c4e3d-2bb6-40a3-8cec-b3a7f67b6391",
+        "stand": "2027-01-01"
+      }
+    }
+  ]
+}

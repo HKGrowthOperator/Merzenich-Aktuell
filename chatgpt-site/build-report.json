@@ -1,17 +1,17 @@
 {
  "hinweis": "Bestand der ausgelieferten Seite, erzeugt von deploy/sitemaps.mjs am Ende von deploy/kette.mjs.",
- "stand": "2026-12-31T15:28:00+01:00",
- "htmlSeiten": 810,
- "artikel": 310,
+ "stand": "2027-01-01T14:41:00+01:00",
+ "htmlSeiten": 811,
+ "artikel": 311,
  "termine": 159,
  "vereine": 0,
  "orte": 5,
  "themen": 215,
  "sitemaps": {
   "seiten": 49,
-  "artikel": 310,
+  "artikel": 311,
   "termine": 159,
   "verzeichnis": 0,
-  "news": 10
+  "news": 11
  }
 }

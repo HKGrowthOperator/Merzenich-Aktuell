@@ -50,6 +50,11 @@
       "slug": "einsatz-151-oelspur-golzheim",
       "datei": "inhalte/meldungen/2026-12-10-feuerwehr-automatik.json",
       "am": "2026-12-10"
+    },
+    "153/26": {
+      "slug": "einsatz-153-essen-auf-herd-merzenich",
+      "datei": "inhalte/meldungen/2027-01-01-feuerwehr-automatik.json",
+      "am": "2027-01-01"
     }
   },
   "termine": {

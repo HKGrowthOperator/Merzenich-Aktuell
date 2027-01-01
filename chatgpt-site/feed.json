@@ -15,6 +15,22 @@
   ],
   "items": [
     {
+      "id": "https://merzenichaktuell.hk-growthoperator.de/blaulicht/einsatz-153-essen-auf-herd-merzenich/",
+      "url": "https://merzenichaktuell.hk-growthoperator.de/blaulicht/einsatz-153-essen-auf-herd-merzenich/",
+      "title": "Feuerwehr Merzenich: Essen auf Herd in Merzenich (Einsatz 153/26)",
+      "summary": "Die Freiwillige Feuerwehr Merzenich ist am Donnerstag, 31. Dezember 2026, nach Merzenich alarmiert worden. Die Meldung lautete „Essen auf Herd“.",
+      "content_html": "<p>Die Freiwillige Feuerwehr Merzenich ist am Donnerstag, 31. Dezember 2026, nach Merzenich alarmiert worden. Die Meldung lautete „Essen auf Herd“.</p>",
+      "date_published": "2027-01-01T14:41:00+01:00",
+      "date_modified": "2027-01-01T14:41:00+01:00",
+      "image": "https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/brand/brand-19-6a048a0c3d.jpg",
+      "tags": [
+        "Blaulicht",
+        "Merzenich",
+        "Feuerwehr",
+        "Rettungsdienst"
+      ]
+    },
+    {
       "id": "https://merzenichaktuell.hk-growthoperator.de/leben/merzenich-4-bis-10-januar-2027-rathaus-sternsinger-tanzturnier-schadstoffmobil/",
       "url": "https://merzenichaktuell.hk-growthoperator.de/leben/merzenich-4-bis-10-januar-2027-rathaus-sternsinger-tanzturnier-schadstoffmobil/",
       "title": "Merzenich vom 4. bis 10. Januar: Rathaus öffnet, Sternsinger ziehen los, Tanzturnier am Samstag",
@@ -517,23 +533,6 @@
         "Weinberghalle",
         "KG Mir hahle Poohl Golzheim",
         "SC Merzenich"
-      ]
-    },
-    {
-      "id": "https://merzenichaktuell.hk-growthoperator.de/vereine/merzenich-neuer-buergerbus-vereine-folierung-vermietung-anfang-2027/",
-      "url": "https://merzenichaktuell.hk-growthoperator.de/vereine/merzenich-neuer-buergerbus-vereine-folierung-vermietung-anfang-2027/",
-      "title": "Neuer Bürgerbus für Merzenicher Vereine: Vermietung voraussichtlich ab Anfang 2027",
-      "summary": "Die Gemeinde Merzenich hat einen neuen Mercedes Sprinter als Bürgerbus übernommen. Bevor Vereine und soziale Einrichtungen ihn mieten können, wird er mit den Werbefolien der Sponsoren beklebt.",
-      "content_html": "<p>Die Gemeinde Merzenich hat einen neuen Mercedes Sprinter als Bürgerbus übernommen. Bevor Vereine und soziale Einrichtungen ihn mieten können, wird er mit den Werbefolien der Sponsoren beklebt.</p>",
-      "date_published": "2026-12-11T13:25:00+01:00",
-      "date_modified": "2026-12-11T13:25:00+01:00",
-      "image": "https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/aktuell/aktuell-32-24be9a0c1c.jpg",
-      "tags": [
-        "Vereine",
-        "Merzenich",
-        "Bürgerbus",
-        "Vereine",
-        "Ehrenamt"
       ]
     }
   ]

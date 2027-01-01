@@ -1,7 +1,16 @@
 {
-  "generated": "2026-12-31T15:28:00+01:00",
-  "stand": "2026-12-31T15:28:00+01:00",
+  "generated": "2027-01-01T14:41:00+01:00",
+  "stand": "2027-01-01T14:41:00+01:00",
   "items": [
+    {
+      "title": "Feuerwehr Merzenich: Essen auf Herd in Merzenich (Einsatz 153/26)",
+      "url": "https://merzenichaktuell.hk-growthoperator.de/blaulicht/einsatz-153-essen-auf-herd-merzenich/",
+      "date": "2027-01-01T14:41:00+01:00",
+      "ressort": "blaulicht",
+      "ort": "merzenich",
+      "teaser": "Die Freiwillige Feuerwehr Merzenich ist am Donnerstag, 31. Dezember 2026, nach Merzenich alarmiert worden. Die Meldung lautete „Essen auf Herd“.",
+      "image": "https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/brand/brand-19-6a048a0c3d.jpg"
+    },
     {
       "title": "Merzenich vom 4. bis 10. Januar: Rathaus öffnet, Sternsinger ziehen los, Tanzturnier am Samstag",
       "url": "https://merzenichaktuell.hk-growthoperator.de/leben/merzenich-4-bis-10-januar-2027-rathaus-sternsinger-tanzturnier-schadstoffmobil/",
@@ -172,15 +181,6 @@
       "ort": "merzenich",
       "teaser": "Das Rathaus bleibt bis zum 3. Januar geschlossen, Gelbe Säcke werden am 28. Dezember abgeholt, und für Gartenwasserzähler läuft bis 15. Januar eine Ausschlussfrist. Zwei Angaben im Amtsblatt 13/2026 sind falsch.",
       "image": "https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/themen/themen-20-72a84de410.jpg"
-    },
-    {
-      "title": "Golzheim in Merzenich vor 135 Jahren: Eine Woche lang gab die Kirche den Takt vor",
-      "url": "https://merzenichaktuell.hk-growthoperator.de/leben/golzheim-volksmission-1891-merzenich-kirchengeschichte-brand-1895-neue-kirche-kreuz-1954/",
-      "date": "2026-12-26T09:00:00+01:00",
-      "ressort": "leben",
-      "ort": "golzheim",
-      "teaser": "Vom 26. Dezember 1891 bis Neujahr hielt das Dorf eine Volksmission ab. Vier Jahre später verbrannte die Erinnerung daran.",
-      "image": "https://merzenichaktuell.hk-growthoperator.de/assets/editorial-pools/kirchedetail/kirchedetail-01-995c6c09d8.jpg"
     }
   ],
   "events": [

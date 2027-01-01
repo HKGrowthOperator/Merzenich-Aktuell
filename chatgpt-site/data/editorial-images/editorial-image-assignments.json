@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T15:31:52.037Z",
+  "updatedAt": "2027-01-01T13:43:53.201Z",
   "assignments": {
     "/vereine/feuerwehr-girbelsrath-10-jahre/": {
       "imageId": "web-feuerwehr-01-cacd4041",
@@ -2420,6 +2420,15 @@
       "assignedAt": "2026-12-31T15:31:52.036Z",
       "articleId": "2026-12-02-fc-koeln-fanclub-merzenich-1967-weihnachtsfeier-fanclubtreffen-60-jahre-2027",
       "articleDate": "2026-12-02T16:00:00+01:00"
+    },
+    "/blaulicht/einsatz-153-essen-auf-herd-merzenich/": {
+      "imageId": "web-brand-19-6a048a0c",
+      "pool": "brand",
+      "motiv": "brand",
+      "regel": "blaulicht.feuer",
+      "assignedAt": "2027-01-01T13:43:53.201Z",
+      "articleId": "2027-01-01-einsatz-153-essen-auf-herd-merzenich",
+      "articleDate": "2027-01-01T14:41:00+01:00"
     }
   }
 }
