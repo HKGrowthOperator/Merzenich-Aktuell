@@ -1,11 +1,11 @@
 {
  "quelle": "trauer",
- "abgerufen": "2027-01-01T13:42:35.772Z",
+ "abgerufen": "2027-01-01T21:49:29.663Z",
  "listen": [
   {
    "url": "https://www.wirtrauern.de/traueranzeigen-suche/merzenich",
    "endUrl": "https://www.wirtrauern.de/traueranzeigen-suche/merzenich",
-   "abgerufen": "2027-01-01T13:42:32.635Z",
+   "abgerufen": "2027-01-01T21:49:26.353Z",
    "status": 200,
    "titel": "Traueranzeigen | WirTrauern",
    "meta": {
@@ -319,7 +319,7 @@
   {
    "url": "https://www.bestattungen-kick.de/",
    "endUrl": "https://www.bestattungen-kick.de/",
-   "abgerufen": "2027-01-01T13:42:34.570Z",
+   "abgerufen": "2027-01-01T21:49:28.462Z",
    "status": 200,
    "titel": "Bestattungshaus Kick | Ihr Bestatter in Kerpen, Elsdorf & Merzenich",
    "meta": {
